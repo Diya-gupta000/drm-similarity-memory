@@ -56,3 +56,12 @@ and may be greater than 1.
 This schema defines structure and validation rules only. It contains no real
 DRM lists, words, association strengths, recall measurements, or recognition
 measurements.
+
+## Cross-table rules
+
+List identifiers are compared after removing surrounding whitespace and
+ignoring letter case. Every list entered in Appendix B must have a matching
+list in Appendix A. During staged data entry, Appendix A may contain complete
+15-word lists that have not yet been entered in Appendix B. Once both tables
+are declared complete, every Appendix A list must also appear exactly once in
+Appendix B.

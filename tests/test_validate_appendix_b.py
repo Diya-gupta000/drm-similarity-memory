@@ -90,14 +90,26 @@ class AppendixBValidationTests(unittest.TestCase):
         data = valid_example()
         data.loc[0, "mean_bas"] = 1.01
         with self.assertRaisesRegex(
-            ValidationError, "mean_bas must be between 0 and 1 inclusive"
+            ValidationError,
+            "mean_bas must be between 0 and 1 inclusive.*"
+            "critical item 'synthetic-item'.*column 'mean_bas'.*invalid value 1.01",
         ):
             validate_appendix_b(data)
 
     def test_duplicated_critical_items_fail(self) -> None:
         data = pd.concat([valid_example(), valid_example()], ignore_index=True)
         with self.assertRaisesRegex(
-            ValidationError, "critical item 'synthetic-item' appears more than once"
+            ValidationError,
+            "critical item identifier appears more than once: \\['synthetic-item'\\]",
+        ):
+            validate_appendix_b(data)
+
+    def test_critical_item_duplicates_ignore_case(self) -> None:
+        duplicate = valid_example()
+        duplicate.loc[0, "critical_item"] = "SYNTHETIC-ITEM"
+        data = pd.concat([valid_example(), duplicate], ignore_index=True)
+        with self.assertRaisesRegex(
+            ValidationError, "critical item identifier appears more than once"
         ):
             validate_appendix_b(data)
 
