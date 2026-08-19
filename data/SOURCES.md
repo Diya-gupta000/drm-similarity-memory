@@ -1,8 +1,29 @@
 # Source provenance
 
-All files listed here were downloaded on **2026-08-16** and preserved under
-their original filenames without cleaning, transformation, merging, column
-renaming, analysis, or modeling.
+Unless otherwise noted, files listed here were downloaded on **2026-08-16**
+and preserved under their original filenames without cleaning,
+transformation, merging, column renaming, analysis, or modeling.
+
+## Roediger et al. (2001)
+
+- **Source title:** Factors that determine false recall: A multiple regression
+  analysis
+- **Authors:** Henry L. Roediger III, Jason M. Watson, Kathleen B. McDermott,
+  and David A. Gallo
+- **Publication/year:** *Psychonomic Bulletin & Review* (2001), 8(3), 385-407
+- **DOI:** https://doi.org/10.3758/BF03196177
+- **Local verification date:** 2026-08-19
+- **Acquisition note:** The project owner established the local PDF as the
+  authoritative data-entry source. The exact acquisition date, original
+  filename, and download URL were not supplied, so they are not inferred here.
+  The local file's title, authors, journal, year, volume, issue, and printed
+  page range agree with the DOI record. Appendix A is on PDF pages 15-21
+  (printed journal pages 399-405), and Appendix B is on PDF page 22 (printed
+  journal page 406).
+
+| Local repository path | Bytes | SHA-256 | Type | Brief description |
+| --- | ---: | --- | --- | --- |
+| `references/roediger_2001/Roediger_et_al_2001.pdf` | 263,090 | `6dbf668da0c6f9582ba982c03914554aa2502894ac008a0213727e48027532f2` | Authoritative source paper | Complete 23-page article containing the published Appendix A list-level word/BAS/FAS tables and Appendix B 55-list data matrix. |
 
 ## University of South Florida Free Association Norms
 
