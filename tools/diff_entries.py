@@ -9,10 +9,20 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Dict, List, Mapping, Sequence, Tuple
 
+import pandas as pd
+
 try:
-    from tools.validate import APPENDIX_A_REQUIRED_COLUMNS
+    from tools.validate import (
+        APPENDIX_A_REQUIRED_COLUMNS,
+        ValidationError,
+        validate_appendix_a,
+    )
 except ModuleNotFoundError:  # Support ``python tools/diff_entries.py``.
-    from validate import APPENDIX_A_REQUIRED_COLUMNS
+    from validate import (
+        APPENDIX_A_REQUIRED_COLUMNS,
+        ValidationError,
+        validate_appendix_a,
+    )
 
 
 KEY_COLUMNS = ("list", "position")
@@ -65,6 +75,7 @@ class ComparisonResult:
     missing_from_entry2: int
     duplicate_keys_entry1: int
     duplicate_keys_entry2: int
+    validation_errors: Sequence[str]
 
 
 @dataclass(frozen=True)
@@ -173,6 +184,16 @@ def _cells_equal(
     return raw1.strip() == raw2.strip()
 
 
+def _complete_validation_error(path: Path, label: str) -> str:
+    """Return a labeled complete-table validation error, or an empty string."""
+    try:
+        data = pd.read_csv(path)
+        validate_appendix_a(data, require_complete_table=True)
+    except (OSError, pd.errors.ParserError, ValidationError) as error:
+        return f"{label} ({path}) failed complete Appendix A validation: {error}"
+    return ""
+
+
 def compare_entries(entry1_path: Path, entry2_path: Path) -> ComparisonResult:
     """Compare two Appendix A CSV files by (list, position)."""
     entry1 = load_entry(entry1_path)
@@ -217,6 +238,15 @@ def compare_entries(entry1_path: Path, entry2_path: Path) -> ComparisonResult:
                     )
                 )
 
+    validation_errors = [
+        error
+        for error in (
+            _complete_validation_error(entry1_path, "entry1"),
+            _complete_validation_error(entry2_path, "entry2"),
+        )
+        if error
+    ]
+
     return ComparisonResult(
         structural=structural,
         cells=cells,
@@ -226,6 +256,7 @@ def compare_entries(entry1_path: Path, entry2_path: Path) -> ComparisonResult:
         missing_from_entry2=len(missing_from_entry2),
         duplicate_keys_entry1=len(entry1.duplicate_rows),
         duplicate_keys_entry2=len(entry2.duplicate_rows),
+        validation_errors=validation_errors,
     )
 
 
@@ -253,6 +284,8 @@ def render_markdown(
         "- Missing/extra rows and duplicate keys are structural discrepancies, "
         "not cell-level disagreements.",
         "- Rows with duplicate keys are not compared automatically.",
+        "- Both inputs must pass complete Appendix A validation before the files "
+        "can be declared a match.",
         "",
         "## Inputs",
         "",
@@ -269,10 +302,21 @@ def render_markdown(
         f"  - Rows missing from entry2: {result.missing_from_entry2}",
         f"  - Duplicate keys in entry1: {result.duplicate_keys_entry1}",
         f"  - Duplicate keys in entry2: {result.duplicate_keys_entry2}",
+        f"- Input validation failures: {len(result.validation_errors)}",
         "",
     ]
 
-    if not result.structural and not result.cells:
+    if result.validation_errors:
+        lines.extend(
+            [
+                "**Result: Input validation failed; the files cannot be declared a "
+                "match.**",
+                "",
+            ]
+        )
+        if result.structural or result.cells:
+            lines.extend(["**Differences require review.**", ""])
+    elif not result.structural and not result.cells:
         lines.extend(
             [
                 "**Result: The files match exactly under the comparison rules.**",
@@ -282,7 +326,13 @@ def render_markdown(
     else:
         lines.extend(["**Result: Differences require review.**", ""])
 
-    lines.extend(["## Structural discrepancies", ""])
+    lines.extend(["## Input validation", ""])
+    if result.validation_errors:
+        lines.extend(f"- {error}" for error in result.validation_errors)
+    else:
+        lines.append("Both inputs passed complete Appendix A validation.")
+
+    lines.extend(["", "## Structural discrepancies", ""])
 
     if result.structural:
         lines.extend(
@@ -354,6 +404,14 @@ def main() -> None:
         result = write_report(args.entry1, args.entry2, args.output)
     except EntryDiffError as error:
         parser.exit(1, f"Appendix A entry comparison failed: {error}\n")
+
+    if result.validation_errors:
+        details = "\n".join(f"- {error}" for error in result.validation_errors)
+        parser.exit(
+            1,
+            "Appendix A entry comparison input validation failed:\n"
+            f"{details}\nQC report written to {args.output}\n",
+        )
 
     print(
         f"Wrote {args.output}: {len(result.cells)} cell-level disagreement(s), "

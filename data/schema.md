@@ -1,6 +1,7 @@
 # Data schema
 
-No scientific data is stored in this repository yet.
+The repository contains a completed first-pass transcription of Appendix A.
+Appendix B and the independent second Appendix A entry have not yet been created.
 
 ## Appendix A
 
@@ -16,6 +17,10 @@ Appendix A contains exactly these fields:
 
 Each DRM list must contain exactly 15 studied words. Positions must be unique
 within a list and must be exactly the integers 1 through 15.
+
+Ordinary validation permits a staged subset of complete 15-word lists. When
+complete-table validation is requested, Appendix A must contain exactly 55
+unique DRM lists and 825 studied-word rows.
 
 ## Appendix B
 
@@ -44,6 +49,10 @@ probability-valued fields are `false_recall`, `false_recognition`, `mean_fas`,
 inclusive. In addition, `false_recall` must be between 0.01 and 0.65 inclusive,
 matching the published range for the 55 lists.
 
+Every Appendix B field other than `critical_item` is numeric. A populated
+numeric field must parse as a number. `concreteness` alone may be missing when
+the source reports the rating as unavailable.
+
 The `length` field must be a positive integer, but it is not checked against
 the spelling of `critical_item`. The `raw_frequency`, `connectivity`, and
 `coltheart_n` fields must be numeric and nonnegative. `concreteness` may be
@@ -53,9 +62,12 @@ still required. No additional value rules are imposed on `log_frequency`,
 `connectivity` is an average number of connections rather than a probability
 and may be greater than 1.
 
-This schema defines structure and validation rules only. It contains no real
-DRM lists, words, association strengths, recall measurements, or recognition
-measurements.
+Ordinary validation permits a staged subset of critical-item rows. When
+complete-table validation is requested, Appendix B must contain exactly 55
+unique critical-item rows.
+
+This document defines structure and validation rules; the research observations
+themselves are stored in the appendix CSV files.
 
 ## Cross-table rules
 

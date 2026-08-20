@@ -1,17 +1,23 @@
 # Appendix A first-pass entry log
 
-Source: Roediger, Watson, McDermott, and Gallo (2001), Appendix A, printed
-pages 399-401. This is first-pass entry only.
+Source: Roediger, Watson, McDermott, and Gallo (2001), Appendix A, PDF pages
+15-21 (printed journal pages 399-405). The authoritative local source and its
+checksum are documented in `data/SOURCES.md`.
 
-## Completed lists
+## Completion status
 
-Anger, Army, Beautiful, Bitter, Black, Bread, Butterfly, Cabbage, Car, Carpet,
-Chair, Citizen, City, Cold, Command, Cottage, Cup, Doctor, Flag, and Foot.
+The Appendix A first pass is complete: 55 DRM lists and 825 studied-word rows,
+with exactly 15 positions per list.
+
+The first 20 lists were recorded during the initial entry stage. The remaining
+35 lists were transcribed with Codex assistance directly from the verified
+Roediger et al. (2001) PDF under project-owner instructions. This log describes
+a first-pass transcription and does not imply that a human manually keyed all
+825 rows. An independent second entry has not yet been created.
 
 ## Transcription notes
 
-- No values in these 20 lists remained visually ambiguous after checking the
-  rendered PDF pages.
+- No unresolved source ambiguities remained when the first pass was completed.
 - Some BAS values have an asterisk printed immediately after the three-decimal
   value. Because the repository schema defines `bas` as a number, the numeric
   value was entered without the annotation marker (for example, printed
@@ -21,13 +27,13 @@ Chair, Citizen, City, Cold, Command, Cottage, Cup, Doctor, Flag, and Foot.
 
 ## Validation
 
-- The local Python environment is working, and
-  `python3 tools/validate.py data/entry1/appendixA.csv` ran successfully.
+- The repository-local pinned Python environment is working, and
+  `.venv/bin/python tools/validate.py data/entry1/appendixA.csv` ran
+  successfully.
 - The repository validator reported:
   `Appendix A validation passed: data/entry1/appendixA.csv`.
-- An independent check of the same schema rules found 20 lists, 300 rows,
+- An independent check of the same schema rules found 55 lists, 825 rows,
   exactly 15 unique positions (1-15) per list, numeric BAS/FAS values in
   `[0, 1]`, and no missing list or word fields.
-- As a transcription consistency check, the computed BAS and FAS means for
-  every entered list round to the corresponding `Mean` values printed in
-  Appendix A.
+- Five of the newly entered lists were spot-checked across all 15 rows against
+  the verified PDF after completion, with no discrepancies found.
