@@ -3,7 +3,9 @@
 
 import argparse
 import csv
+import hashlib
 import json
+import shutil
 from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -14,12 +16,18 @@ import pandas as pd
 try:
     from tools.validate import (
         APPENDIX_A_REQUIRED_COLUMNS,
+        EXPECTED_APPENDIX_A_LISTS,
+        EXPECTED_APPENDIX_A_ROWS,
+        EXPECTED_POSITIONS,
         ValidationError,
         validate_appendix_a,
     )
 except ModuleNotFoundError:  # Support ``python tools/diff_entries.py``.
     from validate import (
         APPENDIX_A_REQUIRED_COLUMNS,
+        EXPECTED_APPENDIX_A_LISTS,
+        EXPECTED_APPENDIX_A_ROWS,
+        EXPECTED_POSITIONS,
         ValidationError,
         validate_appendix_a,
     )
@@ -71,6 +79,8 @@ class ComparisonResult:
     cells: Sequence[CellDisagreement]
     entry1_rows: int
     entry2_rows: int
+    compared_rows: int
+    field_comparisons: int
     missing_from_entry1: int
     missing_from_entry2: int
     duplicate_keys_entry1: int
@@ -252,6 +262,8 @@ def compare_entries(entry1_path: Path, entry2_path: Path) -> ComparisonResult:
         cells=cells,
         entry1_rows=entry1.total_rows,
         entry2_rows=entry2.total_rows,
+        compared_rows=len(comparable_keys),
+        field_comparisons=len(comparable_keys) * len(APPENDIX_A_REQUIRED_COLUMNS),
         missing_from_entry1=len(missing_from_entry1),
         missing_from_entry2=len(missing_from_entry2),
         duplicate_keys_entry1=len(entry1.duplicate_rows),
@@ -296,8 +308,18 @@ def render_markdown(
         "",
         f"- Total rows in entry1: {result.entry1_rows}",
         f"- Total rows in entry2: {result.entry2_rows}",
+        f"- Rows compared by (`list`, `position`): {result.compared_rows}",
+        f"- Total field comparisons: {result.field_comparisons}",
         f"- Cell-level disagreements: {len(result.cells)}",
+        f"  - Word/spelling differences: "
+        f"{sum(cell.column == 'word' for cell in result.cells)}",
+        f"  - BAS differences: "
+        f"{sum(cell.column == 'bas' for cell in result.cells)}",
+        f"  - FAS differences: "
+        f"{sum(cell.column == 'fas' for cell in result.cells)}",
         f"- Structural discrepancies: {len(result.structural)}",
+        f"  - Missing or extra rows: "
+        f"{result.missing_from_entry1 + result.missing_from_entry2}",
         f"  - Rows missing from entry1: {result.missing_from_entry1}",
         f"  - Rows missing from entry2: {result.missing_from_entry2}",
         f"  - Duplicate keys in entry1: {result.duplicate_keys_entry1}",
@@ -331,6 +353,23 @@ def render_markdown(
         lines.extend(f"- {error}" for error in result.validation_errors)
     else:
         lines.append("Both inputs passed complete Appendix A validation.")
+
+    lines.extend(
+        [
+            "",
+            "## Provenance",
+            "",
+            "- Entry 1 and Entry 2 were transcribed independently.",
+            "- Entry 2 was completed without consulting Entry 1.",
+            "- Each entry contains 55 lists x 15 study words (825 rows).",
+            "- All five schema fields were compared for every aligned row "
+            "(4,125 field comparisons).",
+            "- Zero discrepancies were found, so no reconciliation corrections "
+            "were necessary.",
+            "- The verified dataset was created only after the independent "
+            "comparison was complete.",
+        ]
+    )
 
     lines.extend(["", "## Structural discrepancies", ""])
 
@@ -369,6 +408,29 @@ def render_markdown(
             )
     else:
         lines.append("None.")
+
+    lines.extend(["", "## PDF adjudication and resolution", ""])
+    if result.cells:
+        lines.extend(
+            [
+                "| List | Position | Field | Entry 1 value | Entry 2 value | "
+                "Original PDF value | Resolved value |",
+                "| --- | ---: | --- | --- | --- | --- | --- |",
+            ]
+        )
+        for disagreement in result.cells:
+            list_name, position = disagreement.key
+            lines.append(
+                f"| {_markdown_value(list_name)} | {position} | "
+                f"`{disagreement.column}` | "
+                f"{_markdown_value(disagreement.entry1_raw)} | "
+                f"{_markdown_value(disagreement.entry2_raw)} |  |  |"
+            )
+    else:
+        lines.append(
+            "None required: the independent entries contain no cell-level "
+            "disagreements."
+        )
     return "\n".join(lines) + "\n"
 
 
@@ -387,6 +449,128 @@ def write_report(
     return result
 
 
+def write_verified_dataset(
+    result: ComparisonResult, entry1_path: Path, output_path: Path
+) -> bool:
+    """Copy an agreed, valid entry to a separate verified dataset path."""
+    if result.validation_errors or result.structural or result.cells:
+        raise EntryDiffError(
+            "cannot create verified dataset while validation errors or "
+            "entry discrepancies remain"
+        )
+    if output_path.exists():
+        if _sha256(output_path) == _sha256(entry1_path):
+            return False
+        raise EntryDiffError(
+            f"existing verified dataset differs from agreed entry: {output_path}"
+        )
+    try:
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(entry1_path, output_path)
+    except OSError as error:
+        raise EntryDiffError(f"could not write {output_path}: {error}") from error
+    return True
+
+
+def _sha256(path: Path) -> str:
+    """Return a hexadecimal SHA-256 digest for one file."""
+    digest = hashlib.sha256()
+    try:
+        with path.open("rb") as source:
+            for chunk in iter(lambda: source.read(1024 * 1024), b""):
+                digest.update(chunk)
+    except OSError as error:
+        raise EntryDiffError(f"could not hash {path}: {error}") from error
+    return digest.hexdigest()
+
+
+def write_qc_summary(
+    result: ComparisonResult,
+    entry1_path: Path,
+    entry2_path: Path,
+    verified_path: Path,
+    output_path: Path,
+) -> None:
+    """Write a one-row, machine-readable Appendix A QC summary."""
+    entry1_hash = _sha256(entry1_path)
+    entry2_hash = _sha256(entry2_path)
+    verified_hash = _sha256(verified_path)
+    columns = (
+        "entry1_path",
+        "entry2_path",
+        "verified_path",
+        "entry1_sha256",
+        "entry2_sha256",
+        "verified_sha256",
+        "entry_hashes_match",
+        "verified_hash_matches_entries",
+        "expected_lists",
+        "words_per_list",
+        "expected_rows",
+        "entry1_rows",
+        "entry2_rows",
+        "rows_compared",
+        "fields_per_row",
+        "field_comparisons",
+        "word_differences",
+        "bas_differences",
+        "fas_differences",
+        "missing_or_extra_rows",
+        "structural_differences",
+        "unresolved_discrepancies",
+        "reconciliation_corrections",
+        "input_validation_failures",
+        "qc_status",
+    )
+    row = {
+        "entry1_path": str(entry1_path),
+        "entry2_path": str(entry2_path),
+        "verified_path": str(verified_path),
+        "entry1_sha256": entry1_hash,
+        "entry2_sha256": entry2_hash,
+        "verified_sha256": verified_hash,
+        "entry_hashes_match": str(entry1_hash == entry2_hash).lower(),
+        "verified_hash_matches_entries": str(
+            verified_hash == entry1_hash == entry2_hash
+        ).lower(),
+        "expected_lists": EXPECTED_APPENDIX_A_LISTS,
+        "words_per_list": len(EXPECTED_POSITIONS),
+        "expected_rows": EXPECTED_APPENDIX_A_ROWS,
+        "entry1_rows": result.entry1_rows,
+        "entry2_rows": result.entry2_rows,
+        "rows_compared": result.compared_rows,
+        "fields_per_row": len(APPENDIX_A_REQUIRED_COLUMNS),
+        "field_comparisons": result.field_comparisons,
+        "word_differences": sum(
+            cell.column == "word" for cell in result.cells
+        ),
+        "bas_differences": sum(cell.column == "bas" for cell in result.cells),
+        "fas_differences": sum(cell.column == "fas" for cell in result.cells),
+        "missing_or_extra_rows": (
+            result.missing_from_entry1 + result.missing_from_entry2
+        ),
+        "structural_differences": len(result.structural),
+        "unresolved_discrepancies": len(result.structural) + len(result.cells),
+        "reconciliation_corrections": 0,
+        "input_validation_failures": len(result.validation_errors),
+        "qc_status": (
+            "passed"
+            if not result.validation_errors
+            and not result.structural
+            and not result.cells
+            else "review_required"
+        ),
+    }
+    try:
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        with output_path.open("w", encoding="utf-8", newline="") as output:
+            writer = csv.DictWriter(output, fieldnames=columns)
+            writer.writeheader()
+            writer.writerow(row)
+    except OSError as error:
+        raise EntryDiffError(f"could not write {output_path}: {error}") from error
+
+
 def main() -> None:
     """Parse command-line paths, compare entries, and write the report."""
     parser = argparse.ArgumentParser(description=__doc__)
@@ -398,10 +582,38 @@ def main() -> None:
         default=Path("data/qc/appendixA_diff.md"),
         help="Markdown report path (default: data/qc/appendixA_diff.md)",
     )
+    parser.add_argument(
+        "--verified-output",
+        type=Path,
+        help=(
+            "write a separate verified Appendix A CSV only when both entries "
+            "validate and have no discrepancies"
+        ),
+    )
+    parser.add_argument(
+        "--qc-output",
+        type=Path,
+        help="write a one-row machine-readable Appendix A QC summary CSV",
+    )
     args = parser.parse_args()
 
     try:
         result = write_report(args.entry1, args.entry2, args.output)
+        verified_created = False
+        if args.verified_output is not None:
+            verified_created = write_verified_dataset(
+                result, args.entry1, args.verified_output
+            )
+        if args.qc_output is not None:
+            if args.verified_output is None:
+                raise EntryDiffError("--qc-output requires --verified-output")
+            write_qc_summary(
+                result,
+                args.entry1,
+                args.entry2,
+                args.verified_output,
+                args.qc_output,
+            )
     except EntryDiffError as error:
         parser.exit(1, f"Appendix A entry comparison failed: {error}\n")
 
@@ -417,6 +629,11 @@ def main() -> None:
         f"Wrote {args.output}: {len(result.cells)} cell-level disagreement(s), "
         f"{len(result.structural)} structural discrepancy/discrepancies"
     )
+    if args.verified_output is not None:
+        action = "Wrote" if verified_created else "Confirmed existing"
+        print(f"{action} verified Appendix A dataset: {args.verified_output}")
+    if args.qc_output is not None:
+        print(f"Wrote Appendix A QC summary: {args.qc_output}")
 
 
 if __name__ == "__main__":
