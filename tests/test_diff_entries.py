@@ -1,5 +1,6 @@
 """Tests for independent Appendix A entry comparison."""
 
+import csv
 import tempfile
 import unittest
 from pathlib import Path
@@ -8,6 +9,8 @@ from tools.diff_entries import (
     EntryDiffError,
     compare_entries,
     render_markdown,
+    write_qc_summary,
+    write_verified_dataset,
     write_report,
 )
 
@@ -61,6 +64,8 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertEqual(result.structural, [])
         self.assertEqual(result.cells, [])
         self.assertEqual(result.validation_errors, [])
+        self.assertEqual(result.compared_rows, 825)
+        self.assertEqual(result.field_comparisons, 4125)
 
     def test_equivalent_numeric_spellings_and_outer_whitespace_match(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1, bed ,.500,.050\n")
@@ -216,6 +221,8 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertIn("Structural discrepancies: 1", report)
         self.assertIn("Total rows in entry1: 1", report)
         self.assertIn("Total rows in entry2: 2", report)
+        self.assertIn("Rows compared by (`list`, `position`): 1", report)
+        self.assertIn("Total field comparisons: 5", report)
         self.assertIn("Differences require review", report)
         self.assertIn('".500"', report)
         self.assertIn('".501"', report)
@@ -241,6 +248,8 @@ class DiffEntriesTests(unittest.TestCase):
         )
         self.assertIn("Total rows in entry1: 825", report)
         self.assertIn("Total rows in entry2: 825", report)
+        self.assertIn("Entry 2 was completed without consulting Entry 1", report)
+        self.assertIn("4,125 field comparisons", report)
 
     def test_identical_invalid_files_cannot_be_reported_as_a_match(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.5,.1\n")
@@ -270,6 +279,63 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertIn(f"Entry 1: `{entry1}`", report)
         self.assertIn(f"Entry 2: `{entry2}`", report)
         self.assertIn('| "Sleep" | 1 | `word` | "bed" | "rest" |', report)
+        self.assertIn("## PDF adjudication and resolution", report)
+
+    def test_verified_dataset_is_written_only_for_matching_valid_entries(self) -> None:
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry("entry2.csv")
+        output = self.directory / "verified" / "appendix_a.csv"
+        result = compare_entries(entry1, entry2)
+
+        write_verified_dataset(result, entry1, output)
+
+        self.assertEqual(output.read_bytes(), entry1.read_bytes())
+
+    def test_verified_dataset_rejects_unresolved_disagreement(self) -> None:
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry(
+            "entry2.csv", overrides={(1, 1): {"word": "different"}}
+        )
+        output = self.directory / "verified" / "appendix_a.csv"
+        result = compare_entries(entry1, entry2)
+
+        with self.assertRaisesRegex(EntryDiffError, "cannot create verified"):
+            write_verified_dataset(result, entry1, output)
+
+        self.assertFalse(output.exists())
+
+    def test_matching_existing_verified_dataset_is_preserved(self) -> None:
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry("entry2.csv")
+        output = self.directory / "verified" / "appendix_a.csv"
+        output.parent.mkdir(parents=True)
+        output.write_bytes(entry1.read_bytes())
+        original_mtime = output.stat().st_mtime_ns
+        result = compare_entries(entry1, entry2)
+
+        write_verified_dataset(result, entry1, output)
+
+        self.assertEqual(output.stat().st_mtime_ns, original_mtime)
+
+    def test_qc_summary_records_hashes_counts_and_zero_differences(self) -> None:
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry("entry2.csv")
+        verified = self.directory / "verified" / "appendix_a.csv"
+        output = self.directory / "qc" / "appendix_a_qc.csv"
+        result = compare_entries(entry1, entry2)
+        write_verified_dataset(result, entry1, verified)
+
+        write_qc_summary(result, entry1, entry2, verified, output)
+
+        with output.open(newline="", encoding="utf-8") as qc_file:
+            rows = list(csv.DictReader(qc_file))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["entry_hashes_match"], "true")
+        self.assertEqual(rows[0]["verified_hash_matches_entries"], "true")
+        self.assertEqual(rows[0]["rows_compared"], "825")
+        self.assertEqual(rows[0]["field_comparisons"], "4125")
+        self.assertEqual(rows[0]["unresolved_discrepancies"], "0")
+        self.assertEqual(rows[0]["qc_status"], "passed")
 
     def test_comparison_and_report_do_not_modify_inputs(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.500,.100\n")
