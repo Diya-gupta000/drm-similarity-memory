@@ -28,15 +28,39 @@ class DiffEntriesTests(unittest.TestCase):
         path.write_text(HEADER + rows, encoding="utf-8")
         return path
 
+    def write_complete_entry(
+        self, name: str, overrides=None, reverse_rows: bool = False
+    ) -> Path:
+        """Write a complete synthetic 55-list Appendix A entry."""
+        overrides = overrides or {}
+        rows = []
+        for list_index in range(1, 56):
+            list_name = f"Synthetic-{list_index:02d}"
+            for position in range(1, 16):
+                values = {
+                    "list": list_name,
+                    "position": str(position),
+                    "word": f"word-{list_index:02d}-{position:02d}",
+                    "bas": ".500",
+                    "fas": ".100",
+                }
+                values.update(overrides.get((list_index, position), {}))
+                rows.append(
+                    ",".join(values[column] for column in HEADER.strip().split(","))
+                )
+        if reverse_rows:
+            rows.reverse()
+        return self.write_entry(name, "\n".join(rows) + "\n")
+
     def test_identical_files_have_zero_differences(self) -> None:
-        rows = "Sleep,1,bed,.500,.100\nSleep,2,rest,.400,.200\n"
-        entry1 = self.write_entry("entry1.csv", rows)
-        entry2 = self.write_entry("entry2.csv", rows)
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry("entry2.csv")
 
         result = compare_entries(entry1, entry2)
 
         self.assertEqual(result.structural, [])
         self.assertEqual(result.cells, [])
+        self.assertEqual(result.validation_errors, [])
 
     def test_equivalent_numeric_spellings_and_outer_whitespace_match(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1, bed ,.500,.050\n")
@@ -91,6 +115,17 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertEqual(result.cells[0].entry1_raw, "")
         self.assertEqual(result.cells[0].entry2_raw, ".5")
 
+    def test_blank_text_value_differs_from_populated_value(self) -> None:
+        entry1 = self.write_entry("entry1.csv", "Sleep,1,,.5,.1\n")
+        entry2 = self.write_entry("entry2.csv", "Sleep,1,bed,.5,.1\n")
+
+        result = compare_entries(entry1, entry2)
+
+        self.assertEqual(len(result.cells), 1)
+        self.assertEqual(result.cells[0].column, "word")
+        self.assertEqual(result.cells[0].entry1_raw, "")
+        self.assertEqual(result.cells[0].entry2_raw, "bed")
+
     def test_extra_row_in_entry2_is_reported(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.5,.1\n")
         entry2 = self.write_entry(
@@ -120,17 +155,14 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertEqual(result.cells, [])
 
     def test_row_order_alone_produces_no_differences(self) -> None:
-        entry1 = self.write_entry(
-            "entry1.csv", "Sleep,1,bed,.5,.1\nSleep,2,rest,.4,.2\n"
-        )
-        entry2 = self.write_entry(
-            "entry2.csv", "Sleep,2,rest,.4,.2\nSleep,1,bed,.5,.1\n"
-        )
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry("entry2.csv", reverse_rows=True)
 
         result = compare_entries(entry1, entry2)
 
         self.assertEqual(result.structural, [])
         self.assertEqual(result.cells, [])
+        self.assertEqual(result.validation_errors, [])
 
     def test_case_difference_in_list_key_is_structural(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.5,.1\n")
@@ -156,6 +188,19 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertIn("duplicate key in entry1", result.structural[0].issue)
         self.assertEqual(result.cells, [])
 
+    def test_duplicate_keys_in_entry2_are_reported(self) -> None:
+        entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.5,.1\n")
+        entry2 = self.write_entry(
+            "entry2.csv", "Sleep,1,bed,.5,.1\nSleep,1,rest,.4,.2\n"
+        )
+
+        result = compare_entries(entry1, entry2)
+
+        self.assertEqual(result.duplicate_keys_entry2, 1)
+        self.assertEqual(len(result.structural), 1)
+        self.assertIn("duplicate key in entry2", result.structural[0].issue)
+        self.assertIn("entry2", "\n".join(result.validation_errors))
+
     def test_report_puts_rules_near_top_and_keeps_counts_separate(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.500,.1\n")
         entry2 = self.write_entry(
@@ -176,8 +221,17 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertIn('".501"', report)
 
     def test_zero_difference_report_explicitly_says_files_match(self) -> None:
-        entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.500,.1\n")
-        entry2 = self.write_entry("entry2.csv", "Sleep,1, bed ,0.5,.10\n")
+        entry1 = self.write_complete_entry("entry1.csv")
+        entry2 = self.write_complete_entry(
+            "entry2.csv",
+            overrides={
+                (1, 1): {
+                    "word": " word-01-01 ",
+                    "bas": "0.5",
+                    "fas": ".10",
+                }
+            },
+        )
         result = compare_entries(entry1, entry2)
 
         report = render_markdown(result, entry1, entry2)
@@ -185,8 +239,23 @@ class DiffEntriesTests(unittest.TestCase):
         self.assertIn(
             "The files match exactly under the comparison rules", report
         )
-        self.assertIn("Total rows in entry1: 1", report)
-        self.assertIn("Total rows in entry2: 1", report)
+        self.assertIn("Total rows in entry1: 825", report)
+        self.assertIn("Total rows in entry2: 825", report)
+
+    def test_identical_invalid_files_cannot_be_reported_as_a_match(self) -> None:
+        entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.5,.1\n")
+        entry2 = self.write_entry("entry2.csv", "Sleep,1,bed,.5,.1\n")
+
+        result = compare_entries(entry1, entry2)
+        report = render_markdown(result, entry1, entry2)
+
+        self.assertEqual(result.structural, [])
+        self.assertEqual(result.cells, [])
+        self.assertEqual(len(result.validation_errors), 2)
+        self.assertIn("entry1", result.validation_errors[0])
+        self.assertIn("entry2", result.validation_errors[1])
+        self.assertIn("Input validation failed", report)
+        self.assertNotIn("The files match exactly", report)
 
     def test_write_report_creates_requested_markdown_path(self) -> None:
         entry1 = self.write_entry("entry1.csv", "Sleep,1,bed,.5,.1\n")

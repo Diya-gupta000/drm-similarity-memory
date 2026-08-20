@@ -20,6 +20,17 @@ def valid_list() -> pd.DataFrame:
     )
 
 
+def valid_lists(count: int) -> pd.DataFrame:
+    """Build a staged or complete collection of synthetic 15-word lists."""
+    return pd.concat(
+        [
+            valid_list().assign(list=f"synthetic-list-{index:02d}")
+            for index in range(1, count + 1)
+        ],
+        ignore_index=True,
+    )
+
+
 class AppendixAValidationTests(unittest.TestCase):
     def test_valid_15_word_list_passes(self) -> None:
         validate_appendix_a(valid_list())
@@ -27,6 +38,41 @@ class AppendixAValidationTests(unittest.TestCase):
     def test_missing_required_column_fails_for_column(self) -> None:
         with self.assertRaisesRegex(ValidationError, "missing required columns: fas"):
             validate_appendix_a(valid_list().drop(columns="fas"))
+
+    def test_unexpected_column_fails(self) -> None:
+        data = valid_list().assign(invented_column=1)
+        with self.assertRaisesRegex(
+            ValidationError, "unexpected columns: invented_column"
+        ):
+            validate_appendix_a(data)
+
+    def test_normalized_duplicate_list_identifiers_fail_with_originals(self) -> None:
+        data = pd.concat(
+            [valid_list().assign(list="Sleep"), valid_list().assign(list=" sleep ")],
+            ignore_index=True,
+        )
+        with self.assertRaisesRegex(
+            ValidationError,
+            "identifiers collide.*'Sleep'.*' sleep '",
+        ):
+            validate_appendix_a(data)
+
+    def test_staged_54_list_appendix_passes_ordinary_validation(self) -> None:
+        validate_appendix_a(valid_lists(54))
+
+    def test_complete_mode_rejects_54_lists(self) -> None:
+        with self.assertRaisesRegex(ValidationError, "exactly 55 unique DRM lists"):
+            validate_appendix_a(valid_lists(54), require_complete_table=True)
+
+    def test_complete_mode_rejects_not_exactly_825_rows(self) -> None:
+        data = valid_lists(55).iloc[:-1].copy()
+        with self.assertRaisesRegex(
+            ValidationError, "exactly 825 studied-word rows; found 824"
+        ):
+            validate_appendix_a(data, require_complete_table=True)
+
+    def test_complete_55_list_appendix_passes(self) -> None:
+        validate_appendix_a(valid_lists(55), require_complete_table=True)
 
     def test_14_word_list_fails_for_list_size(self) -> None:
         with self.assertRaisesRegex(

@@ -31,6 +31,9 @@ APPENDIX_B_PROBABILITY_COLUMNS = (
     "veridical_recall",
 )
 EXPECTED_POSITIONS = set(range(1, 16))
+EXPECTED_APPENDIX_A_LISTS = 55
+EXPECTED_APPENDIX_A_ROWS = 825
+EXPECTED_APPENDIX_B_ROWS = 55
 
 
 class ValidationError(ValueError):
@@ -42,6 +45,43 @@ def _require_nonmissing_text(data: pd.DataFrame, column: str) -> None:
     missing = data[column].isna() | data[column].astype(str).str.strip().eq("")
     if missing.any():
         raise ValidationError(f"{column} contains missing or blank values")
+
+
+def _require_numeric_type(
+    data: pd.DataFrame, column: str, allow_missing: bool = False
+) -> None:
+    """Require populated values to be numeric, optionally permitting missing."""
+    missing = data[column].isna() | data[column].astype(str).str.strip().eq("")
+    if missing.any() and not allow_missing:
+        raise ValidationError(f"{column} must be numeric and not missing")
+    try:
+        pd.to_numeric(data.loc[~missing, column], errors="raise")
+    except (TypeError, ValueError) as error:
+        raise ValidationError(f"{column} must be numeric when populated") from error
+
+
+def _require_unique_normalized_identifiers(
+    data: pd.DataFrame, column: str
+) -> None:
+    """Reject distinct original identifiers that normalize to the same text."""
+    originals_by_normalized = {}
+    for raw_identifier in data[column].astype(str):
+        normalized = raw_identifier.strip().casefold()
+        originals = originals_by_normalized.setdefault(normalized, [])
+        if raw_identifier not in originals:
+            originals.append(raw_identifier)
+
+    collisions = [
+        originals
+        for originals in originals_by_normalized.values()
+        if len(originals) > 1
+    ]
+    if collisions:
+        rendered = "; ".join(repr(originals) for originals in collisions)
+        raise ValidationError(
+            f"{column} identifiers collide after trimming whitespace and "
+            f"case-insensitive normalization: {rendered}"
+        )
 
 
 def _require_numeric_range(
@@ -99,7 +139,9 @@ def _require_nonnegative_numeric(
         raise ValidationError(f"{column} must be nonnegative{location}")
 
 
-def validate_appendix_a(data: pd.DataFrame) -> None:
+def validate_appendix_a(
+    data: pd.DataFrame, require_complete_table: bool = False
+) -> None:
     """Validate Appendix A column, list, position, BAS, and FAS rules."""
     missing_columns = [
         column for column in APPENDIX_A_REQUIRED_COLUMNS if column not in data
@@ -108,9 +150,37 @@ def validate_appendix_a(data: pd.DataFrame) -> None:
         raise ValidationError(
             f"missing required columns: {', '.join(missing_columns)}"
         )
+    unexpected_columns = [
+        column for column in data if column not in APPENDIX_A_REQUIRED_COLUMNS
+    ]
+    if unexpected_columns:
+        raise ValidationError(
+            f"unexpected columns: {', '.join(unexpected_columns)}"
+        )
 
     _require_nonmissing_text(data, "list")
     _require_nonmissing_text(data, "word")
+    _require_unique_normalized_identifiers(data, "list")
+
+    if require_complete_table:
+        normalized_list_count = (
+            data["list"].astype(str).str.strip().str.casefold().nunique()
+        )
+        completeness_errors = []
+        if normalized_list_count != EXPECTED_APPENDIX_A_LISTS:
+            completeness_errors.append(
+                f"exactly {EXPECTED_APPENDIX_A_LISTS} unique DRM lists; "
+                f"found {normalized_list_count}"
+            )
+        if len(data) != EXPECTED_APPENDIX_A_ROWS:
+            completeness_errors.append(
+                f"exactly {EXPECTED_APPENDIX_A_ROWS} studied-word rows; "
+                f"found {len(data)}"
+            )
+        if completeness_errors:
+            raise ValidationError(
+                "complete Appendix A must contain " + " and ".join(completeness_errors)
+            )
 
     try:
         positions = pd.to_numeric(data["position"], errors="raise")
@@ -147,7 +217,9 @@ def validate_appendix_a(data: pd.DataFrame) -> None:
     _require_numeric_range(data, "fas")
 
 
-def validate_appendix_b(data: pd.DataFrame) -> None:
+def validate_appendix_b(
+    data: pd.DataFrame, require_complete_table: bool = False
+) -> None:
     """Validate Appendix B columns, critical items, and probability values."""
     missing_columns = [
         column for column in APPENDIX_B_REQUIRED_COLUMNS if column not in data
@@ -200,6 +272,16 @@ def validate_appendix_b(data: pd.DataFrame) -> None:
     for column in ("raw_frequency", "connectivity", "coltheart_n"):
         _require_nonnegative_numeric(data, column, "critical_item")
 
+    _require_numeric_type(data, "log_frequency")
+    _require_numeric_type(data, "concreteness", allow_missing=True)
+    _require_numeric_type(data, "orthographic_distinctiveness")
+
+    if require_complete_table and len(data) != EXPECTED_APPENDIX_B_ROWS:
+        raise ValidationError(
+            "complete Appendix B must contain exactly "
+            f"{EXPECTED_APPENDIX_B_ROWS} unique critical-item rows; found {len(data)}"
+        )
+
 
 def validate_appendices(
     appendix_a: pd.DataFrame,
@@ -213,8 +295,8 @@ def validate_appendices(
     ``require_complete_tables`` when both tables are expected to be complete and
     their identifier sets must match exactly.
     """
-    validate_appendix_a(appendix_a)
-    validate_appendix_b(appendix_b)
+    validate_appendix_a(appendix_a, require_complete_tables)
+    validate_appendix_b(appendix_b, require_complete_tables)
 
     appendix_a_names = {
         str(name).strip().casefold(): str(name)
@@ -267,24 +349,24 @@ def main() -> None:
     parser.add_argument(
         "--complete-tables",
         action="store_true",
-        help="require Appendix A and B to contain exactly the same lists",
+        help=(
+            "enforce the published complete-table row/list totals and, when "
+            "both appendices are supplied, require matching identifier sets"
+        ),
     )
     args = parser.parse_args()
 
     if args.appendix_b_file is not None and args.appendix != "a":
         parser.error("--appendix-b-file can only be used with --appendix a")
-    if args.complete_tables and args.appendix_b_file is None:
-        parser.error("--complete-tables requires --appendix-b-file")
-
     try:
         data = pd.read_csv(args.csv_file)
         if args.appendix_b_file is not None:
             appendix_b = pd.read_csv(args.appendix_b_file)
             validate_appendices(data, appendix_b, args.complete_tables)
         elif args.appendix == "a":
-            validate_appendix_a(data)
+            validate_appendix_a(data, args.complete_tables)
         else:
-            validate_appendix_b(data)
+            validate_appendix_b(data, args.complete_tables)
     except (OSError, pd.errors.ParserError, ValidationError) as error:
         appendix = "A/B" if args.appendix_b_file is not None else args.appendix.upper()
         parser.exit(1, f"Appendix {appendix} validation failed: {error}\n")
