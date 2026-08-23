@@ -1,7 +1,8 @@
 # Data schema
 
-The repository contains a completed first-pass transcription of Appendix A.
-Appendix B and the independent second Appendix A entry have not yet been created.
+The repository contains independently entered, reconciled, and verified
+transcriptions of Appendices A and B. The authoritative project copies are
+`data/verified/appendix_a.csv` and `data/verified/appendix_b.csv`.
 
 ## Appendix A
 

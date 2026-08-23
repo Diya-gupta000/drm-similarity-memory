@@ -1,0 +1,47 @@
+{
+  "cache": {
+    "all_values_finite": true,
+    "dtype": "float32",
+    "file": "required_vectors.npz",
+    "token_count": 776,
+    "vector_shape": [
+      776,
+      300
+    ]
+  },
+  "coverage": {
+    "row_exact": 859,
+    "row_normalized": 17,
+    "row_oov": 4,
+    "row_total": 880,
+    "unique_token_exact": 760,
+    "unique_token_normalized": 16,
+    "unique_token_oov": 3,
+    "unique_token_total": 779
+  },
+  "creation_command": "/Users/diyagupta/Documents/GitHub/drm-similarity-memory/.venv/bin/python tools/cache_embeddings.py",
+  "creation_date": "2026-08-23",
+  "dimensions": 300,
+  "model": "glove.6B.300d",
+  "model_download": {
+    "archive": "glove.6B.zip",
+    "archive_sha256": "617afb2fe6cbd085c235baf7a465b96f4112bd7f7ccb2b2cbd649fed9cbcf2fb",
+    "authoritative_checksum_available": false,
+    "dimensions": 300,
+    "download_date": "2026-08-23",
+    "downloaded_now": false,
+    "model": "glove.6B.300d",
+    "source_url": "https://nlp.stanford.edu/data/glove.6B.zip",
+    "vector_file": "glove.6B.300d.txt",
+    "vector_file_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed"
+  },
+  "model_file": "glove.6B.300d.txt",
+  "model_file_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+  "model_source_url": "https://nlp.stanford.edu/data/glove.6B.zip",
+  "model_terms": "Open Data Commons PDDL 1.0",
+  "normalization_policy": "exact token first; otherwise Unicode casefold only",
+  "source_data": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"
+  }
+}
