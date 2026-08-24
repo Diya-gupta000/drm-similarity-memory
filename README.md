@@ -1,2 +1,51 @@
-# drm-similarity-memory
-Comparing mathematical representations of semantic similarity for predicting DRM false memory
+# DRM similarity and human memory
+
+This ASI/ISEF project asks which representation of similarity best predicts
+published human false-recall and false-recognition rates across the 55
+Deese-Roediger-McDermott (DRM) lists when the memory equation is held fixed.
+
+## Current scientific scope
+
+The confirmatory analysis uses the verified Roediger et al. (2001) data in
+`data/v1.0/`. Each representation supplies 15 similarity values between a
+list's nonstudied critical lure and its 15 studied words. One global-matching
+equation must be frozen and applied identically to every representation before
+confirmatory analysis begins. The authoritative current materials do not yet
+settle its aggregation or calibration details. Recall and recognition remain
+separate continuous outcomes, evaluated with prespecified RMSE, MAE, Pearson
+correlation, and Spearman correlation.
+
+Planned representations are published association strength, GloVe/static
+embeddings, transformer embeddings, phonological similarity, and orthographic
+similarity. This is a continuous prediction project, not a classification
+task. An MLP is not part of the confirmatory model.
+
+Similarity weighting and a comparison with transformer/LLM false-memory
+behavior are separate exploratory extensions. Neither changes the primary
+human-memory question or its fixed equation, and neither is implemented here.
+
+See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
+and fixed equation, and [`docs/repository_structure.md`](docs/repository_structure.md)
+for module responsibilities and implementation status.
+
+## Data status
+
+- `data/v1.0/` is the immutable, checksum-verifiable release used by analysis.
+- `data/verified/` contains the promoted verified copies.
+- `data/embeddings/` contains the compact GloVe artifact and its provenance and
+  coverage records.
+- `data/qc/` contains reconciliation and quality-control evidence.
+- `data/entry1/`, `data/entry2/`, and `data/raw/` preserve provenance and source
+  material; they are not alternate analysis targets.
+
+No analysis results or trained models are committed by this architectural
+skeleton.
+
+## Validate the repository
+
+From the repository root:
+
+```bash
+.venv/bin/python -m pytest -q
+.venv/bin/python tools/verify_checksums.py data/v1.0/SHA256SUMS
+```
