@@ -72,6 +72,38 @@ transformation, merging, column renaming, analysis, or modeling.
 | `Study1_Recognition_Trial_Level_Data.xlsx` | `data/raw/chang_2025/Study1_Recognition_Trial_Level_Data.xlsx` | https://osf.io/download/frqp4/ | 2026-08-16 | 158,613 | `cac7a096c2fc555011ab08bffb5a7616724869b435ee4c7765cf8a69bd31cf44` | Raw data | Study 1 trial-level recognition data. |
 | `Study2_Gist_Norm_Trial_Level_Data.xlsx` | `data/raw/chang_2025/Study2_Gist_Norm_Trial_Level_Data.xlsx` | https://osf.io/download/a3bhk/ | 2026-08-16 | 37,610 | `cb9421e627c2a2d7b2c1693eef45683f7922e1c47f590e0fb5740ceccd559ff5` | Raw data | Study 2 trial-level gist-rating norm data. |
 
+For `data/criterion/chang_2025.csv`, the authoritative input is specifically
+the `data` sheet of `55 DRM list-Supplementary Material-08-16-24.xlsx`. The
+criterion CSV copies `set`, `list`, `CD_Raw`, `CD_BiasCorrected`, and `MGS`;
+the field mapping and five source studied-word discrepancies are documented in
+`data/criterion/README.md`. The trial-level workbooks were not used to replace
+or recompute the published list-level values.
+
+## Stadler et al. (1999)
+
+- **Source title:** Norms for word lists that create false memories
+- **Authors:** Michael A. Stadler, Henry L. Roediger III, and Kathleen B.
+  McDermott
+- **Publication/year:** *Memory & Cognition* (1999), 27(3), 494-500
+- **DOI:** https://doi.org/10.3758/BF03211543
+- **Preferred public copy attempted:**
+  https://psychnet.wustl.edu/memory/wp-content/uploads/2018/04/Stadler-et-al-1999_MemCog.pdf
+- **Acquisition note:** On 2026-08-28, the preferred author-lab host timed out
+  over both HTTPS and HTTP. The paper was therefore downloaded from the
+  authoritative Springer DOI PDF endpoint. The seven-page PDF was rendered and
+  Tables 1A, 1B, 2A, and 2B were visually checked for completeness and
+  legibility before transcription. No graph or secondary source was used.
+
+| Original filename | Local repository path | Exact download URL | Download date | Bytes | SHA-256 | Type | Brief description |
+| --- | --- | --- | --- | ---: | --- | --- | --- |
+| `Stadler-et-al-1999_MemCog.pdf` | `data/raw/stadler_1999/Stadler-et-al-1999_MemCog.pdf` | https://link.springer.com/content/pdf/10.3758/BF03211543.pdf | 2026-08-28 | 879,698 | `0600f47c659690bd9f095e26044bcd065b7564bae597df08ea57d539ac0fc287` | Authoritative source paper | Complete seven-page publisher PDF; Tables 1A/1B contain recall norms and Tables 2A/2B contain recognition norms for all 36 lists. |
+
+`data/criterion/stadler_1999.csv` transcribes every list-level numerical entry
+from those four tables. Printed whole-number percentages were divided by 100
+as an explicit schema-format conversion. All 36 false-recall,
+false-recognition, and veridical-recall values also match the overlapping
+published values already transcribed from Roediger et al. (2001).
+
 ## Ham & Jenkins (2023)
 
 - **Source title:** A Computational Model of Lexical False Memory Based on

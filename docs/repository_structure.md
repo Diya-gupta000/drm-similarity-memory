@@ -7,6 +7,7 @@ experiment entry points.
 ```text
 data/
     v1.0/                 immutable analysis release
+    criterion/            additional published list-level criteria
     verified/             promoted verified tables
     embeddings/           versioned embedding subset and provenance
     qc/                   reconciliation and quality-control evidence
