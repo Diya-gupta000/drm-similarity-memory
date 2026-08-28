@@ -31,6 +31,8 @@ for module responsibilities and implementation status.
 ## Data status
 
 - `data/v1.0/` is the immutable, checksum-verifiable release used by analysis.
+- `data/criterion/` contains published Chang et al. (2025) and Stadler et al.
+  (1999) list-level criterion datasets and their checksum manifest.
 - `data/verified/` contains the promoted verified copies.
 - `data/embeddings/` contains the compact GloVe artifact and its provenance and
   coverage records.

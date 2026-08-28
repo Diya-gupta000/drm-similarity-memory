@@ -70,6 +70,38 @@ unique critical-item rows.
 This document defines structure and validation rules; the research observations
 themselves are stored in the appendix CSV files.
 
+## Published criterion datasets
+
+Additional list-level outcomes used for robustness analyses are stored in
+`data/criterion/`. They do not modify or replace the immutable Roediger et al.
+(2001) release in `data/v1.0/`.
+
+### Chang et al. (2025)
+
+`data/criterion/chang_2025.csv` has exactly 55 rows and these fields:
+
+| Field | Type and rule |
+| --- | --- |
+| `source_set` | Nonblank source label: `A`, `B`, `C`, or the source's `A, B, C mean`. |
+| `critical_item` | Unique nonblank identifier; must map one-to-one to all 55 verified Appendix A lists after trim/case-fold normalization. |
+| `false_recognition_raw` | Nonmissing number from 0 through 1. |
+| `false_recognition_bias_corrected` | Nonmissing number from 0 through 1. |
+| `mean_gist_strength` | Nonmissing number from 1 through 7. |
+
+The recognition fields are distinct measures and must not be combined.
+
+### Stadler et al. (1999)
+
+`data/criterion/stadler_1999.csv` has exactly 36 unique critical-item rows.
+`recall_source_table` identifies Table 1A or 1B and
+`recognition_source_table` identifies Table 2A or 2B, with 18 rows from each
+half-table. The remaining fields are nonmissing probabilities from 0 through
+1: `recall_position_1` through `recall_position_15`, `veridical_recall`,
+`false_recall`, `recognition_position_1`, `recognition_position_8`,
+`recognition_position_10`, `veridical_recognition`, and `false_recognition`.
+All identifiers must be a subset of the verified Appendix A list identifiers
+after trim/case-fold normalization.
+
 ## Cross-table rules
 
 List identifiers are compared after removing surrounding whitespace and
