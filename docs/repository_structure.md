@@ -14,8 +14,9 @@ data/
     raw/                  ignored local source material
 
 similarity/
-    common.py             shared lure-to-15-words contract
-    association.py        published BAS/FAS representations
+    common.py             shared interface and DRM coverage reports
+    association.py        implemented USF BAS representation
+    lsa.py                implemented pretrained TASA LSA representation
     static_embeddings.py  GloVe/static-vector similarity
     transformer_embeddings.py
     phonological.py
@@ -42,11 +43,11 @@ tools/                    data acquisition, validation, and QC utilities
 docs/                     current plan and architecture documentation
 ```
 
-The Python files in `similarity/`, `models/`, `eval/`, and `experiments/` are
-deliberately importable documentation stubs. They define ownership and
-scientific boundaries without calculating similarity, fitting models,
-generating predictions, or producing results. Implementations should be added
-incrementally only after the relevant choices are frozen in a preregistration.
+The common similarity contract, USF BAS, and pretrained TASA LSA spaces are
+implemented. The remaining representation, model, evaluation, and experiment
+files are importable documentation stubs. Similarity implementations calculate
+only representation scores and coverage; they do not fit the memory model,
+generate predictions, or inspect outcomes.
 
 The former `classifier/` and generic `encoders/` skeleton is retired. The
 project predicts continuous rates, while its representations calculate

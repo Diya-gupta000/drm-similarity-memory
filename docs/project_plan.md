@@ -17,10 +17,11 @@ The planned comparison includes:
 
 1. published association strength (BAS, with FAS handled only as specified in
    the eventual preregistration);
-2. GloVe/static word embeddings;
-3. a prespecified transformer embedding representation;
-4. a prespecified phonological similarity measure; and
-5. a prespecified orthographic similarity measure.
+2. pretrained TASA latent semantic analysis (LSA);
+3. GloVe/static word embeddings;
+4. a prespecified transformer embedding representation;
+5. a prespecified phonological similarity measure; and
+6. a prespecified orthographic similarity measure.
 
 Every method must produce one lure-to-studied-word similarity for each of the
 15 positions. Representation-specific substitutes such as studied-word-to-

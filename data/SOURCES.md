@@ -4,6 +4,31 @@ Unless otherwise noted, files listed here were downloaded on **2026-08-16**
 and preserved under their original filenames without cleaning,
 transformation, merging, column renaming, analysis, or modeling.
 
+## TASA pretrained LSA space
+
+- **Resource:** TASA English LSA space, 300 dimensions
+- **Provider:** Fritz Günther
+- **Documentation:** https://sites.google.com/site/fritzgntr/software-resources/semantic_spaces
+- **Direct public artifact:** https://drive.google.com/file/d/1PjSy9qyy7Sh3T9higCPqtgnG0_ffiuBC/view
+- **Acquisition date:** 2026-08-28
+- **Original filename:** `TASA.rda`
+- **Bytes:** 181,183,013
+- **SHA-256:** `010fffbbfd435c840d556083b06bef56df459631214fe30de711b21584e5d0ed`
+- **Description:** Public pretrained English LSA matrix with 300 dimensions,
+  built from 37,651 TASA documents and containing 92,393 word vectors.
+- **Provider warning:** Calculations in this space do not necessarily match
+  the historical LSA website because different construction parameters were
+  used.
+- **Citation:** Günther, F., Dudschig, C., & Kaup, B. (2015). LSAfun—An R
+  package for computations based on Latent Semantic Analysis. *Behavior
+  Research Methods, 47*, 930–944. https://doi.org/10.3758/s13428-014-0529-0
+- **Local handling:** The original remains under ignored
+  `data/lsa/.cache/TASA.rda`. `data/lsa/required_vectors.npz` is a DRM-only
+  subset with coverage and metadata; no fitting or vector modification beyond
+  float32 storage was performed.
+- **Classification:** Actual pretrained LSA. The predetermined “LSA-family
+  stand-in” fallback was not used.
+
 ## Roediger et al. (2001)
 
 - **Source title:** Factors that determine false recall: A multiple regression
