@@ -1,0 +1,32 @@
+{
+  "cache": {
+    "file": "required_associations.csv",
+    "sha256": "372d88a5ab72f951626f38a06c0792649ee53dd673932c884c3399f2822c38db"
+  },
+  "coverage": {
+    "critical_lures": 55,
+    "critical_lures_present_as_usf_targets": 55,
+    "exact_pairs": 416,
+    "implicit_zeros": 307,
+    "studied_rows": 825,
+    "unavailable_cues": 102
+  },
+  "creation_date": "2026-08-28",
+  "direction": "studied_word cue -> critical_lure target",
+  "missing_pair_policy": "zero only when the studied word is a normed USF cue; unnormed cues are unavailable",
+  "normalization": "strip, Unicode casefold, collapse whitespace; no substitutions",
+  "source": "University of South Florida Free Association Norms, Appendix A",
+  "source_data": {
+    "data/raw/usf_free_association/Cue_Target_Pairs.A-B": "8054e6d4f804b35ddc0c21ae76455ab07d3b8b0d2378dbe1242f0f20d1ea0655",
+    "data/raw/usf_free_association/Cue_Target_Pairs.C": "443c30bd97b339ddc743e29dc922397716e4486295f089468d50726de3df5de0",
+    "data/raw/usf_free_association/Cue_Target_Pairs.D-F": "fbeced5dcc487b673f618296c1d48efdd52a260e384f97a9757dc430dccc338c",
+    "data/raw/usf_free_association/Cue_Target_Pairs.G-K": "7a956a7db5a61ad55dcb28c3f576f1174a3c9d253617f09a2c24021e73a5d9c3",
+    "data/raw/usf_free_association/Cue_Target_Pairs.L-O": "3aabf55bc66b9bf510d04655effd261fa2420a6431677853169044b99f3135b1",
+    "data/raw/usf_free_association/Cue_Target_Pairs.P-R": "2253c07c1c23e8e6d6c3f48a24007c7e63833e907f2292816879b4af08849dcd",
+    "data/raw/usf_free_association/Cue_Target_Pairs.S": "6602d847dc99693ef598279c8da73649f11db491da2ec9db3c206d376bda232e",
+    "data/raw/usf_free_association/Cue_Target_Pairs.T-Z": "39d492c5cb63cb2347987c58a9a328619870f649d97796a34b25bf214a191264",
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"
+  },
+  "space": "usf_bas"
+}

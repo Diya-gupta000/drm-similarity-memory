@@ -1,0 +1,41 @@
+{
+  "cache": {
+    "dtype": "float32",
+    "file": "required_vectors.npz",
+    "sha256": "5851579ba258992c0f2271e966515dccc9ed292eba31bdcbfc4ef7e14956e3b6",
+    "shape": [
+      776,
+      300
+    ],
+    "tokens": 776
+  },
+  "citation": "Guenther, Dudschig, and Kaup (2015), LSAfun, Behavior Research Methods 47:930-944, doi:10.3758/s13428-014-0529-0",
+  "coverage": {
+    "exact": 859,
+    "normalized": 17,
+    "oov": 4,
+    "rows": 880
+  },
+  "coverage_file": {
+    "file": "coverage.csv",
+    "sha256": "8d0995922a214c43bb9691568b00a8e8712281a01e67c4d1eef975dd81f03514"
+  },
+  "creation_date": "2026-09-02",
+  "dimensions": 300,
+  "normalization": "strip, Unicode casefold, collapse whitespace; no substitutions",
+  "provider_warning": "calculations do not necessarily reproduce the historical LSA website because different construction parameters were used",
+  "representation_type": "pretrained latent semantic analysis (LSA)",
+  "resource_terms": "provider describes its downloadable semantic spaces as freely available; no explicit license statement was found",
+  "similarity": "cosine",
+  "source_data": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"
+  },
+  "source_documents": 37651,
+  "source_file": "TASA.rda",
+  "source_file_sha256": "010fffbbfd435c840d556083b06bef56df459631214fe30de711b21584e5d0ed",
+  "source_page": "https://sites.google.com/site/fritzgntr/software-resources/semantic_spaces",
+  "source_url": "https://drive.usercontent.google.com/download?id=1PjSy9qyy7Sh3T9higCPqtgnG0_ffiuBC&export=download&confirm=t",
+  "source_vocabulary": 92393,
+  "space": "tasa_lsa_300d"
+}

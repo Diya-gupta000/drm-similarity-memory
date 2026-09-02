@@ -13,6 +13,7 @@ class RepositoryStructureTests(unittest.TestCase):
         modules = (
             "similarity.common",
             "similarity.association",
+            "similarity.lsa",
             "similarity.static_embeddings",
             "similarity.transformer_embeddings",
             "similarity.phonological",
