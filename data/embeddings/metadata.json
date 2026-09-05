@@ -1,13 +1,19 @@
 {
   "cache": {
     "all_values_finite": true,
+    "all_norms_nonzero": true,
     "dtype": "float32",
     "file": "required_vectors.npz",
+    "sha256": "9188e4f4063d2274c37cb834b4796ec4dec02113ca456e80afc80ee70da2022c",
     "token_count": 776,
     "vector_shape": [
       776,
       300
     ]
+  },
+  "coverage_file": {
+    "file": "coverage.csv",
+    "sha256": "8d0995922a214c43bb9691568b00a8e8712281a01e67c4d1eef975dd81f03514"
   },
   "coverage": {
     "row_exact": 859,
@@ -40,6 +46,10 @@
   "model_source_url": "https://nlp.stanford.edu/data/glove.6B.zip",
   "model_terms": "Open Data Commons PDDL 1.0",
   "normalization_policy": "exact token first; otherwise Unicode casefold only",
+  "primary_selection": {
+    "independent_of_outcome_performance": true,
+    "reason": "A fixed, widely used pretrained distributional semantic space provides a reproducible context-independent static-embedding baseline at the same 300-dimensional scale as the LSA comparison. Outcome values are not used for embedding selection, vocabulary construction, normalization, vector preparation, similarity scoring, or coverage decisions."
+  },
   "source_data": {
     "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
     "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"

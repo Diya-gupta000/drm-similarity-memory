@@ -73,9 +73,40 @@ Coverage is 821/825 studied-word rows and 55/55 lures. The unavailable rows are
 `United States` in the Army and Citizen lists, `Air Force` in Army, and
 `New York` in City. The implementation does not synthesize phrase vectors.
 
+## Space 3: GloVe 6B 300d
+
+`GloVeSpace` is the single primary static word-embedding representation. It
+uses Stanford's `glove.6B.300d.txt` release (Wikipedia 2014 + Gigaword 5) and
+computes cosine similarity between the original fixed, context-independent
+word vectors. It does not aggregate across list positions.
+
+Lookup tries the source token exactly and then Unicode `casefold()` only.
+Exact, normalized, and unavailable matches remain distinct. Missing tokens
+raise `UnscorablePairError`; zero-norm or non-finite cached vectors invalidate
+the cache. No phrase composition, zero/random vectors, cross-model fallback,
+or other imputation is used.
+
+The full archive remains in ignored cache storage. The implementation verifies
+the SHA-256 of the committed 776-token DRM subset against its metadata. Source
+URLs, source-artifact checksums, extraction details, cache checksums, and the
+vocabulary procedure are recorded in `data/embeddings/README.md` and
+`data/embeddings/metadata.json`.
+
+GloVe was selected in advance as a widely used pretrained static distributional
+baseline with the same dimensionality as the LSA comparison. This
+choice was independent of false-recall and false-recognition performance; the
+outcome values are not used for embedding selection, vocabulary construction,
+normalization, vector preparation, similarity scoring, or coverage decisions.
+Independent source-data validation still validates the complete Appendix B
+table, including its outcome columns.
+
+Canonical coverage is 821/825 studied-word rows and 55/55 critical lures. The
+four unavailable rows are `United States` (Army position 3 and Citizen position
+1), `Air Force` (Army position 5), and `New York` (City position 8).
+
 ## Coverage command
 
-Run either space or both without invoking the memory model:
+Run any implemented space or all of them without invoking the memory model:
 
 ```bash
 .venv/bin/python -m tools.report_space_coverage all
