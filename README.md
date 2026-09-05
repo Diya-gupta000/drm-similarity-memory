@@ -15,9 +15,10 @@ settle its aggregation or calibration details. Recall and recognition remain
 separate continuous outcomes, evaluated with prespecified RMSE, MAE, Pearson
 correlation, and Spearman correlation.
 
-The common representation layer and its first two independently callable
-spaces are implemented: USF backward associative strength (BAS) and a public
-pretrained 300-dimensional TASA LSA space. See
+The common representation layer and its first three independently callable
+spaces are implemented: USF backward associative strength (BAS), a public
+pretrained 300-dimensional TASA LSA space, and GloVe 6B 300d as the primary
+static word-embedding space. See
 [`docs/similarity_spaces.md`](docs/similarity_spaces.md) for directionality,
 coverage, provenance, and usage. Later representation stubs remain separate.
 This is a continuous prediction project, not a classification task. An MLP is

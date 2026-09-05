@@ -20,12 +20,17 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from tools.validate import validate_appendices
-
 MODEL_NAME = "glove.6B.300d"
 DIMENSIONS = 300
 MODEL_SOURCE_URL = "https://nlp.stanford.edu/data/glove.6B.zip"
 NORMALIZATION_POLICY = "exact token first; otherwise Unicode casefold only"
+PRIMARY_SELECTION_REASON = (
+    "A fixed, widely used pretrained distributional semantic space provides a "
+    "reproducible context-independent static-embedding baseline at the same "
+    "300-dimensional scale as the LSA comparison. Outcome values are not used "
+    "for embedding selection, vocabulary construction, normalization, vector "
+    "preparation, similarity scoring, or coverage decisions."
+)
 EXPECTED_STUDIED_ROWS = 825
 EXPECTED_LURE_ROWS = 55
 
@@ -48,9 +53,19 @@ def normalize_token(token: str) -> str:
 
 
 def load_source_rows(appendix_a: Path, appendix_b: Path) -> list[dict[str, str]]:
-    data_a = pd.read_csv(appendix_a, dtype=str, keep_default_na=False)
-    data_b = pd.read_csv(appendix_b, dtype=str, keep_default_na=False)
-    validate_appendices(data_a, data_b, require_complete_tables=True)
+    """Load only identifier and token fields used to construct the GloVe cache."""
+    data_a = pd.read_csv(
+        appendix_a,
+        usecols=["list", "position", "word"],
+        dtype=str,
+        keep_default_na=False,
+    )
+    data_b = pd.read_csv(
+        appendix_b,
+        usecols=["critical_item"],
+        dtype=str,
+        keep_default_na=False,
+    )
     if len(data_a) != EXPECTED_STUDIED_ROWS or len(data_b) != EXPECTED_LURE_ROWS:
         raise EmbeddingCacheError(
             f"expected {EXPECTED_STUDIED_ROWS} studied and {EXPECTED_LURE_ROWS} lure rows; "
@@ -149,6 +164,8 @@ def build_cache(
     )
     if matrix.shape != (len(tokens), dimensions) or not np.isfinite(matrix).all():
         raise EmbeddingCacheError("cached matrix is not finite or has the wrong shape")
+    if len(matrix) and np.any(np.linalg.norm(matrix.astype(np.float64), axis=1) == 0):
+        raise EmbeddingCacheError("cached vectors must have nonzero norms")
 
     output_dir.mkdir(parents=True, exist_ok=True)
     coverage_path = output_dir / "coverage.csv"
@@ -158,8 +175,9 @@ def build_cache(
         )
         writer.writeheader()
         writer.writerows(coverage_rows)
+    cache_path = output_dir / "required_vectors.npz"
     np.savez_compressed(
-        output_dir / "required_vectors.npz",
+        cache_path,
         tokens=np.asarray(tokens, dtype=f"<U{max((len(t) for t in tokens), default=1)}"),
         vectors=matrix,
     )
@@ -183,6 +201,10 @@ def build_cache(
         "model_file": embedding_file.name,
         "model_file_sha256": sha256_file(embedding_file),
         "normalization_policy": NORMALIZATION_POLICY,
+        "primary_selection": {
+            "reason": PRIMARY_SELECTION_REASON,
+            "independent_of_outcome_performance": True,
+        },
         "source_data": {
             str(appendix_a): sha256_file(appendix_a),
             str(appendix_b): sha256_file(appendix_b),
@@ -201,10 +223,19 @@ def build_cache(
         },
         "cache": {
             "file": "required_vectors.npz",
+            "sha256": sha256_file(cache_path),
             "token_count": len(tokens),
             "vector_shape": list(matrix.shape),
             "dtype": str(matrix.dtype),
             "all_values_finite": bool(np.isfinite(matrix).all()),
+            "all_norms_nonzero": bool(
+                not len(matrix)
+                or np.all(np.linalg.norm(matrix.astype(np.float64), axis=1) > 0)
+            ),
+        },
+        "coverage_file": {
+            "file": "coverage.csv",
+            "sha256": sha256_file(coverage_path),
         },
     }
     download_metadata = embedding_file.parent / "download_metadata.json"

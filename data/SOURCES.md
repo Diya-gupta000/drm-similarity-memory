@@ -4,6 +4,38 @@ Unless otherwise noted, files listed here were downloaded on **2026-08-16**
 and preserved under their original filenames without cleaning,
 transformation, merging, column renaming, analysis, or modeling.
 
+## GloVe 6B static word embeddings
+
+- **Resource:** GloVe 6B, 300-dimensional vectors
+- **Provider:** Stanford NLP Group
+- **Original project page:** https://nlp.stanford.edu/projects/glove/
+- **Exact download URL:** https://nlp.stanford.edu/data/glove.6B.zip
+- **Acquisition date:** 2026-08-23
+- **Archive filename:** `glove.6B.zip`
+- **Selected member/release:** `glove.6B.300d.txt` (`glove.6B.300d`)
+- **Archive SHA-256 observed after download:**
+  `617afb2fe6cbd085c235baf7a465b96f4112bd7f7ccb2b2cbd649fed9cbcf2fb`
+- **Selected member SHA-256:**
+  `91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed`
+- **Description:** Fixed, context-independent 300-dimensional vectors trained
+  on Wikipedia 2014 and Gigaword 5 (6 billion tokens; 400,000-token uncased
+  vocabulary, as described by the provider).
+- **Local handling:** The full archive and selected member remain in ignored
+  `data/embeddings/.cache/` storage. `data/embeddings/required_vectors.npz`
+  contains only the Appendix A/B vocabulary vectors, with extraction,
+  normalization, coverage, and committed-artifact checksums recorded in
+  `data/embeddings/README.md` and `data/embeddings/metadata.json`.
+- **Checksum limitation:** Stanford does not publish an authoritative digest
+  beside the archive. The recorded locally observed digest is enforced for
+  later or independently supplied copies and is not publisher-issued.
+- **Selection rule:** This is the single primary static space because it is a
+  fixed, widely used pretrained distributional baseline with the same 300d
+  scale as the LSA comparison. Selection was independent of
+  false-recall and false-recognition outcome performance. Outcome values are
+  not used for vocabulary construction, normalization, vector preparation,
+  similarity scoring, or coverage decisions; complete source-data validation
+  remains an independent step.
+
 ## TASA pretrained LSA space
 
 - **Resource:** TASA English LSA space, 300 dimensions

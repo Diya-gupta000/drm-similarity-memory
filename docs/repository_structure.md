@@ -44,11 +44,11 @@ tools/                    data acquisition, validation, and QC utilities
 docs/                     current plan and architecture documentation
 ```
 
-The common similarity contract, USF BAS, and pretrained TASA LSA spaces are
-implemented. The remaining representation, model, evaluation, and experiment
-files are importable documentation stubs. Similarity implementations calculate
-only representation scores and coverage; they do not fit the memory model,
-generate predictions, or inspect outcomes.
+The common similarity contract, USF BAS, pretrained TASA LSA, and GloVe 6B
+300d static spaces are implemented. The remaining representation, model,
+evaluation, and experiment files are importable documentation stubs.
+Similarity implementations calculate only representation scores and coverage;
+they do not fit the memory model, generate predictions, or inspect outcomes.
 
 The former `classifier/` and generic `encoders/` skeleton is retired. The
 project predicts continuous rates, while its representations calculate
