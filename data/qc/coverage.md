@@ -204,9 +204,17 @@ can score a word. No coverage result is invented.
 
 ## Phonological
 
-Status: **not auditable**. The repository has no selected pronunciation or
-transcription resource and no implemented tokenization or similarity mapping.
-No pronunciation is guessed and no text-to-speech substitute is used.
+- Resource: CMUdict via cmudict 1.1.1 (`data/phonemes.csv`)
+- Required unique words: 779
+- Covered unique words: 775
+- Missing unique words: 4
+- Coverage: 99.49%
+- Multiple-pronunciation words (all variants retained): 74
+- Lookup-normalized words: 13
+- Missing unique words: `Air Force`, `New York`, `springy`, `United States`
+
+This is a transcription-availability audit only. The phoneme edit-distance
+similarity and stress policy remain unimplemented; no pronunciation is guessed.
 
 ## Cross-space summary
 
@@ -218,16 +226,16 @@ No pronunciation is guessed and no text-to-speech substitute is used.
 | Static GloVe | unique words | 779 | 776 | 3 | 99.61% |
 | Static GloVe | lure/list pairs | 825 | 821 | 4 | 99.52% |
 | Contextual / LLM | unavailable | n/a | n/a | n/a | n/a |
-| Phonological | unavailable | n/a | n/a | n/a | n/a |
+| Phonological | unique words | 779 | 775 | 4 | 99.49% |
 
-Across the three auditable spaces only:
+Across the four auditable spaces only:
 
-- Missing in exactly one available space: `alien`, `almonds`, `anthem`, `arachnid`, `barge`, `bears`, `Bic`, `billows`, `boards`, `bottles`, `charred`, `checkered`, `Chicago`, `chilly`, `chops`, `clouds`, `coarse`, `coaster`, `combat`, `courts`, `creepy`, `crowded`, `cuffs`, `debris`, `den`, `dolls`, `downy`, `elastic`, `elevate`, `emblem`, `feelers`, `feline`, `flames`, `Ford`, `foreigner`, `furnace`, `goblet`, `Gulliver`, `hatred`, `herbs`, `hesitant`, `homely`, `immigrant`, `infantry`, `ire`, `jagged`, `jersey`, `John`, `Jonathan`, `landfill`, `latex`, `lethargic`, `listless`, `lovely`, `lungs`, `mane`, `measuring`, `metropolis`, `Mississippi`, `molehill`, `nostril`, `pendant`, `polo`, `raised`, `reek`, `reign`, `resilient`, `riders`, `ripe`, `robust`, `rocking`, `rubbish`, `rugged`, `salts`, `sauerkraut`, `scraps`, `sedan`, `sewage`, `sewing`, `shooter`, `shrill`, `slaw`, `sleeves`, `sluggish`, `soles`, `springy`, `stein`, `streets`, `subjects`, `supreme`, `sweeper`, `swivel`, `tamer`, `tarantula`, `urban`, `vigor`, `vines`, `whiff`, `wing`, `wrath`
-- Missing in multiple available spaces: `Air Force`, `New York`, `United States`
+- Missing in exactly one available space: `alien`, `almonds`, `anthem`, `arachnid`, `barge`, `bears`, `Bic`, `billows`, `boards`, `bottles`, `charred`, `checkered`, `Chicago`, `chilly`, `chops`, `clouds`, `coarse`, `coaster`, `combat`, `courts`, `creepy`, `crowded`, `cuffs`, `debris`, `den`, `dolls`, `downy`, `elastic`, `elevate`, `emblem`, `feelers`, `feline`, `flames`, `Ford`, `foreigner`, `furnace`, `goblet`, `Gulliver`, `hatred`, `herbs`, `hesitant`, `homely`, `immigrant`, `infantry`, `ire`, `jagged`, `jersey`, `John`, `Jonathan`, `landfill`, `latex`, `lethargic`, `listless`, `lovely`, `lungs`, `mane`, `measuring`, `metropolis`, `Mississippi`, `molehill`, `nostril`, `pendant`, `polo`, `raised`, `reek`, `reign`, `resilient`, `riders`, `ripe`, `robust`, `rocking`, `rubbish`, `rugged`, `salts`, `sauerkraut`, `scraps`, `sedan`, `sewage`, `sewing`, `shooter`, `shrill`, `slaw`, `sleeves`, `sluggish`, `soles`, `stein`, `streets`, `subjects`, `supreme`, `sweeper`, `swivel`, `tamer`, `tarantula`, `urban`, `vigor`, `vines`, `whiff`, `wing`, `wrath`
+- Missing in multiple available spaces: `Air Force`, `New York`, `springy`, `United States`
 - Missing in all available spaces: `United States`
 
-These categories must be regenerated after the other spaces acquire frozen
-resources; unavailable spaces are not treated as either covered or missing.
+These categories must be regenerated after the contextual space acquires a
+frozen resource; unavailable spaces are not treated as either covered or missing.
 
 ## Missing-word policy analysis
 
@@ -257,8 +265,8 @@ after the unavailable spaces are audited.
 
 ## Proposed policy — REQUIRES STUDENT/MENTOR APPROVAL
 
-Do not adopt a final policy until contextual and phonological resources are
-selected and audited. On current evidence, pair exclusion is the
+Do not adopt a final policy until the contextual resource is selected and
+audited and the phonological representation is finalized. On current evidence, pair exclusion is the
 most directly confounded with the proposed summed model, and floor imputation
 makes the strongest unsupported semantic assumption. The least biasing
 provisional choice is a **shared complete-list evaluation set across all five

@@ -1,0 +1,31 @@
+word,role,generated_pronunciation,dictionary_variant_count,reason_selected,human_reference,human_verified_pronunciation,match,notes
+Africa,study_word,AE1 F R AH0 K AA0,3,multiple_dictionary_pronunciations,Cambridge Dictionary,/ˈæf.rɪ.kə/,no,AI-assisted reference check: generated primary differs in unstressed vowels; inspect CMUdict alternates. Human sign-off still pending.
+American,study_word,AH0 M EH1 R AH0 K AH0 N,2,multiple_dictionary_pronunciations,Merriam-Webster,ə-ˈmer-ə-kən,yes,Accepted pronunciation; multiple variants exist. AI-assisted reference check.
+Arctic,study_word,AA1 R K T IH0 K,2,multiple_dictionary_pronunciations,Merriam-Webster,ˈärk-tik,yes,Merriam-Webster also lists ˈär-tik; generated form is an accepted variant. AI-assisted reference check.
+Bic,study_word,B IH1 K,1,lookup_normalization,Cambridge Dictionary,/bɪk/,yes,Case normalization only. AI-assisted reference check.
+Chicago,study_word,SH AH0 K AA1 G OW2,1,lookup_normalization,Cambridge Dictionary,/ʃɪˈkɑː.ɡoʊ/,no,Generated primary has initial AH0 /ə/ while Cambridge gives /ɪ/. Human review recommended.
+Cross,study_word,K R AO1 S,1,lookup_normalization,Merriam-Webster,ˈkrȯs,yes,Case normalization only. AI-assisted reference check.
+air,study_word,EH1 R,1,short_pronunciation,Merriam-Webster,ˈer,yes,AI-assisted reference check.
+arachnid,study_word,AH0 R AE1 K N AH0 D,2,multiple_dictionary_pronunciations,Merriam-Webster,ə-ˈrak-nəd,yes,Merriam-Webster also lists a variant ending -ˌnid. AI-assisted reference check.
+ashes,study_word,AE1 SH AH0 Z,2,multiple_dictionary_pronunciations,Cambridge Dictionary,/ˈæʃ.əz/,yes,Generated primary aligns with Cambridge US pronunciation. AI-assisted reference check.
+aunt,study_word,AE1 N T,2,multiple_dictionary_pronunciations,Merriam-Webster,ˈant,yes,Merriam-Webster also accepts ˈänt. Generated form is accepted. AI-assisted reference check.
+beautiful,both,B Y UW1 T AH0 F AH0 L,1,critical_lure,Merriam-Webster,ˈbyü-ti-fəl,yes,AI-assisted reference check.
+bee,study_word,B IY1,1,short_pronunciation,Merriam-Webster,ˈbē,yes,AI-assisted reference check.
+black,both,B L AE1 K,1,seeded_random_ordinary,Merriam-Webster,ˈblak,yes,AI-assisted reference check.
+boy,study_word,B OY1,1,short_pronunciation,Merriam-Webster,ˈbȯi,yes,AI-assisted reference check.
+butterfly,critical_lure,B AH1 T ER0 F L AY2,1,critical_lure,Merriam-Webster,ˈbə-tər-ˌflī,yes,AI-assisted reference check.
+cabbage,critical_lure,K AE1 B AH0 JH,2,critical_lure,Cambridge Dictionary,/ˈkæb.ɪdʒ/,no,Generated primary has AH0 /ə/ in the second syllable; Cambridge gives /ɪ/. Check CMUdict alternate.
+cigarette,study_word,S IH2 G ER0 EH1 T,1,seeded_random_ordinary,Merriam-Webster,ˌsi-gə-ˈret,yes,Same segmental pronunciation despite different syllable notation. AI-assisted reference check.
+citizen,critical_lure,S IH1 T AH0 Z AH0 N,2,critical_lure,Merriam-Webster,ˈsi-tə-zən,yes,Merriam-Webster also allows reduced final -sən. AI-assisted reference check.
+cottage,critical_lure,K AA1 T AH0 JH,2,seeded_random_ordinary,Cambridge Dictionary,/ˈkɑː.t̬ɪdʒ/,no,Generated primary has AH0 /ə/ in the second syllable; Cambridge gives /ɪ/. Check CMUdict alternate.
+department,study_word,D IH0 P AA1 R T M AH0 N T,1,long_pronunciation,Merriam-Webster,di-ˈpärt-mənt,yes,AI-assisted reference check.
+difficulty,study_word,D IH1 F AH0 K AH0 L T IY0,2,long_pronunciation,Merriam-Webster,ˈdif-ə-(ˌ)kəl-tē,yes,Generated primary is consistent with the standard pronunciation. AI-assisted reference check.
+eye,study_word,AY1,1,short_pronunciation,Merriam-Webster,ˈī,yes,AI-assisted reference check.
+herbs,study_word,ER1 B Z,1,seeded_random_ordinary,Merriam-Webster,ˈərbz (US),yes,US pronunciation has silent h; British pronunciation often retains h. AI-assisted reference check.
+instrument,study_word,IH1 N S T R AH0 M AH0 N T,1,long_pronunciation,Merriam-Webster,ˈin(t)-strə-mənt,yes,Merriam-Webster marks the first t as optional; generated form is accepted. AI-assisted reference check.
+metropolis,study_word,M AH0 T R AA1 P AH0 L AH0 S,1,long_pronunciation,Merriam-Webster,mə-ˈträ-p(ə-)ləs,yes,AI-assisted reference check.
+mountain,both,M AW1 N T AH0 N,1,critical_lure,Merriam-Webster,ˈmau̇n-tᵊn,yes,Generated form is consistent with dictionary pronunciation. AI-assisted reference check.
+pillow,study_word,P IH1 L OW0,1,seeded_random_ordinary,Merriam-Webster,ˈpi-(ˌ)lō,yes,AI-assisted reference check.
+sofa,study_word,S OW1 F AH0,1,seeded_random_ordinary,Merriam-Webster,ˈsō-fə,yes,AI-assisted reference check.
+subjects,study_word,S AH1 B JH IH0 K T S,3,seeded_random_ordinary,Merriam-Webster,ˈsəb-jikts (noun plural),yes,Matches the noun pronunciation; verb subject has different stress. AI-assisted reference check.
+village,study_word,V IH1 L AH0 JH,2,seeded_random_ordinary,Cambridge Dictionary,/ˈvɪl.ɪdʒ/,no,Generated primary has AH0 /ə/ in the second syllable; Cambridge gives /ɪ/. Check CMUdict alternate.
