@@ -216,3 +216,7 @@ static_glove,directed_pair,Army,3,United States,studied_word,studied word is OOV
 static_glove,directed_pair,Army,5,Air Force,studied_word,studied word is OOV
 static_glove,directed_pair,Citizen,1,United States,studied_word,studied word is OOV
 static_glove,directed_pair,City,8,New York,studied_word,studied word is OOV
+phonological_cmudict,unique_word,,,Air Force,studied_word,no exact CMUdict entry under the documented lookup policy
+phonological_cmudict,unique_word,,,New York,studied_word,no exact CMUdict entry under the documented lookup policy
+phonological_cmudict,unique_word,,,springy,studied_word,no exact CMUdict entry under the documented lookup policy
+phonological_cmudict,unique_word,,,United States,studied_word,no exact CMUdict entry under the documented lookup policy

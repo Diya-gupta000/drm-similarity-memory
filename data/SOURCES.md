@@ -4,6 +4,29 @@ Unless otherwise noted, files listed here were downloaded on **2026-08-16**
 and preserved under their original filenames without cleaning,
 transformation, merging, column renaming, analysis, or modeling.
 
+## CMU Pronouncing Dictionary
+
+- **Resource:** Carnegie Mellon University Pronouncing Dictionary (CMUdict)
+- **Pinned release:** Python `cmudict` package 1.1.1 (the package does not
+  expose a separate upstream dictionary release identifier)
+- **Package URL:** https://pypi.org/project/cmudict/1.1.1/
+- **Upstream URL:** http://www.speech.cs.cmu.edu/cgi-bin/cmudict
+- **Source-code/distribution URL:** https://github.com/prosegrinder/python-cmudict
+- **Access date:** 2026-09-06
+- **Notation:** ARPAbet phoneme sequences with 0/1/2 lexical-stress digits
+- **Dictionary artifact SHA-256:**
+  `81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22`
+- **License:** GPL-3.0-or-later for the Python wrapper. The bundled dictionary
+  README says research and commercial use are unrestricted with an
+  acknowledgment request; its bundled license permits source and binary
+  redistribution with notice and disclaimer retention.
+- **Local handling:** `cmudict==1.1.1` is pinned in `requirements.txt`.
+  `tools/build_phonemes.py` looks up the 779 unique frozen DRM forms using only
+  case-folding and whitespace normalization. It stores CMUdict's first-listed
+  pronunciation as a proposed primary, retains all variants, and also derives
+  a stress-free primary by removing only terminal ARPAbet stress digits. No
+  pronunciation is guessed for missing entries.
+
 ## GloVe 6B static word embeddings
 
 - **Resource:** GloVe 6B, 300-dimensional vectors

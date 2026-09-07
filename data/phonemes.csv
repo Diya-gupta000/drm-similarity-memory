@@ -1,0 +1,780 @@
+word,is_study_word,is_critical_lure,lookup_form,pronunciation,phonemes_no_stress,pronunciation_variants,num_dictionary_pronunciations,status,source
+above,true,false,above,AH0 B AH1 V,AH B AH V,AH0 B AH1 V,1,exact,CMUdict via cmudict 1.1.1
+acid,true,false,acid,AE1 S AH0 D,AE S AH D,AE1 S AH0 D,1,exact,CMUdict via cmudict 1.1.1
+Africa,true,false,africa,AE1 F R AH0 K AA0,AE F R AH K AA,AE1 F R AH0 K AA0 | AE1 F R IH0 K AH0 | AE1 F ER0 K AH0,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+air,true,false,air,EH1 R,EH R,EH1 R,1,exact,CMUdict via cmudict 1.1.1
+Air Force,true,false,air force,,,,0,missing,CMUdict via cmudict 1.1.1
+airplane,true,false,airplane,EH1 R P L EY2 N,EH R P L EY N,EH1 R P L EY2 N,1,exact,CMUdict via cmudict 1.1.1
+alcohol,true,false,alcohol,AE1 L K AH0 HH AA2 L,AE L K AH HH AA L,AE1 L K AH0 HH AA2 L,1,exact,CMUdict via cmudict 1.1.1
+alien,true,false,alien,EY1 L IY0 AH0 N,EY L IY AH N,EY1 L IY0 AH0 N,1,exact,CMUdict via cmudict 1.1.1
+almonds,true,false,almonds,AA1 L M AH0 N D Z,AA L M AH N D Z,AA1 L M AH0 N D Z,1,exact,CMUdict via cmudict 1.1.1
+American,true,false,american,AH0 M EH1 R AH0 K AH0 N,AH M EH R AH K AH N,AH0 M EH1 R AH0 K AH0 N | AH0 M EH1 R IH0 K AH0 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+anger,false,true,anger,AE1 NG G ER0,AE NG G ER,AE1 NG G ER0,1,exact,CMUdict via cmudict 1.1.1
+angry,true,false,angry,AE1 NG G R IY0,AE NG G R IY,AE1 NG G R IY0,1,exact,CMUdict via cmudict 1.1.1
+animal,true,false,animal,AE1 N AH0 M AH0 L,AE N AH M AH L,AE1 N AH0 M AH0 L,1,exact,CMUdict via cmudict 1.1.1
+ankle,true,false,ankle,AE1 NG K AH0 L,AE NG K AH L,AE1 NG K AH0 L,1,exact,CMUdict via cmudict 1.1.1
+anthem,true,false,anthem,AE1 N TH AH0 M,AE N TH AH M,AE1 N TH AH0 M,1,exact,CMUdict via cmudict 1.1.1
+apple,true,false,apple,AE1 P AH0 L,AE P AH L,AE1 P AH0 L,1,exact,CMUdict via cmudict 1.1.1
+arachnid,true,false,arachnid,AH0 R AE1 K N AH0 D,AH R AE K N AH D,AH0 R AE1 K N AH0 D | ER0 AE1 K N IH0 D,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+Arctic,true,false,arctic,AA1 R K T IH0 K,AA R K T IH K,AA1 R K T IH0 K | AA1 R T IH0 K,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+arm,true,false,arm,AA1 R M,AA R M,AA1 R M,1,exact,CMUdict via cmudict 1.1.1
+army,true,true,army,AA1 R M IY0,AA R M IY,AA1 R M IY0,1,exact,CMUdict via cmudict 1.1.1
+aroma,true,false,aroma,ER0 OW1 M AH0,ER OW M AH,ER0 OW1 M AH0,1,exact,CMUdict via cmudict 1.1.1
+art,true,false,art,AA1 R T,AA R T,AA1 R T,1,exact,CMUdict via cmudict 1.1.1
+ashes,true,false,ashes,AE1 SH AH0 Z,AE SH AH Z,AE1 SH AH0 Z | AE1 SH IH0 Z,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+attention,true,false,attention,AH0 T EH1 N SH AH0 N,AH T EH N SH AH N,AH0 T EH1 N SH AH0 N,1,exact,CMUdict via cmudict 1.1.1
+aunt,true,false,aunt,AE1 N T,AE N T,AE1 N T | AO1 N T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+author,true,false,author,AO1 TH ER0,AO TH ER,AO1 TH ER0,1,exact,CMUdict via cmudict 1.1.1
+automobile,true,false,automobile,AO1 T AH0 M OW0 B IY2 L,AO T AH M OW B IY L,AO1 T AH0 M OW0 B IY2 L | AO2 T AH0 M OW0 B IY1 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+awake,true,false,awake,AH0 W EY1 K,AH W EY K,AH0 W EY1 K,1,exact,CMUdict via cmudict 1.1.1
+bad,true,false,bad,B AE1 D,B AE D,B AE1 D,1,exact,CMUdict via cmudict 1.1.1
+bag,true,false,bag,B AE1 G,B AE G,B AE1 G,1,exact,CMUdict via cmudict 1.1.1
+ball,true,false,ball,B AO1 L,B AO L,B AO1 L,1,exact,CMUdict via cmudict 1.1.1
+banana,true,false,banana,B AH0 N AE1 N AH0,B AH N AE N AH,B AH0 N AE1 N AH0,1,exact,CMUdict via cmudict 1.1.1
+band,true,false,band,B AE1 N D,B AE N D,B AE1 N D,1,exact,CMUdict via cmudict 1.1.1
+bandit,true,false,bandit,B AE1 N D AH0 T,B AE N D AH T,B AE1 N D AH0 T,1,exact,CMUdict via cmudict 1.1.1
+bank,true,false,bank,B AE1 NG K,B AE NG K,B AE1 NG K,1,exact,CMUdict via cmudict 1.1.1
+banner,true,false,banner,B AE1 N ER0,B AE N ER,B AE1 N ER0,1,exact,CMUdict via cmudict 1.1.1
+bar,true,false,bar,B AA1 R,B AA R,B AA1 R,1,exact,CMUdict via cmudict 1.1.1
+barge,true,false,barge,B AA1 R JH,B AA R JH,B AA1 R JH,1,exact,CMUdict via cmudict 1.1.1
+basket,true,false,basket,B AE1 S K AH0 T,B AE S K AH T,B AE1 S K AH0 T,1,exact,CMUdict via cmudict 1.1.1
+beard,true,false,beard,B IH1 R D,B IH R D,B IH1 R D,1,exact,CMUdict via cmudict 1.1.1
+bears,true,false,bears,B EH1 R Z,B EH R Z,B EH1 R Z,1,exact,CMUdict via cmudict 1.1.1
+beautiful,true,true,beautiful,B Y UW1 T AH0 F AH0 L,B Y UW T AH F AH L,B Y UW1 T AH0 F AH0 L,1,exact,CMUdict via cmudict 1.1.1
+bed,true,false,bed,B EH1 D,B EH D,B EH1 D,1,exact,CMUdict via cmudict 1.1.1
+bee,true,false,bee,B IY1,B IY,B IY1,1,exact,CMUdict via cmudict 1.1.1
+beef,true,false,beef,B IY1 F,B IY F,B IY1 F,1,exact,CMUdict via cmudict 1.1.1
+beer,true,false,beer,B IH1 R,B IH R,B IH1 R,1,exact,CMUdict via cmudict 1.1.1
+belt,true,false,belt,B EH1 L T,B EH L T,B EH1 L T,1,exact,CMUdict via cmudict 1.1.1
+bench,true,false,bench,B EH1 N CH,B EH N CH,B EH1 N CH,1,exact,CMUdict via cmudict 1.1.1
+berry,true,false,berry,B EH1 R IY0,B EH R IY,B EH1 R IY0,1,exact,CMUdict via cmudict 1.1.1
+Bic,true,false,bic,B IH1 K,B IH K,B IH1 K,1,normalization_required,CMUdict via cmudict 1.1.1
+big,true,false,big,B IH1 G,B IH G,B IH1 G,1,exact,CMUdict via cmudict 1.1.1
+bike,true,false,bike,B AY1 K,B AY K,B AY1 K,1,exact,CMUdict via cmudict 1.1.1
+billows,true,false,billows,B IH1 L OW0 Z,B IH L OW Z,B IH1 L OW0 Z,1,exact,CMUdict via cmudict 1.1.1
+bird,true,false,bird,B ER1 D,B ER D,B ER1 D,1,exact,CMUdict via cmudict 1.1.1
+bite,true,false,bite,B AY1 T,B AY T,B AY1 T,1,exact,CMUdict via cmudict 1.1.1
+bitter,true,true,bitter,B IH1 T ER0,B IH T ER,B IH1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+black,true,true,black,B L AE1 K,B L AE K,B L AE1 K,1,exact,CMUdict via cmudict 1.1.1
+blanket,true,false,blanket,B L AE1 NG K AH0 T,B L AE NG K AH T,B L AE1 NG K AH0 T | B L AE1 NG K IH0 T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+blaze,true,false,blaze,B L EY1 Z,B L EY Z,B L EY1 Z,1,exact,CMUdict via cmudict 1.1.1
+blind,true,false,blind,B L AY1 N D,B L AY N D,B L AY1 N D,1,exact,CMUdict via cmudict 1.1.1
+blouse,true,false,blouse,B L AW1 S,B L AW S,B L AW1 S,1,exact,CMUdict via cmudict 1.1.1
+blow,true,false,blow,B L OW1,B L OW,B L OW1,1,exact,CMUdict via cmudict 1.1.1
+blue,true,false,blue,B L UW1,B L UW,B L UW1,1,exact,CMUdict via cmudict 1.1.1
+boards,true,false,boards,B AO1 R D Z,B AO R D Z,B AO1 R D Z,1,exact,CMUdict via cmudict 1.1.1
+boat,true,false,boat,B OW1 T,B OW T,B OW1 T,1,exact,CMUdict via cmudict 1.1.1
+body,true,false,body,B AA1 D IY0,B AA D IY,B AA1 D IY0,1,exact,CMUdict via cmudict 1.1.1
+bone,true,false,bone,B OW1 N,B OW N,B OW1 N,1,exact,CMUdict via cmudict 1.1.1
+boot,true,false,boot,B UW1 T,B UW T,B UW1 T,1,exact,CMUdict via cmudict 1.1.1
+bottles,true,false,bottles,B AA1 T AH0 L Z,B AA T AH L Z,B AA1 T AH0 L Z,1,exact,CMUdict via cmudict 1.1.1
+bottom,true,false,bottom,B AA1 T AH0 M,B AA T AH M,B AA1 T AH0 M,1,exact,CMUdict via cmudict 1.1.1
+bounce,true,false,bounce,B AW1 N S,B AW N S,B AW1 N S,1,exact,CMUdict via cmudict 1.1.1
+bourbon,true,false,bourbon,B ER1 B AH0 N,B ER B AH N,B ER1 B AH0 N,1,exact,CMUdict via cmudict 1.1.1
+bowl,true,false,bowl,B OW1 L,B OW L,B OW1 L,1,exact,CMUdict via cmudict 1.1.1
+boy,true,false,boy,B OY1,B OY,B OY1,1,exact,CMUdict via cmudict 1.1.1
+bread,false,true,bread,B R EH1 D,B R EH D,B R EH1 D,1,exact,CMUdict via cmudict 1.1.1
+breathe,true,false,breathe,B R IY1 DH,B R IY DH,B R IY1 DH,1,exact,CMUdict via cmudict 1.1.1
+breeze,true,false,breeze,B R IY1 Z,B R IY Z,B R IY1 Z,1,exact,CMUdict via cmudict 1.1.1
+bridge,true,false,bridge,B R IH1 JH,B R IH JH,B R IH1 JH,1,exact,CMUdict via cmudict 1.1.1
+bright,true,false,bright,B R AY1 T,B R AY T,B R AY1 T,1,exact,CMUdict via cmudict 1.1.1
+brook,true,false,brook,B R UH1 K,B R UH K,B R UH1 K,1,exact,CMUdict via cmudict 1.1.1
+brown,true,false,brown,B R AW1 N,B R AW N,B R AW1 N,1,exact,CMUdict via cmudict 1.1.1
+bug,true,false,bug,B AH1 G,B AH G,B AH1 G,1,exact,CMUdict via cmudict 1.1.1
+building,true,false,building,B IH1 L D IH0 NG,B IH L D IH NG,B IH1 L D IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+bulb,true,false,bulb,B AH1 L B,B AH L B,B AH1 L B,1,exact,CMUdict via cmudict 1.1.1
+bumpy,true,false,bumpy,B AH1 M P IY0,B AH M P IY,B AH1 M P IY0,1,exact,CMUdict via cmudict 1.1.1
+burglar,true,false,burglar,B ER1 G L ER0,B ER G L ER,B ER1 G L ER0,1,exact,CMUdict via cmudict 1.1.1
+burn,true,false,burn,B ER1 N,B ER N,B ER1 N,1,exact,CMUdict via cmudict 1.1.1
+bus,true,false,bus,B AH1 S,B AH S,B AH1 S,1,exact,CMUdict via cmudict 1.1.1
+butter,true,false,butter,B AH1 T ER0,B AH T ER,B AH1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+butterfly,false,true,butterfly,B AH1 T ER0 F L AY2,B AH T ER F L AY,B AH1 T ER0 F L AY2,1,exact,CMUdict via cmudict 1.1.1
+button,true,false,button,B AH1 T AH0 N,B AH T AH N,B AH1 T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+cabbage,false,true,cabbage,K AE1 B AH0 JH,K AE B AH JH,K AE1 B AH0 JH | K AE1 B IH0 JH,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+cabin,true,false,cabin,K AE1 B AH0 N,K AE B AH N,K AE1 B AH0 N,1,exact,CMUdict via cmudict 1.1.1
+cage,true,false,cage,K EY1 JH,K EY JH,K EY1 JH,1,exact,CMUdict via cmudict 1.1.1
+cake,true,false,cake,K EY1 K,K EY K,K EY1 K,1,exact,CMUdict via cmudict 1.1.1
+call,true,false,call,K AO1 L,K AO L,K AO1 L,1,exact,CMUdict via cmudict 1.1.1
+calm,true,false,calm,K AA1 M,K AA M,K AA1 M | K AA1 L M,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+can,true,false,can,K AE1 N,K AE N,K AE1 N | K AH0 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+candy,true,false,candy,K AE1 N D IY0,K AE N D IY,K AE1 N D IY0,1,exact,CMUdict via cmudict 1.1.1
+cap,true,false,cap,K AE1 P,K AE P,K AE1 P,1,exact,CMUdict via cmudict 1.1.1
+capital,true,false,capital,K AE1 P AH0 T AH0 L,K AE P AH T AH L,K AE1 P AH0 T AH0 L | K AE1 P IH0 T AH0 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+captain,true,false,captain,K AE1 P T AH0 N,K AE P T AH N,K AE1 P T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+car,true,true,car,K AA1 R,K AA R,K AA1 R,1,exact,CMUdict via cmudict 1.1.1
+carpet,false,true,carpet,K AA1 R P AH0 T,K AA R P AH T,K AA1 R P AH0 T,1,exact,CMUdict via cmudict 1.1.1
+carrots,true,false,carrots,K AE1 R AH0 T S,K AE R AH T S,K AE1 R AH0 T S | K EH1 R AH0 T S,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+cat,true,false,cat,K AE1 T,K AE T,K AE1 T,1,exact,CMUdict via cmudict 1.1.1
+cautious,true,false,cautious,K AO1 SH AH0 S,K AO SH AH S,K AO1 SH AH0 S,1,exact,CMUdict via cmudict 1.1.1
+center,true,false,center,S EH1 N T ER0,S EH N T ER,S EH1 N T ER0 | S EH1 N ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+chair,true,true,chair,CH EH1 R,CH EH R,CH EH1 R,1,exact,CMUdict via cmudict 1.1.1
+charred,true,false,charred,CH AA1 R D,CH AA R D,CH AA1 R D,1,exact,CMUdict via cmudict 1.1.1
+checkered,true,false,checkered,CH EH1 K ER0 D,CH EH K ER D,CH EH1 K ER0 D,1,exact,CMUdict via cmudict 1.1.1
+cheese,true,false,cheese,CH IY1 Z,CH IY Z,CH IY1 Z,1,exact,CMUdict via cmudict 1.1.1
+cherry,true,false,cherry,CH EH1 R IY0,CH EH R IY,CH EH1 R IY0,1,exact,CMUdict via cmudict 1.1.1
+chess,true,false,chess,CH EH1 S,CH EH S,CH EH1 S,1,exact,CMUdict via cmudict 1.1.1
+Chicago,true,false,chicago,SH AH0 K AA1 G OW2,SH AH K AA G OW,SH AH0 K AA1 G OW2,1,normalization_required,CMUdict via cmudict 1.1.1
+chilly,true,false,chilly,CH IH1 L IY0,CH IH L IY,CH IH1 L IY0,1,exact,CMUdict via cmudict 1.1.1
+chimney,true,false,chimney,CH IH1 M N IY0,CH IH M N IY,CH IH1 M N IY0,1,exact,CMUdict via cmudict 1.1.1
+chocolate,true,false,chocolate,CH AO1 K L AH0 T,CH AO K L AH T,CH AO1 K L AH0 T,1,exact,CMUdict via cmudict 1.1.1
+chops,true,false,chops,CH AA1 P S,CH AA P S,CH AA1 P S,1,exact,CMUdict via cmudict 1.1.1
+cigar,true,false,cigar,S IH0 G AA1 R,S IH G AA R,S IH0 G AA1 R,1,exact,CMUdict via cmudict 1.1.1
+cigarette,true,false,cigarette,S IH2 G ER0 EH1 T,S IH G ER EH T,S IH2 G ER0 EH1 T,1,exact,CMUdict via cmudict 1.1.1
+circus,true,false,circus,S ER1 K AH0 S,S ER K AH S,S ER1 K AH0 S,1,exact,CMUdict via cmudict 1.1.1
+citizen,false,true,citizen,S IH1 T AH0 Z AH0 N,S IH T AH Z AH N,S IH1 T AH0 Z AH0 N | S IH1 T IH0 Z AH0 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+citrus,true,false,citrus,S IH1 T R AH0 S,S IH T R AH S,S IH1 T R AH0 S,1,exact,CMUdict via cmudict 1.1.1
+city,false,true,city,S IH1 T IY0,S IH T IY,S IH1 T IY0,1,exact,CMUdict via cmudict 1.1.1
+cliff,true,false,cliff,K L IH1 F,K L IH F,K L IH1 F,1,exact,CMUdict via cmudict 1.1.1
+climb,true,false,climb,K L AY1 M,K L AY M,K L AY1 M,1,exact,CMUdict via cmudict 1.1.1
+climber,true,false,climber,K L AY1 M ER0,K L AY M ER,K L AY1 M ER0,1,exact,CMUdict via cmudict 1.1.1
+clinic,true,false,clinic,K L IH1 N IH0 K,K L IH N IH K,K L IH1 N IH0 K,1,exact,CMUdict via cmudict 1.1.1
+cloth,true,false,cloth,K L AO1 TH,K L AO TH,K L AO1 TH,1,exact,CMUdict via cmudict 1.1.1
+clouds,true,false,clouds,K L AW1 D Z,K L AW D Z,K L AW1 D Z,1,exact,CMUdict via cmudict 1.1.1
+coal,true,false,coal,K OW1 L,K OW L,K OW1 L,1,exact,CMUdict via cmudict 1.1.1
+coarse,true,false,coarse,K AO1 R S,K AO R S,K AO1 R S,1,exact,CMUdict via cmudict 1.1.1
+coaster,true,false,coaster,K OW1 S T ER0,K OW S T ER,K OW1 S T ER0,1,exact,CMUdict via cmudict 1.1.1
+coat,true,false,coat,K OW1 T,K OW T,K OW1 T,1,exact,CMUdict via cmudict 1.1.1
+cocktail,true,false,cocktail,K AA1 K T EY2 L,K AA K T EY L,K AA1 K T EY2 L,1,exact,CMUdict via cmudict 1.1.1
+cocoon,true,false,cocoon,K AH0 K UW1 N,K AH K UW N,K AH0 K UW1 N,1,exact,CMUdict via cmudict 1.1.1
+coffee,true,false,coffee,K AA1 F IY0,K AA F IY,K AA1 F IY0 | K AO1 F IY0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+cold,true,true,cold,K OW1 L D,K OW L D,K OW1 L D,1,exact,CMUdict via cmudict 1.1.1
+collar,true,false,collar,K AA1 L ER0,K AA L ER,K AA1 L ER0,1,exact,CMUdict via cmudict 1.1.1
+color,true,false,color,K AH1 L ER0,K AH L ER,K AH1 L ER0 | K AO1 L ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+combat,true,false,combat,K AA1 M B AE0 T,K AA M B AE T,K AA1 M B AE0 T | K AH0 M B AE1 T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+command,false,true,command,K AH0 M AE1 N D,K AH M AE N D,K AH0 M AE1 N D,1,exact,CMUdict via cmudict 1.1.1
+concert,true,false,concert,K AA1 N S ER0 T,K AA N S ER T,K AA1 N S ER0 T | K AH0 N S ER1 T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+cook,true,false,cook,K UH1 K,K UH K,K UH1 K,1,exact,CMUdict via cmudict 1.1.1
+cop,true,false,cop,K AA1 P,K AA P,K AA1 P,1,exact,CMUdict via cmudict 1.1.1
+cord,true,false,cord,K AO1 R D,K AO R D,K AO1 R D,1,exact,CMUdict via cmudict 1.1.1
+cottage,false,true,cottage,K AA1 T AH0 JH,K AA T AH JH,K AA1 T AH0 JH | K AA1 T IH0 JH,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+cotton,true,false,cotton,K AA1 T AH0 N,K AA T AH N,K AA1 T AH0 N | K AO1 T AH0 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+couch,true,false,couch,K AW1 CH,K AW CH,K AW1 CH,1,exact,CMUdict via cmudict 1.1.1
+country,true,false,country,K AH1 N T R IY0,K AH N T R IY,K AH1 N T R IY0,1,exact,CMUdict via cmudict 1.1.1
+county,true,false,county,K AW1 N T IY0,K AW N T IY,K AW1 N T IY0 | K AW1 N IY0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+courts,true,false,courts,K AO1 R T S,K AO R T S,K AO1 R T S,1,exact,CMUdict via cmudict 1.1.1
+cozy,true,false,cozy,K OW1 Z IY0,K OW Z IY,K OW1 Z IY0,1,exact,CMUdict via cmudict 1.1.1
+crawl,true,false,crawl,K R AO1 L,K R AO L,K R AO1 L,1,exact,CMUdict via cmudict 1.1.1
+crayon,true,false,crayon,K R EY1 AA2 N,K R EY AA N,K R EY1 AA2 N,1,exact,CMUdict via cmudict 1.1.1
+creek,true,false,creek,K R IY1 K,K R IY K,K R IY1 K,1,exact,CMUdict via cmudict 1.1.1
+creepy,true,false,creepy,K R IY1 P IY0,K R IY P IY,K R IY1 P IY0,1,exact,CMUdict via cmudict 1.1.1
+crime,true,false,crime,K R AY1 M,K R AY M,K R AY1 M,1,exact,CMUdict via cmudict 1.1.1
+criminal,true,false,criminal,K R IH1 M AH0 N AH0 L,K R IH M AH N AH L,K R IH1 M AH0 N AH0 L,1,exact,CMUdict via cmudict 1.1.1
+crook,true,false,crook,K R UH1 K,K R UH K,K R UH1 K,1,exact,CMUdict via cmudict 1.1.1
+Cross,true,false,cross,K R AO1 S,K R AO S,K R AO1 S,1,normalization_required,CMUdict via cmudict 1.1.1
+crowded,true,false,crowded,K R AW1 D AH0 D,K R AW D AH D,K R AW1 D AH0 D | K R AW1 D IH0 D,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+crown,true,false,crown,K R AW1 N,K R AW N,K R AW1 N,1,exact,CMUdict via cmudict 1.1.1
+crust,true,false,crust,K R AH1 S T,K R AH S T,K R AH1 S T,1,exact,CMUdict via cmudict 1.1.1
+cub,true,false,cub,K AH1 B,K AH B,K AH1 B,1,exact,CMUdict via cmudict 1.1.1
+cuffs,true,false,cuffs,K AH1 F S,K AH F S,K AH1 F S,1,exact,CMUdict via cmudict 1.1.1
+cup,false,true,cup,K AH1 P,K AH P,K AH1 P,1,exact,CMUdict via cmudict 1.1.1
+cure,true,false,cure,K Y UH1 R,K Y UH R,K Y UH1 R,1,exact,CMUdict via cmudict 1.1.1
+current,true,false,current,K ER1 AH0 N T,K ER AH N T,K ER1 AH0 N T | K ER1 N T | K AA1 R AH0 N T,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+curtain,true,false,curtain,K ER1 T AH0 N,K ER T AH N,K ER1 T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+cushion,true,false,cushion,K UH1 SH AH0 N,K UH SH AH N,K UH1 SH AH0 N,1,exact,CMUdict via cmudict 1.1.1
+cute,true,false,cute,K Y UW1 T,K Y UW T,K Y UW1 T,1,exact,CMUdict via cmudict 1.1.1
+dance,true,false,dance,D AE1 N S,D AE N S,D AE1 N S,1,exact,CMUdict via cmudict 1.1.1
+danger,true,false,danger,D EY1 N JH ER0,D EY N JH ER,D EY1 N JH ER0,1,exact,CMUdict via cmudict 1.1.1
+dark,true,false,dark,D AA1 R K,D AA R K,D AA1 R K,1,exact,CMUdict via cmudict 1.1.1
+date,true,false,date,D EY1 T,D EY T,D EY1 T,1,exact,CMUdict via cmudict 1.1.1
+daughter,true,false,daughter,D AO1 T ER0,D AO T ER,D AO1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+day,true,false,day,D EY1,D EY,D EY1,1,exact,CMUdict via cmudict 1.1.1
+death,true,false,death,D EH1 TH,D EH TH,D EH1 TH,1,exact,CMUdict via cmudict 1.1.1
+debris,true,false,debris,D AH0 B R IY1,D AH B R IY,D AH0 B R IY1,1,exact,CMUdict via cmudict 1.1.1
+deep,true,false,deep,D IY1 P,D IY P,D IY1 P,1,exact,CMUdict via cmudict 1.1.1
+deer,true,false,deer,D IH1 R,D IH R,D IH1 R,1,exact,CMUdict via cmudict 1.1.1
+delay,true,false,delay,D IH0 L EY1,D IH L EY,D IH0 L EY1,1,exact,CMUdict via cmudict 1.1.1
+den,true,false,den,D EH1 N,D EH N,D EH1 N,1,exact,CMUdict via cmudict 1.1.1
+dentist,true,false,dentist,D EH1 N T AH0 S T,D EH N T AH S T,D EH1 N T AH0 S T | D EH1 N T IH0 S T | D EH1 N IH0 S T,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+department,true,false,department,D IH0 P AA1 R T M AH0 N T,D IH P AA R T M AH N T,D IH0 P AA1 R T M AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+desire,true,false,desire,D IH0 Z AY1 ER0,D IH Z AY ER,D IH0 Z AY1 ER0,1,exact,CMUdict via cmudict 1.1.1
+desk,true,false,desk,D EH1 S K,D EH S K,D EH1 S K,1,exact,CMUdict via cmudict 1.1.1
+dictator,true,false,dictator,D IH0 K T EY1 T ER0,D IH K T EY T ER,D IH0 K T EY1 T ER0 | D IH1 K T EY0 T ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+difficulty,true,false,difficulty,D IH1 F AH0 K AH0 L T IY0,D IH F AH K AH L T IY,D IH1 F AH0 K AH0 L T IY0 | D IH1 F IH0 K AH2 L T IY0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+disease,true,false,disease,D IH0 Z IY1 Z,D IH Z IY Z,D IH0 Z IY1 Z,1,exact,CMUdict via cmudict 1.1.1
+distance,true,false,distance,D IH1 S T AH0 N S,D IH S T AH N S,D IH1 S T AH0 N S,1,exact,CMUdict via cmudict 1.1.1
+dive,true,false,dive,D AY1 V,D AY V,D AY1 V,1,exact,CMUdict via cmudict 1.1.1
+do,true,false,do,D UW1,D UW,D UW1,1,exact,CMUdict via cmudict 1.1.1
+doctor,true,true,doctor,D AA1 K T ER0,D AA K T ER,D AA1 K T ER0 | D AO1 K T ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+dog,true,false,dog,D AO1 G,D AO G,D AO1 G,1,exact,CMUdict via cmudict 1.1.1
+dolls,true,false,dolls,D AA1 L Z,D AA L Z,D AA1 L Z,1,exact,CMUdict via cmudict 1.1.1
+door,true,false,door,D AO1 R,D AO R,D AO1 R,1,exact,CMUdict via cmudict 1.1.1
+dough,true,false,dough,D OW1,D OW,D OW1,1,exact,CMUdict via cmudict 1.1.1
+downy,true,false,downy,D AW1 N IY0,D AW N IY,D AW1 N IY0,1,exact,CMUdict via cmudict 1.1.1
+doze,true,false,doze,D OW1 Z,D OW Z,D OW1 Z,1,exact,CMUdict via cmudict 1.1.1
+draft,true,false,draft,D R AE1 F T,D R AE F T,D R AE1 F T,1,exact,CMUdict via cmudict 1.1.1
+dream,true,false,dream,D R IY1 M,D R IY M,D R IY1 M,1,exact,CMUdict via cmudict 1.1.1
+dress,true,false,dress,D R EH1 S,D R EH S,D R EH1 S,1,exact,CMUdict via cmudict 1.1.1
+drink,true,false,drink,D R IH1 NG K,D R IH NG K,D R IH1 NG K,1,exact,CMUdict via cmudict 1.1.1
+drive,true,false,drive,D R AY1 V,D R AY V,D R AY1 V,1,exact,CMUdict via cmudict 1.1.1
+drowsy,true,false,drowsy,D R AW1 Z IY0,D R AW Z IY,D R AW1 Z IY0,1,exact,CMUdict via cmudict 1.1.1
+drunk,true,false,drunk,D R AH1 NG K,D R AH NG K,D R AH1 NG K,1,exact,CMUdict via cmudict 1.1.1
+dump,true,false,dump,D AH1 M P,D AH M P,D AH1 M P,1,exact,CMUdict via cmudict 1.1.1
+eat,true,false,eat,IY1 T,IY T,IY1 T,1,exact,CMUdict via cmudict 1.1.1
+elastic,true,false,elastic,IH0 L AE1 S T IH0 K,IH L AE S T IH K,IH0 L AE1 S T IH0 K,1,exact,CMUdict via cmudict 1.1.1
+elevate,true,false,elevate,EH1 L AH0 V EY2 T,EH L AH V EY T,EH1 L AH0 V EY2 T,1,exact,CMUdict via cmudict 1.1.1
+emblem,true,false,emblem,EH1 M B L AH0 M,EH M B L AH M,EH1 M B L AH0 M,1,exact,CMUdict via cmudict 1.1.1
+emotion,true,false,emotion,IH0 M OW1 SH AH0 N,IH M OW SH AH N,IH0 M OW1 SH AH0 N | IY1 M OW2 SH AH0 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+England,true,false,england,IH1 NG G L AH0 N D,IH NG G L AH N D,IH1 NG G L AH0 N D,1,normalization_required,CMUdict via cmudict 1.1.1
+enrage,true,false,enrage,EH0 N R EY1 JH,EH N R EY JH,EH0 N R EY1 JH,1,exact,CMUdict via cmudict 1.1.1
+eraser,true,false,eraser,IH0 R EY1 S ER0,IH R EY S ER,IH0 R EY1 S ER0 | IY0 R EY1 S ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+evil,true,false,evil,IY1 V AH0 L,IY V AH L,IY1 V AH0 L,1,exact,CMUdict via cmudict 1.1.1
+eye,true,false,eye,AY1,AY,AY1,1,exact,CMUdict via cmudict 1.1.1
+fair,true,false,fair,F EH1 R,F EH R,F EH1 R,1,exact,CMUdict via cmudict 1.1.1
+far,true,false,far,F AA1 R,F AA R,F AA1 R,1,exact,CMUdict via cmudict 1.1.1
+fast,true,false,fast,F AE1 S T,F AE S T,F AE1 S T,1,exact,CMUdict via cmudict 1.1.1
+fat,true,false,fat,F AE1 T,F AE T,F AE1 T,1,exact,CMUdict via cmudict 1.1.1
+father,true,false,father,F AA1 DH ER0,F AA DH ER,F AA1 DH ER0,1,exact,CMUdict via cmudict 1.1.1
+fear,true,false,fear,F IH1 R,F IH R,F IH1 R,1,exact,CMUdict via cmudict 1.1.1
+feather,true,false,feather,F EH1 DH ER0,F EH DH ER,F EH1 DH ER0,1,exact,CMUdict via cmudict 1.1.1
+feelers,true,false,feelers,F IY1 L ER0 Z,F IY L ER Z,F IY1 L ER0 Z,1,exact,CMUdict via cmudict 1.1.1
+feline,true,false,feline,F IY1 L AY2 N,F IY L AY N,F IY1 L AY2 N,1,exact,CMUdict via cmudict 1.1.1
+fellow,true,false,fellow,F EH1 L OW0,F EH L OW,F EH1 L OW0,1,exact,CMUdict via cmudict 1.1.1
+felt,true,false,felt,F EH1 L T,F EH L T,F EH1 L T,1,exact,CMUdict via cmudict 1.1.1
+female,true,false,female,F IY1 M EY2 L,F IY M EY L,F IY1 M EY2 L,1,exact,CMUdict via cmudict 1.1.1
+fence,true,false,fence,F EH1 N S,F EH N S,F EH1 N S,1,exact,CMUdict via cmudict 1.1.1
+fierce,true,false,fierce,F IH1 R S,F IH R S,F IH1 R S,1,exact,CMUdict via cmudict 1.1.1
+fight,true,false,fight,F AY1 T,F AY T,F AY1 T,1,exact,CMUdict via cmudict 1.1.1
+fire,true,false,fire,F AY1 ER0,F AY ER,F AY1 ER0 | F AY1 R,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+fish,true,false,fish,F IH1 SH,F IH SH,F IH1 SH,1,exact,CMUdict via cmudict 1.1.1
+flag,true,true,flag,F L AE1 G,F L AE G,F L AE1 G,1,exact,CMUdict via cmudict 1.1.1
+flames,true,false,flames,F L EY1 M Z,F L EY M Z,F L EY1 M Z,1,exact,CMUdict via cmudict 1.1.1
+flexible,true,false,flexible,F L EH1 K S AH0 B AH0 L,F L EH K S AH B AH L,F L EH1 K S AH0 B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+floor,true,false,floor,F L AO1 R,F L AO R,F L AO1 R,1,exact,CMUdict via cmudict 1.1.1
+flour,true,false,flour,F L AW1 ER0,F L AW ER,F L AW1 ER0 | F L AW1 R,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+flow,true,false,flow,F L OW1,F L OW,F L OW1,1,exact,CMUdict via cmudict 1.1.1
+flower,true,false,flower,F L AW1 ER0,F L AW ER,F L AW1 ER0,1,exact,CMUdict via cmudict 1.1.1
+fluffy,true,false,fluffy,F L AH1 F IY0,F L AH F IY,F L AH1 F IY0,1,exact,CMUdict via cmudict 1.1.1
+fly,true,false,fly,F L AY1,F L AY,F L AY1,1,exact,CMUdict via cmudict 1.1.1
+foam,true,false,foam,F OW1 M,F OW M,F OW1 M,1,exact,CMUdict via cmudict 1.1.1
+food,true,false,food,F UW1 D,F UW D,F UW1 D,1,exact,CMUdict via cmudict 1.1.1
+foot,false,true,foot,F UH1 T,F UH T,F UH1 T,1,exact,CMUdict via cmudict 1.1.1
+for,true,false,for,F AO1 R,F AO R,F AO1 R | F ER0 | F R ER0,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+Ford,true,false,ford,F AO1 R D,F AO R D,F AO1 R D,1,normalization_required,CMUdict via cmudict 1.1.1
+foreigner,true,false,foreigner,F AO1 R AH0 N ER0,F AO R AH N ER,F AO1 R AH0 N ER0 | F AA1 R AH0 N ER0 | F AO1 R N ER0 | F AA1 R N ER0,4,multiple_pronunciations,CMUdict via cmudict 1.1.1
+fountain,true,false,fountain,F AW1 N T AH0 N,F AW N T AH N,F AW1 N T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+fragrance,true,false,fragrance,F R EY1 G R AH0 N S,F R EY G R AH N S,F R EY1 G R AH0 N S,1,exact,CMUdict via cmudict 1.1.1
+frame,true,false,frame,F R EY1 M,F R EY M,F R EY1 M,1,exact,CMUdict via cmudict 1.1.1
+France,true,false,france,F R AE1 N S,F R AE N S,F R AE1 N S,1,normalization_required,CMUdict via cmudict 1.1.1
+freedom,true,false,freedom,F R IY1 D AH0 M,F R IY D AH M,F R IY1 D AH0 M,1,exact,CMUdict via cmudict 1.1.1
+freeze,true,false,freeze,F R IY1 Z,F R IY Z,F R IY1 Z,1,exact,CMUdict via cmudict 1.1.1
+friend,true,false,friend,F R EH1 N D,F R EH N D,F R EH1 N D,1,exact,CMUdict via cmudict 1.1.1
+fright,true,false,fright,F R AY1 T,F R AY T,F R AY1 T,1,exact,CMUdict via cmudict 1.1.1
+frigid,true,false,frigid,F R IH1 JH AH0 D,F R IH JH AH D,F R IH1 JH AH0 D,1,exact,CMUdict via cmudict 1.1.1
+frost,true,false,frost,F R AO1 S T,F R AO S T,F R AO1 S T,1,exact,CMUdict via cmudict 1.1.1
+fruit,true,true,fruit,F R UW1 T,F R UW T,F R UW1 T,1,exact,CMUdict via cmudict 1.1.1
+funeral,true,false,funeral,F Y UW1 N ER0 AH0 L,F Y UW N ER AH L,F Y UW1 N ER0 AH0 L,1,exact,CMUdict via cmudict 1.1.1
+fur,true,false,fur,F ER1,F ER,F ER1,1,exact,CMUdict via cmudict 1.1.1
+furnace,true,false,furnace,F ER1 N AH0 S,F ER N AH S,F ER1 N AH0 S,1,exact,CMUdict via cmudict 1.1.1
+furry,true,false,furry,F ER1 IY0,F ER IY,F ER1 IY0,1,exact,CMUdict via cmudict 1.1.1
+fury,true,false,fury,F Y UH1 R IY0,F Y UH R IY,F Y UH1 R IY0,1,exact,CMUdict via cmudict 1.1.1
+galoshes,true,false,galoshes,G AH0 L AA1 SH AH0 Z,G AH L AA SH AH Z,G AH0 L AA1 SH AH0 Z | G AH0 L AA1 SH IH0 Z,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+garage,true,false,garage,G ER0 AA1 ZH,G ER AA ZH,G ER0 AA1 ZH,1,exact,CMUdict via cmudict 1.1.1
+garbage,true,false,garbage,G AA1 R B IH0 JH,G AA R B IH JH,G AA1 R B IH0 JH,1,exact,CMUdict via cmudict 1.1.1
+garden,true,false,garden,G AA1 R D AH0 N,G AA R D AH N,G AA1 R D AH0 N,1,exact,CMUdict via cmudict 1.1.1
+gas,true,false,gas,G AE1 S,G AE S,G AE1 S,1,exact,CMUdict via cmudict 1.1.1
+general,true,false,general,JH EH1 N ER0 AH0 L,JH EH N ER AH L,JH EH1 N ER0 AH0 L | JH EH1 N R AH0 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+George,true,false,george,JH AO1 R JH,JH AO R JH,JH AO1 R JH,1,normalization_required,CMUdict via cmudict 1.1.1
+get,true,false,get,G EH1 T,G EH T,G EH1 T | G IH1 T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+gin,true,false,gin,JH IH1 N,JH IH N,JH IH1 N,1,exact,CMUdict via cmudict 1.1.1
+girl,false,true,girl,G ER1 L,G ER L,G ER1 L,1,exact,CMUdict via cmudict 1.1.1
+girls,true,false,girls,G ER1 L Z,G ER L Z,G ER1 L Z,1,exact,CMUdict via cmudict 1.1.1
+glacier,true,false,glacier,G L EY1 SH ER0,G L EY SH ER,G L EY1 SH ER0,1,exact,CMUdict via cmudict 1.1.1
+glass,true,false,glass,G L AE1 S,G L AE S,G L AE1 S,1,exact,CMUdict via cmudict 1.1.1
+gloves,true,false,gloves,G L AH1 V Z,G L AH V Z,G L AH1 V Z,1,exact,CMUdict via cmudict 1.1.1
+glue,true,false,glue,G L UW1,G L UW,G L UW1,1,exact,CMUdict via cmudict 1.1.1
+goat,true,false,goat,G OW1 T,G OW T,G OW1 T,1,exact,CMUdict via cmudict 1.1.1
+goblet,true,false,goblet,G AA1 B L AH0 T,G AA B L AH T,G AA1 B L AH0 T,1,exact,CMUdict via cmudict 1.1.1
+good,true,false,good,G UH1 D,G UH D,G UH1 D | G IH0 D,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+gorgeous,true,false,gorgeous,G AO1 R JH AH0 S,G AO R JH AH S,G AO1 R JH AH0 S,1,exact,CMUdict via cmudict 1.1.1
+government,true,false,government,G AH1 V ER0 M AH0 N T,G AH V ER M AH N T,G AH1 V ER0 M AH0 N T | G AH1 V ER0 N M AH0 N T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+grape,true,false,grape,G R EY1 P,G R EY P,G R EY1 P,1,exact,CMUdict via cmudict 1.1.1
+gravel,true,false,gravel,G R AE1 V AH0 L,G R AE V AH L,G R AE1 V AH0 L,1,exact,CMUdict via cmudict 1.1.1
+gray,true,false,gray,G R EY1,G R EY,G R EY1,1,exact,CMUdict via cmudict 1.1.1
+green,true,false,green,G R IY1 N,G R IY N,G R IY1 N,1,exact,CMUdict via cmudict 1.1.1
+grief,true,false,grief,G R IY1 F,G R IY F,G R IY1 F,1,exact,CMUdict via cmudict 1.1.1
+ground,true,false,ground,G R AW1 N D,G R AW N D,G R AW1 N D,1,exact,CMUdict via cmudict 1.1.1
+Gulliver,true,false,gulliver,G AH1 L IH0 V ER0,G AH L IH V ER,G AH1 L IH0 V ER0,1,normalization_required,CMUdict via cmudict 1.1.1
+gun,true,false,gun,G AH1 N,G AH N,G AH1 N,1,exact,CMUdict via cmudict 1.1.1
+hair,true,false,hair,HH EH1 R,HH EH R,HH EH1 R,1,exact,CMUdict via cmudict 1.1.1
+halt,true,false,halt,HH AO1 L T,HH AO L T,HH AO1 L T,1,exact,CMUdict via cmudict 1.1.1
+hand,true,false,hand,HH AE1 N D,HH AE N D,HH AE1 N D,1,exact,CMUdict via cmudict 1.1.1
+handle,true,false,handle,HH AE1 N D AH0 L,HH AE N D AH L,HH AE1 N D AH0 L,1,exact,CMUdict via cmudict 1.1.1
+handsome,true,false,handsome,HH AE1 N S AH0 M,HH AE N S AH M,HH AE1 N S AH0 M,1,exact,CMUdict via cmudict 1.1.1
+happiness,true,false,happiness,HH AE1 P IY0 N AH0 S,HH AE P IY N AH S,HH AE1 P IY0 N AH0 S,1,exact,CMUdict via cmudict 1.1.1
+happy,true,false,happy,HH AE1 P IY0,HH AE P IY,HH AE1 P IY0,1,exact,CMUdict via cmudict 1.1.1
+hard,true,false,hard,HH AA1 R D,HH AA R D,HH AA1 R D,1,exact,CMUdict via cmudict 1.1.1
+harsh,true,false,harsh,HH AA1 R SH,HH AA R SH,HH AA1 R SH,1,exact,CMUdict via cmudict 1.1.1
+hate,true,false,hate,HH EY1 T,HH EY T,HH EY1 T,1,exact,CMUdict via cmudict 1.1.1
+hatred,true,false,hatred,HH EY1 T R AH0 D,HH EY T R AH D,HH EY1 T R AH0 D,1,exact,CMUdict via cmudict 1.1.1
+haystack,true,false,haystack,HH EY1 S T AE2 K,HH EY S T AE K,HH EY1 S T AE2 K,1,exact,CMUdict via cmudict 1.1.1
+head,true,false,head,HH EH1 D,HH EH D,HH EH1 D,1,exact,CMUdict via cmudict 1.1.1
+health,true,true,health,HH EH1 L TH,HH EH L TH,HH EH1 L TH,1,exact,CMUdict via cmudict 1.1.1
+hear,true,false,hear,HH IY1 R,HH IY R,HH IY1 R,1,exact,CMUdict via cmudict 1.1.1
+heart,true,false,heart,HH AA1 R T,HH AA R T,HH AA1 R T,1,exact,CMUdict via cmudict 1.1.1
+heat,true,false,heat,HH IY1 T,HH IY T,HH IY1 T,1,exact,CMUdict via cmudict 1.1.1
+help,true,false,help,HH EH1 L P,HH EH L P,HH EH1 L P,1,exact,CMUdict via cmudict 1.1.1
+herbs,true,false,herbs,ER1 B Z,ER B Z,ER1 B Z,1,exact,CMUdict via cmudict 1.1.1
+hesitant,true,false,hesitant,HH EH1 Z IH0 T AH0 N T,HH EH Z IH T AH N T,HH EH1 Z IH0 T AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+high,false,true,high,HH AY1,HH AY,HH AY1,1,exact,CMUdict via cmudict 1.1.1
+highway,true,false,highway,HH AY1 W EY2,HH AY W EY,HH AY1 W EY2,1,exact,CMUdict via cmudict 1.1.1
+hill,true,false,hill,HH IH1 L,HH IH L,HH IH1 L,1,exact,CMUdict via cmudict 1.1.1
+home,true,false,home,HH OW1 M,HH OW M,HH OW1 M,1,exact,CMUdict via cmudict 1.1.1
+homely,true,false,homely,HH OW1 M L IY0,HH OW M L IY,HH OW1 M L IY0,1,exact,CMUdict via cmudict 1.1.1
+honey,true,false,honey,HH AH1 N IY0,HH AH N IY,HH AH1 N IY0,1,exact,CMUdict via cmudict 1.1.1
+hope,true,false,hope,HH OW1 P,HH OW P,HH OW1 P,1,exact,CMUdict via cmudict 1.1.1
+horn,true,false,horn,HH AO1 R N,HH AO R N,HH AO1 R N,1,exact,CMUdict via cmudict 1.1.1
+hospital,true,false,hospital,HH AA1 S P IH2 T AH0 L,HH AA S P IH T AH L,HH AA1 S P IH2 T AH0 L,1,exact,CMUdict via cmudict 1.1.1
+hot,true,false,hot,HH AA1 T,HH AA T,HH AA1 T,1,exact,CMUdict via cmudict 1.1.1
+house,true,false,house,HH AW1 S,HH AW S,HH AW1 S,1,exact,CMUdict via cmudict 1.1.1
+hunt,true,false,hunt,HH AH1 N T,HH AH N T,HH AH1 N T,1,exact,CMUdict via cmudict 1.1.1
+hurt,true,false,hurt,HH ER1 T,HH ER T,HH ER1 T,1,exact,CMUdict via cmudict 1.1.1
+husband,true,false,husband,HH AH1 Z B AH0 N D,HH AH Z B AH N D,HH AH1 Z B AH0 N D,1,exact,CMUdict via cmudict 1.1.1
+hut,true,false,hut,HH AH1 T,HH AH T,HH AH1 T,1,exact,CMUdict via cmudict 1.1.1
+ice,true,false,ice,AY1 S,AY S,AY1 S,1,exact,CMUdict via cmudict 1.1.1
+ill,true,false,ill,IH1 L,IH L,IH1 L,1,exact,CMUdict via cmudict 1.1.1
+immigrant,true,false,immigrant,IH1 M AH0 G R AH0 N T,IH M AH G R AH N T,IH1 M AH0 G R AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+inch,true,false,inch,IH1 N CH,IH N CH,IH1 N CH,1,exact,CMUdict via cmudict 1.1.1
+infantry,true,false,infantry,IH1 N F AH0 N T R IY0,IH N F AH N T R IY,IH1 N F AH0 N T R IY0,1,exact,CMUdict via cmudict 1.1.1
+injection,true,false,injection,IH2 N JH EH1 K SH AH0 N,IH N JH EH K SH AH N,IH2 N JH EH1 K SH AH0 N,1,exact,CMUdict via cmudict 1.1.1
+ink,true,false,ink,IH1 NG K,IH NG K,IH1 NG K,1,exact,CMUdict via cmudict 1.1.1
+insect,true,false,insect,IH1 N S EH2 K T,IH N S EH K T,IH1 N S EH2 K T,1,exact,CMUdict via cmudict 1.1.1
+instrument,true,false,instrument,IH1 N S T R AH0 M AH0 N T,IH N S T R AH M AH N T,IH1 N S T R AH0 M AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+ire,true,false,ire,AY1 R,AY R,AY1 R,1,exact,CMUdict via cmudict 1.1.1
+iron,true,false,iron,AY1 ER0 N,AY ER N,AY1 ER0 N,1,exact,CMUdict via cmudict 1.1.1
+island,true,false,island,AY1 L AH0 N D,AY L AH N D,AY1 L AH0 N D,1,exact,CMUdict via cmudict 1.1.1
+ivy,true,false,ivy,AY1 V IY0,AY V IY,AY1 V IY0,1,exact,CMUdict via cmudict 1.1.1
+jagged,true,false,jagged,JH AE1 G AH0 D,JH AE G AH D,JH AE1 G AH0 D,1,exact,CMUdict via cmudict 1.1.1
+jail,true,false,jail,JH EY1 L,JH EY L,JH EY1 L,1,exact,CMUdict via cmudict 1.1.1
+jam,true,false,jam,JH AE1 M,JH AE M,JH AE1 M,1,exact,CMUdict via cmudict 1.1.1
+jazz,true,false,jazz,JH AE1 Z,JH AE Z,JH AE1 Z,1,exact,CMUdict via cmudict 1.1.1
+jeep,true,false,jeep,JH IY1 P,JH IY P,JH IY1 P,1,exact,CMUdict via cmudict 1.1.1
+jelly,true,false,jelly,JH EH1 L IY0,JH EH L IY,JH EH1 L IY0,1,exact,CMUdict via cmudict 1.1.1
+jersey,true,false,jersey,JH ER1 Z IY0,JH ER Z IY,JH ER1 Z IY0,1,exact,CMUdict via cmudict 1.1.1
+John,true,false,john,JH AA1 N,JH AA N,JH AA1 N,1,normalization_required,CMUdict via cmudict 1.1.1
+Jonathan,true,false,jonathan,JH AA1 N AH0 TH AH0 N,JH AA N AH TH AH N,JH AA1 N AH0 TH AH0 N,1,normalization_required,CMUdict via cmudict 1.1.1
+judge,true,false,judge,JH AH1 JH,JH AH JH,JH AH1 JH,1,exact,CMUdict via cmudict 1.1.1
+juice,true,false,juice,JH UW1 S,JH UW S,JH UW1 S,1,exact,CMUdict via cmudict 1.1.1
+jump,true,false,jump,JH AH1 M P,JH AH M P,JH AH1 M P,1,exact,CMUdict via cmudict 1.1.1
+jungle,true,false,jungle,JH AH1 NG G AH0 L,JH AH NG G AH L,JH AH1 NG G AH0 L,1,exact,CMUdict via cmudict 1.1.1
+junk,true,false,junk,JH AH1 NG K,JH AH NG K,JH AH1 NG K,1,exact,CMUdict via cmudict 1.1.1
+jury,true,false,jury,JH UH1 R IY0,JH UH R IY,JH UH1 R IY0,1,exact,CMUdict via cmudict 1.1.1
+justice,false,true,justice,JH AH1 S T AH0 S,JH AH S T AH S,JH AH1 S T AH0 S | JH AH1 S T IH0 S,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+keys,true,false,keys,K IY1 Z,K IY Z,K IY1 Z,1,exact,CMUdict via cmudict 1.1.1
+kick,true,false,kick,K IH1 K,K IH K,K IH1 K,1,exact,CMUdict via cmudict 1.1.1
+king,false,true,king,K IH1 NG,K IH NG,K IH1 NG,1,exact,CMUdict via cmudict 1.1.1
+kitchen,true,false,kitchen,K IH1 CH AH0 N,K IH CH AH N,K IH1 CH AH0 N,1,exact,CMUdict via cmudict 1.1.1
+kitten,true,false,kitten,K IH1 T AH0 N,K IH T AH N,K IH1 T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+kiwi,true,false,kiwi,K IY1 W IY0,K IY W IY,K IY1 W IY0,1,exact,CMUdict via cmudict 1.1.1
+knee,true,false,knee,N IY1,N IY,N IY1,1,exact,CMUdict via cmudict 1.1.1
+knitting,true,false,knitting,N IH1 T IH0 NG,N IH T IH NG,N IH1 T IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+lady,true,false,lady,L EY1 D IY0,L EY D IY,L EY1 D IY0,1,exact,CMUdict via cmudict 1.1.1
+lake,true,false,lake,L EY1 K,L EY K,L EY1 K,1,exact,CMUdict via cmudict 1.1.1
+lamb,true,false,lamb,L AE1 M,L AE M,L AE1 M,1,exact,CMUdict via cmudict 1.1.1
+lamp,false,true,lamp,L AE1 M P,L AE M P,L AE1 M P,1,exact,CMUdict via cmudict 1.1.1
+landfill,true,false,landfill,L AE1 N D F IH2 L,L AE N D F IH L,L AE1 N D F IH2 L,1,exact,CMUdict via cmudict 1.1.1
+latex,true,false,latex,L EY1 T EH2 K S,L EY T EH K S,L EY1 T EH2 K S,1,exact,CMUdict via cmudict 1.1.1
+law,true,false,law,L AO1,L AO,L AO1 | L AA1,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+lawyer,true,false,lawyer,L AO1 Y ER0,L AO Y ER,L AO1 Y ER0 | L OY1 ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+leader,true,false,leader,L IY1 D ER0,L IY D ER,L IY1 D ER0,1,exact,CMUdict via cmudict 1.1.1
+leaf,true,false,leaf,L IY1 F,L IY F,L IY1 F,1,exact,CMUdict via cmudict 1.1.1
+leak,true,false,leak,L IY1 K,L IY K,L IY1 K,1,exact,CMUdict via cmudict 1.1.1
+ledge,true,false,ledge,L EH1 JH,L EH JH,L EH1 JH,1,exact,CMUdict via cmudict 1.1.1
+leg,true,false,leg,L EH1 G,L EH G,L EH1 G,1,exact,CMUdict via cmudict 1.1.1
+legs,true,false,legs,L EH1 G Z,L EH G Z,L EH1 G Z,1,exact,CMUdict via cmudict 1.1.1
+lemon,true,false,lemon,L EH1 M AH0 N,L EH M AH N,L EH1 M AH0 N,1,exact,CMUdict via cmudict 1.1.1
+lethargic,true,false,lethargic,L AH0 TH AA1 R JH IH0 K,L AH TH AA R JH IH K,L AH0 TH AA1 R JH IH0 K,1,exact,CMUdict via cmudict 1.1.1
+letter,true,false,letter,L EH1 T ER0,L EH T ER,L EH1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+lettuce,true,false,lettuce,L EH1 T AH0 S,L EH T AH S,L EH1 T AH0 S,1,exact,CMUdict via cmudict 1.1.1
+liberty,true,false,liberty,L IH1 B ER0 T IY2,L IH B ER T IY,L IH1 B ER0 T IY2,1,exact,CMUdict via cmudict 1.1.1
+lid,true,false,lid,L IH1 D,L IH D,L IH1 D,1,exact,CMUdict via cmudict 1.1.1
+light,true,false,light,L AY1 T,L AY T,L AY1 T,1,exact,CMUdict via cmudict 1.1.1
+lighter,true,false,lighter,L AY1 T ER0,L AY T ER,L AY1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+line,true,false,line,L AY1 N,L AY N,L AY1 N,1,exact,CMUdict via cmudict 1.1.1
+linen,true,false,linen,L IH1 N AH0 N,L IH N AH N,L IH1 N AH0 N,1,exact,CMUdict via cmudict 1.1.1
+lion,false,true,lion,L AY1 AH0 N,L AY AH N,L AY1 AH0 N,1,exact,CMUdict via cmudict 1.1.1
+lips,true,false,lips,L IH1 P S,L IH P S,L IH1 P S,1,exact,CMUdict via cmudict 1.1.1
+liquor,true,false,liquor,L IH1 K ER0,L IH K ER,L IH1 K ER0,1,exact,CMUdict via cmudict 1.1.1
+listless,true,false,listless,L IH1 S T L AH0 S,L IH S T L AH S,L IH1 S T L AH0 S,1,exact,CMUdict via cmudict 1.1.1
+litter,true,false,litter,L IH1 T ER0,L IH T ER,L IH1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+loaf,true,false,loaf,L OW1 F,L OW F,L OW1 F,1,exact,CMUdict via cmudict 1.1.1
+long,false,true,long,L AO1 NG,L AO NG,L AO1 NG,1,exact,CMUdict via cmudict 1.1.1
+loud,true,false,loud,L AW1 D,L AW D,L AW1 D,1,exact,CMUdict via cmudict 1.1.1
+lovely,true,false,lovely,L AH1 V L IY0,L AH V L IY,L AH1 V L IY0,1,exact,CMUdict via cmudict 1.1.1
+low,true,false,low,L OW1,L OW,L OW1,1,exact,CMUdict via cmudict 1.1.1
+lungs,true,false,lungs,L AH1 NG Z,L AH NG Z,L AH1 NG Z,1,exact,CMUdict via cmudict 1.1.1
+mad,true,false,mad,M AE1 D,M AE D,M AE1 D,1,exact,CMUdict via cmudict 1.1.1
+magic,true,false,magic,M AE1 JH IH0 K,M AE JH IH K,M AE1 JH IH0 K,1,exact,CMUdict via cmudict 1.1.1
+maker,true,false,maker,M EY1 K ER0,M EY K ER,M EY1 K ER0,1,exact,CMUdict via cmudict 1.1.1
+male,true,false,male,M EY1 L,M EY L,M EY1 L,1,exact,CMUdict via cmudict 1.1.1
+man,true,true,man,M AE1 N,M AE N,M AE1 N,1,exact,CMUdict via cmudict 1.1.1
+mane,true,false,mane,M EY1 N,M EY N,M EY1 N,1,exact,CMUdict via cmudict 1.1.1
+march,true,false,march,M AA1 R CH,M AA R CH,M AA1 R CH,1,exact,CMUdict via cmudict 1.1.1
+Marines,true,false,marines,M ER0 IY1 N Z,M ER IY N Z,M ER0 IY1 N Z,1,normalization_required,CMUdict via cmudict 1.1.1
+marker,true,false,marker,M AA1 R K ER0,M AA R K ER,M AA1 R K ER0,1,exact,CMUdict via cmudict 1.1.1
+me,true,false,me,M IY1,M IY,M IY1,1,exact,CMUdict via cmudict 1.1.1
+mean,true,false,mean,M IY1 N,M IY N,M IY1 N,1,exact,CMUdict via cmudict 1.1.1
+measuring,true,false,measuring,M EH1 ZH ER0 IH0 NG,M EH ZH ER IH NG,M EH1 ZH ER0 IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+meat,true,false,meat,M IY1 T,M IY T,M IY1 T,1,exact,CMUdict via cmudict 1.1.1
+medicine,true,false,medicine,M EH1 D AH0 S AH0 N,M EH D AH S AH N,M EH1 D AH0 S AH0 N,1,exact,CMUdict via cmudict 1.1.1
+melody,true,false,melody,M EH1 L AH0 D IY0,M EH L AH D IY,M EH1 L AH0 D IY0,1,exact,CMUdict via cmudict 1.1.1
+member,true,false,member,M EH1 M B ER0,M EH M B ER,M EH1 M B ER0,1,exact,CMUdict via cmudict 1.1.1
+metropolis,true,false,metropolis,M AH0 T R AA1 P AH0 L AH0 S,M AH T R AA P AH L AH S,M AH0 T R AA1 P AH0 L AH0 S,1,exact,CMUdict via cmudict 1.1.1
+military,true,false,military,M IH1 L AH0 T EH2 R IY0,M IH L AH T EH R IY,M IH1 L AH0 T EH2 R IY0 | M IH1 L IH0 T EH2 R IY0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+milk,true,false,milk,M IH1 L K,M IH L K,M IH1 L K,1,exact,CMUdict via cmudict 1.1.1
+Mississippi,true,false,mississippi,M IH2 S IH0 S IH1 P IY0,M IH S IH S IH P IY,M IH2 S IH0 S IH1 P IY0,1,normalization_required,CMUdict via cmudict 1.1.1
+molasses,true,false,molasses,M AH0 L AE1 S AH0 Z,M AH L AE S AH Z,M AH0 L AE1 S AH0 Z,1,exact,CMUdict via cmudict 1.1.1
+molehill,true,false,molehill,M OW1 L HH IH2 L,M OW L HH IH L,M OW1 L HH IH2 L,1,exact,CMUdict via cmudict 1.1.1
+monarch,true,false,monarch,M AA1 N AA2 R K,M AA N AA R K,M AA1 N AA2 R K,1,exact,CMUdict via cmudict 1.1.1
+money,true,false,money,M AH1 N IY0,M AH N IY,M AH1 N IY0,1,exact,CMUdict via cmudict 1.1.1
+moth,true,false,moth,M AO1 TH,M AO TH,M AO1 TH,1,exact,CMUdict via cmudict 1.1.1
+mountain,true,true,mountain,M AW1 N T AH0 N,M AW N T AH N,M AW1 N T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+mouse,true,false,mouse,M AW1 S,M AW S,M AW1 S,1,exact,CMUdict via cmudict 1.1.1
+mouth,true,false,mouth,M AW1 TH,M AW TH,M AW1 TH,1,exact,CMUdict via cmudict 1.1.1
+mug,true,false,mug,M AH1 G,M AH G,M AH1 G,1,exact,CMUdict via cmudict 1.1.1
+muscle,true,false,muscle,M AH1 S AH0 L,M AH S AH L,M AH1 S AH0 L,1,exact,CMUdict via cmudict 1.1.1
+music,true,true,music,M Y UW1 Z IH0 K,M Y UW Z IH K,M Y UW1 Z IH0 K,1,exact,CMUdict via cmudict 1.1.1
+mutton,false,true,mutton,M AH1 T AH0 N,M AH T AH N,M AH1 T AH0 N,1,exact,CMUdict via cmudict 1.1.1
+nap,true,false,nap,N AE1 P,N AE P,N AE1 P,1,exact,CMUdict via cmudict 1.1.1
+narrow,true,false,narrow,N EH1 R OW0,N EH R OW,N EH1 R OW0 | N AE1 R OW0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+national,true,false,national,N AE1 SH AH0 N AH0 L,N AE SH AH N AH L,N AE1 SH AH0 N AH0 L | N AE1 SH N AH0 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+Navy,true,false,navy,N EY1 V IY0,N EY V IY,N EY1 V IY0,1,normalization_required,CMUdict via cmudict 1.1.1
+needle,false,true,needle,N IY1 D AH0 L,N IY D AH L,N IY1 D AH0 L,1,exact,CMUdict via cmudict 1.1.1
+net,true,false,net,N EH1 T,N EH T,N EH1 T,1,exact,CMUdict via cmudict 1.1.1
+New York,true,false,new york,,,,0,missing,CMUdict via cmudict 1.1.1
+nice,true,false,nice,N AY1 S,N AY S,N AY1 S | N IY1 S,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+niece,true,false,niece,N IY1 S,N IY S,N IY1 S,1,exact,CMUdict via cmudict 1.1.1
+night,true,false,night,N AY1 T,N AY T,N AY1 T,1,exact,CMUdict via cmudict 1.1.1
+noise,true,false,noise,N OY1 Z,N OY Z,N OY1 Z,1,exact,CMUdict via cmudict 1.1.1
+noon,true,false,noon,N UW1 N,N UW N,N UW1 N,1,exact,CMUdict via cmudict 1.1.1
+nose,true,false,nose,N OW1 Z,N OW Z,N OW1 Z,1,exact,CMUdict via cmudict 1.1.1
+nostril,true,false,nostril,N AA1 S T R IH0 L,N AA S T R IH L,N AA1 S T R IH0 L,1,exact,CMUdict via cmudict 1.1.1
+note,true,false,note,N OW1 T,N OW T,N OW1 T,1,exact,CMUdict via cmudict 1.1.1
+nurse,true,false,nurse,N ER1 S,N ER S,N ER1 S,1,exact,CMUdict via cmudict 1.1.1
+obey,true,false,obey,OW0 B EY1,OW B EY,OW0 B EY1,1,exact,CMUdict via cmudict 1.1.1
+office,true,false,office,AO1 F IH0 S,AO F IH S,AO1 F IH0 S,1,exact,CMUdict via cmudict 1.1.1
+officer,true,false,officer,AO1 F AH0 S ER0,AO F AH S ER,AO1 F AH0 S ER0 | AO1 F IH0 S ER0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+old,true,false,old,OW1 L D,OW L D,OW1 L D,1,exact,CMUdict via cmudict 1.1.1
+on,true,false,on,AA1 N,AA N,AA1 N | AO1 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+open,true,false,open,OW1 P AH0 N,OW P AH N,OW1 P AH0 N,1,exact,CMUdict via cmudict 1.1.1
+orange,true,false,orange,AO1 R AH0 N JH,AO R AH N JH,AO1 R AH0 N JH | AO1 R IH0 N JH,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+orchestra,true,false,orchestra,AO1 R K AH0 S T R AH0,AO R K AH S T R AH,AO1 R K AH0 S T R AH0,1,exact,CMUdict via cmudict 1.1.1
+order,true,false,order,AO1 R D ER0,AO R D ER,AO1 R D ER0,1,exact,CMUdict via cmudict 1.1.1
+oven,true,false,oven,AH1 V AH0 N,AH V AH N,AH1 V AH0 N,1,exact,CMUdict via cmudict 1.1.1
+over,true,false,over,OW1 V ER0,OW V ER,OW1 V ER0,1,exact,CMUdict via cmudict 1.1.1
+pain,true,false,pain,P EY1 N,P EY N,P EY1 N,1,exact,CMUdict via cmudict 1.1.1
+palace,true,false,palace,P AE1 L AH0 S,P AE L AH S,P AE1 L AH0 S,1,exact,CMUdict via cmudict 1.1.1
+pane,true,false,pane,P EY1 N,P EY N,P EY1 N,1,exact,CMUdict via cmudict 1.1.1
+pants,true,false,pants,P AE1 N T S,P AE N T S,P AE1 N T S,1,exact,CMUdict via cmudict 1.1.1
+patch,true,false,patch,P AE1 CH,P AE CH,P AE1 CH,1,exact,CMUdict via cmudict 1.1.1
+patient,true,false,patient,P EY1 SH AH0 N T,P EY SH AH N T,P EY1 SH AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+patriot,true,false,patriot,P EY1 T R IY0 AH0 T,P EY T R IY AH T,P EY1 T R IY0 AH0 T,1,exact,CMUdict via cmudict 1.1.1
+peace,true,false,peace,P IY1 S,P IY S,P IY1 S,1,exact,CMUdict via cmudict 1.1.1
+peak,true,false,peak,P IY1 K,P IY K,P IY1 K,1,exact,CMUdict via cmudict 1.1.1
+pear,true,false,pear,P EH1 R,P EH R,P EH1 R,1,exact,CMUdict via cmudict 1.1.1
+pen,false,true,pen,P EH1 N,P EH N,P EH1 N,1,exact,CMUdict via cmudict 1.1.1
+pencil,true,false,pencil,P EH1 N S AH0 L,P EH N S AH L,P EH1 N S AH0 L,1,exact,CMUdict via cmudict 1.1.1
+pendant,true,false,pendant,P EH1 N D AH0 N T,P EH N D AH N T,P EH1 N D AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+people,true,false,people,P IY1 P AH0 L,P IY P AH L,P IY1 P AH0 L,1,exact,CMUdict via cmudict 1.1.1
+performance,true,false,performance,P ER0 F AO1 R M AH0 N S,P ER F AO R M AH N S,P ER0 F AO1 R M AH0 N S,1,exact,CMUdict via cmudict 1.1.1
+perfume,true,false,perfume,P ER0 F Y UW1 M,P ER F Y UW M,P ER0 F Y UW1 M,1,exact,CMUdict via cmudict 1.1.1
+person,true,false,person,P ER1 S AH0 N,P ER S AH N,P ER1 S AH0 N,1,exact,CMUdict via cmudict 1.1.1
+physician,true,false,physician,F AH0 Z IH1 SH AH0 N,F AH Z IH SH AH N,F AH0 Z IH1 SH AH0 N,1,exact,CMUdict via cmudict 1.1.1
+piano,true,false,piano,P IY0 AE1 N OW0,P IY AE N OW,P IY0 AE1 N OW0 | P IY0 AE1 N AH0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+picture,true,false,picture,P IH1 K CH ER0,P IH K CH ER,P IH1 K CH ER0,1,exact,CMUdict via cmudict 1.1.1
+pie,true,false,pie,P AY1,P AY,P AY1,1,exact,CMUdict via cmudict 1.1.1
+pile,true,false,pile,P AY1 L,P AY L,P AY1 L,1,exact,CMUdict via cmudict 1.1.1
+pillow,true,false,pillow,P IH1 L OW0,P IH L OW,P IH1 L OW0,1,exact,CMUdict via cmudict 1.1.1
+pilot,true,false,pilot,P AY1 L AH0 T,P AY L AH T,P AY1 L AH0 T,1,exact,CMUdict via cmudict 1.1.1
+pin,true,false,pin,P IH1 N,P IH N,P IH1 N,1,exact,CMUdict via cmudict 1.1.1
+pipe,true,false,pipe,P AY1 P,P AY P,P AY1 P,1,exact,CMUdict via cmudict 1.1.1
+plain,true,false,plain,P L EY1 N,P L EY N,P L EY1 N,1,exact,CMUdict via cmudict 1.1.1
+plant,true,false,plant,P L AE1 N T,P L AE N T,P L AE1 N T,1,exact,CMUdict via cmudict 1.1.1
+plastic,true,false,plastic,P L AE1 S T IH0 K,P L AE S T IH K,P L AE1 S T IH0 K,1,exact,CMUdict via cmudict 1.1.1
+plush,true,false,plush,P L AH1 SH,P L AH SH,P L AH1 SH,1,exact,CMUdict via cmudict 1.1.1
+pocket,true,false,pocket,P AA1 K AH0 T,P AA K AH T,P AA1 K AH0 T,1,exact,CMUdict via cmudict 1.1.1
+point,true,false,point,P OY1 N T,P OY N T,P OY1 N T,1,exact,CMUdict via cmudict 1.1.1
+poison,true,false,poison,P OY1 Z AH0 N,P OY Z AH N,P OY1 Z AH0 N,1,exact,CMUdict via cmudict 1.1.1
+pole,true,false,pole,P OW1 L,P OW L,P OW1 L,1,exact,CMUdict via cmudict 1.1.1
+police,true,false,police,P AH0 L IY1 S,P AH L IY S,P AH0 L IY1 S,1,exact,CMUdict via cmudict 1.1.1
+pollution,true,false,pollution,P AH0 L UW1 SH AH0 N,P AH L UW SH AH N,P AH0 L UW1 SH AH0 N,1,exact,CMUdict via cmudict 1.1.1
+polo,true,false,polo,P OW1 L OW0,P OW L OW,P OW1 L OW0,1,exact,CMUdict via cmudict 1.1.1
+pork,true,false,pork,P AO1 R K,P AO R K,P AO1 R K,1,exact,CMUdict via cmudict 1.1.1
+post,true,false,post,P OW1 S T,P OW S T,P OW1 S T,1,exact,CMUdict via cmudict 1.1.1
+pretty,true,false,pretty,P R IH1 T IY0,P R IH T IY,P R IH1 T IY0,1,exact,CMUdict via cmudict 1.1.1
+prick,true,false,prick,P R IH1 K,P R IH K,P R IH1 K,1,exact,CMUdict via cmudict 1.1.1
+pride,true,false,pride,P R AY1 D,P R AY D,P R AY1 D,1,exact,CMUdict via cmudict 1.1.1
+prince,true,false,prince,P R IH1 N S,P R IH N S,P R IH1 N S,1,exact,CMUdict via cmudict 1.1.1
+problem,true,false,problem,P R AA1 B L AH0 M,P R AA B L AH M,P R AA1 B L AH0 M,1,exact,CMUdict via cmudict 1.1.1
+puff,true,false,puff,P AH1 F,P AH F,P AH1 F,1,exact,CMUdict via cmudict 1.1.1
+queen,true,false,queen,K W IY1 N,K W IY N,K W IY1 N,1,exact,CMUdict via cmudict 1.1.1
+quick,true,false,quick,K W IH1 K,K W IH K,K W IH1 K,1,exact,CMUdict via cmudict 1.1.1
+quill,true,false,quill,K W IH1 L,K W IH L,K W IH1 L,1,exact,CMUdict via cmudict 1.1.1
+race,true,false,race,R EY1 S,R EY S,R EY1 S,1,exact,CMUdict via cmudict 1.1.1
+radio,true,false,radio,R EY1 D IY0 OW2,R EY D IY OW,R EY1 D IY0 OW2,1,exact,CMUdict via cmudict 1.1.1
+rage,true,false,rage,R EY1 JH,R EY JH,R EY1 JH,1,exact,CMUdict via cmudict 1.1.1
+raised,true,false,raised,R EY1 Z D,R EY Z D,R EY1 Z D,1,exact,CMUdict via cmudict 1.1.1
+range,true,false,range,R EY1 N JH,R EY N JH,R EY1 N JH,1,exact,CMUdict via cmudict 1.1.1
+rapid,true,false,rapid,R AE1 P AH0 D,R AE P AH D,R AE1 P AH0 D | R AE1 P IH0 D,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+read,true,false,read,R EH1 D,R EH D,R EH1 D | R IY1 D,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+ready,true,false,ready,R EH1 D IY0,R EH D IY,R EH1 D IY0,1,exact,CMUdict via cmudict 1.1.1
+recliner,true,false,recliner,R IH0 K L AY1 N ER0,R IH K L AY N ER,R IH0 K L AY1 N ER0,1,exact,CMUdict via cmudict 1.1.1
+red,true,false,red,R EH1 D,R EH D,R EH1 D,1,exact,CMUdict via cmudict 1.1.1
+reek,true,false,reek,R IY1 K,R IY K,R IY1 K,1,exact,CMUdict via cmudict 1.1.1
+refuse,true,false,refuse,R AH0 F Y UW1 Z,R AH F Y UW Z,R AH0 F Y UW1 Z | R EH1 F Y UW2 Z | R IH0 F Y UW1 Z,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+reign,true,false,reign,R EY1 N,R EY N,R EY1 N,1,exact,CMUdict via cmudict 1.1.1
+resilient,true,false,resilient,R IH0 Z IH1 L Y AH0 N T,R IH Z IH L Y AH N T,R IH0 Z IH1 L Y AH0 N T,1,exact,CMUdict via cmudict 1.1.1
+rest,true,false,rest,R EH1 S T,R EH S T,R EH1 S T,1,exact,CMUdict via cmudict 1.1.1
+rhythm,true,false,rhythm,R IH1 DH AH0 M,R IH DH AH M,R IH1 DH AH0 M,1,exact,CMUdict via cmudict 1.1.1
+rice,true,false,rice,R AY1 S,R AY S,R AY1 S,1,exact,CMUdict via cmudict 1.1.1
+riders,true,false,riders,R AY1 D ER0 Z,R AY D ER Z,R AY1 D ER0 Z,1,exact,CMUdict via cmudict 1.1.1
+rifle,true,false,rifle,R AY1 F AH0 L,R AY F AH L,R AY1 F AH0 L,1,exact,CMUdict via cmudict 1.1.1
+right,true,false,right,R AY1 T,R AY T,R AY1 T,1,exact,CMUdict via cmudict 1.1.1
+ring,true,false,ring,R IH1 NG,R IH NG,R IH1 NG,1,exact,CMUdict via cmudict 1.1.1
+ripe,true,false,ripe,R AY1 P,R AY P,R AY1 P,1,exact,CMUdict via cmudict 1.1.1
+river,true,true,river,R IH1 V ER0,R IH V ER,R IH1 V ER0,1,exact,CMUdict via cmudict 1.1.1
+road,true,false,road,R OW1 D,R OW D,R OW1 D,1,exact,CMUdict via cmudict 1.1.1
+roar,true,false,roar,R AO1 R,R AO R,R AO1 R,1,exact,CMUdict via cmudict 1.1.1
+rob,true,false,rob,R AA1 B,R AA B,R AA1 B,1,exact,CMUdict via cmudict 1.1.1
+robber,true,false,robber,R AA1 B ER0,R AA B ER,R AA1 B ER0,1,exact,CMUdict via cmudict 1.1.1
+robust,true,false,robust,R OW0 B AH1 S T,R OW B AH S T,R OW0 B AH1 S T,1,exact,CMUdict via cmudict 1.1.1
+rocking,true,false,rocking,R AA1 K IH0 NG,R AA K IH NG,R AA1 K IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+room,true,false,room,R UW1 M,R UW M,R UW1 M,1,exact,CMUdict via cmudict 1.1.1
+rope,true,false,rope,R OW1 P,R OW P,R OW1 P,1,exact,CMUdict via cmudict 1.1.1
+rose,true,false,rose,R OW1 Z,R OW Z,R OW1 Z,1,exact,CMUdict via cmudict 1.1.1
+roses,true,false,roses,R OW1 Z IH0 Z,R OW Z IH Z,R OW1 Z IH0 Z,1,exact,CMUdict via cmudict 1.1.1
+rough,false,true,rough,R AH1 F,R AH F,R AH1 F,1,exact,CMUdict via cmudict 1.1.1
+royal,true,false,royal,R OY1 AH0 L,R OY AH L,R OY1 AH0 L,1,exact,CMUdict via cmudict 1.1.1
+rubber,false,true,rubber,R AH1 B ER0,R AH B ER,R AH1 B ER0,1,exact,CMUdict via cmudict 1.1.1
+rubbish,true,false,rubbish,R AH1 B IH0 SH,R AH B IH SH,R AH1 B IH0 SH,1,exact,CMUdict via cmudict 1.1.1
+rug,true,false,rug,R AH1 G,R AH G,R AH1 G,1,exact,CMUdict via cmudict 1.1.1
+rugged,true,false,rugged,R AH1 G AH0 D,R AH G AH D,R AH1 G AH0 D,1,exact,CMUdict via cmudict 1.1.1
+rule,true,false,rule,R UW1 L,R UW L,R UW1 L,1,exact,CMUdict via cmudict 1.1.1
+rum,true,false,rum,R AH1 M,R AH M,R AH1 M,1,exact,CMUdict via cmudict 1.1.1
+run,true,false,run,R AH1 N,R AH N,R AH1 N,1,exact,CMUdict via cmudict 1.1.1
+rye,true,false,rye,R AY1,R AY,R AY1,1,exact,CMUdict via cmudict 1.1.1
+sad,true,false,sad,S AE1 D,S AE D,S AE1 D,1,exact,CMUdict via cmudict 1.1.1
+salad,true,false,salad,S AE1 L AH0 D,S AE L AH D,S AE1 L AH0 D,1,exact,CMUdict via cmudict 1.1.1
+salts,true,false,salts,S AO1 L T S,S AO L T S,S AO1 L T S,1,exact,CMUdict via cmudict 1.1.1
+sand,true,false,sand,S AE1 N D,S AE N D,S AE1 N D,1,exact,CMUdict via cmudict 1.1.1
+sandals,true,false,sandals,S AE1 N D AH0 L Z,S AE N D AH L Z,S AE1 N D AH0 L Z,1,exact,CMUdict via cmudict 1.1.1
+sandpaper,true,false,sandpaper,S AE1 N D P EY2 P ER0,S AE N D P EY P ER,S AE1 N D P EY2 P ER0,1,exact,CMUdict via cmudict 1.1.1
+sandwich,true,false,sandwich,S AE1 N D W IH0 CH,S AE N D W IH CH,S AE1 N D W IH0 CH | S AE1 N W IH0 CH | S AE1 M W IH0 CH,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+sash,true,false,sash,S AE1 SH,S AE SH,S AE1 SH,1,exact,CMUdict via cmudict 1.1.1
+saucer,true,false,saucer,S AO1 S ER0,S AO S ER,S AO1 S ER0,1,exact,CMUdict via cmudict 1.1.1
+sauerkraut,true,false,sauerkraut,S AW1 ER0 K R AW2 T,S AW ER K R AW T,S AW1 ER0 K R AW2 T,1,exact,CMUdict via cmudict 1.1.1
+scene,true,false,scene,S IY1 N,S IY N,S IY1 N,1,exact,CMUdict via cmudict 1.1.1
+scent,true,false,scent,S EH1 N T,S EH N T,S EH1 N T,1,exact,CMUdict via cmudict 1.1.1
+school,true,false,school,S K UW1 L,S K UW L,S K UW1 L,1,exact,CMUdict via cmudict 1.1.1
+scotch,true,false,scotch,S K AA1 CH,S K AA CH,S K AA1 CH,1,exact,CMUdict via cmudict 1.1.1
+scraps,true,false,scraps,S K R AE1 P S,S K R AE P S,S K R AE1 P S,1,exact,CMUdict via cmudict 1.1.1
+screen,true,false,screen,S K R IY1 N,S K R IY N,S K R IY1 N,1,exact,CMUdict via cmudict 1.1.1
+scribble,true,false,scribble,S K R IH1 B AH0 L,S K R IH B AH L,S K R IH1 B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+seat,true,false,seat,S IY1 T,S IY T,S IY1 T,1,exact,CMUdict via cmudict 1.1.1
+sedan,true,false,sedan,S AH0 D AE1 N,S AH D AE N,S AH0 D AE1 N,1,exact,CMUdict via cmudict 1.1.1
+see,true,false,see,S IY1,S IY,S IY1,1,exact,CMUdict via cmudict 1.1.1
+service,true,false,service,S ER1 V AH0 S,S ER V AH S,S ER1 V AH0 S | S ER1 V IH0 S,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+sewage,true,false,sewage,S UW1 AH0 JH,S UW AH JH,S UW1 AH0 JH | S UW1 IH0 JH,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+sewing,true,false,sewing,S OW1 IH0 NG,S OW IH NG,S OW1 IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+shade,true,false,shade,SH EY1 D,SH EY D,SH EY1 D,1,exact,CMUdict via cmudict 1.1.1
+sharp,true,false,sharp,SH AA1 R P,SH AA R P,SH AA1 R P,1,exact,CMUdict via cmudict 1.1.1
+sheep,true,false,sheep,SH IY1 P,SH IY P,SH IY1 P,1,exact,CMUdict via cmudict 1.1.1
+shirt,false,true,shirt,SH ER1 T,SH ER T,SH ER1 T,1,exact,CMUdict via cmudict 1.1.1
+shiver,true,false,shiver,SH IH1 V ER0,SH IH V ER,SH IH1 V ER0,1,exact,CMUdict via cmudict 1.1.1
+shoe,true,false,shoe,SH UW1,SH UW,SH UW1,1,exact,CMUdict via cmudict 1.1.1
+shooter,true,false,shooter,SH UW1 T ER0,SH UW T ER,SH UW1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+short,true,false,short,SH AO1 R T,SH AO R T,SH AO1 R T,1,exact,CMUdict via cmudict 1.1.1
+shorts,true,false,shorts,SH AO1 R T S,SH AO R T S,SH AO1 R T S,1,exact,CMUdict via cmudict 1.1.1
+shout,true,false,shout,SH AW1 T,SH AW T,SH AW1 T,1,exact,CMUdict via cmudict 1.1.1
+shrill,true,false,shrill,SH R IH1 L,SH R IH L,SH R IH1 L,1,exact,CMUdict via cmudict 1.1.1
+shutter,true,false,shutter,SH AH1 T ER0,SH AH T ER,SH AH1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+sick,true,false,sick,S IH1 K,S IH K,S IH1 K,1,exact,CMUdict via cmudict 1.1.1
+sickness,true,false,sickness,S IH1 K N AH0 S,S IH K N AH S,S IH1 K N AH0 S,1,exact,CMUdict via cmudict 1.1.1
+sign,true,false,sign,S AY1 N,S AY N,S AY1 N,1,exact,CMUdict via cmudict 1.1.1
+sill,true,false,sill,S IH1 L,S IH L,S IH1 L,1,exact,CMUdict via cmudict 1.1.1
+sing,true,false,sing,S IH1 NG,S IH NG,S IH1 NG,1,exact,CMUdict via cmudict 1.1.1
+sip,true,false,sip,S IH1 P,S IH P,S IH1 P,1,exact,CMUdict via cmudict 1.1.1
+sister,true,false,sister,S IH1 S T ER0,S IH S T ER,S IH1 S T ER0,1,exact,CMUdict via cmudict 1.1.1
+sit,true,false,sit,S IH1 T,S IH T,S IH1 T,1,exact,CMUdict via cmudict 1.1.1
+sitting,true,false,sitting,S IH1 T IH0 NG,S IH T IH NG,S IH1 T IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+ski,true,false,ski,S K IY1,S K IY,S K IY1,1,exact,CMUdict via cmudict 1.1.1
+skin,true,false,skin,S K IH1 N,S K IH N,S K IH1 N,1,exact,CMUdict via cmudict 1.1.1
+sky,true,false,sky,S K AY1,S K AY,S K AY1,1,exact,CMUdict via cmudict 1.1.1
+slaw,true,false,slaw,S L AO1,S L AO,S L AO1,1,exact,CMUdict via cmudict 1.1.1
+sleep,false,true,sleep,S L IY1 P,S L IY P,S L IY1 P,1,exact,CMUdict via cmudict 1.1.1
+sleeves,true,false,sleeves,S L IY1 V Z,S L IY V Z,S L IY1 V Z,1,exact,CMUdict via cmudict 1.1.1
+slice,true,false,slice,S L AY1 S,S L AY S,S L AY1 S,1,exact,CMUdict via cmudict 1.1.1
+slow,true,true,slow,S L OW1,S L OW,S L OW1,1,exact,CMUdict via cmudict 1.1.1
+sluggish,true,false,sluggish,S L AH1 G IH0 SH,S L AH G IH SH,S L AH1 G IH0 SH,1,exact,CMUdict via cmudict 1.1.1
+slumber,true,false,slumber,S L AH1 M B ER0,S L AH M B ER,S L AH1 M B ER0,1,exact,CMUdict via cmudict 1.1.1
+small,true,false,small,S M AO1 L,S M AO L,S M AO1 L,1,exact,CMUdict via cmudict 1.1.1
+smell,true,true,smell,S M EH1 L,S M EH L,S M EH1 L,1,exact,CMUdict via cmudict 1.1.1
+smoke,false,true,smoke,S M OW1 K,S M OW K,S M OW1 K,1,exact,CMUdict via cmudict 1.1.1
+smooth,true,false,smooth,S M UW1 DH,S M UW DH,S M UW1 DH,1,exact,CMUdict via cmudict 1.1.1
+snail,true,false,snail,S N EY1 L,S N EY L,S N EY1 L,1,exact,CMUdict via cmudict 1.1.1
+sniff,true,false,sniff,S N IH1 F,S N IH F,S N IH1 F,1,exact,CMUdict via cmudict 1.1.1
+snooze,true,false,snooze,S N UW1 Z,S N UW Z,S N UW1 Z,1,exact,CMUdict via cmudict 1.1.1
+snore,true,false,snore,S N AO1 R,S N AO R,S N AO1 R,1,exact,CMUdict via cmudict 1.1.1
+snow,true,false,snow,S N OW1,S N OW,S N OW1,1,exact,CMUdict via cmudict 1.1.1
+soccer,true,false,soccer,S AA1 K ER0,S AA K ER,S AA1 K ER0,1,exact,CMUdict via cmudict 1.1.1
+sock,true,false,sock,S AA1 K,S AA K,S AA1 K,1,exact,CMUdict via cmudict 1.1.1
+soda,true,false,soda,S OW1 D AH0,S OW D AH,S OW1 D AH0,1,exact,CMUdict via cmudict 1.1.1
+sofa,true,false,sofa,S OW1 F AH0,S OW F AH,S OW1 F AH0,1,exact,CMUdict via cmudict 1.1.1
+soft,true,true,soft,S AA1 F T,S AA F T,S AA1 F T | S AO1 F T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+soldier,true,false,soldier,S OW1 L JH ER0,S OW L JH ER,S OW1 L JH ER0,1,exact,CMUdict via cmudict 1.1.1
+soles,true,false,soles,S OW1 L Z,S OW L Z,S OW1 L Z,1,exact,CMUdict via cmudict 1.1.1
+song,true,false,song,S AO1 NG,S AO NG,S AO1 NG,1,exact,CMUdict via cmudict 1.1.1
+sorrow,true,false,sorrow,S AA1 R OW0,S AA R OW,S AA1 R OW0,1,exact,CMUdict via cmudict 1.1.1
+sound,true,false,sound,S AW1 N D,S AW N D,S AW1 N D,1,exact,CMUdict via cmudict 1.1.1
+soup,true,false,soup,S UW1 P,S UW P,S UW1 P,1,exact,CMUdict via cmudict 1.1.1
+sour,true,false,sour,S AW1 ER0,S AW ER,S AW1 ER0 | S AW1 R,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+speed,true,false,speed,S P IY1 D,S P IY D,S P IY1 D,1,exact,CMUdict via cmudict 1.1.1
+spider,false,true,spider,S P AY1 D ER0,S P AY D ER,S P AY1 D ER0,1,exact,CMUdict via cmudict 1.1.1
+springy,true,false,springy,,,,0,missing,CMUdict via cmudict 1.1.1
+stain,true,false,stain,S T EY1 N,S T EY N,S T EY1 N,1,exact,CMUdict via cmudict 1.1.1
+stand,true,false,stand,S T AE1 N D,S T AE N D,S T AE1 N D,1,exact,CMUdict via cmudict 1.1.1
+star,true,false,star,S T AA1 R,S T AA R,S T AA1 R,1,exact,CMUdict via cmudict 1.1.1
+stars,true,false,stars,S T AA1 R Z,S T AA R Z,S T AA1 R Z,1,exact,CMUdict via cmudict 1.1.1
+state,true,false,state,S T EY1 T,S T EY T,S T EY1 T,1,exact,CMUdict via cmudict 1.1.1
+steak,true,false,steak,S T EY1 K,S T EY K,S T EY1 K,1,exact,CMUdict via cmudict 1.1.1
+steal,true,false,steal,S T IY1 L,S T IY L,S T IY1 L,1,exact,CMUdict via cmudict 1.1.1
+steep,true,false,steep,S T IY1 P,S T IY P,S T IY1 P,1,exact,CMUdict via cmudict 1.1.1
+stein,true,false,stein,S T AY1 N,S T AY N,S T AY1 N,1,exact,CMUdict via cmudict 1.1.1
+stench,true,false,stench,S T EH1 N CH,S T EH N CH,S T EH1 N CH,1,exact,CMUdict via cmudict 1.1.1
+stethoscope,true,false,stethoscope,S T EH1 TH AH0 S K OW2 P,S T EH TH AH S K OW P,S T EH1 TH AH0 S K OW2 P,1,exact,CMUdict via cmudict 1.1.1
+stew,true,false,stew,S T UW1,S T UW,S T UW1,1,exact,CMUdict via cmudict 1.1.1
+stink,true,false,stink,S T IH1 NG K,S T IH NG K,S T IH1 NG K,1,exact,CMUdict via cmudict 1.1.1
+stomach,true,false,stomach,S T AH1 M AH0 K,S T AH M AH K,S T AH1 M AH0 K,1,exact,CMUdict via cmudict 1.1.1
+stool,true,false,stool,S T UW1 L,S T UW L,S T UW1 L,1,exact,CMUdict via cmudict 1.1.1
+stop,true,false,stop,S T AA1 P,S T AA P,S T AA1 P,1,exact,CMUdict via cmudict 1.1.1
+stove,false,true,stove,S T OW1 V,S T OW V,S T OW1 V,1,exact,CMUdict via cmudict 1.1.1
+straw,true,false,straw,S T R AO1,S T R AO,S T R AO1,1,exact,CMUdict via cmudict 1.1.1
+stream,true,false,stream,S T R IY1 M,S T R IY M,S T R IY1 M,1,exact,CMUdict via cmudict 1.1.1
+streets,true,false,streets,S T R IY1 T S,S T R IY T S,S T R IY1 T S,1,exact,CMUdict via cmudict 1.1.1
+stretch,true,false,stretch,S T R EH1 CH,S T R EH CH,S T R EH1 CH,1,exact,CMUdict via cmudict 1.1.1
+stripes,true,false,stripes,S T R AY1 P S,S T R AY P S,S T R AY1 P S,1,exact,CMUdict via cmudict 1.1.1
+strong,true,false,strong,S T R AO1 NG,S T R AO NG,S T R AO1 NG,1,exact,CMUdict via cmudict 1.1.1
+subjects,true,false,subjects,S AH1 B JH IH0 K T S,S AH B JH IH K T S,S AH1 B JH IH0 K T S | S AH0 B JH EH1 K T S | S AH0 B JH EH1 K S,3,multiple_pronunciations,CMUdict via cmudict 1.1.1
+suburb,true,false,suburb,S AH1 B ER0 B,S AH B ER B,S AH1 B ER0 B,1,exact,CMUdict via cmudict 1.1.1
+subway,true,false,subway,S AH1 B W EY2,S AH B W EY,S AH1 B W EY2,1,exact,CMUdict via cmudict 1.1.1
+sugar,true,false,sugar,SH UH1 G ER0,SH UH G ER,SH UH1 G ER0,1,exact,CMUdict via cmudict 1.1.1
+suit,true,false,suit,S UW1 T,S UW T,S UW1 T,1,exact,CMUdict via cmudict 1.1.1
+summer,true,false,summer,S AH1 M ER0,S AH M ER,S AH1 M ER0,1,exact,CMUdict via cmudict 1.1.1
+summit,true,false,summit,S AH1 M AH0 T,S AH M AH T,S AH1 M AH0 T | S AH1 M IH0 T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+supreme,true,false,supreme,S AH0 P R IY1 M,S AH P R IY M,S AH0 P R IY1 M | S ER0 P R IY1 M,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+sure,true,false,sure,SH UH1 R,SH UH R,SH UH1 R,1,exact,CMUdict via cmudict 1.1.1
+surgeon,true,false,surgeon,S ER1 JH AH0 N,S ER JH AH N,S ER1 JH AH0 N | S ER1 JH IH0 N,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+sweep,true,false,sweep,S W IY1 P,S W IY P,S W IY1 P,1,exact,CMUdict via cmudict 1.1.1
+sweeper,true,false,sweeper,S W IY1 P ER0,S W IY P ER,S W IY1 P ER0,1,exact,CMUdict via cmudict 1.1.1
+sweet,true,true,sweet,S W IY1 T,S W IY T,S W IY1 T,1,exact,CMUdict via cmudict 1.1.1
+swift,false,true,swift,S W IH1 F T,S W IH F T,S W IH1 F T,1,exact,CMUdict via cmudict 1.1.1
+swim,true,false,swim,S W IH1 M,S W IH M,S W IH1 M,1,exact,CMUdict via cmudict 1.1.1
+swivel,true,false,swivel,S W IH1 V AH0 L,S W IH V AH L,S W IH1 V AH0 L,1,exact,CMUdict via cmudict 1.1.1
+symbol,true,false,symbol,S IH1 M B AH0 L,S IH M B AH L,S IH1 M B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+symphony,true,false,symphony,S IH1 M F AH0 N IY0,S IH M F AH N IY,S IH1 M F AH0 N IY0,1,exact,CMUdict via cmudict 1.1.1
+syringe,true,false,syringe,S ER0 IH1 N JH,S ER IH N JH,S ER0 IH1 N JH | S IH1 R IH0 N JH,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+table,true,false,table,T EY1 B AH0 L,T EY B AH L,T EY1 B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+tack,true,false,tack,T AE1 K,T AE K,T AE1 K,1,exact,CMUdict via cmudict 1.1.1
+tall,true,false,tall,T AO1 L,T AO L,T AO1 L,1,exact,CMUdict via cmudict 1.1.1
+tamer,true,false,tamer,T EY1 M ER0,T EY M ER,T EY1 M ER0,1,exact,CMUdict via cmudict 1.1.1
+tarantula,true,false,tarantula,T AH0 R AE1 N CH UW0 L AH0,T AH R AE N CH UW L AH,T AH0 R AE1 N CH UW0 L AH0 | T AH0 R AE1 N CH AH0 L AH0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+tart,true,false,tart,T AA1 R T,T AA R T,T AA1 R T,1,exact,CMUdict via cmudict 1.1.1
+taste,true,false,taste,T EY1 S T,T EY S T,T EY1 S T,1,exact,CMUdict via cmudict 1.1.1
+taxi,true,false,taxi,T AE1 K S IY0,T AE K S IY,T AE1 K S IY0,1,exact,CMUdict via cmudict 1.1.1
+tea,true,false,tea,T IY1,T IY,T IY1,1,exact,CMUdict via cmudict 1.1.1
+tell,true,false,tell,T EH1 L,T EH L,T EH1 L,1,exact,CMUdict via cmudict 1.1.1
+temper,true,false,temper,T EH1 M P ER0,T EH M P ER,T EH1 M P ER0,1,exact,CMUdict via cmudict 1.1.1
+tender,true,false,tender,T EH1 N D ER0,T EH N D ER,T EH1 N D ER0,1,exact,CMUdict via cmudict 1.1.1
+thick,true,false,thick,TH IH1 K,TH IH K,TH IH1 K,1,exact,CMUdict via cmudict 1.1.1
+thief,false,true,thief,TH IY1 F,TH IY F,TH IY1 F,1,exact,CMUdict via cmudict 1.1.1
+thimble,true,false,thimble,TH IH1 M B AH0 L,TH IH M B AH L,TH IH1 M B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+thin,true,false,thin,TH IH1 N,TH IH N,TH IH1 N,1,exact,CMUdict via cmudict 1.1.1
+think,true,false,think,TH IH1 NG K,TH IH NG K,TH IH1 NG K,1,exact,CMUdict via cmudict 1.1.1
+thorn,true,false,thorn,TH AO1 R N,TH AO R N,TH AO1 R N,1,exact,CMUdict via cmudict 1.1.1
+thought,true,false,thought,TH AO1 T,TH AO T,TH AO1 T,1,exact,CMUdict via cmudict 1.1.1
+thread,true,false,thread,TH R EH1 D,TH R EH D,TH R EH1 D,1,exact,CMUdict via cmudict 1.1.1
+throne,true,false,throne,TH R OW1 N,TH R OW N,TH R OW1 N,1,exact,CMUdict via cmudict 1.1.1
+tide,true,false,tide,T AY1 D,T AY D,T AY1 D,1,exact,CMUdict via cmudict 1.1.1
+tie,true,false,tie,T AY1,T AY,T AY1,1,exact,CMUdict via cmudict 1.1.1
+tiger,true,false,tiger,T AY1 G ER0,T AY G ER,T AY1 G ER0,1,exact,CMUdict via cmudict 1.1.1
+time,true,false,time,T AY1 M,T AY M,T AY1 M,1,exact,CMUdict via cmudict 1.1.1
+tip,true,false,tip,T IH1 P,T IH P,T IH1 P,1,exact,CMUdict via cmudict 1.1.1
+tire,true,false,tire,T AY1 ER0,T AY ER,T AY1 ER0,1,exact,CMUdict via cmudict 1.1.1
+tired,true,false,tired,T AY1 ER0 D,T AY ER D,T AY1 ER0 D,1,exact,CMUdict via cmudict 1.1.1
+toast,true,false,toast,T OW1 S T,T OW S T,T OW1 S T,1,exact,CMUdict via cmudict 1.1.1
+tobacco,true,false,tobacco,T AH0 B AE1 K OW2,T AH B AE K OW,T AH0 B AE1 K OW2,1,exact,CMUdict via cmudict 1.1.1
+toe,true,false,toe,T OW1,T OW,T OW1,1,exact,CMUdict via cmudict 1.1.1
+tooth,true,false,tooth,T UW1 TH,T UW TH,T UW1 TH,1,exact,CMUdict via cmudict 1.1.1
+top,true,false,top,T AA1 P,T AA P,T AA1 P | T AO1 P,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+touch,true,false,touch,T AH1 CH,T AH CH,T AH1 CH,1,exact,CMUdict via cmudict 1.1.1
+tough,true,false,tough,T AH1 F,T AH F,T AH1 F,1,exact,CMUdict via cmudict 1.1.1
+tower,true,false,tower,T AW1 ER0,T AW ER,T AW1 ER0,1,exact,CMUdict via cmudict 1.1.1
+town,true,false,town,T AW1 N,T AW N,T AW1 N,1,exact,CMUdict via cmudict 1.1.1
+traffic,true,false,traffic,T R AE1 F IH0 K,T R AE F IH K,T R AE1 F IH0 K,1,exact,CMUdict via cmudict 1.1.1
+train,true,false,train,T R EY1 N,T R EY N,T R EY1 N,1,exact,CMUdict via cmudict 1.1.1
+trash,false,true,trash,T R AE1 SH,T R AE SH,T R AE1 SH,1,exact,CMUdict via cmudict 1.1.1
+trial,true,false,trial,T R AY1 AH0 L,T R AY AH L,T R AY1 AH0 L | T R AY1 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+trouble,false,true,trouble,T R AH1 B AH0 L,T R AH B AH L,T R AH1 B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+truck,true,false,truck,T R AH1 K,T R AH K,T R AH1 K,1,exact,CMUdict via cmudict 1.1.1
+true,true,false,true,T R UW1,T R UW,T R UW1,1,exact,CMUdict via cmudict 1.1.1
+truth,true,false,truth,T R UW1 TH,T R UW TH,T R UW1 TH,1,exact,CMUdict via cmudict 1.1.1
+tune,true,false,tune,T UW1 N,T UW N,T UW1 N,1,exact,CMUdict via cmudict 1.1.1
+turtle,true,false,turtle,T ER1 T AH0 L,T ER T AH L,T ER1 T AH0 L,1,exact,CMUdict via cmudict 1.1.1
+ugly,true,false,ugly,AH1 G L IY0,AH G L IY,AH1 G L IY0,1,exact,CMUdict via cmudict 1.1.1
+uncle,true,false,uncle,AH1 NG K AH0 L,AH NG K AH L,AH1 NG K AH0 L,1,exact,CMUdict via cmudict 1.1.1
+underwear,true,false,underwear,AH1 N D ER0 W EH2 R,AH N D ER W EH R,AH1 N D ER0 W EH2 R,1,exact,CMUdict via cmudict 1.1.1
+uneven,true,false,uneven,AH0 N IY1 V AH0 N,AH N IY V AH N,AH0 N IY1 V AH0 N,1,exact,CMUdict via cmudict 1.1.1
+uniform,true,false,uniform,Y UW1 N AH0 F AO2 R M,Y UW N AH F AO R M,Y UW1 N AH0 F AO2 R M,1,exact,CMUdict via cmudict 1.1.1
+United States,true,false,united states,,,,0,missing,CMUdict via cmudict 1.1.1
+up,true,false,up,AH1 P,AH P,AH1 P,1,exact,CMUdict via cmudict 1.1.1
+urban,true,false,urban,ER1 B AH0 N,ER B AH N,ER1 B AH0 N,1,exact,CMUdict via cmudict 1.1.1
+valley,true,false,valley,V AE1 L IY0,V AE L IY,V AE1 L IY0,1,exact,CMUdict via cmudict 1.1.1
+van,true,false,van,V AE1 N,V AE N,V AE1 N,1,exact,CMUdict via cmudict 1.1.1
+veal,true,false,veal,V IY1 L,V IY L,V IY1 L,1,exact,CMUdict via cmudict 1.1.1
+vegetable,true,false,vegetable,V EH1 JH T AH0 B AH0 L,V EH JH T AH B AH L,V EH1 JH T AH0 B AH0 L,1,exact,CMUdict via cmudict 1.1.1
+vehicle,true,false,vehicle,V IY1 HH IH0 K AH0 L,V IY HH IH K AH L,V IY1 HH IH0 K AH0 L | V IY1 IH0 K AH0 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+vest,true,false,vest,V EH1 S T,V EH S T,V EH1 S T,1,exact,CMUdict via cmudict 1.1.1
+view,true,false,view,V Y UW1,V Y UW,V Y UW1,1,exact,CMUdict via cmudict 1.1.1
+vigor,true,false,vigor,V IH1 G ER0,V IH G ER,V IH1 G ER0,1,exact,CMUdict via cmudict 1.1.1
+village,true,false,village,V IH1 L AH0 JH,V IH L AH JH,V IH1 L AH0 JH | V IH1 L IH0 JH,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+villain,true,false,villain,V IH1 L AH0 N,V IH L AH N,V IH1 L AH0 N,1,exact,CMUdict via cmudict 1.1.1
+vines,true,false,vines,V AY1 N Z,V AY N Z,V AY1 N Z,1,exact,CMUdict via cmudict 1.1.1
+voice,true,false,voice,V OY1 S,V OY S,V OY1 S,1,exact,CMUdict via cmudict 1.1.1
+vote,true,false,vote,V OW1 T,V OW T,V OW1 T,1,exact,CMUdict via cmudict 1.1.1
+wait,true,false,wait,W EY1 T,W EY T,W EY1 T,1,exact,CMUdict via cmudict 1.1.1
+wake,true,false,wake,W EY1 K,W EY K,W EY1 K,1,exact,CMUdict via cmudict 1.1.1
+walk,true,false,walk,W AO1 K,W AO K,W AO1 K | W AA1 K,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+want,true,false,want,W AA1 N T,W AA N T,W AA1 N T | W AO1 N T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+war,true,false,war,W AO1 R,W AO R,W AO1 R,1,exact,CMUdict via cmudict 1.1.1
+warm,true,false,warm,W AO1 R M,W AO R M,W AO1 R M,1,exact,CMUdict via cmudict 1.1.1
+wash,true,false,wash,W AA1 SH,W AA SH,W AA1 SH,1,exact,CMUdict via cmudict 1.1.1
+waste,true,false,waste,W EY1 S T,W EY S T,W EY1 S T,1,exact,CMUdict via cmudict 1.1.1
+water,true,false,water,W AO1 T ER0,W AO T ER,W AO1 T ER0,1,exact,CMUdict via cmudict 1.1.1
+wave,true,false,wave,W EY1 V,W EY V,W EY1 V,1,exact,CMUdict via cmudict 1.1.1
+wealth,true,false,wealth,W EH1 L TH,W EH L TH,W EH1 L TH,1,exact,CMUdict via cmudict 1.1.1
+weather,true,false,weather,W EH1 DH ER0,W EH DH ER,W EH1 DH ER0,1,exact,CMUdict via cmudict 1.1.1
+web,true,false,web,W EH1 B,W EH B,W EH1 B,1,exact,CMUdict via cmudict 1.1.1
+well,true,false,well,W EH1 L,W EH L,W EH1 L,1,exact,CMUdict via cmudict 1.1.1
+wet,true,false,wet,W EH1 T,W EH T,W EH1 T,1,exact,CMUdict via cmudict 1.1.1
+whiff,true,false,whiff,W IH1 F,W IH F,W IH1 F | HH W IH1 F,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+whiskey,false,true,whiskey,W IH1 S K IY0,W IH S K IY,W IH1 S K IY0 | HH W IH1 S K IY0,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+whistle,false,true,whistle,W IH1 S AH0 L,W IH S AH L,W IH1 S AH0 L | HH W IH1 S AH0 L,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+white,true,false,white,W AY1 T,W AY T,W AY1 T | HH W AY1 T,2,multiple_pronunciations,CMUdict via cmudict 1.1.1
+winding,true,false,winding,W AY1 N D IH0 NG,W AY N D IH NG,W AY1 N D IH0 NG,1,exact,CMUdict via cmudict 1.1.1
+window,false,true,window,W IH1 N D OW0,W IH N D OW,W IH1 N D OW0,1,exact,CMUdict via cmudict 1.1.1
+wine,true,false,wine,W AY1 N,W AY N,W AY1 N,1,exact,CMUdict via cmudict 1.1.1
+wing,true,false,wing,W IH1 NG,W IH NG,W IH1 NG,1,exact,CMUdict via cmudict 1.1.1
+winter,true,false,winter,W IH1 N T ER0,W IH N T ER,W IH1 N T ER0,1,exact,CMUdict via cmudict 1.1.1
+wish,false,true,wish,W IH1 SH,W IH SH,W IH1 SH,1,exact,CMUdict via cmudict 1.1.1
+wolf,true,false,wolf,W UH1 L F,W UH L F,W UH1 L F,1,exact,CMUdict via cmudict 1.1.1
+woman,true,false,woman,W UH1 M AH0 N,W UH M AH N,W UH1 M AH0 N,1,exact,CMUdict via cmudict 1.1.1
+wood,true,false,wood,W UH1 D,W UH D,W UH1 D,1,exact,CMUdict via cmudict 1.1.1
+woods,true,false,woods,W UH1 D Z,W UH D Z,W UH1 D Z,1,exact,CMUdict via cmudict 1.1.1
+wool,true,false,wool,W UH1 L,W UH L,W UH1 L,1,exact,CMUdict via cmudict 1.1.1
+worm,true,false,worm,W ER1 M,W ER M,W ER1 M,1,exact,CMUdict via cmudict 1.1.1
+worry,true,false,worry,W ER1 IY0,W ER IY,W ER1 IY0,1,exact,CMUdict via cmudict 1.1.1
+wrath,true,false,wrath,R AE1 TH,R AE TH,R AE1 TH,1,exact,CMUdict via cmudict 1.1.1
+write,true,false,write,R AY1 T,R AY T,R AY1 T,1,exact,CMUdict via cmudict 1.1.1
+yard,true,false,yard,Y AA1 R D,Y AA R D,Y AA1 R D,1,exact,CMUdict via cmudict 1.1.1
+yawn,true,false,yawn,Y AO1 N,Y AO N,Y AO1 N,1,exact,CMUdict via cmudict 1.1.1
+yellow,true,false,yellow,Y EH1 L OW0,Y EH L OW,Y EH1 L OW0,1,exact,CMUdict via cmudict 1.1.1
+young,true,false,young,Y AH1 NG,Y AH NG,Y AH1 NG,1,exact,CMUdict via cmudict 1.1.1

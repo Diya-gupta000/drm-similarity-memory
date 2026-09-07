@@ -8,6 +8,7 @@ from pathlib import Path
 
 from tools.audit_similarity_coverage import (
     audit_bas,
+    audit_phonemes,
     audit_vector_space,
     build_canonical_vocabulary,
     build_missing_rows,
@@ -41,6 +42,7 @@ class SimilarityCoverageTests(unittest.TestCase):
             ROOT / "data/embeddings/metadata.json",
             "model",
         )
+        cls.phonological = audit_phonemes(cls.vocabulary, ROOT / "data/phonemes.csv")
 
     def test_canonical_vocabulary_counts_and_order_independence(self) -> None:
         self.assertEqual(len(self.vocabulary.studied_rows), 825)
@@ -106,6 +108,15 @@ class SimilarityCoverageTests(unittest.TestCase):
         ):
             self.assertGreaterEqual(covered / required, 0)
             self.assertLessEqual(covered / required, 1)
+
+    def test_phoneme_coverage_uses_canonical_vocabulary(self) -> None:
+        self.assertEqual(self.phonological["required_words"], 779)
+        self.assertEqual(self.phonological["covered_words"], 775)
+        self.assertEqual(
+            self.phonological["missing_words"],
+            {"air force", "new york", "springy", "united states"},
+        )
+        self.assertEqual(len(self.phonological["multiple_words"]), 74)
 
     def test_frozen_v1_files_retain_release_hashes(self) -> None:
         for filename, expected in EXPECTED_V1_HASHES.items():
