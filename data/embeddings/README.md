@@ -19,12 +19,21 @@ subset required by data v1.0. It does not contain the full pretrained model.
 - Terms: Stanford makes the pretrained vectors available under the Open Data
   Commons [Public Domain Dedication and License 1.0](https://opendatacommons.org/licenses/pddl/1.0/).
 
+This model is the single primary static word-embedding space. It was selected
+as a fixed, widely used pretrained distributional semantic baseline with one
+context-independent vector per token and the same 300-dimensional scale as the
+LSA comparison. The choice was made independently of false-recall and
+false-recognition performance. Outcome values are not used for embedding
+selection, vocabulary construction, normalization, vector preparation,
+similarity scoring, or coverage decisions.
+
 Stanford does not publish an authoritative checksum next to this archive.
 Therefore the initial download cannot be checked against an independently
-published digest. The downloader records the observed SHA-256, accepts an
-`--expected-sha256` value, and enforces it on later or independently supplied
-copies. This provenance limitation is explicit rather than presenting a
-community-known or self-computed checksum as authoritative.
+published digest. The downloader records the locally observed, non-publisher-
+issued SHA-256, accepts an `--expected-sha256` value, and enforces it on later
+or independently supplied copies. This provenance limitation is explicit
+rather than presenting a community-known or self-computed checksum as
+authoritative.
 
 ## Reproduction
 
@@ -44,10 +53,13 @@ Generate the committed subset and reports with:
 .venv/bin/python tools/cache_embeddings.py
 ```
 
-The cache command reads only `data/v1.0/appendix_a.csv` and
-`data/v1.0/appendix_b.csv`. Appendix B's verified `critical_item` column is
-the lure source. It requires exactly 825 studied-word rows, 55 lure rows, and
-a one-to-one relationship between the 55 lures and 55 Appendix A list IDs.
+The cache command reads only the `list`, `position`, and `word` columns from
+`data/v1.0/appendix_a.csv` and only the `critical_item` column from
+`data/v1.0/appendix_b.csv`. It requires exactly 825 studied-word rows, 55 lure
+rows, and a one-to-one relationship between the 55 lures and 55 Appendix A
+list IDs. Complete source-data validation, including validation of outcome
+columns, is an independent repository step and is not part of GloVe vocabulary
+construction.
 
 ## Token policy and coverage
 
@@ -55,6 +67,13 @@ The explicit minimal lookup policy is: try the source token byte-for-byte;
 if absent, try Unicode `casefold()` only. Whitespace, punctuation, morphology,
 and multiword expressions are not changed or split. No vector is synthesized,
 averaged, substituted, or imputed for an OOV token.
+
+An **exact match** means the source token itself is a cache key. A
+**normalized match** means the source token is absent but its Unicode-casefolded
+form is a cache key. **Unavailable/OOV** means neither key exists. These
+categories are mutually exclusive, and a normalized match is never counted as
+exact. A zero-norm vector is invalid cache data rather than a usable or imputed
+representation.
 
 `coverage.csv` retains each source row's type, list, studied-word position,
 original token, selected lookup token, and match type. Repeated spellings keep
@@ -81,3 +100,8 @@ the pretrained vectors available under PDDL 1.0. `metadata.json` records the
 model and file digest, dimensionality, normalization policy, both source-data
 checksums, creation date and command, coverage counts, cache shape and dtype,
 and the finite-value check.
+
+The committed cache SHA-256 is
+`9188e4f4063d2274c37cb834b4796ec4dec02113ca456e80afc80ee70da2022c`;
+the committed coverage CSV SHA-256 is
+`8d0995922a214c43bb9691568b00a8e8712281a01e67c4d1eef975dd81f03514`.

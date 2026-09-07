@@ -56,6 +56,9 @@ class EmbeddingCacheTests(unittest.TestCase):
             with np.load(output / "required_vectors.npz") as cache:
                 self.assertEqual(cache["vectors"].shape, (3, 3))
                 self.assertTrue(np.isfinite(cache["vectors"]).all())
+            self.assertRegex(metadata["cache"]["sha256"], r"^[0-9a-f]{64}$")
+            self.assertTrue(metadata["cache"]["all_norms_nonzero"])
+            self.assertRegex(metadata["coverage_file"]["sha256"], r"^[0-9a-f]{64}$")
 
     def test_invalid_vector_dimension_fails(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
@@ -63,6 +66,22 @@ class EmbeddingCacheTests(unittest.TestCase):
             path.write_text("word 1 2\n")
             with self.assertRaisesRegex(ValueError, "must have 3 finite"):
                 read_required_vectors(path, {"word"}, dimensions=3)
+
+    def test_zero_norm_vector_is_not_cached(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            embeddings = directory / "zero.txt"
+            embeddings.write_text("mad 0 0 0\nnavy 0 0 0\nanger 0 0 0\n")
+            with self.assertRaisesRegex(ValueError, "nonzero norms"):
+                build_cache(
+                    ROOT / "data/verified/appendix_a.csv",
+                    ROOT / "data/verified/appendix_b.csv",
+                    embeddings,
+                    directory / "output",
+                    "fixture command",
+                    model_name="tiny-fixture",
+                    dimensions=3,
+                )
 
 
 if __name__ == "__main__":
