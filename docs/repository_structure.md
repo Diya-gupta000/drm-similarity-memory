@@ -20,7 +20,7 @@ similarity/
     lsa.py                implemented pretrained TASA LSA representation
     static_embeddings.py  GloVe/static-vector similarity
     transformer_embeddings.py
-    phonological.py
+    phonological.py        normalized phoneme edit-distance similarity
     orthographic.py
 
 models/
@@ -44,9 +44,10 @@ tools/                    data acquisition, validation, and QC utilities
 docs/                     current plan and architecture documentation
 ```
 
-The common similarity contract, USF BAS, pretrained TASA LSA, and GloVe 6B
-300d static spaces are implemented. The remaining representation, model,
-evaluation, and experiment files are importable documentation stubs.
+The common similarity contract, USF BAS, pretrained TASA LSA, GloVe 6B 300d,
+and normalized phonological spaces are implemented. The remaining
+representation, model, evaluation, and experiment files are importable
+documentation stubs.
 Similarity implementations calculate only representation scores and coverage;
 they do not fit the memory model, generate predictions, or inspect outcomes.
 
