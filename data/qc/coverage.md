@@ -195,12 +195,24 @@ Missing pair occurrences:
 Multiword expressions remain OOV because the frozen lookup policy neither
 splits nor composes them. No spelling or phrase repair was attempted.
 
-## Contextual / LLM embeddings
+## Transformer embeddings
 
-Status: **not auditable**. Model, layer, pooling, prompt/context, tokenizer
-handling, and cached representations are explicitly unimplemented. Tokenizer
-acceptance alone would not establish that the project-defined representation
-can score a word. No coverage result is invented.
+Space 4 uses `distilbert/distilbert-base-uncased at revision 12040accade4e8a0f71eabdb258fecc2e7e948be`. Bare-word embeddings are primary;
+target-token embeddings from the single fixed neutral carrier phrase are a
+prespecified robustness check. Both use final-hidden-layer target tokens only,
+with arithmetic-mean pooling across multiple subtokens.
+
+- Required unique vocabulary words: 779
+- Bare represented words: 779
+- Carrier represented words: 779
+- Bare study rows: 825/825
+- Carrier study rows: 825/825
+- Bare critical lures: 55/55
+- Carrier critical lures: 55/55
+- Bare DRM pairs: 825/825
+- Carrier DRM pairs: 825/825
+- Bare tokenization failures: 0
+- Carrier tokenization failures: 0
 
 ## Phonological
 
@@ -217,16 +229,19 @@ No pronunciation is guessed and no text-to-speech substitute is used.
 | TASA LSA | lure/list pairs | 825 | 821 | 4 | 99.52% |
 | Static GloVe | unique words | 779 | 776 | 3 | 99.61% |
 | Static GloVe | lure/list pairs | 825 | 821 | 4 | 99.52% |
-| Contextual / LLM | unavailable | n/a | n/a | n/a | n/a |
+| Transformer bare (primary) | unique words | 779 | 779 | 0 | 100.00% |
+| Transformer bare (primary) | lure/list pairs | 825 | 825 | 0 | 100.00% |
+| Transformer carrier (robustness) | unique words | 779 | 779 | 0 | 100.00% |
+| Transformer carrier (robustness) | lure/list pairs | 825 | 825 | 0 | 100.00% |
 | Phonological | unavailable | n/a | n/a | n/a | n/a |
 
-Across the three auditable spaces only:
+Across the four auditable spaces only:
 
 - Missing in exactly one available space: `alien`, `almonds`, `anthem`, `arachnid`, `barge`, `bears`, `Bic`, `billows`, `boards`, `bottles`, `charred`, `checkered`, `Chicago`, `chilly`, `chops`, `clouds`, `coarse`, `coaster`, `combat`, `courts`, `creepy`, `crowded`, `cuffs`, `debris`, `den`, `dolls`, `downy`, `elastic`, `elevate`, `emblem`, `feelers`, `feline`, `flames`, `Ford`, `foreigner`, `furnace`, `goblet`, `Gulliver`, `hatred`, `herbs`, `hesitant`, `homely`, `immigrant`, `infantry`, `ire`, `jagged`, `jersey`, `John`, `Jonathan`, `landfill`, `latex`, `lethargic`, `listless`, `lovely`, `lungs`, `mane`, `measuring`, `metropolis`, `Mississippi`, `molehill`, `nostril`, `pendant`, `polo`, `raised`, `reek`, `reign`, `resilient`, `riders`, `ripe`, `robust`, `rocking`, `rubbish`, `rugged`, `salts`, `sauerkraut`, `scraps`, `sedan`, `sewage`, `sewing`, `shooter`, `shrill`, `slaw`, `sleeves`, `sluggish`, `soles`, `springy`, `stein`, `streets`, `subjects`, `supreme`, `sweeper`, `swivel`, `tamer`, `tarantula`, `urban`, `vigor`, `vines`, `whiff`, `wing`, `wrath`
 - Missing in multiple available spaces: `Air Force`, `New York`, `United States`
-- Missing in all available spaces: `United States`
+- Missing in all available spaces: None
 
-These categories must be regenerated after the other spaces acquire frozen
+These categories must be regenerated after unavailable spaces acquire frozen
 resources; unavailable spaces are not treated as either covered or missing.
 
 ## Missing-word policy analysis
@@ -257,7 +272,7 @@ after the unavailable spaces are audited.
 
 ## Proposed policy — REQUIRES STUDENT/MENTOR APPROVAL
 
-Do not adopt a final policy until contextual and phonological resources are
+Do not adopt a final policy until the remaining prespecified resources are
 selected and audited. On current evidence, pair exclusion is the
 most directly confounded with the proposed summed model, and floor imputation
 makes the strongest unsupported semantic assumption. The least biasing
@@ -272,5 +287,5 @@ LSA and GloVe each miss only 4/825 pairs (0.48%) across the same
 43/55 lists
 (78.18%), so BAS
 missingness is consequential rather than negligible. Approval is required
-after the remaining two spaces are auditable; no policy is implemented by
+after the remaining spaces are auditable; no policy is implemented by
 this audit.

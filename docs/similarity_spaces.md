@@ -104,6 +104,77 @@ Canonical coverage is 821/825 studied-word rows and 55/55 critical lures. The
 four unavailable rows are `United States` (Army position 3 and Citizen position
 1), `Air Force` (Army position 5), and `New York` (City position 8).
 
+## Space 4: DistilBERT contextual embeddings
+
+Space 4 measures **transformer-derived representational geometry only**. It is
+not a test of an LLM's behavioral false memories and remains separate from the
+future behavioral arm in `experiments/transformer_comparison.py`.
+
+No transformer was previously approved in the repository. The implementation
+therefore fixes the reproducible open-source model
+`distilbert/distilbert-base-uncased` at Hugging Face Git revision
+`12040accade4e8a0f71eabdb258fecc2e7e948be`. This is an implementation choice,
+not a claim that the model is scientifically confirmed or superior. Cache
+generation used Transformers 4.57.6 and PyTorch 2.8.0. The model is put in
+evaluation mode, gradients are disabled, and no weights are trained or fitted.
+
+The two variants use one extraction rule:
+
+- Primary bare input: the canonical normalized word alone, e.g. `sleep`.
+- Prespecified carrier robustness input: exactly `The word is sleep.` using the
+  sole fixed template `The word is {normalized_word}.`.
+- Representation: final transformer-layer hidden states for only the target
+  word tokens. Fast-tokenizer character offsets and the predetermined target
+  character span recover those tokens deterministically. Carrier words and
+  sentence-level pooling are excluded.
+- If a word or multiword item yields multiple WordPiece tokens, their target
+  vectors are averaged arithmetically. `[CLS]`, `[SEP]`, padding, punctuation
+  outside the target, and every other special/non-target token are excluded.
+- Each 768-dimensional pooled float32 vector is L2-normalized at cache load.
+  Similarity is the cosine (normalized dot product) of two vectors from the
+  same variant. Bare and carrier vectors are stored separately and are never
+  averaged, weighted, tuned, or combined.
+
+Bare encoding is permanently the primary Space 4 representation because the
+experimental stimuli are isolated words and it adds the fewest semantic
+assumptions. The carrier representation is a prespecified robustness analysis.
+This designation is not selected or changed using RMSE, human-memory
+correlations, false recall, false recognition, or any other outcome.
+
+The DistilBERT model, final-hidden-layer extraction, and equal arithmetic-mean
+pooling across target subtokens are fixed reproducible implementation choices
+made independently of false-recall and false-recognition outcomes. They are
+reasonable choices, but none is claimed to be uniquely scientifically
+privileged. Using one prespecified neutral carrier prevents post-hoc template
+optimization; it does not establish robustness to every possible contextual
+framing.
+
+Canonical coverage is complete in both variants: 779/779 unique vocabulary
+items, 825/825 study rows, 55/55 critical lures, and 825/825 DRM study-word/lure
+pairs; there are no tokenization failures. Across the 779 within-word
+bare/carrier comparisons, cosine similarity has mean 0.688985, median 0.690163,
+population SD 0.082687, minimum 0.345878, and maximum 0.941850. Across all 825
+canonical DRM pairs, bare and carrier similarity scores have Pearson
+correlation 0.720513. These comparison statistics use no recall or recognition
+outcomes.
+
+The committed 4,452,882-byte cache contains only the 779 required words in two
+`(779, 768)` matrices, not model weights. Its SHA-256 and full extraction
+metadata are verified by the loader. Regeneration downloads the pinned model
+only into ignored storage and reads only `list`, `position`, and `word` from
+Appendix A and `critical_item` from Appendix B:
+
+```bash
+.venv/bin/python -m pip install -r requirements-transformer.txt
+.venv/bin/python -m tools.cache_transformer_embeddings
+```
+
+The authoritative commands and unabridged provenance are in
+`data/transformer/README.md` and `data/transformer/metadata.json`. Source-data
+validation may inspect outcomes independently; representation construction,
+normalization, model/template selection, missing-value handling, coverage, and
+primary designation do not.
+
 ## Coverage command
 
 Run any implemented space or all of them without invoking the memory model:

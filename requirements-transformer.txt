@@ -1,0 +1,3 @@
+# Only needed to regenerate the committed Space 4 cache; normal tests are offline.
+torch==2.8.0
+transformers==4.57.6

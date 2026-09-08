@@ -1,0 +1,108 @@
+{
+  "agreement": {
+    "drm_pairs_in_both": 825,
+    "drm_pairwise_similarity_correlation": 0.7205126133035288,
+    "vocabulary_items_in_both": 779,
+    "within_word_cosine_max": 0.9418497225695839,
+    "within_word_cosine_mean": 0.6889846996424134,
+    "within_word_cosine_median": 0.6901632019515482,
+    "within_word_cosine_min": 0.3458783303079972,
+    "within_word_cosine_sd": 0.08268733026900678
+  },
+  "agreement_file": {
+    "file": "agreement.csv",
+    "rows": 779,
+    "sha256": "ec82fda3e010e36fc5380aebb4995805616fe6e4ddc80319fa8043de900ce0a9"
+  },
+  "cache": {
+    "bare_shape": [
+      779,
+      768
+    ],
+    "carrier_shape": [
+      779,
+      768
+    ],
+    "file": "required_vectors.npz",
+    "sha256": "85f451acddc935b4a81a42d2cfb75bad7ffc66e922f1a6dd869c6349f5e48be1",
+    "size_bytes": 4452882,
+    "vocabulary_count": 779
+  },
+  "coverage": {
+    "bare": {
+      "critical_lures": 55,
+      "drm_pairs": 825,
+      "failures": [],
+      "represented_critical_lures": 55,
+      "represented_drm_pairs": 825,
+      "represented_study_rows": 825,
+      "represented_words": 779,
+      "study_rows": 825,
+      "total_vocabulary_words": 779
+    },
+    "carrier": {
+      "critical_lures": 55,
+      "drm_pairs": 825,
+      "failures": [],
+      "represented_critical_lures": 55,
+      "represented_drm_pairs": 825,
+      "represented_study_rows": 825,
+      "represented_words": 779,
+      "study_rows": 825,
+      "total_vocabulary_words": 779
+    },
+    "complete": true,
+    "space_name": "distilbert_bare_and_carrier"
+  },
+  "coverage_file": {
+    "file": "coverage.csv",
+    "sha256": "00ed938408f29a3215d2a175eb282eb1d76b90de91191f066e9a5889981b6913"
+  },
+  "creation_command": "/Users/diyagupta/Documents/GitHub/drm-similarity-memory/.venv/bin/python /Users/diyagupta/Documents/GitHub/drm-similarity-memory/tools/cache_transformer_embeddings.py --batch-size 32",
+  "creation_date": "2026-09-07",
+  "extraction": {
+    "bare_input": "{normalized_word}",
+    "carrier_template": "The word is {normalized_word}.",
+    "carrier_uses_target_tokens_only": true,
+    "dimensions": 768,
+    "layer": "last_hidden_state (final DistilBERT transformer layer)",
+    "multi_subword_treatment": "mean",
+    "normalization": "L2-normalized at cache load before cosine dot product",
+    "pooling": "arithmetic mean of target-word subword token vectors",
+    "special_tokens_excluded": true,
+    "stored_dtype": "float32",
+    "target_recovery": "fast-tokenizer character offsets overlapping the known target span"
+  },
+  "libraries": {
+    "torch": "2.8.0",
+    "transformers": "4.57.6"
+  },
+  "model": {
+    "approved_model_previously_present": false,
+    "identifier": "distilbert/distilbert-base-uncased",
+    "license": "Apache-2.0",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "scientifically_confirmed_choice": false,
+    "source_url": "https://huggingface.co/distilbert/distilbert-base-uncased"
+  },
+  "primary_representation": {
+    "fixed_independently_of_outcomes": true,
+    "reason": "DRM stimuli are isolated study words; bare encoding introduces the fewest additional semantic assumptions. Carrier encoding is a prespecified robustness check.",
+    "variant": "bare"
+  },
+  "source_columns": {
+    "appendix_a": [
+      "list",
+      "position",
+      "word"
+    ],
+    "appendix_b": [
+      "critical_item"
+    ],
+    "outcomes_used": false
+  },
+  "source_data": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"
+  }
+}

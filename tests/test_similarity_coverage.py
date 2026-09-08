@@ -8,6 +8,7 @@ from pathlib import Path
 
 from tools.audit_similarity_coverage import (
     audit_bas,
+    audit_transformer_space,
     audit_vector_space,
     build_canonical_vocabulary,
     build_missing_rows,
@@ -40,6 +41,13 @@ class SimilarityCoverageTests(unittest.TestCase):
             ROOT / "data/embeddings/coverage.csv",
             ROOT / "data/embeddings/metadata.json",
             "model",
+        )
+        cls.transformer = audit_transformer_space(
+            cls.vocabulary,
+            ROOT / "data/transformer/required_vectors.npz",
+            ROOT / "data/transformer/metadata.json",
+            APPENDIX_A,
+            APPENDIX_B,
         )
 
     def test_canonical_vocabulary_counts_and_order_independence(self) -> None:
@@ -84,7 +92,12 @@ class SimilarityCoverageTests(unittest.TestCase):
     def test_missing_output_has_no_duplicate_rows(self) -> None:
         rows = build_missing_rows(
             self.vocabulary,
-            {"bas_usf": self.bas, "lsa_tasa": self.lsa, "static_glove": self.static},
+            {
+                "bas_usf": self.bas,
+                "lsa_tasa": self.lsa,
+                "static_glove": self.static,
+                "transformer": self.transformer,
+            },
         )
         keys = [tuple(row.items()) for row in rows]
         self.assertEqual(len(keys), len(set(keys)))
@@ -95,6 +108,19 @@ class SimilarityCoverageTests(unittest.TestCase):
         ]
         self.assertEqual(len(missing_words), len(set(missing_words)))
         self.assertEqual(len(missing_words), 107)
+
+    def test_transformer_space_has_complete_two_variant_coverage(self) -> None:
+        self.assertEqual(self.transformer["required_words"], 779)
+        self.assertEqual(self.transformer["covered_words"], 779)
+        self.assertEqual(self.transformer["required_pairs"], 825)
+        self.assertEqual(self.transformer["covered_pairs"], 825)
+        self.assertFalse(self.transformer["missing_words"])
+        self.assertFalse(self.transformer["missing_pair_rows"])
+        for variant in (self.transformer["bare"], self.transformer["carrier"]):
+            self.assertEqual(variant.represented_study_rows, 825)
+            self.assertEqual(variant.represented_critical_lures, 55)
+            self.assertEqual(variant.represented_drm_pairs, 825)
+            self.assertFalse(variant.failures)
 
     def test_coverage_proportions_are_bounded(self) -> None:
         for covered, required in (

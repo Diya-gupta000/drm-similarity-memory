@@ -4,6 +4,33 @@ Unless otherwise noted, files listed here were downloaded on **2026-08-16**
 and preserved under their original filenames without cleaning,
 transformation, merging, column renaming, analysis, or modeling.
 
+## DistilBERT transformer embeddings (Space 4)
+
+- **Resource:** `distilbert/distilbert-base-uncased`
+- **Provider:** Hugging Face model repository; pretrained DistilBERT model
+- **Exact revision:** `12040accade4e8a0f71eabdb258fecc2e7e948be`
+- **Project role:** Frozen transformer-derived representational geometry for
+  Space 4, not a source of false-memory outcomes or a behavioral LLM test
+- **Generation software:** `transformers==4.57.6`, `torch==2.8.0`
+- **Local handling:** The pinned model weights remain outside Git under ignored
+  `data/transformer/.cache/`. Install `requirements-transformer.txt` and run
+  `.venv/bin/python -m tools.cache_transformer_embeddings` to regenerate the
+  compact project cache.
+- **Committed artifact:** `data/transformer/required_vectors.npz` contains only
+  the sorted 779-word project vocabulary and separate bare and carrier float32
+  matrices of shape `(779, 768)`. Its SHA-256 is
+  `85f451acddc935b4a81a42d2cfb75bad7ffc66e922f1a6dd869c6349f5e48be1`.
+- **Representations:** The isolated bare word is the prespecified primary
+  representation. Target tokens from the single fixed neutral carrier
+  `The word is {target}.` form the prespecified robustness representation.
+- **Extraction and similarity:** Final-hidden-layer vectors are retained for
+  target tokens only. Multiple target subtokens are pooled by an equal
+  arithmetic mean. Cosine similarity is computed after L2 normalization.
+- **Selection boundary:** Model, layer, and pooling are fixed reproducible
+  implementation choices made independently of false-recall and
+  false-recognition outcomes; they are not claimed to be uniquely
+  scientifically privileged.
+
 ## GloVe 6B static word embeddings
 
 - **Resource:** GloVe 6B, 300-dimensional vectors
