@@ -12,13 +12,22 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from similarity import BASSpace, BareTransformerSpace, GloVeSpace, LSASpace
+from similarity import (
+    BASSpace,
+    BareTransformerSpace,
+    GloVeSpace,
+    LSASpace,
+    PhonologicalSpace,
+)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "space", choices=("bas", "lsa", "glove", "transformer", "all"), nargs="?", default="all"
+        "space",
+        choices=("bas", "lsa", "glove", "transformer", "phonological", "all"),
+        nargs="?",
+        default="all",
     )
     args = parser.parse_args()
     spaces = {
@@ -26,6 +35,7 @@ def main() -> None:
         "lsa": LSASpace,
         "glove": GloVeSpace,
         "transformer": BareTransformerSpace,
+        "phonological": PhonologicalSpace,
     }
     selected = spaces if args.space == "all" else {args.space: spaces[args.space]}
     reports = {

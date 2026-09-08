@@ -175,6 +175,22 @@ validation may inspect outcomes independently; representation construction,
 normalization, model/template selection, missing-value handling, coverage, and
 primary designation do not.
 
+## Space 5: normalized phoneme edit distance
+
+`PhonologicalSpace` represents each word with the stress-stripped primary
+ARPAbet sequence in `data/phonemes.csv`. It computes unit-cost, token-level
+Levenshtein distance and maps it to similarity as `1 - d/max(n, m)`, where
+`n` and `m` are the two phoneme-sequence lengths. The score is symmetric and
+bounded from zero to one. Alternate pronunciations remain recorded in the
+source file but are not selected post hoc; the first CMUdict pronunciation is
+the prespecified primary form. Missing transcriptions are unscoreable and are
+not guessed, composed, or imputed.
+
+Canonical coverage is 820/825 studied-word rows and 55/55 critical lures. The
+five unavailable row occurrences are `United States` twice and `Air Force`,
+`New York`, and `springy` once each. The reproducible 10-probe nearest-neighbor
+face-validity check is logged in `data/qc/phonological_neighbors.md`.
+
 ## Coverage command
 
 Run any implemented space or all of them without invoking the memory model:

@@ -216,9 +216,17 @@ with arithmetic-mean pooling across multiple subtokens.
 
 ## Phonological
 
-Status: **not auditable**. The repository has no selected pronunciation or
-transcription resource and no implemented tokenization or similarity mapping.
-No pronunciation is guessed and no text-to-speech substitute is used.
+- Resource: CMUdict via cmudict 1.1.1 (`data/phonemes.csv`)
+- Required unique words: 779
+- Covered unique words: 775
+- Missing unique words: 4
+- Coverage: 99.49%
+- Multiple-pronunciation words (all variants retained): 74
+- Lookup-normalized words: 13
+- Missing unique words: `Air Force`, `New York`, `springy`, `United States`
+
+This section audits transcription availability for the implemented normalized
+phoneme edit-distance space; no pronunciation is guessed.
 
 ## Cross-space summary
 
@@ -233,16 +241,16 @@ No pronunciation is guessed and no text-to-speech substitute is used.
 | Transformer bare (primary) | lure/list pairs | 825 | 825 | 0 | 100.00% |
 | Transformer carrier (robustness) | unique words | 779 | 779 | 0 | 100.00% |
 | Transformer carrier (robustness) | lure/list pairs | 825 | 825 | 0 | 100.00% |
-| Phonological | unavailable | n/a | n/a | n/a | n/a |
+| Phonological | unique words | 779 | 775 | 4 | 99.49% |
 
-Across the four auditable spaces only:
+Across the five auditable spaces only:
 
-- Missing in exactly one available space: `alien`, `almonds`, `anthem`, `arachnid`, `barge`, `bears`, `Bic`, `billows`, `boards`, `bottles`, `charred`, `checkered`, `Chicago`, `chilly`, `chops`, `clouds`, `coarse`, `coaster`, `combat`, `courts`, `creepy`, `crowded`, `cuffs`, `debris`, `den`, `dolls`, `downy`, `elastic`, `elevate`, `emblem`, `feelers`, `feline`, `flames`, `Ford`, `foreigner`, `furnace`, `goblet`, `Gulliver`, `hatred`, `herbs`, `hesitant`, `homely`, `immigrant`, `infantry`, `ire`, `jagged`, `jersey`, `John`, `Jonathan`, `landfill`, `latex`, `lethargic`, `listless`, `lovely`, `lungs`, `mane`, `measuring`, `metropolis`, `Mississippi`, `molehill`, `nostril`, `pendant`, `polo`, `raised`, `reek`, `reign`, `resilient`, `riders`, `ripe`, `robust`, `rocking`, `rubbish`, `rugged`, `salts`, `sauerkraut`, `scraps`, `sedan`, `sewage`, `sewing`, `shooter`, `shrill`, `slaw`, `sleeves`, `sluggish`, `soles`, `springy`, `stein`, `streets`, `subjects`, `supreme`, `sweeper`, `swivel`, `tamer`, `tarantula`, `urban`, `vigor`, `vines`, `whiff`, `wing`, `wrath`
-- Missing in multiple available spaces: `Air Force`, `New York`, `United States`
+- Missing in exactly one available space: `alien`, `almonds`, `anthem`, `arachnid`, `barge`, `bears`, `Bic`, `billows`, `boards`, `bottles`, `charred`, `checkered`, `Chicago`, `chilly`, `chops`, `clouds`, `coarse`, `coaster`, `combat`, `courts`, `creepy`, `crowded`, `cuffs`, `debris`, `den`, `dolls`, `downy`, `elastic`, `elevate`, `emblem`, `feelers`, `feline`, `flames`, `Ford`, `foreigner`, `furnace`, `goblet`, `Gulliver`, `hatred`, `herbs`, `hesitant`, `homely`, `immigrant`, `infantry`, `ire`, `jagged`, `jersey`, `John`, `Jonathan`, `landfill`, `latex`, `lethargic`, `listless`, `lovely`, `lungs`, `mane`, `measuring`, `metropolis`, `Mississippi`, `molehill`, `nostril`, `pendant`, `polo`, `raised`, `reek`, `reign`, `resilient`, `riders`, `ripe`, `robust`, `rocking`, `rubbish`, `rugged`, `salts`, `sauerkraut`, `scraps`, `sedan`, `sewage`, `sewing`, `shooter`, `shrill`, `slaw`, `sleeves`, `sluggish`, `soles`, `stein`, `streets`, `subjects`, `supreme`, `sweeper`, `swivel`, `tamer`, `tarantula`, `urban`, `vigor`, `vines`, `whiff`, `wing`, `wrath`
+- Missing in multiple available spaces: `Air Force`, `New York`, `springy`, `United States`
 - Missing in all available spaces: None
 
-These categories must be regenerated after unavailable spaces acquire frozen
-resources; unavailable spaces are not treated as either covered or missing.
+These categories cover all five currently audited spaces and must be
+regenerated if another representation is added.
 
 ## Missing-word policy analysis
 

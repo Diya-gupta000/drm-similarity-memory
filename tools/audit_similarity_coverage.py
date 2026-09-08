@@ -278,6 +278,38 @@ def audit_transformer_space(
     }
 
 
+def audit_phonemes(vocabulary: CanonicalVocabulary, phoneme_csv: Path) -> dict:
+    """Audit the prepared one-row-per-word pronunciation dataset."""
+    rows = _read_csv(phoneme_csv)
+    observed = {normalize_word(row["word"]): row for row in rows}
+    if len(rows) != len(observed) or set(observed) != set(vocabulary.all_words):
+        raise CoverageAuditError("phoneme rows differ from the canonical vocabulary")
+    allowed = {"exact", "multiple_pronunciations", "normalization_required", "missing"}
+    if {row["status"] for row in rows} - allowed:
+        raise CoverageAuditError("phoneme data contains an unexpected status")
+    missing_words = frozenset(
+        word for word, row in observed.items() if row["status"] == "missing"
+    )
+    for word, row in observed.items():
+        if word not in missing_words and not row["pronunciation"]:
+            raise CoverageAuditError("scoreable phoneme row has no pronunciation")
+    return {
+        "resource": "CMUdict via cmudict 1.1.1",
+        "required_words": len(vocabulary.all_words),
+        "covered_words": len(vocabulary.all_words) - len(missing_words),
+        "missing_words": missing_words,
+        "word_missing_reason": "no exact CMUdict entry under the documented lookup policy",
+        "multiple_words": frozenset(
+            word for word, row in observed.items()
+            if row["status"] == "multiple_pronunciations"
+        ),
+        "normalized_words": frozenset(
+            word for word, row in observed.items()
+            if row["status"] == "normalization_required"
+        ),
+    }
+
+
 def role_for(word: str, vocabulary: CanonicalVocabulary) -> str:
     in_studied = word in vocabulary.studied_words
     in_lures = word in vocabulary.lure_words
@@ -334,12 +366,14 @@ def render_report(
     lsa: dict,
     static: dict,
     transformer: dict,
+    phonological: dict,
 ) -> str:
     missing_by_space = {
         "BAS": set(bas["missing_words"]),
         "LSA": set(lsa["missing_words"]),
         "Static embeddings": set(static["missing_words"]),
         "Transformer embeddings": set(transformer["missing_words"]),
+        "Phonological": set(phonological["missing_words"]),
     }
     frequency = Counter(word for words in missing_by_space.values() for word in words)
     exactly_one = sorted(word for word, count in frequency.items() if count == 1)
@@ -455,9 +489,17 @@ with arithmetic-mean pooling across multiple subtokens.
 
 ## Phonological
 
-Status: **not auditable**. The repository has no selected pronunciation or
-transcription resource and no implemented tokenization or similarity mapping.
-No pronunciation is guessed and no text-to-speech substitute is used.
+- Resource: {phonological['resource']} (`data/phonemes.csv`)
+- Required unique words: {phonological['required_words']}
+- Covered unique words: {phonological['covered_words']}
+- Missing unique words: {len(phonological['missing_words'])}
+- Coverage: {_percent(phonological['covered_words'], phonological['required_words'])}
+- Multiple-pronunciation words (all variants retained): {len(phonological['multiple_words'])}
+- Lookup-normalized words: {len(phonological['normalized_words'])}
+- Missing unique words: {names(sorted(phonological['missing_words']))}
+
+This section audits transcription availability for the implemented normalized
+phoneme edit-distance space; no pronunciation is guessed.
 
 ## Cross-space summary
 
@@ -472,16 +514,16 @@ No pronunciation is guessed and no text-to-speech substitute is used.
 | Transformer bare (primary) | lure/list pairs | {transformer['bare'].drm_pairs} | {transformer['bare'].represented_drm_pairs} | {transformer['bare'].drm_pairs - transformer['bare'].represented_drm_pairs} | {_percent(transformer['bare'].represented_drm_pairs, transformer['bare'].drm_pairs)} |
 | Transformer carrier (robustness) | unique words | {transformer['carrier'].total_vocabulary_words} | {transformer['carrier'].represented_words} | {len(transformer['carrier'].failures)} | {_percent(transformer['carrier'].represented_words, transformer['carrier'].total_vocabulary_words)} |
 | Transformer carrier (robustness) | lure/list pairs | {transformer['carrier'].drm_pairs} | {transformer['carrier'].represented_drm_pairs} | {transformer['carrier'].drm_pairs - transformer['carrier'].represented_drm_pairs} | {_percent(transformer['carrier'].represented_drm_pairs, transformer['carrier'].drm_pairs)} |
-| Phonological | unavailable | n/a | n/a | n/a | n/a |
+| Phonological | unique words | {phonological['required_words']} | {phonological['covered_words']} | {len(phonological['missing_words'])} | {_percent(phonological['covered_words'], phonological['required_words'])} |
 
-Across the four auditable spaces only:
+Across the five auditable spaces only:
 
 - Missing in exactly one available space: {names(exactly_one)}
 - Missing in multiple available spaces: {names(multiple)}
 - Missing in all available spaces: {names(all_available)}
 
-These categories must be regenerated after unavailable spaces acquire frozen
-resources; unavailable spaces are not treated as either covered or missing.
+These categories cover all five currently audited spaces and must be
+regenerated if another representation is added.
 
 ## Missing-word policy analysis
 
@@ -577,6 +619,7 @@ def main() -> None:
         type=Path,
         default=Path("data/transformer/metadata.json"),
     )
+    parser.add_argument("--phonemes", type=Path, default=Path("data/phonemes.csv"))
     parser.add_argument("--report", type=Path, default=Path("data/qc/coverage.md"))
     parser.add_argument(
         "--missing-csv", type=Path, default=Path("data/qc/coverage_missing.csv")
@@ -598,6 +641,7 @@ def main() -> None:
         args.appendix_a,
         args.appendix_b,
     )
+    phonological = audit_phonemes(vocabulary, args.phonemes)
     missing_rows = build_missing_rows(
         vocabulary,
         {
@@ -605,11 +649,13 @@ def main() -> None:
             "lsa_tasa": lsa,
             "static_glove": static,
             "transformer": transformer,
+            "phonological_cmudict": phonological,
         },
     )
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(
-        render_report(vocabulary, bas, lsa, static, transformer), encoding="utf-8"
+        render_report(vocabulary, bas, lsa, static, transformer, phonological),
+        encoding="utf-8",
     )
     write_missing_csv(args.missing_csv, missing_rows)
     print(

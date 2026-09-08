@@ -8,6 +8,7 @@ from pathlib import Path
 
 from tools.audit_similarity_coverage import (
     audit_bas,
+    audit_phonemes,
     audit_transformer_space,
     audit_vector_space,
     build_canonical_vocabulary,
@@ -49,6 +50,7 @@ class SimilarityCoverageTests(unittest.TestCase):
             APPENDIX_A,
             APPENDIX_B,
         )
+        cls.phonological = audit_phonemes(cls.vocabulary, ROOT / "data/phonemes.csv")
 
     def test_canonical_vocabulary_counts_and_order_independence(self) -> None:
         self.assertEqual(len(self.vocabulary.studied_rows), 825)
@@ -97,6 +99,7 @@ class SimilarityCoverageTests(unittest.TestCase):
                 "lsa_tasa": self.lsa,
                 "static_glove": self.static,
                 "transformer": self.transformer,
+                "phonological_cmudict": self.phonological,
             },
         )
         keys = [tuple(row.items()) for row in rows]
@@ -107,7 +110,7 @@ class SimilarityCoverageTests(unittest.TestCase):
             if row["item_kind"] == "unique_word"
         ]
         self.assertEqual(len(missing_words), len(set(missing_words)))
-        self.assertEqual(len(missing_words), 107)
+        self.assertEqual(len(missing_words), 111)
 
     def test_transformer_space_has_complete_two_variant_coverage(self) -> None:
         self.assertEqual(self.transformer["required_words"], 779)
@@ -132,6 +135,15 @@ class SimilarityCoverageTests(unittest.TestCase):
         ):
             self.assertGreaterEqual(covered / required, 0)
             self.assertLessEqual(covered / required, 1)
+
+    def test_phoneme_coverage_uses_canonical_vocabulary(self) -> None:
+        self.assertEqual(self.phonological["required_words"], 779)
+        self.assertEqual(self.phonological["covered_words"], 775)
+        self.assertEqual(
+            self.phonological["missing_words"],
+            {"air force", "new york", "springy", "united states"},
+        )
+        self.assertEqual(len(self.phonological["multiple_words"]), 74)
 
     def test_frozen_v1_files_retain_release_hashes(self) -> None:
         for filename, expected in EXPECTED_V1_HASHES.items():
