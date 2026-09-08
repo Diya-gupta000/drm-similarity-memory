@@ -1,4 +1,4 @@
-"""Exploratory transformer/LLM false-memory behavior comparison.
+"""Exploratory transformer/LLM behavioral false-memory experiment.
 
 This possible extension compares model behavior with human DRM false memory.
 It is separate from transformer embeddings as a similarity representation and

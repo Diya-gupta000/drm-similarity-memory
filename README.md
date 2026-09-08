@@ -15,17 +15,18 @@ settle its aggregation or calibration details. Recall and recognition remain
 separate continuous outcomes, evaluated with prespecified RMSE, MAE, Pearson
 correlation, and Spearman correlation.
 
-The common representation layer and its first three independently callable
+The common representation layer and its first four independently callable
 spaces are implemented: USF backward associative strength (BAS), a public
 pretrained 300-dimensional TASA LSA space, and GloVe 6B 300d as the primary
-static word-embedding space. See
+static word-embedding space, plus bare and neutral-carrier target-token
+DistilBERT embeddings for Space 4. See
 [`docs/similarity_spaces.md`](docs/similarity_spaces.md) for directionality,
 coverage, provenance, and usage. Later representation stubs remain separate.
 This is a continuous prediction project, not a classification task. An MLP is
 not part of the confirmatory model.
 
-Similarity weighting and a comparison with transformer/LLM false-memory
-behavior are separate exploratory extensions. Neither changes the primary
+Similarity weighting and a transformer/LLM behavioral false-memory experiment
+are separate exploratory extensions. Neither changes the primary
 human-memory question or its fixed equation, and neither is implemented here.
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
@@ -40,6 +41,8 @@ for module responsibilities and implementation status.
 - `data/verified/` contains the promoted verified copies.
 - `data/embeddings/` contains the compact GloVe artifact and its provenance and
   coverage records.
+- `data/transformer/` contains the compact two-variant Space 4 artifact,
+  provenance, coverage, and outcome-free geometry comparison.
 - `data/bas/` and `data/lsa/` contain compact, provenance-recorded artifacts
   for the implemented BAS and TASA LSA spaces.
 - `data/qc/` contains reconciliation and quality-control evidence.

@@ -104,7 +104,7 @@ single-representation baselines, and must not be presented as the primary
 comparison. `models/weighting.py` and `experiments/weighting_feasibility.py`
 reserve this scope; no weighting model is implemented.
 
-A transformer/LLM false-memory behavior comparison is also exploratory. It is
+A transformer/LLM behavioral false-memory experiment is also exploratory. It is
 distinct from using transformer embeddings as a similarity representation for
 the primary human analysis. `experiments/transformer_comparison.py` reserves
 that extension and must not replace, tune, or contaminate the human outcomes.

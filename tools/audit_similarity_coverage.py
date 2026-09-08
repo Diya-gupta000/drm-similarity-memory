@@ -6,9 +6,16 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from similarity import BareTransformerSpace
 
 
 EXPECTED_STUDIED_ROWS = 825
@@ -218,6 +225,59 @@ def audit_vector_space(
     }
 
 
+def audit_transformer_space(
+    vocabulary: CanonicalVocabulary,
+    cache_path: Path,
+    metadata_path: Path,
+    appendix_a: Path,
+    appendix_b: Path,
+) -> dict:
+    """Reuse Space 4's verified two-variant coverage implementation."""
+    space = BareTransformerSpace(cache_path, metadata_path=metadata_path)
+    report = space.coverage_report(appendix_a, appendix_b)
+    if set(space.vocabulary) != set(vocabulary.all_words):
+        raise CoverageAuditError("transformer cache vocabulary differs from frozen data")
+    if (
+        report.bare.total_vocabulary_words != len(vocabulary.all_words)
+        or report.carrier.total_vocabulary_words != len(vocabulary.all_words)
+        or report.bare.study_rows != EXPECTED_STUDIED_ROWS
+        or report.carrier.study_rows != EXPECTED_STUDIED_ROWS
+        or report.bare.critical_lures != EXPECTED_LURES
+        or report.carrier.critical_lures != EXPECTED_LURES
+    ):
+        raise CoverageAuditError("transformer coverage totals differ from frozen data")
+    failures = set(report.bare.failures) | set(report.carrier.failures)
+    missing_pair_rows = []
+    for row in vocabulary.studied_rows:
+        studied_word = normalize_word(row["word"])
+        critical_lure = normalize_word(row["list"])
+        if studied_word in failures or critical_lure in failures:
+            missing_pair_rows.append(
+                {
+                    "list": row["list"],
+                    "position": row["position"],
+                    "source_token": row["word"],
+                    "pair_missing_reason": "unavailable in at least one transformer variant",
+                }
+            )
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    return {
+        "resource": (
+            f"{metadata['model']['identifier']} at revision "
+            f"{metadata['model']['revision']}"
+        ),
+        "bare": report.bare,
+        "carrier": report.carrier,
+        "required_words": len(vocabulary.all_words),
+        "covered_words": len(vocabulary.all_words) - len(failures),
+        "missing_words": frozenset(failures),
+        "word_missing_reason": "unavailable in at least one transformer variant",
+        "required_pairs": EXPECTED_STUDIED_ROWS,
+        "covered_pairs": EXPECTED_STUDIED_ROWS - len(missing_pair_rows),
+        "missing_pair_rows": missing_pair_rows,
+    }
+
+
 def audit_phonemes(vocabulary: CanonicalVocabulary, phoneme_csv: Path) -> dict:
     """Audit the prepared one-row-per-word pronunciation dataset."""
     rows = _read_csv(phoneme_csv)
@@ -301,12 +361,18 @@ def build_missing_rows(vocabulary: CanonicalVocabulary, spaces: dict[str, dict])
 
 
 def render_report(
-    vocabulary: CanonicalVocabulary, bas: dict, lsa: dict, static: dict, phonological: dict
+    vocabulary: CanonicalVocabulary,
+    bas: dict,
+    lsa: dict,
+    static: dict,
+    transformer: dict,
+    phonological: dict,
 ) -> str:
     missing_by_space = {
         "BAS": set(bas["missing_words"]),
         "LSA": set(lsa["missing_words"]),
         "Static embeddings": set(static["missing_words"]),
+        "Transformer embeddings": set(transformer["missing_words"]),
         "Phonological": set(phonological["missing_words"]),
     }
     frequency = Counter(word for words in missing_by_space.values() for word in words)
@@ -402,12 +468,24 @@ No missing multiword expression was split or composed.
 Multiword expressions remain OOV because the frozen lookup policy neither
 splits nor composes them. No spelling or phrase repair was attempted.
 
-## Contextual / LLM embeddings
+## Transformer embeddings
 
-Status: **not auditable**. Model, layer, pooling, prompt/context, tokenizer
-handling, and cached representations are explicitly unimplemented. Tokenizer
-acceptance alone would not establish that the project-defined representation
-can score a word. No coverage result is invented.
+Space 4 uses `{transformer['resource']}`. Bare-word embeddings are primary;
+target-token embeddings from the single fixed neutral carrier phrase are a
+prespecified robustness check. Both use final-hidden-layer target tokens only,
+with arithmetic-mean pooling across multiple subtokens.
+
+- Required unique vocabulary words: {transformer['bare'].total_vocabulary_words}
+- Bare represented words: {transformer['bare'].represented_words}
+- Carrier represented words: {transformer['carrier'].represented_words}
+- Bare study rows: {transformer['bare'].represented_study_rows}/{transformer['bare'].study_rows}
+- Carrier study rows: {transformer['carrier'].represented_study_rows}/{transformer['carrier'].study_rows}
+- Bare critical lures: {transformer['bare'].represented_critical_lures}/{transformer['bare'].critical_lures}
+- Carrier critical lures: {transformer['carrier'].represented_critical_lures}/{transformer['carrier'].critical_lures}
+- Bare DRM pairs: {transformer['bare'].represented_drm_pairs}/{transformer['bare'].drm_pairs}
+- Carrier DRM pairs: {transformer['carrier'].represented_drm_pairs}/{transformer['carrier'].drm_pairs}
+- Bare tokenization failures: {len(transformer['bare'].failures)}
+- Carrier tokenization failures: {len(transformer['carrier'].failures)}
 
 ## Phonological
 
@@ -420,8 +498,8 @@ can score a word. No coverage result is invented.
 - Lookup-normalized words: {len(phonological['normalized_words'])}
 - Missing unique words: {names(sorted(phonological['missing_words']))}
 
-This is a transcription-availability audit only. The phoneme edit-distance
-similarity and stress policy remain unimplemented; no pronunciation is guessed.
+This section audits transcription availability for the implemented normalized
+phoneme edit-distance space; no pronunciation is guessed.
 
 ## Cross-space summary
 
@@ -432,17 +510,20 @@ similarity and stress policy remain unimplemented; no pronunciation is guessed.
 | TASA LSA | lure/list pairs | {lsa['required_pairs']} | {lsa['covered_pairs']} | {len(lsa['missing_pair_rows'])} | {_percent(lsa['covered_pairs'], lsa['required_pairs'])} |
 | Static GloVe | unique words | {static['required_words']} | {static['covered_words']} | {len(static['missing_words'])} | {_percent(static['covered_words'], static['required_words'])} |
 | Static GloVe | lure/list pairs | {static['required_pairs']} | {static['covered_pairs']} | {len(static['missing_pair_rows'])} | {_percent(static['covered_pairs'], static['required_pairs'])} |
-| Contextual / LLM | unavailable | n/a | n/a | n/a | n/a |
+| Transformer bare (primary) | unique words | {transformer['bare'].total_vocabulary_words} | {transformer['bare'].represented_words} | {len(transformer['bare'].failures)} | {_percent(transformer['bare'].represented_words, transformer['bare'].total_vocabulary_words)} |
+| Transformer bare (primary) | lure/list pairs | {transformer['bare'].drm_pairs} | {transformer['bare'].represented_drm_pairs} | {transformer['bare'].drm_pairs - transformer['bare'].represented_drm_pairs} | {_percent(transformer['bare'].represented_drm_pairs, transformer['bare'].drm_pairs)} |
+| Transformer carrier (robustness) | unique words | {transformer['carrier'].total_vocabulary_words} | {transformer['carrier'].represented_words} | {len(transformer['carrier'].failures)} | {_percent(transformer['carrier'].represented_words, transformer['carrier'].total_vocabulary_words)} |
+| Transformer carrier (robustness) | lure/list pairs | {transformer['carrier'].drm_pairs} | {transformer['carrier'].represented_drm_pairs} | {transformer['carrier'].drm_pairs - transformer['carrier'].represented_drm_pairs} | {_percent(transformer['carrier'].represented_drm_pairs, transformer['carrier'].drm_pairs)} |
 | Phonological | unique words | {phonological['required_words']} | {phonological['covered_words']} | {len(phonological['missing_words'])} | {_percent(phonological['covered_words'], phonological['required_words'])} |
 
-Across the four auditable spaces only:
+Across the five auditable spaces only:
 
 - Missing in exactly one available space: {names(exactly_one)}
 - Missing in multiple available spaces: {names(multiple)}
 - Missing in all available spaces: {names(all_available)}
 
-These categories must be regenerated after the contextual space acquires a
-frozen resource; unavailable spaces are not treated as either covered or missing.
+These categories cover all five currently audited spaces and must be
+regenerated if another representation is added.
 
 ## Missing-word policy analysis
 
@@ -472,8 +553,8 @@ after the unavailable spaces are audited.
 
 ## Proposed policy — REQUIRES STUDENT/MENTOR APPROVAL
 
-Do not adopt a final policy until the contextual resource is selected and
-audited and the phonological representation is finalized. On current evidence, pair exclusion is the
+Do not adopt a final policy until the remaining prespecified resources are
+selected and audited. On current evidence, pair exclusion is the
 most directly confounded with the proposed summed model, and floor imputation
 makes the strongest unsupported semantic assumption. The least biasing
 provisional choice is a **shared complete-list evaluation set across all five
@@ -487,7 +568,7 @@ LSA and GloVe each miss only 4/825 pairs ({_percent(4, 825)}) across the same
 {len({row['list'] for row in bas['missing_pairs']})}/55 lists
 ({_percent(len({row['list'] for row in bas['missing_pairs']}), 55)}), so BAS
 missingness is consequential rather than negligible. Approval is required
-after the remaining two spaces are auditable; no policy is implemented by
+after the remaining spaces are auditable; no policy is implemented by
 this audit.
 """
 
@@ -528,6 +609,16 @@ def main() -> None:
         type=Path,
         default=Path("data/embeddings/metadata.json"),
     )
+    parser.add_argument(
+        "--transformer-cache",
+        type=Path,
+        default=Path("data/transformer/required_vectors.npz"),
+    )
+    parser.add_argument(
+        "--transformer-metadata",
+        type=Path,
+        default=Path("data/transformer/metadata.json"),
+    )
     parser.add_argument("--phonemes", type=Path, default=Path("data/phonemes.csv"))
     parser.add_argument("--report", type=Path, default=Path("data/qc/coverage.md"))
     parser.add_argument(
@@ -543,6 +634,13 @@ def main() -> None:
     static = audit_vector_space(
         vocabulary, args.embedding_coverage, args.embedding_metadata, "model"
     )
+    transformer = audit_transformer_space(
+        vocabulary,
+        args.transformer_cache,
+        args.transformer_metadata,
+        args.appendix_a,
+        args.appendix_b,
+    )
     phonological = audit_phonemes(vocabulary, args.phonemes)
     missing_rows = build_missing_rows(
         vocabulary,
@@ -550,12 +648,14 @@ def main() -> None:
             "bas_usf": bas,
             "lsa_tasa": lsa,
             "static_glove": static,
+            "transformer": transformer,
             "phonological_cmudict": phonological,
         },
     )
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(
-        render_report(vocabulary, bas, lsa, static, phonological), encoding="utf-8"
+        render_report(vocabulary, bas, lsa, static, transformer, phonological),
+        encoding="utf-8",
     )
     write_missing_csv(args.missing_csv, missing_rows)
     print(

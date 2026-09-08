@@ -10,6 +10,7 @@ data/
     criterion/            additional published list-level criteria
     verified/             promoted verified tables
     embeddings/           versioned embedding subset and provenance
+    transformer/          Space 4 bare/carrier vectors and provenance
     qc/                   reconciliation and quality-control evidence
     entry1/, entry2/      independent transcriptions
     raw/                  ignored local source material
@@ -19,7 +20,7 @@ similarity/
     association.py        implemented USF BAS representation
     lsa.py                implemented pretrained TASA LSA representation
     static_embeddings.py  GloVe/static-vector similarity
-    transformer_embeddings.py
+    transformer_embeddings.py  implemented Space 4 bare/carrier cache
     phonological.py        normalized phoneme edit-distance similarity
     orthographic.py
 
@@ -45,9 +46,11 @@ docs/                     current plan and architecture documentation
 ```
 
 The common similarity contract, USF BAS, pretrained TASA LSA, GloVe 6B 300d,
-and normalized phonological spaces are implemented. The remaining
-representation, model, evaluation, and experiment files are importable
-documentation stubs.
+and DistilBERT Space 4 and normalized phonological representations are
+implemented. Orthographic, model, evaluation, and experiment files remain
+importable documentation stubs. The implemented transformer representation
+supplies similarity geometry; `experiments/transformer_comparison.py`
+separately reserves a future transformer/LLM behavioral experiment.
 Similarity implementations calculate only representation scores and coverage;
 they do not fit the memory model, generate predictions, or inspect outcomes.
 
