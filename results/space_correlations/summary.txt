@@ -1,0 +1,28 @@
+Raw pairs: 825 (55 lists × 15 positions)
+Common-support N: 721
+
+              total_expected_pairs  scoreable  missing  percent_coverage
+space                                                                   
+bas                            825        723      102         87.636364
+lsa                            825        821        4         99.515152
+glove                          825        821        4         99.515152
+transformer                    825        825        0        100.000000
+phonological                   825        820        5         99.393939
+
+                   bas       lsa     glove  transformer  phonological
+bas           1.000000  0.406252  0.408722     0.265024     -0.022987
+lsa           0.406252  1.000000  0.491325     0.419721     -0.024493
+glove         0.408722  0.491325  1.000000     0.615358      0.062996
+transformer   0.265024  0.419721  0.615358     1.000000      0.041277
+phonological -0.022987 -0.024493  0.062996     0.041277      1.000000
+
+Strongest signed off-diagonal r: (0.615358199462779, 'glove', 'transformer')
+Lowest signed off-diagonal r: (-0.02449301320395217, 'lsa', 'phonological')
+Weakest absolute off-diagonal r: (-0.0229866036050226, 'bas', 'phonological')
+Maximum absolute common/pairwise correlation difference: 0.018103
+
+Only list, position, word, and critical_item source fields were selected. No behavioral outcomes were used.
+BAS is directional study word → lure; DistilBERT uses the prespecified bare variant.
+NA denotes an explicitly unscoreable pair, or an undefined correlation (fewer than two observations or constant scores).
+Rows are list-position occurrences, including repeated words. Correlations are descriptive; rows within lists need not be independent.
+Common support describes the retained subset. High correlation does not establish equivalent geometries.
