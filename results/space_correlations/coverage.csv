@@ -1,0 +1,6 @@
+space,total_expected_pairs,scoreable,missing,percent_coverage
+bas,825,723,102,87.6363636364
+lsa,825,821,4,99.5151515152
+glove,825,821,4,99.5151515152
+transformer,825,825,0,100
+phonological,825,820,5,99.3939393939
