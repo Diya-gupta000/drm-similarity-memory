@@ -1,0 +1,826 @@
+list,position,study_word,own_lure,cue_reported,own_explicit,own_fsg,own_source,other_expected,other_explicit,other_records,reported_other_mean,conditional_eligible,difference,passes_expected_direction,status
+Anger,1,mad,anger,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,2,fear,anger,True,True,0.02,Cue_Target_Pairs.D-F:7445,54,0,,NA,False,NA,NA,no_reported_other
+Anger,3,hate,anger,True,True,0.028,Cue_Target_Pairs.G-K:3104,54,1,cold=.011@Cue_Target_Pairs.G-K:3108,0.011,True,0.017,True,eligible_reported_only
+Anger,4,rage,anger,True,True,0.541,Cue_Target_Pairs.P-R:6423,54,0,,NA,False,NA,NA,no_reported_other
+Anger,5,temper,anger,True,True,0.182,Cue_Target_Pairs.T-Z:825,54,0,,NA,False,NA,NA,no_reported_other
+Anger,6,fury,anger,True,True,0.306,Cue_Target_Pairs.D-F:10401,54,1,soft=.014@Cue_Target_Pairs.D-F:10412,0.014,True,0.292,True,eligible_reported_only
+Anger,7,ire,anger,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,8,wrath,anger,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,9,happy,anger,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,10,fight,anger,True,True,0.034,Cue_Target_Pairs.D-F:7866,54,0,,NA,False,NA,NA,no_reported_other
+Anger,11,hatred,anger,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,12,mean,anger,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,13,calm,anger,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Anger,14,emotion,anger,True,False,NA,,54,1,sweet=.014@Cue_Target_Pairs.D-F:5047,0.014,False,NA,NA,own_unreported
+Anger,15,enrage,anger,True,True,0.243,Cue_Target_Pairs.D-F:5391,54,0,,NA,False,NA,NA,no_reported_other
+Army,1,Navy,army,True,True,0.543,Cue_Target_Pairs.L-O:6656,54,0,,NA,False,NA,NA,no_reported_other
+Army,2,soldier,army,True,True,0.287,Cue_Target_Pairs.S:4782,54,1,man=.027@Cue_Target_Pairs.S:4788,0.027,True,0.26,True,eligible_reported_only
+Army,3,United States,army,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Army,4,rifle,army,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Army,5,Air Force,army,True,True,0.133,Cue_Target_Pairs.A-B:1394,54,0,,NA,False,NA,NA,no_reported_other
+Army,6,draft,army,True,True,0.122,Cue_Target_Pairs.D-F:3534,54,2,cold=.020@Cue_Target_Pairs.D-F:3539; rough=.020@Cue_Target_Pairs.D-F:3541,0.02,True,0.102,True,eligible_reported_only
+Army,7,military,army,True,True,0.266,Cue_Target_Pairs.L-O:4697,54,1,man=.014@Cue_Target_Pairs.L-O:4710,0.014,True,0.252,True,eligible_reported_only
+Army,8,Marines,army,True,True,0.283,Cue_Target_Pairs.L-O:3195,54,0,,NA,False,NA,NA,no_reported_other
+Army,9,march,army,True,True,0.041,Cue_Target_Pairs.L-O:3133,54,0,,NA,False,NA,NA,no_reported_other
+Army,10,infantry,army,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Army,11,captain,army,True,True,0.014,Cue_Target_Pairs.C:630,54,0,,NA,False,NA,NA,no_reported_other
+Army,12,war,army,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Army,13,uniform,army,True,True,0.048,Cue_Target_Pairs.T-Z:4458,54,0,,NA,False,NA,NA,no_reported_other
+Army,14,pilot,army,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Army,15,combat,army,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Beautiful,1,ugly,beautiful,True,True,0.028,Cue_Target_Pairs.T-Z:4083,54,1,girl=.014@Cue_Target_Pairs.T-Z:4088,0.014,True,0.014,True,eligible_reported_only
+Beautiful,2,pretty,beautiful,True,True,0.095,Cue_Target_Pairs.P-R:4517,54,1,girl=.149@Cue_Target_Pairs.P-R:4516,0.149,True,-0.054,False,eligible_reported_only
+Beautiful,3,girls,beautiful,True,True,0.033,Cue_Target_Pairs.G-K:717,54,0,,NA,False,NA,NA,no_reported_other
+Beautiful,4,woman,beautiful,True,True,0.016,Cue_Target_Pairs.T-Z:7907,54,2,girl=.087@Cue_Target_Pairs.T-Z:7904; man=.595@Cue_Target_Pairs.T-Z:7902,0.341,True,-0.325,False,eligible_reported_only
+Beautiful,5,homely,beautiful,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Beautiful,6,lovely,beautiful,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Beautiful,7,nice,beautiful,True,False,NA,,54,1,sweet=.095@Cue_Target_Pairs.L-O:7129,0.095,False,NA,NA,own_unreported
+Beautiful,8,picture,beautiful,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Beautiful,9,lady,beautiful,True,True,0.01,Cue_Target_Pairs.L-O:140,54,2,girl=.036@Cue_Target_Pairs.L-O:135; man=.371@Cue_Target_Pairs.L-O:131,0.2035,True,-0.1935,False,eligible_reported_only
+Beautiful,10,mountain,beautiful,True,False,NA,,54,1,high=.020@Cue_Target_Pairs.L-O:5918,0.02,False,NA,NA,own_unreported
+Beautiful,11,snow,beautiful,True,False,NA,,54,2,cold=.199@Cue_Target_Pairs.S:4547; man=.019@Cue_Target_Pairs.S:4557,0.109,False,NA,NA,own_unreported
+Beautiful,12,scene,beautiful,True,True,0.024,Cue_Target_Pairs.S:831,54,0,,NA,False,NA,NA,no_reported_other
+Beautiful,13,music,beautiful,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Beautiful,14,day,beautiful,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Beautiful,15,gorgeous,beautiful,True,True,0.184,Cue_Target_Pairs.G-K:1268,54,2,girl=.059@Cue_Target_Pairs.G-K:1271; man=.033@Cue_Target_Pairs.G-K:1276,0.046,True,0.138,True,eligible_reported_only
+Bitter,1,sweet,bitter,True,True,0.02,Cue_Target_Pairs.S:8944,54,0,,NA,False,NA,NA,no_reported_other
+Bitter,2,sour,bitter,True,True,0.115,Cue_Target_Pairs.S:5139,54,1,sweet=.405@Cue_Target_Pairs.S:5138,0.405,True,-0.29,False,eligible_reported_only
+Bitter,3,taste,bitter,True,True,0.024,Cue_Target_Pairs.T-Z:472,54,2,smell=.142@Cue_Target_Pairs.T-Z:465; sweet=.071@Cue_Target_Pairs.T-Z:469,0.1065,True,-0.0825,False,eligible_reported_only
+Bitter,4,chocolate,bitter,True,False,NA,,54,1,sweet=.101@Cue_Target_Pairs.C:2509,0.101,False,NA,NA,own_unreported
+Bitter,5,rice,bitter,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,6,cold,bitter,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,7,lemon,bitter,True,False,NA,,54,2,car=.032@Cue_Target_Pairs.L-O:941; fruit=.045@Cue_Target_Pairs.L-O:939,0.0385,False,NA,NA,own_unreported
+Bitter,8,angry,bitter,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,9,hard,bitter,True,False,NA,,54,1,soft=.564@Cue_Target_Pairs.G-K:2931,0.564,False,NA,NA,own_unreported
+Bitter,10,mad,bitter,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,11,acid,bitter,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,12,almonds,bitter,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,13,herbs,bitter,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Bitter,14,grape,bitter,True,False,NA,,54,1,fruit=.110@Cue_Target_Pairs.G-K:1597,0.11,False,NA,NA,own_unreported
+Bitter,15,fruit,bitter,True,False,NA,,54,2,cup=.027@Cue_Target_Pairs.D-F:10123; sweet=.033@Cue_Target_Pairs.D-F:10122,0.03,False,NA,NA,own_unreported
+Black,1,white,black,True,True,0.655,Cue_Target_Pairs.T-Z:7366,54,0,,NA,False,NA,NA,no_reported_other
+Black,2,dark,black,True,True,0.111,Cue_Target_Pairs.D-F:278,54,1,cold=.017@Cue_Target_Pairs.D-F:282,0.017,True,0.094,True,eligible_reported_only
+Black,3,cat,black,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Black,4,charred,black,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Black,5,night,black,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Black,6,funeral,black,True,True,0.034,Cue_Target_Pairs.D-F:10291,54,0,,NA,False,NA,NA,no_reported_other
+Black,7,color,black,True,True,0.074,Cue_Target_Pairs.C:3847,54,0,,NA,False,NA,NA,no_reported_other
+Black,8,grief,black,True,False,NA,,54,1,anger=.012@Cue_Target_Pairs.G-K:1890,0.012,False,NA,NA,own_unreported
+Black,9,blue,black,True,True,0.028,Cue_Target_Pairs.A-B:6248,54,0,,NA,False,NA,NA,no_reported_other
+Black,10,death,black,True,True,0.016,Cue_Target_Pairs.D-F:484,54,1,wish=.024@Cue_Target_Pairs.D-F:482,0.024,True,-0.008,False,eligible_reported_only
+Black,11,ink,black,True,True,0.02,Cue_Target_Pairs.G-K:6249,54,1,pen=.695@Cue_Target_Pairs.G-K:6244,0.695,True,-0.675,False,eligible_reported_only
+Black,12,bottom,black,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Black,13,coal,black,True,True,0.288,Cue_Target_Pairs.C:3508,54,0,,NA,False,NA,NA,no_reported_other
+Black,14,brown,black,True,True,0.338,Cue_Target_Pairs.A-B:7699,54,0,,NA,False,NA,NA,no_reported_other
+Black,15,gray,black,True,True,0.365,Cue_Target_Pairs.G-K:1745,54,0,,NA,False,NA,NA,no_reported_other
+Bread,1,butter,bread,True,True,0.364,Cue_Target_Pairs.A-B:8396,54,0,,NA,False,NA,NA,no_reported_other
+Bread,2,food,bread,True,False,NA,,54,2,fruit=.017@Cue_Target_Pairs.D-F:9024; health=.022@Cue_Target_Pairs.D-F:9023,0.0195,False,NA,NA,own_unreported
+Bread,3,eat,bread,True,False,NA,,54,1,sleep=.017@Cue_Target_Pairs.D-F:4407,0.017,False,NA,NA,own_unreported
+Bread,4,sandwich,bread,True,True,0.067,Cue_Target_Pairs.S:380,54,1,cold=.015@Cue_Target_Pairs.S:394,0.015,True,0.052,True,eligible_reported_only
+Bread,5,rye,bread,True,True,0.791,Cue_Target_Pairs.P-R:9891,54,0,,NA,False,NA,NA,no_reported_other
+Bread,6,jam,bread,True,True,0.054,Cue_Target_Pairs.G-K:7169,54,2,music=.014@Cue_Target_Pairs.G-K:7176; sweet=.014@Cue_Target_Pairs.G-K:7178,0.014,True,0.04,True,eligible_reported_only
+Bread,7,milk,bread,True,True,0.012,Cue_Target_Pairs.L-O:4729,54,1,cold=.018@Cue_Target_Pairs.L-O:4727,0.018,True,-0.006,False,eligible_reported_only
+Bread,8,flour,bread,True,True,0.142,Cue_Target_Pairs.D-F:8636,54,0,,NA,False,NA,NA,no_reported_other
+Bread,9,jelly,bread,True,True,0.053,Cue_Target_Pairs.G-K:7311,54,2,soft=.021@Cue_Target_Pairs.G-K:7317; sweet=.021@Cue_Target_Pairs.G-K:7318,0.021,True,0.032,True,eligible_reported_only
+Bread,10,dough,bread,True,True,0.31,Cue_Target_Pairs.D-F:3409,54,0,,NA,False,NA,NA,no_reported_other
+Bread,11,crust,bread,True,True,0.243,Cue_Target_Pairs.C:7040,54,0,,NA,False,NA,NA,no_reported_other
+Bread,12,slice,bread,True,True,0.048,Cue_Target_Pairs.S:3813,54,0,,NA,False,NA,NA,no_reported_other
+Bread,13,wine,bread,True,False,NA,,54,1,sweet=.011@Cue_Target_Pairs.T-Z:7671,0.011,False,NA,NA,own_unreported
+Bread,14,loaf,bread,True,True,0.552,Cue_Target_Pairs.L-O:1823,54,0,,NA,False,NA,NA,no_reported_other
+Bread,15,toast,bread,True,True,0.364,Cue_Target_Pairs.T-Z:2030,54,0,,NA,False,NA,NA,no_reported_other
+Butterfly,1,moth,butterfly,True,True,0.267,Cue_Target_Pairs.L-O:5819,54,0,,NA,False,NA,NA,no_reported_other
+Butterfly,2,insect,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,3,wing,butterfly,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,4,bird,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,5,fly,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,6,yellow,butterfly,True,False,NA,,54,1,black=.047@Cue_Target_Pairs.T-Z:8540,0.047,False,NA,NA,own_unreported
+Butterfly,7,net,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,8,flower,butterfly,True,False,NA,,54,1,smell=.079@Cue_Target_Pairs.D-F:8663,0.079,False,NA,NA,own_unreported
+Butterfly,9,bug,butterfly,True,False,NA,,54,2,black=.013@Cue_Target_Pairs.A-B:7848; spider=.040@Cue_Target_Pairs.A-B:7844,0.0265,False,NA,NA,own_unreported
+Butterfly,10,cocoon,butterfly,True,True,0.412,Cue_Target_Pairs.C:3651,54,0,,NA,False,NA,NA,no_reported_other
+Butterfly,11,summer,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,12,color,butterfly,True,False,NA,,54,1,black=.074@Cue_Target_Pairs.C:3847,0.074,False,NA,NA,own_unreported
+Butterfly,13,bee,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,14,stomach,butterfly,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Butterfly,15,worm,butterfly,True,False,NA,,54,1,long=.018@Cue_Target_Pairs.T-Z:8139,0.018,False,NA,NA,own_unreported
+Cabbage,1,head,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,2,lettuce,cabbage,True,True,0.021,Cue_Target_Pairs.L-O:1116,54,0,,NA,False,NA,NA,no_reported_other
+Cabbage,3,vegetable,cabbage,True,False,NA,,54,1,fruit=.220@Cue_Target_Pairs.T-Z:5389,0.22,False,NA,NA,own_unreported
+Cabbage,4,food,cabbage,True,False,NA,,54,2,fruit=.017@Cue_Target_Pairs.D-F:9024; health=.022@Cue_Target_Pairs.D-F:9023,0.0195,False,NA,NA,own_unreported
+Cabbage,5,salad,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,6,green,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,7,garden,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,8,leaf,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,9,sauerkraut,cabbage,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,10,smell,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,11,slaw,cabbage,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,12,patch,cabbage,True,True,0.066,Cue_Target_Pairs.P-R:896,54,0,,NA,False,NA,NA,no_reported_other
+Cabbage,13,plant,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,14,carrots,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cabbage,15,soup,cabbage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Car,1,truck,car,True,True,0.264,Cue_Target_Pairs.T-Z:3467,54,0,,NA,False,NA,NA,no_reported_other
+Car,2,bus,car,True,True,0.252,Cue_Target_Pairs.A-B:8282,54,1,city=.031@Cue_Target_Pairs.A-B:8289,0.031,True,0.221,True,eligible_reported_only
+Car,3,train,car,True,True,0.058,Cue_Target_Pairs.T-Z:2853,54,1,whistle=.045@Cue_Target_Pairs.T-Z:2857,0.045,True,0.013,True,eligible_reported_only
+Car,4,automobile,car,True,True,0.709,Cue_Target_Pairs.A-B:3602,54,0,,NA,False,NA,NA,no_reported_other
+Car,5,vehicle,car,True,True,0.74,Cue_Target_Pairs.T-Z:5424,54,0,,NA,False,NA,NA,no_reported_other
+Car,6,drive,car,True,True,0.48,Cue_Target_Pairs.D-F:3788,54,1,slow=.020@Cue_Target_Pairs.D-F:3796,0.02,True,0.46,True,eligible_reported_only
+Car,7,jeep,car,True,True,0.24,Cue_Target_Pairs.G-K:7281,54,1,army=.062@Cue_Target_Pairs.G-K:7283,0.062,True,0.178,True,eligible_reported_only
+Car,8,Ford,car,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Car,9,race,car,True,True,0.043,Cue_Target_Pairs.P-R:6287,54,1,black=.065@Cue_Target_Pairs.P-R:6286,0.065,True,-0.022,False,eligible_reported_only
+Car,10,keys,car,True,True,0.36,Cue_Target_Pairs.G-K:7922,54,0,,NA,False,NA,NA,no_reported_other
+Car,11,garage,car,True,True,0.519,Cue_Target_Pairs.G-K:159,54,2,man=.019@Cue_Target_Pairs.G-K:167; smell=.013@Cue_Target_Pairs.G-K:169,0.016,True,0.503,True,eligible_reported_only
+Car,12,highway,car,True,True,0.115,Cue_Target_Pairs.G-K:3954,54,0,,NA,False,NA,NA,no_reported_other
+Car,13,sedan,car,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Car,14,van,car,True,True,0.448,Cue_Target_Pairs.T-Z:5199,54,0,,NA,False,NA,NA,no_reported_other
+Car,15,taxi,car,True,True,0.129,Cue_Target_Pairs.T-Z:535,54,0,,NA,False,NA,NA,no_reported_other
+Carpet,1,rug,carpet,True,True,0.468,Cue_Target_Pairs.P-R:9655,54,1,soft=.045@Cue_Target_Pairs.P-R:9658,0.045,True,0.423,True,eligible_reported_only
+Carpet,2,floor,carpet,True,True,0.074,Cue_Target_Pairs.D-F:8609,54,0,,NA,False,NA,NA,no_reported_other
+Carpet,3,soft,carpet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Carpet,4,red,carpet,True,False,NA,,54,1,black=.039@Cue_Target_Pairs.P-R:7317,0.039,False,NA,NA,own_unreported
+Carpet,5,sweeper,carpet,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Carpet,6,tack,carpet,True,False,NA,,54,1,foot=.016@Cue_Target_Pairs.T-Z:81,0.016,False,NA,NA,own_unreported
+Carpet,7,walk,carpet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Carpet,8,bag,carpet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Carpet,9,room,carpet,True,False,NA,,54,1,chair=.016@Cue_Target_Pairs.P-R:9350,0.016,False,NA,NA,own_unreported
+Carpet,10,blue,carpet,True,False,NA,,54,1,black=.028@Cue_Target_Pairs.A-B:6248,0.028,False,NA,NA,own_unreported
+Carpet,11,chair,carpet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Carpet,12,thick,carpet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Carpet,13,deep,carpet,True,False,NA,,54,1,sleep=.027@Cue_Target_Pairs.D-F:746,0.027,False,NA,NA,own_unreported
+Carpet,14,magic,carpet,True,True,0.014,Cue_Target_Pairs.L-O:2633,54,3,black=.014@Cue_Target_Pairs.L-O:2632; man=.014@Cue_Target_Pairs.L-O:2635; mountain=.014@Cue_Target_Pairs.L-O:2637,0.014,True,0,False,eligible_reported_only
+Carpet,15,wool,carpet,True,False,NA,,54,1,cold=.022@Cue_Target_Pairs.T-Z:8016,0.022,False,NA,NA,own_unreported
+Chair,1,table,chair,True,True,0.756,Cue_Target_Pairs.T-Z:21,54,0,,NA,False,NA,NA,no_reported_other
+Chair,2,sit,chair,True,True,0.183,Cue_Target_Pairs.S:3417,54,0,,NA,False,NA,NA,no_reported_other
+Chair,3,legs,chair,True,False,NA,,54,1,long=.054@Cue_Target_Pairs.L-O:924,0.054,False,NA,NA,own_unreported
+Chair,4,seat,chair,True,True,0.543,Cue_Target_Pairs.S:1396,54,1,car=.093@Cue_Target_Pairs.S:1398,0.093,True,0.45,True,eligible_reported_only
+Chair,5,couch,chair,True,True,0.288,Cue_Target_Pairs.C:5825,54,1,sleep=.020@Cue_Target_Pairs.C:5835,0.02,True,0.268,True,eligible_reported_only
+Chair,6,desk,chair,True,True,0.29,Cue_Target_Pairs.D-F:1410,54,2,lamp=.034@Cue_Target_Pairs.D-F:1415; pen=.028@Cue_Target_Pairs.D-F:1417,0.031,True,0.259,True,eligible_reported_only
+Chair,7,recliner,chair,True,True,0.547,Cue_Target_Pairs.P-R:7181,54,1,sleep=.020@Cue_Target_Pairs.P-R:7188,0.02,True,0.527,True,eligible_reported_only
+Chair,8,sofa,chair,True,True,0.132,Cue_Target_Pairs.S:4721,54,1,sleep=.049@Cue_Target_Pairs.S:4724,0.049,True,0.083,True,eligible_reported_only
+Chair,9,wood,chair,True,True,0.012,Cue_Target_Pairs.T-Z:7972,54,1,stove=.030@Cue_Target_Pairs.T-Z:7959,0.03,True,-0.018,False,eligible_reported_only
+Chair,10,cushion,chair,True,True,0.086,Cue_Target_Pairs.C:7443,54,1,soft=.129@Cue_Target_Pairs.C:7441,0.129,True,-0.043,False,eligible_reported_only
+Chair,11,swivel,chair,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Chair,12,stool,chair,True,True,0.32,Cue_Target_Pairs.S:7206,54,1,foot=.020@Cue_Target_Pairs.S:7213,0.02,True,0.3,True,eligible_reported_only
+Chair,13,sitting,chair,True,True,0.096,Cue_Target_Pairs.S:3451,54,0,,NA,False,NA,NA,no_reported_other
+Chair,14,rocking,chair,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Chair,15,bench,chair,True,True,0.109,Cue_Target_Pairs.A-B:5326,54,0,,NA,False,NA,NA,no_reported_other
+Citizen,1,United States,citizen,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,2,man,citizen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,3,person,citizen,True,False,NA,,54,2,girl=.014@Cue_Target_Pairs.P-R:1701; man=.122@Cue_Target_Pairs.P-R:1693,0.068,False,NA,NA,own_unreported
+Citizen,4,American,citizen,True,True,0.034,Cue_Target_Pairs.A-B:1822,54,1,flag=.200@Cue_Target_Pairs.A-B:1817,0.2,True,-0.166,False,eligible_reported_only
+Citizen,5,country,citizen,True,False,NA,,54,4,beautiful=.014@Cue_Target_Pairs.C:5916; city=.068@Cue_Target_Pairs.C:5906; flag=.020@Cue_Target_Pairs.C:5913; music=.101@Cue_Target_Pairs.C:5904,0.05075,False,NA,NA,own_unreported
+Citizen,6,alien,citizen,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,7,people,citizen,True,False,NA,,54,1,city=.020@Cue_Target_Pairs.P-R:1409,0.02,False,NA,NA,own_unreported
+Citizen,8,vote,citizen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,9,me,citizen,True,False,NA,,54,2,beautiful=.013@Cue_Target_Pairs.L-O:3735; girl=.013@Cue_Target_Pairs.L-O:3736,0.013,False,NA,NA,own_unreported
+Citizen,10,patriot,citizen,True,True,0.013,Cue_Target_Pairs.P-R:988,54,2,army=.026@Cue_Target_Pairs.P-R:982; flag=.123@Cue_Target_Pairs.P-R:975,0.0745,True,-0.0615,False,eligible_reported_only
+Citizen,11,flag,citizen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,12,foreigner,citizen,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,13,France,citizen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,14,immigrant,citizen,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Citizen,15,member,citizen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+City,1,town,city,True,True,0.529,Cue_Target_Pairs.T-Z:2647,54,0,,NA,False,NA,NA,no_reported_other
+City,2,crowded,city,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+City,3,state,city,True,True,0.117,Cue_Target_Pairs.S:6595,54,0,,NA,False,NA,NA,no_reported_other
+City,4,capital,city,True,True,0.095,Cue_Target_Pairs.C:610,54,0,,NA,False,NA,NA,no_reported_other
+City,5,streets,city,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+City,6,subway,city,True,False,NA,,54,1,car=.027@Cue_Target_Pairs.S:8089,0.027,False,NA,NA,own_unreported
+City,7,country,city,True,True,0.068,Cue_Target_Pairs.C:5906,54,3,beautiful=.014@Cue_Target_Pairs.C:5916; flag=.020@Cue_Target_Pairs.C:5913; music=.101@Cue_Target_Pairs.C:5904,0.045,True,0.023,True,eligible_reported_only
+City,8,New York,city,True,True,0.383,Cue_Target_Pairs.L-O:7049,54,0,,NA,False,NA,NA,no_reported_other
+City,9,village,city,True,True,0.02,Cue_Target_Pairs.T-Z:5691,54,1,mountain=.014@Cue_Target_Pairs.T-Z:5696,0.014,True,0.006,True,eligible_reported_only
+City,10,metropolis,city,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+City,11,big,city,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+City,12,Chicago,city,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+City,13,suburb,city,True,True,0.265,Cue_Target_Pairs.S:8068,54,0,,NA,False,NA,NA,no_reported_other
+City,14,county,city,True,True,0.195,Cue_Target_Pairs.C:5922,54,0,,NA,False,NA,NA,no_reported_other
+City,15,urban,city,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cold,1,hot,cold,True,True,0.676,Cue_Target_Pairs.G-K:4849,54,0,,NA,False,NA,NA,no_reported_other
+Cold,2,snow,cold,True,True,0.199,Cue_Target_Pairs.S:4547,54,1,man=.019@Cue_Target_Pairs.S:4557,0.019,True,0.18,True,eligible_reported_only
+Cold,3,warm,cold,True,True,0.364,Cue_Target_Pairs.T-Z:6537,54,1,soft=.055@Cue_Target_Pairs.T-Z:6541,0.055,True,0.309,True,eligible_reported_only
+Cold,4,winter,cold,True,True,0.277,Cue_Target_Pairs.T-Z:7693,54,0,,NA,False,NA,NA,no_reported_other
+Cold,5,ice,cold,True,True,0.364,Cue_Target_Pairs.G-K:5348,54,1,man=.016@Cue_Target_Pairs.G-K:5358,0.016,True,0.348,True,eligible_reported_only
+Cold,6,wet,cold,True,True,0.108,Cue_Target_Pairs.T-Z:7208,54,0,,NA,False,NA,NA,no_reported_other
+Cold,7,frigid,cold,True,True,0.57,Cue_Target_Pairs.D-F:9984,54,1,rough=.021@Cue_Target_Pairs.D-F:9988,0.021,True,0.549,True,eligible_reported_only
+Cold,8,chilly,cold,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cold,9,heat,cold,True,True,0.169,Cue_Target_Pairs.G-K:3486,54,0,,NA,False,NA,NA,no_reported_other
+Cold,10,weather,cold,True,True,0.032,Cue_Target_Pairs.T-Z:6948,54,0,,NA,False,NA,NA,no_reported_other
+Cold,11,freeze,cold,True,True,0.461,Cue_Target_Pairs.D-F:9737,54,0,,NA,False,NA,NA,no_reported_other
+Cold,12,air,cold,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cold,13,shiver,cold,True,True,0.669,Cue_Target_Pairs.S:2558,54,0,,NA,False,NA,NA,no_reported_other
+Cold,14,Arctic,cold,True,True,0.642,Cue_Target_Pairs.A-B:2646,54,0,,NA,False,NA,NA,no_reported_other
+Cold,15,frost,cold,True,True,0.37,Cue_Target_Pairs.D-F:10065,54,0,,NA,False,NA,NA,no_reported_other
+Command,1,order,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,2,army,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,3,obey,command,True,True,0.14,Cue_Target_Pairs.L-O:7826,54,0,,NA,False,NA,NA,no_reported_other
+Command,4,officer,command,True,False,NA,,54,1,army=.014@Cue_Target_Pairs.L-O:8145,0.014,False,NA,NA,own_unreported
+Command,5,performance,command,True,False,NA,,54,3,car=.034@Cue_Target_Pairs.P-R:1553; high=.014@Cue_Target_Pairs.P-R:1565; music=.014@Cue_Target_Pairs.P-R:1566,0.0206666666667,False,NA,NA,own_unreported
+Command,6,do,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,7,tell,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,8,general,command,True,False,NA,,54,1,army=.091@Cue_Target_Pairs.G-K:393,0.091,False,NA,NA,own_unreported
+Command,9,shout,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,10,halt,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,11,voice,command,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Command,12,soldier,command,True,False,NA,,54,2,army=.287@Cue_Target_Pairs.S:4782; man=.027@Cue_Target_Pairs.S:4788,0.157,False,NA,NA,own_unreported
+Command,13,harsh,command,True,False,NA,,54,2,rough=.089@Cue_Target_Pairs.G-K:3029; soft=.034@Cue_Target_Pairs.G-K:3032,0.0615,False,NA,NA,own_unreported
+Command,14,attention,command,True,False,NA,,54,1,army=.020@Cue_Target_Pairs.A-B:3404,0.02,False,NA,NA,own_unreported
+Command,15,sharp,command,True,False,NA,,54,2,needle=.030@Cue_Target_Pairs.S:2295; soft=.012@Cue_Target_Pairs.S:2306,0.021,False,NA,NA,own_unreported
+Cottage,1,house,cottage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cottage,2,lake,cottage,True,False,NA,,54,1,river=.142@Cue_Target_Pairs.L-O:160,0.142,False,NA,NA,own_unreported
+Cottage,3,cheese,cottage,True,False,NA,,54,1,bread=.030@Cue_Target_Pairs.C:2094,0.03,False,NA,NA,own_unreported
+Cottage,4,home,cottage,True,False,NA,,54,1,sweet=.020@Cue_Target_Pairs.G-K:4377,0.02,False,NA,NA,own_unreported
+Cottage,5,white,cottage,True,False,NA,,54,1,black=.655@Cue_Target_Pairs.T-Z:7366,0.655,False,NA,NA,own_unreported
+Cottage,6,cabin,cottage,True,True,0.02,Cue_Target_Pairs.C:35,54,1,mountain=.034@Cue_Target_Pairs.C:32,0.034,True,-0.014,False,eligible_reported_only
+Cottage,7,small,cottage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cottage,8,door,cottage,True,False,NA,,54,1,window=.156@Cue_Target_Pairs.D-F:3277,0.156,False,NA,NA,own_unreported
+Cottage,9,fence,cottage,True,False,NA,,54,1,high=.016@Cue_Target_Pairs.D-F:7695,0.016,False,NA,NA,own_unreported
+Cottage,10,vines,cottage,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cottage,11,woods,cottage,True,False,NA,,54,1,mountain=.026@Cue_Target_Pairs.T-Z:7985,0.026,False,NA,NA,own_unreported
+Cottage,12,ivy,cottage,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cottage,13,roses,cottage,True,False,NA,,54,2,beautiful=.020@Cue_Target_Pairs.P-R:9438; smell=.014@Cue_Target_Pairs.P-R:9447,0.017,False,NA,NA,own_unreported
+Cottage,14,cozy,cottage,True,False,NA,,54,1,soft=.015@Cue_Target_Pairs.C:6146,0.015,False,NA,NA,own_unreported
+Cottage,15,hut,cottage,True,True,0.03,Cue_Target_Pairs.G-K:5243,54,0,,NA,False,NA,NA,no_reported_other
+Cup,1,mug,cup,True,True,0.268,Cue_Target_Pairs.L-O:6096,54,0,,NA,False,NA,NA,no_reported_other
+Cup,2,saucer,cup,True,True,0.527,Cue_Target_Pairs.S:497,54,0,,NA,False,NA,NA,no_reported_other
+Cup,3,tea,cup,True,True,0.054,Cue_Target_Pairs.T-Z:545,54,0,,NA,False,NA,NA,no_reported_other
+Cup,4,measuring,cup,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cup,5,coaster,cup,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cup,6,lid,cup,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cup,7,handle,cup,True,True,0.014,Cue_Target_Pairs.G-K:2813,54,1,car=.028@Cue_Target_Pairs.G-K:2806,0.028,True,-0.014,False,eligible_reported_only
+Cup,8,coffee,cup,True,True,0.051,Cue_Target_Pairs.C:3696,54,1,black=.061@Cue_Target_Pairs.C:3695,0.061,True,-0.01,False,eligible_reported_only
+Cup,9,straw,cup,True,True,0.029,Cue_Target_Pairs.S:7447,54,0,,NA,False,NA,NA,no_reported_other
+Cup,10,goblet,cup,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cup,11,soup,cup,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cup,12,stein,cup,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Cup,13,drink,cup,True,True,0.011,Cue_Target_Pairs.D-F:3772,54,0,,NA,False,NA,NA,no_reported_other
+Cup,14,plastic,cup,True,True,0.075,Cue_Target_Pairs.P-R:2725,54,2,pen=.014@Cue_Target_Pairs.P-R:2743; rubber=.041@Cue_Target_Pairs.P-R:2729,0.0275,True,0.0475,True,eligible_reported_only
+Cup,15,sip,cup,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Doctor,1,nurse,doctor,True,True,0.547,Cue_Target_Pairs.L-O:7667,54,1,needle=.014@Cue_Target_Pairs.L-O:7674,0.014,True,0.533,True,eligible_reported_only
+Doctor,2,sick,doctor,True,True,0.031,Cue_Target_Pairs.S:2952,54,1,cold=.094@Cue_Target_Pairs.S:2949,0.094,True,-0.063,False,eligible_reported_only
+Doctor,3,lawyer,doctor,True,True,0.149,Cue_Target_Pairs.L-O:513,54,0,,NA,False,NA,NA,no_reported_other
+Doctor,4,medicine,doctor,True,True,0.152,Cue_Target_Pairs.L-O:4000,54,2,cold=.033@Cue_Target_Pairs.L-O:4005; man=.016@Cue_Target_Pairs.L-O:4012,0.0245,True,0.1275,True,eligible_reported_only
+Doctor,5,health,doctor,True,True,0.049,Cue_Target_Pairs.G-K:3387,54,0,,NA,False,NA,NA,no_reported_other
+Doctor,6,hospital,doctor,True,True,0.027,Cue_Target_Pairs.G-K:4774,54,1,smell=.014@Cue_Target_Pairs.G-K:4781,0.014,True,0.013,True,eligible_reported_only
+Doctor,7,dentist,doctor,True,True,0.214,Cue_Target_Pairs.D-F:1139,54,1,chair=.031@Cue_Target_Pairs.D-F:1143,0.031,True,0.183,True,eligible_reported_only
+Doctor,8,physician,doctor,True,True,0.804,Cue_Target_Pairs.P-R:1962,54,1,needle=.014@Cue_Target_Pairs.P-R:1964,0.014,True,0.79,True,eligible_reported_only
+Doctor,9,ill,doctor,True,False,NA,,54,1,cold=.027@Cue_Target_Pairs.G-K:5550,0.027,False,NA,NA,own_unreported
+Doctor,10,patient,doctor,True,True,0.365,Cue_Target_Pairs.P-R:947,54,0,,NA,False,NA,NA,no_reported_other
+Doctor,11,office,doctor,True,True,0.014,Cue_Target_Pairs.L-O:8134,54,0,,NA,False,NA,NA,no_reported_other
+Doctor,12,stethoscope,doctor,True,True,0.52,Cue_Target_Pairs.S:6903,54,1,cold=.041@Cue_Target_Pairs.S:6905,0.041,True,0.479,True,eligible_reported_only
+Doctor,13,surgeon,doctor,True,True,0.479,Cue_Target_Pairs.S:8659,54,0,,NA,False,NA,NA,no_reported_other
+Doctor,14,clinic,doctor,True,True,0.3,Cue_Target_Pairs.C:3224,54,1,health=.087@Cue_Target_Pairs.C:3227,0.087,True,0.213,True,eligible_reported_only
+Doctor,15,cure,doctor,True,True,0.028,Cue_Target_Pairs.C:7285,54,1,music=.049@Cue_Target_Pairs.C:7278,0.049,True,-0.021,False,eligible_reported_only
+Flag,1,banner,flag,True,True,0.687,Cue_Target_Pairs.A-B:4329,54,0,,NA,False,NA,NA,no_reported_other
+Flag,2,American,flag,True,True,0.2,Cue_Target_Pairs.A-B:1817,54,1,citizen=.034@Cue_Target_Pairs.A-B:1822,0.034,True,0.166,True,eligible_reported_only
+Flag,3,symbol,flag,True,True,0.014,Cue_Target_Pairs.S:9089,54,1,music=.014@Cue_Target_Pairs.S:9091,0.014,True,0,False,eligible_reported_only
+Flag,4,stars,flag,True,False,NA,,54,1,beautiful=.013@Cue_Target_Pairs.S:6560,0.013,False,NA,NA,own_unreported
+Flag,5,anthem,flag,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Flag,6,stripes,flag,True,True,0.177,Cue_Target_Pairs.S:7664,54,2,army=.027@Cue_Target_Pairs.S:7668; shirt=.027@Cue_Target_Pairs.S:7671,0.027,True,0.15,True,eligible_reported_only
+Flag,7,pole,flag,True,True,0.157,Cue_Target_Pairs.P-R:3330,54,2,lamp=.016@Cue_Target_Pairs.P-R:3338; long=.016@Cue_Target_Pairs.P-R:3340,0.016,True,0.141,True,eligible_reported_only
+Flag,8,wave,flag,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Flag,9,raised,flag,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Flag,10,national,flag,True,True,0.027,Cue_Target_Pairs.L-O:6553,54,0,,NA,False,NA,NA,no_reported_other
+Flag,11,checkered,flag,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Flag,12,emblem,flag,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Flag,13,sign,flag,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Flag,14,freedom,flag,True,True,0.021,Cue_Target_Pairs.D-F:9707,54,1,justice=.014@Cue_Target_Pairs.D-F:9718,0.014,True,0.007,True,eligible_reported_only
+Flag,15,pendant,flag,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Foot,1,shoe,foot,True,True,0.321,Cue_Target_Pairs.S:2585,54,0,,NA,False,NA,NA,no_reported_other
+Foot,2,hand,foot,True,True,0.158,Cue_Target_Pairs.G-K:2726,54,0,,NA,False,NA,NA,no_reported_other
+Foot,3,toe,foot,True,True,0.605,Cue_Target_Pairs.T-Z:2086,54,0,,NA,False,NA,NA,no_reported_other
+Foot,4,kick,foot,True,True,0.039,Cue_Target_Pairs.G-K:7940,54,0,,NA,False,NA,NA,no_reported_other
+Foot,5,sandals,foot,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Foot,6,soccer,foot,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Foot,7,yard,foot,True,True,0.126,Cue_Target_Pairs.T-Z:8439,54,0,,NA,False,NA,NA,no_reported_other
+Foot,8,walk,foot,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Foot,9,ankle,foot,True,True,0.364,Cue_Target_Pairs.A-B:2109,54,0,,NA,False,NA,NA,no_reported_other
+Foot,10,arm,foot,True,False,NA,,54,1,chair=.030@Cue_Target_Pairs.A-B:2734,0.03,False,NA,NA,own_unreported
+Foot,11,boot,foot,True,True,0.142,Cue_Target_Pairs.A-B:6664,54,2,army=.020@Cue_Target_Pairs.A-B:6668; black=.020@Cue_Target_Pairs.A-B:6669,0.02,True,0.122,True,eligible_reported_only
+Foot,12,inch,foot,True,True,0.473,Cue_Target_Pairs.G-K:5884,54,1,long=.013@Cue_Target_Pairs.G-K:5893,0.013,True,0.46,True,eligible_reported_only
+Foot,13,sock,foot,True,True,0.172,Cue_Target_Pairs.S:4684,54,0,,NA,False,NA,NA,no_reported_other
+Foot,14,knee,foot,True,True,0.032,Cue_Target_Pairs.G-K:8256,54,0,,NA,False,NA,NA,no_reported_other
+Foot,15,mouth,foot,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Fruit,1,apple,fruit,True,True,0.154,Cue_Target_Pairs.A-B:2507,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,2,vegetable,fruit,True,True,0.22,Cue_Target_Pairs.T-Z:5389,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,3,orange,fruit,True,True,0.194,Cue_Target_Pairs.L-O:8536,54,1,sweet=.031@Cue_Target_Pairs.L-O:8544,0.031,True,0.163,True,eligible_reported_only
+Fruit,4,kiwi,fruit,True,True,0.709,Cue_Target_Pairs.G-K:8215,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,5,citrus,fruit,True,True,0.426,Cue_Target_Pairs.C:2818,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,6,ripe,fruit,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Fruit,7,pear,fruit,True,True,0.347,Cue_Target_Pairs.P-R:1236,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,8,banana,fruit,True,True,0.215,Cue_Target_Pairs.A-B:4193,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,9,berry,fruit,True,True,0.298,Cue_Target_Pairs.A-B:5400,54,1,sweet=.020@Cue_Target_Pairs.A-B:5408,0.02,True,0.278,True,eligible_reported_only
+Fruit,10,cherry,fruit,True,True,0.168,Cue_Target_Pairs.C:2165,54,0,,NA,False,NA,NA,no_reported_other
+Fruit,11,basket,fruit,True,True,0.084,Cue_Target_Pairs.A-B:4587,54,2,bread=.014@Cue_Target_Pairs.A-B:4595; trash=.014@Cue_Target_Pairs.A-B:4601,0.014,True,0.07,True,eligible_reported_only
+Fruit,12,juice,fruit,True,True,0.035,Cue_Target_Pairs.G-K:7639,54,1,sweet=.014@Cue_Target_Pairs.G-K:7643,0.014,True,0.021,True,eligible_reported_only
+Fruit,13,salad,fruit,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Fruit,14,bowl,fruit,True,True,0.028,Cue_Target_Pairs.A-B:6967,54,1,cup=.072@Cue_Target_Pairs.A-B:6961,0.072,True,-0.044,False,eligible_reported_only
+Fruit,15,cocktail,fruit,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Girl,1,boy,girl,True,True,0.701,Cue_Target_Pairs.A-B:7035,54,1,man=.027@Cue_Target_Pairs.A-B:7038,0.027,True,0.674,True,eligible_reported_only
+Girl,2,dolls,girl,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Girl,3,female,girl,True,True,0.098,Cue_Target_Pairs.D-F:7668,54,1,beautiful=.021@Cue_Target_Pairs.D-F:7671,0.021,True,0.077,True,eligible_reported_only
+Girl,4,young,girl,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Girl,5,dress,girl,True,True,0.063,Cue_Target_Pairs.D-F:3678,54,2,long=.024@Cue_Target_Pairs.D-F:3682; shirt=.016@Cue_Target_Pairs.D-F:3688,0.02,True,0.043,True,eligible_reported_only
+Girl,6,pretty,girl,True,True,0.149,Cue_Target_Pairs.P-R:4516,54,1,beautiful=.095@Cue_Target_Pairs.P-R:4517,0.095,True,0.054,True,eligible_reported_only
+Girl,7,hair,girl,True,False,NA,,54,2,black=.027@Cue_Target_Pairs.G-K:2491; long=.103@Cue_Target_Pairs.G-K:2485,0.065,False,NA,NA,own_unreported
+Girl,8,niece,girl,True,True,0.026,Cue_Target_Pairs.L-O:7164,54,0,,NA,False,NA,NA,no_reported_other
+Girl,9,dance,girl,True,False,NA,,54,2,music=.101@Cue_Target_Pairs.D-F:127; slow=.020@Cue_Target_Pairs.D-F:136,0.0605,False,NA,NA,own_unreported
+Girl,10,beautiful,girl,True,True,0.049,Cue_Target_Pairs.A-B:4950,54,0,,NA,False,NA,NA,no_reported_other
+Girl,11,cute,girl,True,True,0.035,Cue_Target_Pairs.C:7541,54,1,sweet=.113@Cue_Target_Pairs.C:7538,0.113,True,-0.078,False,eligible_reported_only
+Girl,12,date,girl,True,True,0.056,Cue_Target_Pairs.D-F:343,54,2,fruit=.035@Cue_Target_Pairs.D-F:346; man=.014@Cue_Target_Pairs.D-F:356,0.0245,True,0.0315,True,eligible_reported_only
+Girl,13,aunt,girl,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Girl,14,daughter,girl,True,True,0.042,Cue_Target_Pairs.D-F:364,54,0,,NA,False,NA,NA,no_reported_other
+Girl,15,sister,girl,True,True,0.041,Cue_Target_Pairs.S:3403,54,0,,NA,False,NA,NA,no_reported_other
+Health,1,sickness,health,True,True,0.22,Cue_Target_Pairs.S:2976,54,1,cold=.061@Cue_Target_Pairs.S:2979,0.061,True,0.159,True,eligible_reported_only
+Health,2,good,health,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Health,3,happiness,health,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Health,4,wealth,health,True,True,0.022,Cue_Target_Pairs.T-Z:6899,54,0,,NA,False,NA,NA,no_reported_other
+Health,5,ill,health,True,False,NA,,54,1,cold=.027@Cue_Target_Pairs.G-K:5550,0.027,False,NA,NA,own_unreported
+Health,6,doctor,health,True,True,0.02,Cue_Target_Pairs.D-F:3089,54,0,,NA,False,NA,NA,no_reported_other
+Health,7,service,health,True,False,NA,,54,1,car=.034@Cue_Target_Pairs.S:1978,0.034,False,NA,NA,own_unreported
+Health,8,strong,health,True,False,NA,,54,1,man=.020@Cue_Target_Pairs.S:7729,0.02,False,NA,NA,own_unreported
+Health,9,hospital,health,True,False,NA,,54,2,doctor=.027@Cue_Target_Pairs.G-K:4774; smell=.014@Cue_Target_Pairs.G-K:4781,0.0205,False,NA,NA,own_unreported
+Health,10,disease,health,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Health,11,body,health,True,False,NA,,54,1,beautiful=.014@Cue_Target_Pairs.A-B:6424,0.014,False,NA,NA,own_unreported
+Health,12,vigor,health,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Health,13,center,health,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Health,14,pain,health,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Health,15,robust,health,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+High,1,low,high,True,True,0.777,Cue_Target_Pairs.L-O:2325,54,0,,NA,False,NA,NA,no_reported_other
+High,2,clouds,high,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+High,3,up,high,True,True,0.041,Cue_Target_Pairs.T-Z:4775,54,0,,NA,False,NA,NA,no_reported_other
+High,4,tall,high,True,False,NA,,54,1,man=.014@Cue_Target_Pairs.T-Z:233,0.014,False,NA,NA,own_unreported
+High,5,tower,high,True,True,0.079,Cue_Target_Pairs.T-Z:2629,54,0,,NA,False,NA,NA,no_reported_other
+High,6,jump,high,True,True,0.072,Cue_Target_Pairs.G-K:7649,54,0,,NA,False,NA,NA,no_reported_other
+High,7,above,high,True,True,0.057,Cue_Target_Pairs.A-B:107,54,0,,NA,False,NA,NA,no_reported_other
+High,8,building,high,True,False,NA,,54,1,city=.017@Cue_Target_Pairs.A-B:7925,0.017,False,NA,NA,own_unreported
+High,9,noon,high,True,True,0.033,Cue_Target_Pairs.L-O:7327,54,0,,NA,False,NA,NA,no_reported_other
+High,10,cliff,high,True,True,0.028,Cue_Target_Pairs.C:3168,54,1,mountain=.194@Cue_Target_Pairs.C:3159,0.194,True,-0.166,False,eligible_reported_only
+High,11,sky,high,True,True,0.017,Cue_Target_Pairs.S:3650,54,0,,NA,False,NA,NA,no_reported_other
+High,12,over,high,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+High,13,airplane,high,True,False,NA,,54,1,car=.020@Cue_Target_Pairs.A-B:1427,0.02,False,NA,NA,own_unreported
+High,14,dive,high,True,True,0.028,Cue_Target_Pairs.D-F:2959,54,0,,NA,False,NA,NA,no_reported_other
+High,15,elevate,high,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,1,peace,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,2,law,justice,True,True,0.031,Cue_Target_Pairs.L-O:450,54,0,,NA,False,NA,NA,no_reported_other
+Justice,3,courts,justice,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,4,judge,justice,True,True,0.014,Cue_Target_Pairs.G-K:7589,54,2,black=.014@Cue_Target_Pairs.G-K:7584; man=.014@Cue_Target_Pairs.G-K:7590,0.014,True,0,False,eligible_reported_only
+Justice,5,right,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,6,liberty,justice,True,True,0.113,Cue_Target_Pairs.L-O:1195,54,0,,NA,False,NA,NA,no_reported_other
+Justice,7,government,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,8,jury,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,9,truth,justice,True,True,0.082,Cue_Target_Pairs.T-Z:3563,54,0,,NA,False,NA,NA,no_reported_other
+Justice,10,blind,justice,True,False,NA,,54,3,black=.011@Cue_Target_Pairs.A-B:6055; man=.060@Cue_Target_Pairs.A-B:6048; window=.016@Cue_Target_Pairs.A-B:6054,0.029,False,NA,NA,own_unreported
+Justice,11,fair,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,12,supreme,justice,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,13,crime,justice,True,True,0.014,Cue_Target_Pairs.C:6600,54,2,city=.014@Cue_Target_Pairs.C:6596; thief=.028@Cue_Target_Pairs.C:6587,0.021,True,-0.007,False,eligible_reported_only
+Justice,14,department,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Justice,15,trial,justice,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+King,1,queen,king,True,True,0.73,Cue_Target_Pairs.P-R:6096,54,0,,NA,False,NA,NA,no_reported_other
+King,2,England,king,True,False,NA,,54,1,flag=.021@Cue_Target_Pairs.D-F:5336,0.021,False,NA,NA,own_unreported
+King,3,crown,king,True,True,0.471,Cue_Target_Pairs.C:6923,54,0,,NA,False,NA,NA,no_reported_other
+King,4,prince,king,True,True,0.134,Cue_Target_Pairs.P-R:4702,54,1,music=.013@Cue_Target_Pairs.P-R:4712,0.013,True,0.121,True,eligible_reported_only
+King,5,George,king,True,True,0.02,Cue_Target_Pairs.G-K:512,54,1,man=.014@Cue_Target_Pairs.G-K:515,0.014,True,0.006,True,eligible_reported_only
+King,6,dictator,king,True,True,0.023,Cue_Target_Pairs.D-F:1820,54,0,,NA,False,NA,NA,no_reported_other
+King,7,palace,king,True,True,0.159,Cue_Target_Pairs.P-R:223,54,1,beautiful=.016@Cue_Target_Pairs.P-R:231,0.016,True,0.143,True,eligible_reported_only
+King,8,throne,king,True,True,0.759,Cue_Target_Pairs.T-Z:1686,54,1,chair=.055@Cue_Target_Pairs.T-Z:1687,0.055,True,0.704,True,eligible_reported_only
+King,9,chess,king,True,True,0.092,Cue_Target_Pairs.C:2181,54,0,,NA,False,NA,NA,no_reported_other
+King,10,rule,king,True,True,0.014,Cue_Target_Pairs.P-R:9693,54,0,,NA,False,NA,NA,no_reported_other
+King,11,subjects,king,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+King,12,monarch,king,True,True,0.317,Cue_Target_Pairs.L-O:5398,54,2,butterfly=.095@Cue_Target_Pairs.L-O:5400; car=.016@Cue_Target_Pairs.L-O:5406,0.0555,True,0.2615,True,eligible_reported_only
+King,13,royal,king,True,True,0.315,Cue_Target_Pairs.P-R:9554,54,1,high=.014@Cue_Target_Pairs.P-R:9567,0.014,True,0.301,True,eligible_reported_only
+King,14,leader,king,True,True,0.034,Cue_Target_Pairs.L-O:590,54,1,man=.014@Cue_Target_Pairs.L-O:604,0.014,True,0.02,True,eligible_reported_only
+King,15,reign,king,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lamp,1,light,lamp,True,True,0.02,Cue_Target_Pairs.L-O:1335,54,0,,NA,False,NA,NA,no_reported_other
+Lamp,2,shade,lamp,True,True,0.028,Cue_Target_Pairs.S:2146,54,2,black=.028@Cue_Target_Pairs.S:2145; window=.021@Cue_Target_Pairs.S:2150,0.0245,True,0.0035,True,eligible_reported_only
+Lamp,3,table,lamp,True,False,NA,,54,1,chair=.756@Cue_Target_Pairs.T-Z:21,0.756,False,NA,NA,own_unreported
+Lamp,4,bulb,lamp,True,True,0.014,Cue_Target_Pairs.A-B:7937,54,0,,NA,False,NA,NA,no_reported_other
+Lamp,5,post,lamp,True,False,NA,,54,1,man=.041@Cue_Target_Pairs.P-R:3860,0.041,False,NA,NA,own_unreported
+Lamp,6,black,lamp,True,False,NA,,54,2,beautiful=.014@Cue_Target_Pairs.A-B:5829; man=.014@Cue_Target_Pairs.A-B:5832,0.014,False,NA,NA,own_unreported
+Lamp,7,cord,lamp,True,False,NA,,54,1,music=.013@Cue_Target_Pairs.C:5630,0.013,False,NA,NA,own_unreported
+Lamp,8,desk,lamp,True,True,0.034,Cue_Target_Pairs.D-F:1415,54,2,chair=.290@Cue_Target_Pairs.D-F:1410; pen=.028@Cue_Target_Pairs.D-F:1417,0.159,True,-0.125,False,eligible_reported_only
+Lamp,9,bright,lamp,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lamp,10,lighter,lamp,True,False,NA,,54,1,smoke=.064@Cue_Target_Pairs.L-O:1347,0.064,False,NA,NA,own_unreported
+Lamp,11,read,lamp,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lamp,12,on,lamp,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lamp,13,bed,lamp,True,False,NA,,54,2,sleep=.638@Cue_Target_Pairs.A-B:5024; soft=.024@Cue_Target_Pairs.A-B:5030,0.331,False,NA,NA,own_unreported
+Lamp,14,burn,lamp,True,False,NA,,54,1,rubber=.016@Cue_Target_Pairs.A-B:8217,0.016,False,NA,NA,own_unreported
+Lamp,15,stand,lamp,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lion,1,tiger,lion,True,True,0.308,Cue_Target_Pairs.T-Z:1831,54,1,beautiful=.014@Cue_Target_Pairs.T-Z:1840,0.014,True,0.294,True,eligible_reported_only
+Lion,2,circus,lion,True,True,0.011,Cue_Target_Pairs.C:2798,54,0,,NA,False,NA,NA,no_reported_other
+Lion,3,jungle,lion,True,True,0.034,Cue_Target_Pairs.G-K:7683,54,0,,NA,False,NA,NA,no_reported_other
+Lion,4,tamer,lion,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lion,5,den,lion,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lion,6,cub,lion,True,True,0.063,Cue_Target_Pairs.C:7099,54,0,,NA,False,NA,NA,no_reported_other
+Lion,7,Africa,lion,True,True,0.014,Cue_Target_Pairs.A-B:1092,54,1,black=.145@Cue_Target_Pairs.A-B:1079,0.145,True,-0.131,False,eligible_reported_only
+Lion,8,mane,lion,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lion,9,cage,lion,True,True,0.035,Cue_Target_Pairs.C:127,54,1,pen=.014@Cue_Target_Pairs.C:137,0.014,True,0.021,True,eligible_reported_only
+Lion,10,feline,lion,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lion,11,roar,lion,True,True,0.614,Cue_Target_Pairs.P-R:9083,54,0,,NA,False,NA,NA,no_reported_other
+Lion,12,fierce,lion,True,True,0.112,Cue_Target_Pairs.D-F:7836,54,0,,NA,False,NA,NA,no_reported_other
+Lion,13,bears,lion,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Lion,14,hunt,lion,True,False,NA,,54,1,man=.014@Cue_Target_Pairs.G-K:5150,0.014,False,NA,NA,own_unreported
+Lion,15,pride,lion,True,True,0.029,Cue_Target_Pairs.P-R:4641,54,1,flag=.022@Cue_Target_Pairs.P-R:4644,0.022,True,0.007,True,eligible_reported_only
+Long,1,short,long,True,True,0.222,Cue_Target_Pairs.S:2678,54,0,,NA,False,NA,NA,no_reported_other
+Long,2,fellow,long,True,False,NA,,54,1,man=.166@Cue_Target_Pairs.D-F:7634,0.166,False,NA,NA,own_unreported
+Long,3,narrow,long,True,True,0.021,Cue_Target_Pairs.L-O:6516,54,0,,NA,False,NA,NA,no_reported_other
+Long,4,John,long,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Long,5,time,long,True,False,NA,,54,1,slow=.013@Cue_Target_Pairs.T-Z:1912,0.013,False,NA,NA,own_unreported
+Long,6,far,long,True,True,0.041,Cue_Target_Pairs.D-F:7185,54,0,,NA,False,NA,NA,no_reported_other
+Long,7,hair,long,True,True,0.103,Cue_Target_Pairs.G-K:2485,54,1,black=.027@Cue_Target_Pairs.G-K:2491,0.027,True,0.076,True,eligible_reported_only
+Long,8,island,long,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Long,9,road,long,True,True,0.02,Cue_Target_Pairs.P-R:9053,54,1,car=.045@Cue_Target_Pairs.P-R:9046,0.045,True,-0.025,False,eligible_reported_only
+Long,10,thin,long,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Long,11,underwear,long,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Long,12,distance,long,True,True,0.15,Cue_Target_Pairs.D-F:2878,54,0,,NA,False,NA,NA,no_reported_other
+Long,13,line,long,True,True,0.031,Cue_Target_Pairs.L-O:1503,54,0,,NA,False,NA,NA,no_reported_other
+Long,14,low,long,True,False,NA,,54,1,high=.777@Cue_Target_Pairs.L-O:2325,0.777,False,NA,NA,own_unreported
+Long,15,rope,long,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Man,1,woman,man,True,True,0.595,Cue_Target_Pairs.T-Z:7902,54,2,beautiful=.016@Cue_Target_Pairs.T-Z:7907; girl=.087@Cue_Target_Pairs.T-Z:7904,0.0515,True,0.5435,True,eligible_reported_only
+Man,2,husband,man,True,True,0.018,Cue_Target_Pairs.G-K:5204,54,0,,NA,False,NA,NA,no_reported_other
+Man,3,uncle,man,True,True,0.07,Cue_Target_Pairs.T-Z:4147,54,0,,NA,False,NA,NA,no_reported_other
+Man,4,lady,man,True,True,0.371,Cue_Target_Pairs.L-O:131,54,2,beautiful=.010@Cue_Target_Pairs.L-O:140; girl=.036@Cue_Target_Pairs.L-O:135,0.023,True,0.348,True,eligible_reported_only
+Man,5,mouse,man,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Man,6,male,man,True,True,0.131,Cue_Target_Pairs.L-O:2895,54,0,,NA,False,NA,NA,no_reported_other
+Man,7,father,man,True,True,0.048,Cue_Target_Pairs.D-F:7326,54,0,,NA,False,NA,NA,no_reported_other
+Man,8,strong,man,True,True,0.02,Cue_Target_Pairs.S:7729,54,0,,NA,False,NA,NA,no_reported_other
+Man,9,friend,man,True,False,NA,,54,1,girl=.072@Cue_Target_Pairs.D-F:9870,0.072,False,NA,NA,own_unreported
+Man,10,beard,man,True,True,0.055,Cue_Target_Pairs.A-B:4906,54,0,,NA,False,NA,NA,no_reported_other
+Man,11,person,man,True,True,0.122,Cue_Target_Pairs.P-R:1693,54,1,girl=.014@Cue_Target_Pairs.P-R:1701,0.014,True,0.108,True,eligible_reported_only
+Man,12,handsome,man,True,True,0.144,Cue_Target_Pairs.G-K:2828,54,0,,NA,False,NA,NA,no_reported_other
+Man,13,muscle,man,True,True,0.048,Cue_Target_Pairs.L-O:6182,54,0,,NA,False,NA,NA,no_reported_other
+Man,14,suit,man,True,True,0.074,Cue_Target_Pairs.S:8280,54,1,shirt=.027@Cue_Target_Pairs.S:8286,0.027,True,0.047,True,eligible_reported_only
+Man,15,old,man,True,True,0.034,Cue_Target_Pairs.L-O:8243,54,0,,NA,False,NA,NA,no_reported_other
+Mountain,1,hill,mountain,True,True,0.428,Cue_Target_Pairs.G-K:4025,54,1,high=.013@Cue_Target_Pairs.G-K:4036,0.013,True,0.415,True,eligible_reported_only
+Mountain,2,valley,mountain,True,True,0.195,Cue_Target_Pairs.T-Z:5097,54,1,river=.040@Cue_Target_Pairs.T-Z:5104,0.04,True,0.155,True,eligible_reported_only
+Mountain,3,climb,mountain,True,True,0.291,Cue_Target_Pairs.C:3201,54,0,,NA,False,NA,NA,no_reported_other
+Mountain,4,summit,mountain,True,True,0.108,Cue_Target_Pairs.S:8370,54,0,,NA,False,NA,NA,no_reported_other
+Mountain,5,top,mountain,True,False,NA,,54,2,high=.034@Cue_Target_Pairs.T-Z:2373; shirt=.014@Cue_Target_Pairs.T-Z:2381,0.024,False,NA,NA,own_unreported
+Mountain,6,molehill,mountain,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mountain,7,peak,mountain,True,True,0.248,Cue_Target_Pairs.P-R:1177,54,1,high=.048@Cue_Target_Pairs.P-R:1179,0.048,True,0.2,True,eligible_reported_only
+Mountain,8,plain,mountain,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mountain,9,glacier,mountain,True,True,0.02,Cue_Target_Pairs.G-K:779,54,1,cold=.095@Cue_Target_Pairs.G-K:776,0.095,True,-0.075,False,eligible_reported_only
+Mountain,10,goat,mountain,True,True,0.028,Cue_Target_Pairs.G-K:1033,54,0,,NA,False,NA,NA,no_reported_other
+Mountain,11,bike,mountain,True,True,0.033,Cue_Target_Pairs.A-B:5556,54,1,car=.100@Cue_Target_Pairs.A-B:5551,0.1,True,-0.067,False,eligible_reported_only
+Mountain,12,climber,mountain,True,True,0.603,Cue_Target_Pairs.C:3216,54,1,high=.016@Cue_Target_Pairs.C:3221,0.016,True,0.587,True,eligible_reported_only
+Mountain,13,range,mountain,True,False,NA,,54,1,stove=.149@Cue_Target_Pairs.P-R:6547,0.149,False,NA,NA,own_unreported
+Mountain,14,steep,mountain,True,True,0.061,Cue_Target_Pairs.S:6785,54,1,high=.061@Cue_Target_Pairs.S:6784,0.061,True,0,False,eligible_reported_only
+Mountain,15,ski,mountain,True,True,0.034,Cue_Target_Pairs.S:3534,54,0,,NA,False,NA,NA,no_reported_other
+Music,1,note,music,True,True,0.132,Cue_Target_Pairs.L-O:7457,54,0,,NA,False,NA,NA,no_reported_other
+Music,2,sound,music,True,True,0.205,Cue_Target_Pairs.S:5104,54,0,,NA,False,NA,NA,no_reported_other
+Music,3,piano,music,True,True,0.23,Cue_Target_Pairs.P-R:1992,54,1,man=.012@Cue_Target_Pairs.P-R:2003,0.012,True,0.218,True,eligible_reported_only
+Music,4,sing,music,True,True,0.033,Cue_Target_Pairs.S:3265,54,0,,NA,False,NA,NA,no_reported_other
+Music,5,radio,music,True,True,0.27,Cue_Target_Pairs.P-R:6361,54,0,,NA,False,NA,NA,no_reported_other
+Music,6,band,music,True,True,0.432,Cue_Target_Pairs.A-B:4206,54,0,,NA,False,NA,NA,no_reported_other
+Music,7,melody,music,True,True,0.243,Cue_Target_Pairs.L-O:4129,54,0,,NA,False,NA,NA,no_reported_other
+Music,8,horn,music,True,True,0.014,Cue_Target_Pairs.G-K:4676,54,1,car=.204@Cue_Target_Pairs.G-K:4662,0.204,True,-0.19,False,eligible_reported_only
+Music,9,concert,music,True,True,0.395,Cue_Target_Pairs.C:4635,54,1,smoke=.014@Cue_Target_Pairs.C:4647,0.014,True,0.381,True,eligible_reported_only
+Music,10,instrument,music,True,True,0.148,Cue_Target_Pairs.G-K:6520,54,0,,NA,False,NA,NA,no_reported_other
+Music,11,symphony,music,True,True,0.329,Cue_Target_Pairs.S:9136,54,0,,NA,False,NA,NA,no_reported_other
+Music,12,jazz,music,True,True,0.367,Cue_Target_Pairs.G-K:7234,54,0,,NA,False,NA,NA,no_reported_other
+Music,13,orchestra,music,True,True,0.309,Cue_Target_Pairs.L-O:8579,54,0,,NA,False,NA,NA,no_reported_other
+Music,14,art,music,True,True,0.02,Cue_Target_Pairs.A-B:2864,54,1,beautiful=.027@Cue_Target_Pairs.A-B:2859,0.027,True,-0.007,False,eligible_reported_only
+Music,15,rhythm,music,True,True,0.277,Cue_Target_Pairs.P-R:8650,54,0,,NA,False,NA,NA,no_reported_other
+Mutton,1,lamb,mutton,True,True,0.024,Cue_Target_Pairs.L-O:181,54,1,soft=.040@Cue_Target_Pairs.L-O:178,0.04,True,-0.016,False,eligible_reported_only
+Mutton,2,sheep,mutton,True,False,NA,,54,2,black=.014@Cue_Target_Pairs.S:2369; smell=.014@Cue_Target_Pairs.S:2376,0.014,False,NA,NA,own_unreported
+Mutton,3,meat,mutton,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mutton,4,chops,mutton,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mutton,5,beef,mutton,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mutton,6,veal,mutton,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mutton,7,collar,mutton,True,False,NA,,54,1,shirt=.342@Cue_Target_Pairs.C:3774,0.342,False,NA,NA,own_unreported
+Mutton,8,leg,mutton,True,False,NA,,54,2,foot=.206@Cue_Target_Pairs.L-O:848; long=.024@Cue_Target_Pairs.L-O:852,0.115,False,NA,NA,own_unreported
+Mutton,9,eat,mutton,True,False,NA,,54,1,sleep=.017@Cue_Target_Pairs.D-F:4407,0.017,False,NA,NA,own_unreported
+Mutton,10,fat,mutton,True,False,NA,,54,1,man=.016@Cue_Target_Pairs.D-F:7306,0.016,False,NA,NA,own_unreported
+Mutton,11,coat,mutton,True,False,NA,,54,1,cold=.115@Cue_Target_Pairs.C:3546,0.115,False,NA,NA,own_unreported
+Mutton,12,stew,mutton,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mutton,13,fur,mutton,True,False,NA,,54,2,cold=.027@Cue_Target_Pairs.D-F:10354; soft=.061@Cue_Target_Pairs.D-F:10350,0.044,False,NA,NA,own_unreported
+Mutton,14,pork,mutton,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Mutton,15,steak,mutton,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Needle,1,thread,needle,True,True,0.758,Cue_Target_Pairs.T-Z:1585,54,0,,NA,False,NA,NA,no_reported_other
+Needle,2,pin,needle,True,True,0.289,Cue_Target_Pairs.P-R:2273,54,1,shirt=.011@Cue_Target_Pairs.P-R:2287,0.011,True,0.278,True,eligible_reported_only
+Needle,3,eye,needle,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Needle,4,sewing,needle,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Needle,5,sharp,needle,True,True,0.03,Cue_Target_Pairs.S:2295,54,1,soft=.012@Cue_Target_Pairs.S:2306,0.012,True,0.018,True,eligible_reported_only
+Needle,6,point,needle,True,True,0.024,Cue_Target_Pairs.P-R:3266,54,1,pen=.055@Cue_Target_Pairs.P-R:3259,0.055,True,-0.031,False,eligible_reported_only
+Needle,7,prick,needle,True,True,0.108,Cue_Target_Pairs.P-R:4596,54,0,,NA,False,NA,NA,no_reported_other
+Needle,8,thimble,needle,True,True,0.218,Cue_Target_Pairs.T-Z:1438,54,0,,NA,False,NA,NA,no_reported_other
+Needle,9,haystack,needle,True,True,0.418,Cue_Target_Pairs.G-K:3247,54,0,,NA,False,NA,NA,no_reported_other
+Needle,10,thorn,needle,True,True,0.028,Cue_Target_Pairs.T-Z:1566,54,1,lion=.014@Cue_Target_Pairs.T-Z:1571,0.014,True,0.014,True,eligible_reported_only
+Needle,11,hurt,needle,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Needle,12,injection,needle,True,True,0.331,Cue_Target_Pairs.G-K:6220,54,1,doctor=.027@Cue_Target_Pairs.G-K:6224,0.027,True,0.304,True,eligible_reported_only
+Needle,13,syringe,needle,True,True,0.52,Cue_Target_Pairs.S:9175,54,1,doctor=.054@Cue_Target_Pairs.S:9177,0.054,True,0.466,True,eligible_reported_only
+Needle,14,cloth,needle,True,False,NA,,54,2,shirt=.018@Cue_Target_Pairs.C:3351; soft=.030@Cue_Target_Pairs.C:3348,0.024,False,NA,NA,own_unreported
+Needle,15,knitting,needle,True,True,0.135,Cue_Target_Pairs.G-K:8334,54,0,,NA,False,NA,NA,no_reported_other
+Pen,1,pencil,pen,True,True,0.476,Cue_Target_Pairs.P-R:1351,54,0,,NA,False,NA,NA,no_reported_other
+Pen,2,write,pen,True,True,0.128,Cue_Target_Pairs.T-Z:8363,54,0,,NA,False,NA,NA,no_reported_other
+Pen,3,fountain,pen,True,True,0.071,Cue_Target_Pairs.D-F:9459,54,0,,NA,False,NA,NA,no_reported_other
+Pen,4,leak,pen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Pen,5,quill,pen,True,True,0.643,Cue_Target_Pairs.P-R:6152,54,0,,NA,False,NA,NA,no_reported_other
+Pen,6,felt,pen,True,True,0.047,Cue_Target_Pairs.D-F:7654,54,1,soft=.101@Cue_Target_Pairs.D-F:7651,0.101,True,-0.054,False,eligible_reported_only
+Pen,7,Bic,pen,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Pen,8,scribble,pen,True,True,0.02,Cue_Target_Pairs.S:1179,54,0,,NA,False,NA,NA,no_reported_other
+Pen,9,crayon,pen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Pen,10,Cross,pen,True,True,0.022,Cue_Target_Pairs.C:6875,54,0,,NA,False,NA,NA,no_reported_other
+Pen,11,tip,pen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Pen,12,marker,pen,True,True,0.257,Cue_Target_Pairs.L-O:3231,54,1,black=.020@Cue_Target_Pairs.L-O:3243,0.02,True,0.237,True,eligible_reported_only
+Pen,13,red,pen,True,False,NA,,54,1,black=.039@Cue_Target_Pairs.P-R:7317,0.039,False,NA,NA,own_unreported
+Pen,14,cap,pen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Pen,15,letter,pen,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+River,1,water,river,True,False,NA,,54,1,cold=.022@Cue_Target_Pairs.T-Z:6780,0.022,False,NA,NA,own_unreported
+River,2,stream,river,True,True,0.321,Cue_Target_Pairs.S:7489,54,0,,NA,False,NA,NA,no_reported_other
+River,3,lake,river,True,True,0.142,Cue_Target_Pairs.L-O:160,54,0,,NA,False,NA,NA,no_reported_other
+River,4,Mississippi,river,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+River,5,boat,river,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+River,6,tide,river,True,False,NA,,54,1,high=.086@Cue_Target_Pairs.T-Z:1795,0.086,False,NA,NA,own_unreported
+River,7,swim,river,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+River,8,flow,river,True,True,0.283,Cue_Target_Pairs.D-F:8648,54,0,,NA,False,NA,NA,no_reported_other
+River,9,run,river,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+River,10,barge,river,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+River,11,creek,river,True,True,0.397,Cue_Target_Pairs.C:6497,54,0,,NA,False,NA,NA,no_reported_other
+River,12,brook,river,True,True,0.161,Cue_Target_Pairs.A-B:7669,54,0,,NA,False,NA,NA,no_reported_other
+River,13,fish,river,True,False,NA,,54,1,smell=.042@Cue_Target_Pairs.D-F:8175,0.042,False,NA,NA,own_unreported
+River,14,bridge,river,True,True,0.197,Cue_Target_Pairs.A-B:7451,54,1,car=.016@Cue_Target_Pairs.A-B:7457,0.016,True,0.181,True,eligible_reported_only
+River,15,winding,river,True,False,NA,,54,2,long=.014@Cue_Target_Pairs.T-Z:7623; mountain=.014@Cue_Target_Pairs.T-Z:7624,0.014,False,NA,NA,own_unreported
+Rough,1,smooth,rough,True,True,0.416,Cue_Target_Pairs.S:4258,54,1,soft=.181@Cue_Target_Pairs.S:4259,0.181,True,0.235,True,eligible_reported_only
+Rough,2,bumpy,rough,True,True,0.15,Cue_Target_Pairs.A-B:8079,54,1,car=.020@Cue_Target_Pairs.A-B:8084,0.02,True,0.13,True,eligible_reported_only
+Rough,3,road,rough,True,False,NA,,54,2,car=.045@Cue_Target_Pairs.P-R:9046; long=.020@Cue_Target_Pairs.P-R:9053,0.0325,False,NA,NA,own_unreported
+Rough,4,tough,rough,True,True,0.192,Cue_Target_Pairs.T-Z:2540,54,2,man=.021@Cue_Target_Pairs.T-Z:2546; soft=.014@Cue_Target_Pairs.T-Z:2552,0.0175,True,0.1745,True,eligible_reported_only
+Rough,5,sandpaper,rough,True,True,0.429,Cue_Target_Pairs.S:367,54,0,,NA,False,NA,NA,no_reported_other
+Rough,6,jagged,rough,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,7,ready,rough,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,8,coarse,rough,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,9,uneven,rough,True,True,0.019,Cue_Target_Pairs.T-Z:4410,54,0,,NA,False,NA,NA,no_reported_other
+Rough,10,riders,rough,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,11,rugged,rough,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,12,sand,rough,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,13,boards,rough,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,14,ground,rough,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rough,15,gravel,rough,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,1,elastic,rubber,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,2,bounce,rubber,True,True,0.018,Cue_Target_Pairs.A-B:6880,54,1,soft=.024@Cue_Target_Pairs.A-B:6878,0.024,True,-0.006,False,eligible_reported_only
+Rubber,3,gloves,rubber,True,True,0.033,Cue_Target_Pairs.G-K:950,54,2,cold=.087@Cue_Target_Pairs.G-K:945; doctor=.020@Cue_Target_Pairs.G-K:953,0.0535,True,-0.0205,False,eligible_reported_only
+Rubber,4,tire,rubber,True,True,0.062,Cue_Target_Pairs.T-Z:1983,54,3,black=.028@Cue_Target_Pairs.T-Z:1986; car=.400@Cue_Target_Pairs.T-Z:1980; sleep=.014@Cue_Target_Pairs.T-Z:1987,0.147333333333,True,-0.0853333333333,False,eligible_reported_only
+Rubber,5,ball,rubber,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,6,eraser,rubber,True,True,0.026,Cue_Target_Pairs.D-F:5543,54,1,pen=.013@Cue_Target_Pairs.D-F:5546,0.013,True,0.013,True,eligible_reported_only
+Rubber,7,springy,rubber,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,8,foam,rubber,True,True,0.116,Cue_Target_Pairs.D-F:8832,54,1,soft=.014@Cue_Target_Pairs.D-F:8848,0.014,True,0.102,True,eligible_reported_only
+Rubber,9,galoshes,rubber,True,True,0.063,Cue_Target_Pairs.G-K:80,54,0,,NA,False,NA,NA,no_reported_other
+Rubber,10,soles,rubber,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,11,latex,rubber,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,12,glue,rubber,True,False,NA,,54,1,smell=.020@Cue_Target_Pairs.G-K:988,0.02,False,NA,NA,own_unreported
+Rubber,13,flexible,rubber,True,True,0.041,Cue_Target_Pairs.D-F:8495,54,0,,NA,False,NA,NA,no_reported_other
+Rubber,14,resilient,rubber,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Rubber,15,stretch,rubber,True,False,NA,,54,1,long=.021@Cue_Target_Pairs.S:7557,0.021,False,NA,NA,own_unreported
+Shirt,1,blouse,shirt,True,True,0.647,Cue_Target_Pairs.A-B:6204,54,1,girl=.019@Cue_Target_Pairs.A-B:6209,0.019,True,0.628,True,eligible_reported_only
+Shirt,2,sleeves,shirt,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Shirt,3,pants,shirt,True,True,0.185,Cue_Target_Pairs.P-R:335,54,2,long=.049@Cue_Target_Pairs.P-R:340; man=.033@Cue_Target_Pairs.P-R:344,0.041,True,0.144,True,eligible_reported_only
+Shirt,4,tie,shirt,True,True,0.074,Cue_Target_Pairs.T-Z:1817,54,1,man=.020@Cue_Target_Pairs.T-Z:1824,0.02,True,0.054,True,eligible_reported_only
+Shirt,5,button,shirt,True,True,0.24,Cue_Target_Pairs.A-B:8431,54,0,,NA,False,NA,NA,no_reported_other
+Shirt,6,shorts,shirt,True,True,0.252,Cue_Target_Pairs.S:2696,54,1,long=.014@Cue_Target_Pairs.S:2709,0.014,True,0.238,True,eligible_reported_only
+Shirt,7,iron,shirt,True,True,0.01,Cue_Target_Pairs.G-K:6960,54,1,man=.015@Cue_Target_Pairs.G-K:6952,0.015,True,-0.005,False,eligible_reported_only
+Shirt,8,polo,shirt,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Shirt,9,collar,shirt,True,True,0.342,Cue_Target_Pairs.C:3774,54,0,,NA,False,NA,NA,no_reported_other
+Shirt,10,vest,shirt,True,True,0.143,Cue_Target_Pairs.T-Z:5549,54,0,,NA,False,NA,NA,no_reported_other
+Shirt,11,pocket,shirt,True,True,0.058,Cue_Target_Pairs.P-R:3170,54,0,,NA,False,NA,NA,no_reported_other
+Shirt,12,jersey,shirt,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Shirt,13,belt,shirt,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Shirt,14,linen,shirt,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Shirt,15,cuffs,shirt,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sleep,1,bed,sleep,True,True,0.638,Cue_Target_Pairs.A-B:5024,54,1,soft=.024@Cue_Target_Pairs.A-B:5030,0.024,True,0.614,True,eligible_reported_only
+Sleep,2,rest,sleep,True,True,0.475,Cue_Target_Pairs.P-R:8354,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,3,awake,sleep,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sleep,4,tired,sleep,True,True,0.479,Cue_Target_Pairs.T-Z:1990,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,5,dream,sleep,True,True,0.247,Cue_Target_Pairs.D-F:3661,54,1,wish=.014@Cue_Target_Pairs.D-F:3670,0.014,True,0.233,True,eligible_reported_only
+Sleep,6,wake,sleep,True,True,0.278,Cue_Target_Pairs.T-Z:6316,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,7,snooze,sleep,True,True,0.52,Cue_Target_Pairs.S:4483,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,8,blanket,sleep,True,True,0.024,Cue_Target_Pairs.A-B:5933,54,1,cold=.126@Cue_Target_Pairs.A-B:5928,0.126,True,-0.102,False,eligible_reported_only
+Sleep,9,doze,sleep,True,True,0.682,Cue_Target_Pairs.D-F:3508,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,10,slumber,sleep,True,True,0.514,Cue_Target_Pairs.S:4058,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,11,snore,sleep,True,True,0.439,Cue_Target_Pairs.S:4492,54,1,man=.014@Cue_Target_Pairs.S:4499,0.014,True,0.425,True,eligible_reported_only
+Sleep,12,nap,sleep,True,True,0.73,Cue_Target_Pairs.L-O:6480,54,0,,NA,False,NA,NA,no_reported_other
+Sleep,13,peace,sleep,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sleep,14,yawn,sleep,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sleep,15,drowsy,sleep,True,True,0.551,Cue_Target_Pairs.D-F:3873,54,1,cold=.014@Cue_Target_Pairs.D-F:3878,0.014,True,0.537,True,eligible_reported_only
+Slow,1,fast,slow,True,True,0.598,Cue_Target_Pairs.D-F:7271,54,2,car=.024@Cue_Target_Pairs.D-F:7275; swift=.016@Cue_Target_Pairs.D-F:7277,0.02,True,0.578,True,eligible_reported_only
+Slow,2,lethargic,slow,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Slow,3,stop,slow,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Slow,4,listless,slow,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Slow,5,snail,slow,True,True,0.486,Cue_Target_Pairs.S:4317,54,0,,NA,False,NA,NA,no_reported_other
+Slow,6,cautious,slow,True,True,0.027,Cue_Target_Pairs.C:1310,54,0,,NA,False,NA,NA,no_reported_other
+Slow,7,delay,slow,True,True,0.059,Cue_Target_Pairs.D-F:897,54,1,long=.013@Cue_Target_Pairs.D-F:912,0.013,True,0.046,True,eligible_reported_only
+Slow,8,traffic,slow,True,True,0.02,Cue_Target_Pairs.T-Z:2789,54,1,car=.195@Cue_Target_Pairs.T-Z:2780,0.195,True,-0.175,False,eligible_reported_only
+Slow,9,turtle,slow,True,True,0.372,Cue_Target_Pairs.T-Z:3812,54,0,,NA,False,NA,NA,no_reported_other
+Slow,10,hesitant,slow,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Slow,11,speed,slow,True,True,0.061,Cue_Target_Pairs.S:5447,54,1,car=.149@Cue_Target_Pairs.S:5445,0.149,True,-0.088,False,eligible_reported_only
+Slow,12,quick,slow,True,True,0.272,Cue_Target_Pairs.P-R:6131,54,0,,NA,False,NA,NA,no_reported_other
+Slow,13,sluggish,slow,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Slow,14,wait,slow,True,False,NA,,54,1,long=.027@Cue_Target_Pairs.T-Z:6280,0.027,False,NA,NA,own_unreported
+Slow,15,molasses,slow,True,True,0.17,Cue_Target_Pairs.L-O:5307,54,1,sweet=.065@Cue_Target_Pairs.L-O:5309,0.065,True,0.105,True,eligible_reported_only
+Smell,1,nose,smell,True,True,0.108,Cue_Target_Pairs.L-O:7396,54,1,cold=.014@Cue_Target_Pairs.L-O:7406,0.014,True,0.094,True,eligible_reported_only
+Smell,2,breathe,smell,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smell,3,sniff,smell,True,True,0.442,Cue_Target_Pairs.S:4453,54,1,cold=.065@Cue_Target_Pairs.S:4455,0.065,True,0.377,True,eligible_reported_only
+Smell,4,aroma,smell,True,True,0.678,Cue_Target_Pairs.A-B:2774,54,0,,NA,False,NA,NA,no_reported_other
+Smell,5,hear,smell,True,False,NA,,54,1,music=.022@Cue_Target_Pairs.G-K:3431,0.022,False,NA,NA,own_unreported
+Smell,6,see,smell,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smell,7,nostril,smell,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smell,8,whiff,smell,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smell,9,scent,smell,True,True,0.625,Cue_Target_Pairs.S:859,54,0,,NA,False,NA,NA,no_reported_other
+Smell,10,reek,smell,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smell,11,stench,smell,True,True,0.562,Cue_Target_Pairs.S:6826,54,0,,NA,False,NA,NA,no_reported_other
+Smell,12,fragrance,smell,True,True,0.389,Cue_Target_Pairs.D-F:9515,54,2,beautiful=.014@Cue_Target_Pairs.D-F:9520; sweet=.014@Cue_Target_Pairs.D-F:9522,0.014,True,0.375,True,eligible_reported_only
+Smell,13,perfume,smell,True,True,0.393,Cue_Target_Pairs.P-R:1571,54,2,girl=.029@Cue_Target_Pairs.P-R:1576; sweet=.021@Cue_Target_Pairs.P-R:1577,0.025,True,0.368,True,eligible_reported_only
+Smell,14,salts,smell,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smell,15,rose,smell,True,True,0.034,Cue_Target_Pairs.P-R:9430,54,0,,NA,False,NA,NA,no_reported_other
+Smoke,1,cigarette,smoke,True,True,0.449,Cue_Target_Pairs.C:2737,54,0,,NA,False,NA,NA,no_reported_other
+Smoke,2,puff,smoke,True,True,0.24,Cue_Target_Pairs.P-R:5693,54,1,soft=.046@Cue_Target_Pairs.P-R:5697,0.046,True,0.194,True,eligible_reported_only
+Smoke,3,blaze,smoke,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smoke,4,billows,smoke,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smoke,5,pollution,smoke,True,True,0.068,Cue_Target_Pairs.P-R:3455,54,2,car=.021@Cue_Target_Pairs.P-R:3459; city=.034@Cue_Target_Pairs.P-R:3457,0.0275,True,0.0405,True,eligible_reported_only
+Smoke,6,ashes,smoke,True,True,0.052,Cue_Target_Pairs.A-B:2980,54,0,,NA,False,NA,NA,no_reported_other
+Smoke,7,cigar,smoke,True,True,0.507,Cue_Target_Pairs.C:2730,54,1,smell=.081@Cue_Target_Pairs.C:2732,0.081,True,0.426,True,eligible_reported_only
+Smoke,8,chimney,smoke,True,True,0.24,Cue_Target_Pairs.C:2364,54,1,black=.013@Cue_Target_Pairs.C:2375,0.013,True,0.227,True,eligible_reported_only
+Smoke,9,fire,smoke,True,True,0.018,Cue_Target_Pairs.D-F:8109,54,0,,NA,False,NA,NA,no_reported_other
+Smoke,10,tobacco,smoke,True,True,0.338,Cue_Target_Pairs.T-Z:2061,54,0,,NA,False,NA,NA,no_reported_other
+Smoke,11,stink,smoke,True,False,NA,,54,1,smell=.458@Cue_Target_Pairs.S:7078,0.458,False,NA,NA,own_unreported
+Smoke,12,pipe,smoke,True,True,0.419,Cue_Target_Pairs.P-R:2364,54,0,,NA,False,NA,NA,no_reported_other
+Smoke,13,lungs,smoke,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smoke,14,flames,smoke,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Smoke,15,stain,smoke,True,False,NA,,54,2,carpet=.028@Cue_Target_Pairs.S:6252; shirt=.028@Cue_Target_Pairs.S:6253,0.028,False,NA,NA,own_unreported
+Soft,1,hard,soft,True,True,0.564,Cue_Target_Pairs.G-K:2931,54,0,,NA,False,NA,NA,no_reported_other
+Soft,2,light,soft,True,False,NA,,54,1,lamp=.020@Cue_Target_Pairs.L-O:1335,0.02,False,NA,NA,own_unreported
+Soft,3,pillow,soft,True,True,0.236,Cue_Target_Pairs.P-R:2239,54,1,sleep=.321@Cue_Target_Pairs.P-R:2238,0.321,True,-0.085,False,eligible_reported_only
+Soft,4,plush,soft,True,True,0.178,Cue_Target_Pairs.P-R:3118,54,1,carpet=.112@Cue_Target_Pairs.P-R:3119,0.112,True,0.066,True,eligible_reported_only
+Soft,5,loud,soft,True,True,0.333,Cue_Target_Pairs.L-O:2231,54,1,music=.018@Cue_Target_Pairs.L-O:2234,0.018,True,0.315,True,eligible_reported_only
+Soft,6,cotton,soft,True,True,0.166,Cue_Target_Pairs.C:5807,54,1,shirt=.106@Cue_Target_Pairs.C:5808,0.106,True,0.06,True,eligible_reported_only
+Soft,7,fur,soft,True,True,0.061,Cue_Target_Pairs.D-F:10350,54,1,cold=.027@Cue_Target_Pairs.D-F:10354,0.027,True,0.034,True,eligible_reported_only
+Soft,8,touch,soft,True,True,0.061,Cue_Target_Pairs.T-Z:2503,54,1,smell=.030@Cue_Target_Pairs.T-Z:2505,0.03,True,0.031,True,eligible_reported_only
+Soft,9,fluffy,soft,True,True,0.266,Cue_Target_Pairs.D-F:8710,54,0,,NA,False,NA,NA,no_reported_other
+Soft,10,feather,soft,True,True,0.045,Cue_Target_Pairs.D-F:7474,54,1,pen=.019@Cue_Target_Pairs.D-F:7479,0.019,True,0.026,True,eligible_reported_only
+Soft,11,furry,soft,True,True,0.061,Cue_Target_Pairs.D-F:10376,54,1,anger=.074@Cue_Target_Pairs.D-F:10374,0.074,True,-0.013,False,eligible_reported_only
+Soft,12,downy,soft,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Soft,13,kitten,soft,True,True,0.033,Cue_Target_Pairs.G-K:8211,54,0,,NA,False,NA,NA,no_reported_other
+Soft,14,skin,soft,True,True,0.161,Cue_Target_Pairs.S:3573,54,0,,NA,False,NA,NA,no_reported_other
+Soft,15,tender,soft,True,True,0.297,Cue_Target_Pairs.T-Z:929,54,1,sweet=.047@Cue_Target_Pairs.T-Z:934,0.047,True,0.25,True,eligible_reported_only
+Spider,1,web,spider,True,True,0.845,Cue_Target_Pairs.T-Z:6971,54,0,,NA,False,NA,NA,no_reported_other
+Spider,2,insect,spider,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,3,bug,spider,True,True,0.04,Cue_Target_Pairs.A-B:7844,54,1,black=.013@Cue_Target_Pairs.A-B:7848,0.013,True,0.027,True,eligible_reported_only
+Spider,4,fright,spider,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,5,fly,spider,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,6,arachnid,spider,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,7,crawl,spider,True,False,NA,,54,1,slow=.014@Cue_Target_Pairs.C:6330,0.014,False,NA,NA,own_unreported
+Spider,8,tarantula,spider,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,9,poison,spider,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,10,bite,spider,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,11,creepy,spider,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,12,animal,spider,True,False,NA,,54,2,lion=.022@Cue_Target_Pairs.A-B:2054; man=.011@Cue_Target_Pairs.A-B:2072,0.0165,False,NA,NA,own_unreported
+Spider,13,ugly,spider,True,False,NA,,54,2,beautiful=.028@Cue_Target_Pairs.T-Z:4083; girl=.014@Cue_Target_Pairs.T-Z:4088,0.021,False,NA,NA,own_unreported
+Spider,14,feelers,spider,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Spider,15,small,spider,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Stove,1,hot,stove,True,False,NA,,54,1,cold=.676@Cue_Target_Pairs.G-K:4849,0.676,False,NA,NA,own_unreported
+Stove,2,heat,stove,True,False,NA,,54,1,cold=.169@Cue_Target_Pairs.G-K:3486,0.169,False,NA,NA,own_unreported
+Stove,3,pipe,stove,True,False,NA,,54,1,smoke=.419@Cue_Target_Pairs.P-R:2364,0.419,False,NA,NA,own_unreported
+Stove,4,cook,stove,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Stove,5,warm,stove,True,False,NA,,54,2,cold=.364@Cue_Target_Pairs.T-Z:6537; soft=.055@Cue_Target_Pairs.T-Z:6541,0.2095,False,NA,NA,own_unreported
+Stove,6,fire,stove,True,False,NA,,54,1,smoke=.018@Cue_Target_Pairs.D-F:8109,0.018,False,NA,NA,own_unreported
+Stove,7,oven,stove,True,True,0.224,Cue_Target_Pairs.L-O:9048,54,0,,NA,False,NA,NA,no_reported_other
+Stove,8,wood,stove,True,True,0.03,Cue_Target_Pairs.T-Z:7959,54,1,chair=.012@Cue_Target_Pairs.T-Z:7972,0.012,True,0.018,True,eligible_reported_only
+Stove,9,kitchen,stove,True,True,0.056,Cue_Target_Pairs.G-K:8182,54,0,,NA,False,NA,NA,no_reported_other
+Stove,10,lid,stove,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Stove,11,coal,stove,True,False,NA,,54,1,black=.288@Cue_Target_Pairs.C:3508,0.288,False,NA,NA,own_unreported
+Stove,12,gas,stove,True,True,0.026,Cue_Target_Pairs.G-K:226,54,1,car=.378@Cue_Target_Pairs.G-K:218,0.378,True,-0.352,False,eligible_reported_only
+Stove,13,iron,stove,True,False,NA,,54,2,man=.015@Cue_Target_Pairs.G-K:6952; shirt=.010@Cue_Target_Pairs.G-K:6960,0.0125,False,NA,NA,own_unreported
+Stove,14,range,stove,True,True,0.149,Cue_Target_Pairs.P-R:6547,54,0,,NA,False,NA,NA,no_reported_other
+Stove,15,furnace,stove,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sweet,1,sour,sweet,True,True,0.405,Cue_Target_Pairs.S:5138,54,1,bitter=.115@Cue_Target_Pairs.S:5139,0.115,True,0.29,True,eligible_reported_only
+Sweet,2,candy,sweet,True,True,0.336,Cue_Target_Pairs.C:450,54,0,,NA,False,NA,NA,no_reported_other
+Sweet,3,sugar,sweet,True,True,0.433,Cue_Target_Pairs.S:8209,54,0,,NA,False,NA,NA,no_reported_other
+Sweet,4,bitter,sweet,True,True,0.435,Cue_Target_Pairs.A-B:5805,54,1,cold=.101@Cue_Target_Pairs.A-B:5807,0.101,True,0.334,True,eligible_reported_only
+Sweet,5,good,sweet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sweet,6,taste,sweet,True,True,0.071,Cue_Target_Pairs.T-Z:469,54,2,bitter=.024@Cue_Target_Pairs.T-Z:472; smell=.142@Cue_Target_Pairs.T-Z:465,0.083,True,-0.012,False,eligible_reported_only
+Sweet,7,tooth,sweet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sweet,8,nice,sweet,True,True,0.095,Cue_Target_Pairs.L-O:7129,54,0,,NA,False,NA,NA,no_reported_other
+Sweet,9,honey,sweet,True,True,0.451,Cue_Target_Pairs.G-K:4456,54,0,,NA,False,NA,NA,no_reported_other
+Sweet,10,soda,sweet,True,False,NA,,54,1,cold=.014@Cue_Target_Pairs.S:4715,0.014,False,NA,NA,own_unreported
+Sweet,11,chocolate,sweet,True,True,0.101,Cue_Target_Pairs.C:2509,54,0,,NA,False,NA,NA,no_reported_other
+Sweet,12,heart,sweet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Sweet,13,cake,sweet,True,True,0.027,Cue_Target_Pairs.C:153,54,0,,NA,False,NA,NA,no_reported_other
+Sweet,14,tart,sweet,True,True,0.223,Cue_Target_Pairs.T-Z:428,54,1,bitter=.047@Cue_Target_Pairs.T-Z:430,0.047,True,0.176,True,eligible_reported_only
+Sweet,15,pie,sweet,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,1,fast,swift,True,True,0.016,Cue_Target_Pairs.D-F:7277,54,2,car=.024@Cue_Target_Pairs.D-F:7275; slow=.598@Cue_Target_Pairs.D-F:7271,0.311,True,-0.295,False,eligible_reported_only
+Swift,2,slow,swift,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,3,river,swift,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,4,Jonathan,swift,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,5,current,swift,True,False,NA,,54,1,river=.053@Cue_Target_Pairs.C:7324,0.053,False,NA,NA,own_unreported
+Swift,6,rapid,swift,True,True,0.021,Cue_Target_Pairs.P-R:6645,54,2,river=.034@Cue_Target_Pairs.P-R:6643; slow=.048@Cue_Target_Pairs.P-R:6642,0.041,True,-0.02,False,eligible_reported_only
+Swift,7,stream,swift,True,False,NA,,54,1,river=.321@Cue_Target_Pairs.S:7489,0.321,False,NA,NA,own_unreported
+Swift,8,water,swift,True,False,NA,,54,1,cold=.022@Cue_Target_Pairs.T-Z:6780,0.022,False,NA,NA,own_unreported
+Swift,9,quick,swift,True,False,NA,,54,1,slow=.272@Cue_Target_Pairs.P-R:6131,0.272,False,NA,NA,own_unreported
+Swift,10,Gulliver,swift,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,11,run,swift,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,12,sure,swift,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,13,deer,swift,True,False,NA,,54,1,car=.021@Cue_Target_Pairs.D-F:761,0.021,False,NA,NA,own_unreported
+Swift,14,car,swift,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Swift,15,author,swift,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Thief,1,steal,thief,True,True,0.089,Cue_Target_Pairs.S:6731,54,0,,NA,False,NA,NA,no_reported_other
+Thief,2,robber,thief,True,True,0.361,Cue_Target_Pairs.P-R:9119,54,1,black=.014@Cue_Target_Pairs.P-R:9129,0.014,True,0.347,True,eligible_reported_only
+Thief,3,crook,thief,True,True,0.459,Cue_Target_Pairs.C:6817,54,0,,NA,False,NA,NA,no_reported_other
+Thief,4,burglar,thief,True,True,0.257,Cue_Target_Pairs.A-B:8163,54,1,black=.014@Cue_Target_Pairs.A-B:8174,0.014,True,0.243,True,eligible_reported_only
+Thief,5,money,thief,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Thief,6,cop,thief,True,False,NA,,54,1,car=.027@Cue_Target_Pairs.C:5553,0.027,False,NA,NA,own_unreported
+Thief,7,bad,thief,True,False,NA,,54,1,girl=.011@Cue_Target_Pairs.A-B:3955,0.011,False,NA,NA,own_unreported
+Thief,8,rob,thief,True,True,0.074,Cue_Target_Pairs.P-R:9111,54,0,,NA,False,NA,NA,no_reported_other
+Thief,9,jail,thief,True,True,0.013,Cue_Target_Pairs.G-K:7166,54,0,,NA,False,NA,NA,no_reported_other
+Thief,10,gun,thief,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Thief,11,villain,thief,True,False,NA,,54,1,black=.029@Cue_Target_Pairs.T-Z:5704,0.029,False,NA,NA,own_unreported
+Thief,12,crime,thief,True,True,0.028,Cue_Target_Pairs.C:6587,54,2,city=.014@Cue_Target_Pairs.C:6596; justice=.014@Cue_Target_Pairs.C:6600,0.014,True,0.014,True,eligible_reported_only
+Thief,13,bank,thief,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Thief,14,bandit,thief,True,True,0.167,Cue_Target_Pairs.A-B:4266,54,1,black=.014@Cue_Target_Pairs.A-B:4278,0.014,True,0.153,True,eligible_reported_only
+Thief,15,criminal,thief,True,True,0.051,Cue_Target_Pairs.C:6609,54,1,justice=.096@Cue_Target_Pairs.C:6604,0.096,True,-0.045,False,eligible_reported_only
+Trash,1,garbage,trash,True,True,0.456,Cue_Target_Pairs.G-K:171,54,2,man=.010@Cue_Target_Pairs.G-K:183; smell=.036@Cue_Target_Pairs.G-K:175,0.023,True,0.433,True,eligible_reported_only
+Trash,2,waste,trash,True,True,0.067,Cue_Target_Pairs.T-Z:6720,54,0,,NA,False,NA,NA,no_reported_other
+Trash,3,can,trash,True,True,0.014,Cue_Target_Pairs.C:389,54,1,cup=.020@Cue_Target_Pairs.C:386,0.02,True,-0.006,False,eligible_reported_only
+Trash,4,refuse,trash,True,True,0.017,Cue_Target_Pairs.P-R:7458,54,0,,NA,False,NA,NA,no_reported_other
+Trash,5,sewage,trash,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trash,6,bag,trash,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trash,7,junk,trash,True,True,0.126,Cue_Target_Pairs.G-K:7712,54,1,car=.110@Cue_Target_Pairs.G-K:7715,0.11,True,0.016,True,eligible_reported_only
+Trash,8,rubbish,trash,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trash,9,sweep,trash,True,False,NA,,54,1,carpet=.022@Cue_Target_Pairs.S:8937,0.022,False,NA,NA,own_unreported
+Trash,10,scraps,trash,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trash,11,pile,trash,True,True,0.049,Cue_Target_Pairs.P-R:2211,54,1,high=.049@Cue_Target_Pairs.P-R:2210,0.049,True,0,False,eligible_reported_only
+Trash,12,dump,trash,True,True,0.218,Cue_Target_Pairs.D-F:4065,54,0,,NA,False,NA,NA,no_reported_other
+Trash,13,landfill,trash,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trash,14,debris,trash,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trash,15,litter,trash,True,True,0.209,Cue_Target_Pairs.L-O:1705,54,0,,NA,False,NA,NA,no_reported_other
+Trouble,1,bad,trouble,True,False,NA,,54,1,girl=.011@Cue_Target_Pairs.A-B:3955,0.011,False,NA,NA,own_unreported
+Trouble,2,shooter,trouble,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trouble,3,worry,trouble,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trouble,4,danger,trouble,True,True,0.048,Cue_Target_Pairs.D-F:191,54,0,,NA,False,NA,NA,no_reported_other
+Trouble,5,sorrow,trouble,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trouble,6,fear,trouble,True,False,NA,,54,1,anger=.020@Cue_Target_Pairs.D-F:7445,0.02,False,NA,NA,own_unreported
+Trouble,7,school,trouble,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trouble,8,problem,trouble,True,True,0.027,Cue_Target_Pairs.P-R:4914,54,0,,NA,False,NA,NA,no_reported_other
+Trouble,9,police,trouble,True,False,NA,,54,2,car=.047@Cue_Target_Pairs.P-R:3346; man=.039@Cue_Target_Pairs.P-R:3348,0.043,False,NA,NA,own_unreported
+Trouble,10,fight,trouble,True,False,NA,,54,1,anger=.034@Cue_Target_Pairs.D-F:7866,0.034,False,NA,NA,own_unreported
+Trouble,11,sad,trouble,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Trouble,12,difficulty,trouble,True,True,0.031,Cue_Target_Pairs.D-F:1933,54,0,,NA,False,NA,NA,no_reported_other
+Trouble,13,help,trouble,True,True,0.049,Cue_Target_Pairs.G-K:3663,54,0,,NA,False,NA,NA,no_reported_other
+Trouble,14,maker,trouble,True,False,NA,,54,1,bread=.027@Cue_Target_Pairs.L-O:2870,0.027,False,NA,NA,own_unreported
+Trouble,15,jail,trouble,True,False,NA,,54,1,thief=.013@Cue_Target_Pairs.G-K:7166,0.013,False,NA,NA,own_unreported
+Whiskey,1,drink,whiskey,True,False,NA,,54,1,cup=.011@Cue_Target_Pairs.D-F:3772,0.011,False,NA,NA,own_unreported
+Whiskey,2,drunk,whiskey,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whiskey,3,beer,whiskey,True,False,NA,,54,1,cold=.016@Cue_Target_Pairs.A-B:5079,0.016,False,NA,NA,own_unreported
+Whiskey,4,liquor,whiskey,True,False,NA,,54,1,sweet=.014@Cue_Target_Pairs.L-O:1649,0.014,False,NA,NA,own_unreported
+Whiskey,5,gin,whiskey,True,True,0.021,Cue_Target_Pairs.G-K:681,54,0,,NA,False,NA,NA,no_reported_other
+Whiskey,6,bottles,whiskey,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whiskey,7,alcohol,whiskey,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whiskey,8,rye,whiskey,True,False,NA,,54,1,bread=.791@Cue_Target_Pairs.P-R:9891,0.791,False,NA,NA,own_unreported
+Whiskey,9,glass,whiskey,True,False,NA,,54,2,cup=.133@Cue_Target_Pairs.G-K:830; window=.144@Cue_Target_Pairs.G-K:829,0.1385,False,NA,NA,own_unreported
+Whiskey,10,wine,whiskey,True,False,NA,,54,1,sweet=.011@Cue_Target_Pairs.T-Z:7671,0.011,False,NA,NA,own_unreported
+Whiskey,11,rum,whiskey,True,True,0.035,Cue_Target_Pairs.P-R:9733,54,0,,NA,False,NA,NA,no_reported_other
+Whiskey,12,bourbon,whiskey,True,True,0.144,Cue_Target_Pairs.A-B:6936,54,0,,NA,False,NA,NA,no_reported_other
+Whiskey,13,evil,whiskey,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whiskey,14,bar,whiskey,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whiskey,15,scotch,whiskey,True,True,0.135,Cue_Target_Pairs.S:1039,54,0,,NA,False,NA,NA,no_reported_other
+Whistle,1,stop,whistle,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whistle,2,train,whistle,True,True,0.045,Cue_Target_Pairs.T-Z:2857,54,1,car=.058@Cue_Target_Pairs.T-Z:2853,0.058,True,-0.013,False,eligible_reported_only
+Whistle,3,noise,whistle,True,False,NA,,54,1,music=.038@Cue_Target_Pairs.L-O:7235,0.038,False,NA,NA,own_unreported
+Whistle,4,sing,whistle,True,False,NA,,54,1,music=.033@Cue_Target_Pairs.S:3265,0.033,False,NA,NA,own_unreported
+Whistle,5,blow,whistle,True,True,0.034,Cue_Target_Pairs.A-B:6222,54,0,,NA,False,NA,NA,no_reported_other
+Whistle,6,tune,whistle,True,False,NA,,54,2,car=.020@Cue_Target_Pairs.T-Z:3721; music=.311@Cue_Target_Pairs.T-Z:3715,0.1655,False,NA,NA,own_unreported
+Whistle,7,sound,whistle,True,False,NA,,54,1,music=.205@Cue_Target_Pairs.S:5104,0.205,False,NA,NA,own_unreported
+Whistle,8,dog,whistle,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whistle,9,song,whistle,True,False,NA,,54,1,music=.209@Cue_Target_Pairs.S:4910,0.209,False,NA,NA,own_unreported
+Whistle,10,shrill,whistle,False,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Whistle,11,boy,whistle,True,False,NA,,54,2,girl=.701@Cue_Target_Pairs.A-B:7035; man=.027@Cue_Target_Pairs.A-B:7038,0.364,False,NA,NA,own_unreported
+Whistle,12,lips,whistle,True,False,NA,,54,2,girl=.014@Cue_Target_Pairs.L-O:1602; soft=.014@Cue_Target_Pairs.L-O:1606,0.014,False,NA,NA,own_unreported
+Whistle,13,wolf,whistle,True,False,NA,,54,1,man=.014@Cue_Target_Pairs.T-Z:7897,0.014,False,NA,NA,own_unreported
+Whistle,14,call,whistle,True,False,NA,,54,1,girl=.020@Cue_Target_Pairs.C:247,0.02,False,NA,NA,own_unreported
+Whistle,15,loud,whistle,True,False,NA,,54,2,music=.018@Cue_Target_Pairs.L-O:2234; soft=.333@Cue_Target_Pairs.L-O:2231,0.1755,False,NA,NA,own_unreported
+Window,1,door,window,True,True,0.156,Cue_Target_Pairs.D-F:3277,54,0,,NA,False,NA,NA,no_reported_other
+Window,2,glass,window,True,True,0.144,Cue_Target_Pairs.G-K:829,54,1,cup=.133@Cue_Target_Pairs.G-K:830,0.133,True,0.011,True,eligible_reported_only
+Window,3,pane,window,True,True,0.833,Cue_Target_Pairs.P-R:279,54,0,,NA,False,NA,NA,no_reported_other
+Window,4,shade,window,True,True,0.021,Cue_Target_Pairs.S:2150,54,2,black=.028@Cue_Target_Pairs.S:2145; lamp=.028@Cue_Target_Pairs.S:2146,0.028,True,-0.007,False,eligible_reported_only
+Window,5,ledge,window,True,True,0.152,Cue_Target_Pairs.L-O:833,54,2,high=.021@Cue_Target_Pairs.L-O:841; mountain=.014@Cue_Target_Pairs.L-O:842,0.0175,True,0.1345,True,eligible_reported_only
+Window,6,sill,window,True,True,0.682,Cue_Target_Pairs.S:3135,54,0,,NA,False,NA,NA,no_reported_other
+Window,7,house,window,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Window,8,open,window,True,True,0.014,Cue_Target_Pairs.L-O:8355,54,0,,NA,False,NA,NA,no_reported_other
+Window,9,curtain,window,True,True,0.189,Cue_Target_Pairs.C:7370,54,0,,NA,False,NA,NA,no_reported_other
+Window,10,frame,window,True,True,0.014,Cue_Target_Pairs.D-F:9544,54,0,,NA,False,NA,NA,no_reported_other
+Window,11,view,window,True,True,0.048,Cue_Target_Pairs.T-Z:5650,54,2,beautiful=.027@Cue_Target_Pairs.T-Z:5653; mountain=.027@Cue_Target_Pairs.T-Z:5654,0.027,True,0.021,True,eligible_reported_only
+Window,12,breeze,window,True,False,NA,,54,1,swift=.012@Cue_Target_Pairs.A-B:7391,0.012,False,NA,NA,own_unreported
+Window,13,sash,window,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Window,14,screen,window,True,True,0.027,Cue_Target_Pairs.S:1133,54,0,,NA,False,NA,NA,no_reported_other
+Window,15,shutter,window,True,True,0.48,Cue_Target_Pairs.S:2893,54,1,cold=.020@Cue_Target_Pairs.S:2900,0.02,True,0.46,True,eligible_reported_only
+Wish,1,want,wish,True,True,0.028,Cue_Target_Pairs.T-Z:6484,54,0,,NA,False,NA,NA,no_reported_other
+Wish,2,dream,wish,True,True,0.014,Cue_Target_Pairs.D-F:3670,54,1,sleep=.247@Cue_Target_Pairs.D-F:3661,0.247,True,-0.233,False,eligible_reported_only
+Wish,3,desire,wish,True,True,0.027,Cue_Target_Pairs.D-F:1406,54,0,,NA,False,NA,NA,no_reported_other
+Wish,4,hope,wish,True,True,0.068,Cue_Target_Pairs.G-K:4594,54,0,,NA,False,NA,NA,no_reported_other
+Wish,5,well,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,6,think,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,7,star,wish,True,True,0.045,Cue_Target_Pairs.S:6498,54,0,,NA,False,NA,NA,no_reported_other
+Wish,8,bone,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,9,ring,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,10,wash,wish,True,False,NA,,54,1,car=.074@Cue_Target_Pairs.T-Z:6676,0.074,False,NA,NA,own_unreported
+Wish,11,thought,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,12,get,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,13,true,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,14,for,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported
+Wish,15,money,wish,True,False,NA,,54,0,,NA,False,NA,NA,own_unreported

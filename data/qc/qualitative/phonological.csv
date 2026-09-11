@@ -1,0 +1,31 @@
+probe,probe_phonemes,rank,neighbor,neighbor_phonemes,similarity,source_associates,associate_count,associate_missing,strongest_associate,strongest_associate_similarity,above_strongest_associate
+feline,F IY L AY N,1,feelers,F IY L ER Z,0.6,lion,1,0,lion,0.4,True
+feline,F IY L AY N,2,fly,F L AY,0.6,lion,1,0,lion,0.4,True
+feline,F IY L AY N,3,line,L AY N,0.6,lion,1,0,lion,0.4,True
+do,D UW,1,day,D EY,0.5,command,1,0,command,0,True
+do,D UW,2,dough,D OW,0.5,command,1,0,command,0,True
+do,D UW,3,shoe,SH UW,0.5,command,1,0,command,0,True
+milk,M IH L K,1,Bic,B IH K,0.5,bread,1,0,bread,0,True
+milk,M IH L K,2,chilly,CH IH L IY,0.5,bread,1,0,bread,0,True
+milk,M IH L K,3,delay,D IH L EY,0.5,bread,1,0,bread,0,True
+emotion,IH M OW SH AH N,1,cushion,K UH SH AH N,0.5,anger,1,0,anger,0,True
+emotion,IH M OW SH AH N,2,immigrant,IH M AH G R AH N T,0.5,anger,1,0,anger,0,True
+emotion,IH M OW SH AH N,3,injection,IH N JH EH K SH AH N,0.5,anger,1,0,anger,0,True
+water,W AO T ER,1,daughter,D AO T ER,0.75,river; swift,2,0,river,0.25,True
+water,W AO T ER,2,winter,W IH N T ER,0.6,river; swift,2,0,river,0.25,True
+water,W AO T ER,3,author,AO TH ER,0.5,river; swift,2,0,river,0.25,True
+sour,S AW ER,1,tower,T AW ER,0.666666666667,bitter; sweet,2,0,bitter,0.25,True
+sour,S AW ER,2,flour,F L AW ER,0.5,bitter; sweet,2,0,bitter,0.25,True
+sour,S AW ER,3,flower,F L AW ER,0.5,bitter; sweet,2,0,bitter,0.25,True
+frame,F R EY M,1,flames,F L EY M Z,0.6,window,1,0,window,0,True
+frame,F R EY M,2,arm,AA R M,0.5,window,1,0,window,0,True
+frame,F R EY M,3,crime,K R AY M,0.5,window,1,0,window,0,True
+obey,OW B EY,1,subway,S AH B W EY,0.4,command,1,0,command,0,True
+obey,OW B EY,2,bee,B IY,0.333333333333,command,1,0,command,0,True
+obey,OW B EY,3,boy,B OY,0.333333333333,command,1,0,command,0,True
+fur,F ER,1,fire,F AY ER,0.666666666667,mutton; soft,2,0,soft,0.25,True
+fur,F ER,2,furry,F ER IY,0.666666666667,mutton; soft,2,0,soft,0.25,True
+fur,F ER,3,father,F AA DH ER,0.5,mutton; soft,2,0,soft,0.25,True
+refuse,R AH F Y UW Z,1,perfume,P ER F Y UW M,0.5,trash,1,0,trash,0,True
+refuse,R AH F Y UW Z,2,rough,R AH F,0.5,trash,1,0,trash,0,True
+refuse,R AH F Y UW Z,3,cocoon,K AH K UW N,0.333333333333,trash,1,0,trash,0,True
