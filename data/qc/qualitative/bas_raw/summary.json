@@ -1,0 +1,69 @@
+{
+  "conditional": {
+    "difference_mean": 0.12582604735883426,
+    "eligible": 183,
+    "negative": 50,
+    "own_mean": 0.1840437158469945,
+    "own_median": 0.115,
+    "positive": 128,
+    "proportion_positive": 0.6994535519125683,
+    "reported_other_mean": 0.05821766848816029,
+    "reported_other_median": 0.027,
+    "ties": 5
+  },
+  "coverage_thresholds": {
+    "1": {
+      "rows": 325,
+      "with_explicit_own": 183
+    },
+    "10": {
+      "rows": 0,
+      "with_explicit_own": 0
+    },
+    "27": {
+      "rows": 0,
+      "with_explicit_own": 0
+    },
+    "5": {
+      "rows": 0,
+      "with_explicit_own": 0
+    },
+    "54": {
+      "rows": 0,
+      "with_explicit_own": 0
+    }
+  },
+  "directed_occurrence_coverage": 0.018269972451790635,
+  "direction": "studied-word CUE -> critical-lure TARGET; raw FSG, not BSG",
+  "eligible_full_panel": 0,
+  "explicit_directed_occurrences": 829,
+  "other_count_histogram": {
+    "0": 500,
+    "1": 244,
+    "2": 75,
+    "3": 5,
+    "4": 1
+  },
+  "other_explicit_pairs": 413,
+  "own_explicit": 416,
+  "raw_cues": 5018,
+  "raw_records": 72176,
+  "raw_sha256": {
+    "Cue_Target_Pairs.A-B": "8054e6d4f804b35ddc0c21ae76455ab07d3b8b0d2378dbe1242f0f20d1ea0655",
+    "Cue_Target_Pairs.C": "443c30bd97b339ddc743e29dc922397716e4486295f089468d50726de3df5de0",
+    "Cue_Target_Pairs.D-F": "fbeced5dcc487b673f618296c1d48efdd52a260e384f97a9757dc430dccc338c",
+    "Cue_Target_Pairs.G-K": "7a956a7db5a61ad55dcb28c3f576f1174a3c9d253617f09a2c24021e73a5d9c3",
+    "Cue_Target_Pairs.L-O": "3aabf55bc66b9bf510d04655effd261fa2420a6431677853169044b99f3135b1",
+    "Cue_Target_Pairs.P-R": "2253c07c1c23e8e6d6c3f48a24007c7e63833e907f2292816879b4af08849dcd",
+    "Cue_Target_Pairs.S": "6602d847dc99693ef598279c8da73649f11db491da2ec9db3c206d376bda232e",
+    "Cue_Target_Pairs.T-Z": "39d492c5cb63cb2347987c58a9a328619870f649d97796a34b25bf214a191264"
+  },
+  "requested_directed_occurrences": 45375,
+  "rows_with_any_other": 325,
+  "rows_with_complete_other": 0,
+  "rows_with_reported_cue": 723,
+  "studied_rows": 825,
+  "unique_explicit_pairs": 723,
+  "unique_pair_coverage": 0.01769240181084057,
+  "unique_requested_pairs": 40865
+}
