@@ -1,0 +1,18 @@
+{
+  "seed": 20250818,
+  "n_lists": 55,
+  "spaces": {
+    "bas_nelson": "MBAS",
+    "fas_nelson": "MFAS",
+    "bas_dedeyne": "MBAS_new"
+  },
+  "targets": {
+    "recall_2001": "FalseRecall",
+    "recognition_2025_unconfounded": "CD_BiasCorrected",
+    "recognition_2001_prior_recall": "FalseRecogPriorRecall"
+  },
+  "bootstrap_repetitions": 2000,
+  "permutation_repetitions": 10,
+  "source_workbook": "/Users/diyagupta/Documents/GitHub/drm-similarity-memory/data/raw/chang_2025/55 DRM list-Supplementary Material-08-16-24.xlsx",
+  "execution_input_format": ".csv"
+}
