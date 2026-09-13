@@ -219,3 +219,12 @@ generic embeddings as interchangeable:
 
 Because the public TASA artifact was both downloadable and documented, the
 fallback corpus construction was neither needed nor implemented.
+
+## Published BAS for the approved memory baselines
+
+`similarity/published_bas.py:PublishedBASSpace` reads versioned Appendix A `bas`
+unchanged, with studied-word -> lure direction. It is labeled Published Roediger
+Appendix A BAS and replaces external-USF BAS only in the baseline runner. The
+external-USF implementation and existing geometry/QC outputs remain intact.
+Its implicit-zero assumption is disputed in `notes/sanity_memo.md`; those
+external-USF scores are not inputs to the approved primary baselines.

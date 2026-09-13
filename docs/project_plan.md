@@ -28,52 +28,32 @@ Every method must produce one lure-to-studied-word similarity for each of the
 studied-word cohesion or human gist ratings are not interchangeable with this
 contract.
 
-## Global-matching equation: unresolved confirmatory specification
+## Frozen global-matching specification
 
-The authoritative current plan requires one explicitly documented
-global-matching equation to be held fixed across representations, but it does
-not yet approve a particular aggregation or calibration rule. Those choices
-must be resolved in an authoritative plan or preregistration before the
-confirmatory modules are implemented.
+Approved single-space descriptive analysis: published Roediger Appendix A BAS,
+TASA LSA, GloVe, DistilBERT bare, and phonological similarity.
 
-The final equation, aggregation rule, calibration procedure,
-parameter-fitting procedure, and cross-validation treatment must all be
-approved and documented before confirmatory analysis begins. This skeleton
-defines where that future specification will be implemented; it does not
-select or implement it.
+Activation is A_lr = sum_{i=1}^{15} s_r(c_l, w_li). For BAS,
+s_BAS(c_l, w_li) = BAS(w_li -> c_l), taken unchanged from versioned Appendix A.
+Every position contributes once. Native scores, including negative cosines, are
+unchanged. No imputation, scaling, truncation, or coverage adjustment is allowed.
+External-USF BAS remains a separate provenance/QC implementation.
 
-A summed-similarity activation has been discussed as a candidate. For list
-\(l\), representation \(r\), critical lure \(c_l\), and studied words
-\(w_{l1}, \ldots, w_{l15}\), that proposal would be
+Primary support is the dynamically computed intersection of complete 15-pair
+lists across all five spaces. Secondary analyses use each space's own complete
+support and must not be compared as identical samples.
 
-\[
-A_{lr} = \sum_{i=1}^{15} s_r(c_l, w_{li}).
-\]
+The observation model is y_hat = a + b A, fit separately for recall and
+recognition by least squares with unrestricted intercept and b >= 0. A negative
+unconstrained slope becomes zero; constant activation also gives b=0 and
+intercept=mean(y). Predictions are never clipped. This task fits on the full
+analysis sample: descriptive/in-sample calibrated baseline, not held-out or
+cross-validated performance. Pearson and Spearman compare raw activation to y.
 
-This formula is proposed, not approved by the current authoritative plan. If
-adopted, it would have to remain unchanged across representations. Any
-similarity transformation, missing-value policy, and directionality rule would
-also have to be frozen before confirmatory evaluation.
-
-An affine mapping from activation to observed rate has also been discussed as
-a possible calibration family:
-
-\[
-\widehat{y}_{lro} = \alpha_{ro} + \beta_{ro} A_{lr},
-\]
-
-where \(o\) is recall or recognition. This calibration, including the decision
-to fit \(\alpha\) and \(\beta\), is unresolved and is not a settled part of the
-confirmatory plan. If an authoritative plan adopts fitted calibration, fitting
-and any data-dependent preprocessing must use training lists only and then be
-applied unchanged to held-out lists. Recall and recognition would remain
-separate. The preregistration must freeze the equation, calibration decision,
-exact fold scheme, preprocessing, missing-value rules, and any prediction
-bounds before confirmatory results are generated.
-
-Once approved, holding the equation fixed means that the aggregation rule and
-any calibration family stay identical; only the representation supplying
-\(s_r\) changes.
+Later held-out uses must fit calibration on training observations only and
+apply it unchanged to test activation. The same rule applies to single and
+weighted models on identical outer test observations. No CV or weighting is
+implemented in this task.
 
 ## Outcomes and evaluation
 
@@ -121,5 +101,4 @@ directories document provenance and are not to be rewritten by analysis code.
 Precomputed embedding artifacts must retain model, source-data, normalization,
 coverage, and checksum metadata.
 
-Generated predictions, fitted parameters, figures, and statistical results are
-out of scope for the present repository reorganization.
+The approved descriptive single-space outputs are stored in results/single_space_baselines/.

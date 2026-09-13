@@ -1,0 +1,14 @@
+space,list,position,word,critical_lure,reason
+lsa,Army,3,United States,army,unavailable similarity in frozen representation
+lsa,Army,5,Air Force,army,unavailable similarity in frozen representation
+lsa,Citizen,1,United States,citizen,unavailable similarity in frozen representation
+lsa,City,8,New York,city,unavailable similarity in frozen representation
+glove,Army,3,United States,army,unavailable similarity in frozen representation
+glove,Army,5,Air Force,army,unavailable similarity in frozen representation
+glove,Citizen,1,United States,citizen,unavailable similarity in frozen representation
+glove,City,8,New York,city,unavailable similarity in frozen representation
+phonological,Army,3,United States,army,unavailable similarity in frozen representation
+phonological,Army,5,Air Force,army,unavailable similarity in frozen representation
+phonological,Citizen,1,United States,citizen,unavailable similarity in frozen representation
+phonological,City,8,New York,city,unavailable similarity in frozen representation
+phonological,Rubber,7,springy,rubber,unavailable similarity in frozen representation
