@@ -1,7 +1,7 @@
 # Repository structure and implementation status
 
 The repository separates protected research data, similarity definitions, the
-boundary for the future fixed memory model, evaluation machinery, and
+fixed memory model, evaluation machinery, and
 experiment entry points.
 
 ```text
@@ -17,7 +17,8 @@ data/
 
 similarity/
     common.py             shared interface and DRM coverage reports
-    association.py        implemented USF BAS representation
+    association.py        external USF BAS, retained for QC
+    published_bas.py      approved published Appendix A BAS
     lsa.py                implemented pretrained TASA LSA representation
     static_embeddings.py  GloVe/static-vector similarity
     transformer_embeddings.py  implemented Space 4 bare/carrier cache
@@ -25,7 +26,7 @@ similarity/
     orthographic.py
 
 models/
-    global_matching.py    confirmatory memory-equation boundary
+    global_matching.py    15-term sum and constrained affine calibration
     weighting.py          exploratory-only weighting boundary
 
 eval/
@@ -35,8 +36,9 @@ eval/
     error_analysis.py     list-level diagnostics
 
 experiments/
-    human_recall.py       confirmatory recall entry point
-    human_recognition.py  confirmatory recognition entry point
+    single_space_baselines.py  descriptive two-outcome runner
+    human_recall.py       recall scope documentation
+    human_recognition.py  recognition scope documentation
     weighting_feasibility.py   exploratory, unimplemented
     transformer_comparison.py  exploratory, unimplemented
 
@@ -47,8 +49,9 @@ docs/                     current plan and architecture documentation
 
 The common similarity contract, USF BAS, pretrained TASA LSA, GloVe 6B 300d,
 and DistilBERT Space 4 and normalized phonological representations are
-implemented. Orthographic, model, evaluation, and experiment files remain
-importable documentation stubs. The implemented transformer representation
+implemented. The fixed memory model, continuous metrics, and descriptive
+single-space runner are implemented. Orthographic similarity, CV, bootstrap,
+error-analysis, and exploratory modules remain stubs. The implemented transformer representation
 supplies similarity geometry; `experiments/transformer_comparison.py`
 separately reserves a future transformer/LLM behavioral experiment.
 Similarity implementations calculate only representation scores and coverage;
