@@ -1,4 +1,6 @@
 """Sanity-check design invariants, independently of the observed hypothesis."""
+import csv
+from decimal import Decimal
 import hashlib
 from pathlib import Path
 
@@ -11,6 +13,48 @@ from similarity.common import ROOT, DEFAULT_APPENDIX_A, DEFAULT_APPENDIX_B
 from tools.correlate_similarity_spaces import load_pairs, load_spaces
 from tools.qualitative_space_checks import SEMANTIC, run, semantic_checks, score
 from tools.qc_phonological_space import select_probes
+
+
+# Measured cross-platform serialized drift: max relative 6.8041685127733e-12.
+# Tight round-up, no absolute floor. See docs/qualitative_reproducibility.md.
+QC_RTOL = Decimal('7e-12')
+QC_ATOL = Decimal('0')
+SUMMARY_FLOATS = {'own_mean', 'own_median', 'unrelated_mean', 'unrelated_median',
+                  'difference_mean', 'difference_median', 'proportion_expected'}
+FLOAT_COLUMNS = {
+    'rows': {'own_similarity', 'comparison_similarity', 'difference',
+             'strongest_other_similarity'},
+    'summary': SUMMARY_FLOATS,
+    'lists': SUMMARY_FLOATS,
+    'phonological': {'similarity', 'strongest_associate_similarity'},
+    'contrasts': {'bas', 'lsa', 'glove', 'transformer', 'phonological', 'contrast'},
+}
+
+
+def assert_frozen_qc_matches(actual_path, expected_path, artifact):
+    """Compare ordered CSV structure exactly; tolerate only declared float fields.
+
+    Decimal parses serialized values without introducing binary parser error.
+    Missing values, counts, booleans, identifiers and text remain exact strings.
+    """
+    with actual_path.open(newline='') as stream:
+        actual = list(csv.reader(stream))
+    with expected_path.open(newline='') as stream:
+        expected = list(csv.reader(stream))
+    assert actual and expected
+    assert actual[0] == expected[0], 'Column names/order changed'
+    assert len(actual) == len(expected), 'Row count changed'
+    assert FLOAT_COLUMNS[artifact].issubset(expected[0])
+    for line, (fresh, frozen) in enumerate(zip(actual[1:], expected[1:]), 2):
+        assert len(fresh) == len(frozen) == len(expected[0]), f'Malformed row {line}'
+        for column, value, reference in zip(expected[0], fresh, frozen):
+            context = f'{artifact}.csv:{line} {column}: {value!r} vs {reference!r}'
+            if column not in FLOAT_COLUMNS[artifact] or value in ('', 'NA') or reference in ('', 'NA'):
+                assert value == reference, context
+            else:
+                a, b = Decimal(value), Decimal(reference)
+                assert a.is_finite() and b.is_finite(), context
+                assert abs(a-b) <= QC_ATOL + QC_RTOL * abs(b), context
 
 
 class Directed:
@@ -87,7 +131,8 @@ def test_reproducible_artifacts_and_frozen_inputs(tmp_path):
     for name in outputs:
         first = (tmp_path / 'first' / f'{name}.csv').read_bytes()
         assert first == (tmp_path / 'second' / f'{name}.csv').read_bytes()
-        assert first == (ROOT / 'data/qc/qualitative' / f'{name}.csv').read_bytes()
+        assert_frozen_qc_matches(tmp_path / 'first' / f'{name}.csv',
+                                 ROOT / 'data/qc/qualitative' / f'{name}.csv', name)
     rows = outputs['rows']
     assert rows[rows.space == 'bas'].status.ne('eligible').all()
     assert rows[rows.status == 'eligible'].comparison_count.eq(54).all()
@@ -102,3 +147,57 @@ def test_reproducible_artifacts_and_frozen_inputs(tmp_path):
         assert row.similarity == space.similarity(row.probe, row.neighbor)
     assert outputs['contrasts'].selection.value_counts().to_dict() == {
         'semantic_over_sound': 3, 'sound_over_semantic': 3}
+
+
+@pytest.mark.parametrize('reference,fresh', [
+    ('-6.43161194685e-05', '-6.43161194684e-05'),
+    ('-3.26747705692e-05', '-3.26747705693e-05'),
+    ('0.00611872300145', '0.00611872300144'),
+    ('0.0069085237449', '0.00690852374491'),
+    ('0.361759120063', '0.361759120064'),
+    ('0.00039937546639', '0.000399375466389'),
+    ('0.146968729261', '0.146968729262'),
+    ('0.000578740885464', '0.000578740885463'),
+    ('-0.00840980444615', '-0.00840980444614'),
+])
+def test_frozen_comparison_accepts_measured_drift(tmp_path, reference, fresh):
+    source = ROOT / 'data/qc/qualitative/rows.csv'
+    with source.open(newline='') as stream:
+        rows = list(csv.reader(stream))[:3]
+    index = rows[0].index('own_similarity')
+    for name, value in [('reference', reference), ('fresh', fresh)]:
+        rows[1][index] = value
+        with (tmp_path / name).open('w', newline='') as stream:
+            csv.writer(stream).writerows(rows)
+    assert_frozen_qc_matches(tmp_path/'fresh', tmp_path/'reference', 'rows')
+
+
+@pytest.mark.parametrize('fault', ['numeric', 'tiny_beyond_tolerance', 'count',
+                                  'boolean', 'text', 'missing', 'row_order',
+                                  'column_order', 'row_count'])
+def test_frozen_comparison_rejects_changes(tmp_path, fault):
+    source = ROOT / 'data/qc/qualitative/rows.csv'
+    with source.open(newline='') as stream:
+        rows = list(csv.reader(stream))
+    if fault in ('numeric', 'tiny_beyond_tolerance'):
+        index = rows[0].index('own_similarity')
+        target = next(i for i in range(1, len(rows))
+                      if rows[i][index] not in ('NA', '') and Decimal(rows[i][index]) != 0)
+        value = Decimal(rows[target][index])
+        rows[target][index] = str(value + (Decimal('0.000001') if fault == 'numeric' else abs(value)*Decimal('8e-12')))
+    elif fault in ('count', 'boolean', 'text', 'missing'):
+        column, value = {'count': ('position', '2'),
+                         'boolean': ('passes_expected_direction', 'True'),
+                         'text': ('study_word', 'changed'),
+                         'missing': ('own_similarity', 'NA')}[fault]
+        rows[1][rows[0].index(column)] = value
+    elif fault == 'row_order':
+        rows[1], rows[2] = rows[2], rows[1]
+    elif fault == 'column_order':
+        rows = [row[::-1] for row in rows]
+    else:
+        rows.pop()
+    with (tmp_path/'changed').open('w', newline='') as stream:
+        csv.writer(stream).writerows(rows)
+    with pytest.raises(AssertionError):
+        assert_frozen_qc_matches(tmp_path/'changed', source, 'rows')

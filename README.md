@@ -8,10 +8,9 @@ Deese-Roediger-McDermott (DRM) lists when the memory equation is held fixed.
 
 The confirmatory analysis uses the verified Roediger et al. (2001) data in
 `data/v1.0/`. Each representation supplies 15 similarity values between a
-list's nonstudied critical lure and its 15 studied words. One global-matching
-equation must be frozen and applied identically to every representation before
-confirmatory analysis begins. The authoritative current materials do not yet
-settle its aggregation or calibration details. Recall and recognition remain
+list's nonstudied critical lure and its 15 studied words. The frozen model sums all 15 native similarities and uses a nonnegative-slope
+affine calibration. Primary descriptive baselines use shared complete-list
+support; secondary baselines use representation-specific complete support. Recall and recognition remain
 separate continuous outcomes, evaluated with prespecified RMSE, MAE, Pearson
 correlation, and Spearman correlation.
 
@@ -49,8 +48,9 @@ for module responsibilities and implementation status.
 - `data/entry1/`, `data/entry2/`, and `data/raw/` preserve provenance and source
   material; they are not alternate analysis targets.
 
-No analysis results or trained models are committed by this architectural
-skeleton.
+Regenerate approved descriptive baselines with:
+` .venv/bin/python -m experiments.single_space_baselines `
+See `docs/single_space_baselines.md`.
 
 ## Validate the repository
 

@@ -1,6 +1,4 @@
-"""Confirmatory entry point for continuous human false-recall prediction.
+"""false_recall uses the shared experiments.single_space_baselines runner.
 
-This experiment will compare prespecified similarity representations under the
-fixed global-matching equation using verified 55-list data. It is not yet
-implemented and currently generates no predictions or results.
+Separate outcome calibration and metrics; see docs/project_plan.md.
 """
