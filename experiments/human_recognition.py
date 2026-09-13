@@ -1,6 +1,4 @@
-"""Confirmatory entry point for continuous human false-recognition prediction.
+"""false_recognition uses the shared experiments.single_space_baselines runner.
 
-Recognition remains a separate outcome while using the same representation
-contract, memory equation, and evaluation family as recall. It is not yet
-implemented and currently generates no predictions or results.
+Separate outcome calibration and metrics; see docs/project_plan.md.
 """
