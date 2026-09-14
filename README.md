@@ -8,11 +8,18 @@ Deese-Roediger-McDermott (DRM) lists when the memory equation is held fixed.
 
 The confirmatory analysis uses the verified Roediger et al. (2001) data in
 `data/v1.0/`. Each representation supplies 15 similarity values between a
-list's nonstudied critical lure and its 15 studied words. The frozen model sums all 15 native similarities and uses a nonnegative-slope
-affine calibration. Primary descriptive baselines use shared complete-list
-support; secondary baselines use representation-specific complete support. Recall and recognition remain
-separate continuous outcomes, evaluated with prespecified RMSE, MAE, Pearson
-correlation, and Spearman correlation.
+list's nonstudied critical lure and its 15 studied words. The completed linear
+baseline uses A_lr = sum_i s_r(c_l, w_li) with nonnegative-slope affine
+calibration. Its results are descriptive/in-sample, not held-out. Primary linear
+baselines use shared complete-list support; secondary linear baselines use
+representation-specific complete support.
+
+The authoritative MINERVA-2 model for subsequent held-out representation
+comparison and weighting analyses is specified in
+[`models/SPEC.md`](models/SPEC.md): E_lr = sum_i [s_r(c_l, w_li)]^3.
+Its cubic mechanism is specified but not yet implemented. The CV fold design
+remains unselected. Recall and recognition remain separate continuous outcomes,
+evaluated with RMSE, MAE, Pearson correlation, and Spearman correlation.
 
 The common representation layer and its first four independently callable
 spaces are implemented: USF backward associative strength (BAS), a public
@@ -26,10 +33,11 @@ not part of the confirmatory model.
 
 Similarity weighting and a transformer/LLM behavioral false-memory experiment
 are separate exploratory extensions. Neither changes the primary
-human-memory question or its fixed equation, and neither is implemented here.
+human-memory question, and neither is implemented here. Future weighting analyses
+must preserve the MINERVA-2 mechanism in `models/SPEC.md`.
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
-and fixed equation, and [`docs/repository_structure.md`](docs/repository_structure.md)
+and the completed linear baseline specification, and [`docs/repository_structure.md`](docs/repository_structure.md)
 for module responsibilities and implementation status.
 
 ## Data status
@@ -48,7 +56,7 @@ for module responsibilities and implementation status.
 - `data/entry1/`, `data/entry2/`, and `data/raw/` preserve provenance and source
   material; they are not alternate analysis targets.
 
-Regenerate approved descriptive baselines with:
+Regenerate the completed linear descriptive/in-sample baselines with:
 ` .venv/bin/python -m experiments.single_space_baselines `
 See `docs/single_space_baselines.md`.
 

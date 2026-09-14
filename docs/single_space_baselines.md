@@ -1,11 +1,12 @@
-# Frozen single-space baselines
+# Completed linear descriptive single-space baselines
 
 Run `.venv/bin/python -m experiments.single_space_baselines` from the repository
 root. No caches or protected inputs are regenerated. The versioned source
 manifest is verified before execution. Run `.venv/bin/python -m pytest -q`.
 
-The approved equation and calibration are frozen in `docs/project_plan.md`.
-One shared 15-term sum retains native similarities. BAS is the published
+The approved linear equation A_lr = sum_i s_r(c_l, w_li) and its calibration
+are frozen in [the project plan](project_plan.md).
+One shared 15-term linear sum retains native similarities. BAS is the published
 Appendix A value in studied-word-to-lure direction. Full-sample least squares
 fits an unrestricted intercept and nonnegative slope independently for each
 space, support, and outcome; constant activations yield the outcome mean.
@@ -16,8 +17,14 @@ Primary results share complete lists across all five representations. Secondary
 results use each representation's complete lists; their metrics do not compare
 identical samples. Support is calculated from pair availability, without outcomes.
 No coverage adjustment, missing-value imputation, weighting, or CV is performed.
-Later CV must reuse fit_calibration on training data and Calibration.predict on
-test activations, using identical outer test observations for all compared models.
+Future held-out representation comparison and weighting analyses must follow
+[`models/SPEC.md`](../models/SPEC.md), whose distinct cubic mechanism is
+E_lr = sum_i [s_r(c_l, w_li)]^3. It is specified but not yet implemented.
+Its calibration must be fitted on training observations only and applied unchanged
+to held-out intensities, with identical outer test observations for compared models.
+The CV fold design remains unselected. These completed linear results remain
+valid descriptive/in-sample baselines; they are not relabeled as MINERVA-2 or
+held-out results.
 
 Outputs in `results/single_space_baselines/`:
 

@@ -1,7 +1,7 @@
 # Repository structure and implementation status
 
 The repository separates protected research data, similarity definitions, the
-fixed memory model, evaluation machinery, and
+implemented linear baseline, the specified MINERVA-2 model, evaluation machinery, and
 experiment entry points.
 
 ```text
@@ -26,7 +26,8 @@ similarity/
     orthographic.py
 
 models/
-    global_matching.py    15-term sum and constrained affine calibration
+    SPEC.md               authoritative cubic MINERVA-2 specification
+    global_matching.py    linear 15-term sum and constrained affine calibration
     weighting.py          exploratory-only weighting boundary
 
 eval/
@@ -36,7 +37,7 @@ eval/
     error_analysis.py     list-level diagnostics
 
 experiments/
-    single_space_baselines.py  descriptive two-outcome runner
+    single_space_baselines.py  linear descriptive/in-sample two-outcome runner
     human_recall.py       recall scope documentation
     human_recognition.py  recognition scope documentation
     weighting_feasibility.py   exploratory, unimplemented
@@ -49,8 +50,12 @@ docs/                     current plan and architecture documentation
 
 The common similarity contract, USF BAS, pretrained TASA LSA, GloVe 6B 300d,
 and DistilBERT Space 4 and normalized phonological representations are
-implemented. The fixed memory model, continuous metrics, and descriptive
-single-space runner are implemented. Orthographic similarity, CV, bootstrap,
+implemented. The linear baseline A_lr = sum_i s_r(c_l, w_li), continuous metrics,
+and descriptive/in-sample single-space runner are implemented. The cubic model
+E_lr = sum_i [s_r(c_l, w_li)]^3 is specified in
+[`models/SPEC.md`](../models/SPEC.md), but not yet implemented. Future held-out
+representation comparison and weighting analyses must follow that specification.
+The CV fold design remains unselected. Orthographic similarity, CV, bootstrap,
 error-analysis, and exploratory modules remain stubs. The implemented transformer representation
 supplies similarity geometry; `experiments/transformer_comparison.py`
 separately reserves a future transformer/LLM behavioral experiment.
