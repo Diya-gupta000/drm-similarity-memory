@@ -28,9 +28,9 @@ Every method must produce one lure-to-studied-word similarity for each of the
 studied-word cohesion or human gist ratings are not interchangeable with this
 contract.
 
-## Frozen global-matching specification
+## Frozen global-matching specification: completed linear descriptive baseline
 
-Approved single-space descriptive analysis: published Roediger Appendix A BAS,
+Completed linear single-space descriptive/in-sample analysis: published Roediger Appendix A BAS,
 TASA LSA, GloVe, DistilBERT bare, and phonological similarity.
 
 Activation is A_lr = sum_{i=1}^{15} s_r(c_l, w_li). For BAS,
@@ -50,10 +50,20 @@ intercept=mean(y). Predictions are never clipped. This task fits on the full
 analysis sample: descriptive/in-sample calibrated baseline, not held-out or
 cross-validated performance. Pearson and Spearman compare raw activation to y.
 
-Later held-out uses must fit calibration on training observations only and
-apply it unchanged to test activation. The same rule applies to single and
-weighted models on identical outer test observations. No CV or weighting is
-implemented in this task.
+## Authoritative MINERVA-2 specification for subsequent analyses
+
+Future held-out representation comparison and weighting analyses must follow
+[`models/SPEC.md`](../models/SPEC.md):
+E_lr = sum_{i=1}^{15} [s_r(c_l, w_li)]^3, with fixed, sign-preserving exponent 3.
+This is distinct from the completed linear A_lr baseline above; its documentation
+and descriptive/in-sample results remain valid and are not MINERVA-2 results.
+The cubic mechanism is specified but not yet implemented.
+
+Calibration has the shared affine form y_hat = a + b E. Fit coefficients separately
+for each space × outcome × training fold using training observations only, then
+apply unchanged to held-out intensity. Single-space and weighted comparisons
+must use identical outer test observations. The CV fold design remains unselected;
+no CV or weighting is implemented by this documentation update.
 
 ## Outcomes and evaluation
 
@@ -76,12 +86,15 @@ that neither outcome is used to tune or redefine the other.
 ## Confirmatory/exploratory boundary
 
 Confirmatory work consists of the single-representation human recall and human
-recognition comparisons under the fixed equation and prespecified evaluation.
+recognition comparisons under the cubic MINERVA-2 equation in
+[`models/SPEC.md`](../models/SPEC.md) and prespecified evaluation. The completed
+linear descriptive baselines remain a separate analysis.
 
 Exploratory work may examine mixtures of representations or feasibility of
 learned weights. Such work must use nested training-only selection, must report
 single-representation baselines, and must not be presented as the primary
-comparison. `models/weighting.py` and `experiments/weighting_feasibility.py`
+comparison. Their structural mechanism must follow
+[`models/SPEC.md`](../models/SPEC.md). `models/weighting.py` and `experiments/weighting_feasibility.py`
 reserve this scope; no weighting model is implemented.
 
 A transformer/LLM behavioral false-memory experiment is also exploratory. It is
@@ -91,7 +104,7 @@ that extension and must not replace, tune, or contaminate the human outcomes.
 
 An MLP is neither required nor planned for the confirmatory analysis. If a
 future authoritative plan introduces one, it must be labeled exploratory and
-implemented outside the fixed confirmatory model.
+implemented outside the MINERVA-2 confirmatory model.
 
 ## Reproducibility and data authority
 
@@ -101,4 +114,4 @@ directories document provenance and are not to be rewritten by analysis code.
 Precomputed embedding artifacts must retain model, source-data, normalization,
 coverage, and checksum metadata.
 
-The approved descriptive single-space outputs are stored in results/single_space_baselines/.
+The completed linear descriptive/in-sample single-space outputs are stored in results/single_space_baselines/.
