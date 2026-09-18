@@ -1,0 +1,42 @@
+{
+  "activation": "A_li = BAS(studied_word_i -> critical_lure)^3; E_l = sum_i A_li",
+  "calibration": "not performed because the required training-only CV design is unapproved",
+  "code_commit": "2764efeb81b6c698766d7a689189f9e4c09dda66",
+  "command": ".venv/bin/python -m experiments.bas_echo",
+  "excluded_lists": [
+    {
+      "exclusion_reason": "incomplete required space(s): lsa,glove,phonological",
+      "list": "Army"
+    },
+    {
+      "exclusion_reason": "incomplete required space(s): lsa,glove,phonological",
+      "list": "Citizen"
+    },
+    {
+      "exclusion_reason": "incomplete required space(s): lsa,glove,phonological",
+      "list": "City"
+    },
+    {
+      "exclusion_reason": "incomplete required space(s): phonological",
+      "list": "Rubber"
+    }
+  ],
+  "hashes": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
+    "experiments/bas_echo.py": "fb4a525201794ed5cd5f9c277d7713bbead7ce8975e6933ec96261e521ed1291",
+    "models/SPEC.md": "d5bdb42e78353ac05aa9ccba56febb5c27e4bc2c544dece6503096aefda052ba",
+    "models/echo.py": "1d7dd3f80ca9552c277a57d95197ab42e5819f9af4be6fc124c8f683cb613697",
+    "results/single_space_baselines/list_predictions.csv": "4b7939b5f860bc8d14ab21df9eea66c43639d80da7a82076f6668346354632b6",
+    "similarity/published_bas.py": "86a272ebd8639e5c04a6bb520eed7f79cedc046c5e8db8f45ef8ea01cc2e4efb"
+  },
+  "outcome": "data/v1.0/appendix_b.csv:false_recall; joined after echo construction",
+  "packages": {
+    "matplotlib": "3.9.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1"
+  },
+  "similarity": "published Appendix A BAS, studied word -> critical lure",
+  "support": "audited primary common support read without behavioral-value columns"
+}

@@ -1,0 +1,2 @@
+space,outcome,support_type,expected_lists,n_lists,excluded_lists,activation_exponent,traces_per_list,pearson_r,spearman_rho,mean_lure_echo,sd_lure_echo,min_lure_echo,max_lure_echo,calibration
+published_bas,false_recall,primary_common,55,51,Army;Citizen;City;Rubber,3,15,0.62393191544613291,0.68960849050645878,0.41854247407843126,0.47691480484837528,1.3824e-05,2.013398504,not performed: training-only CV design is not approved
