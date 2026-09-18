@@ -104,6 +104,13 @@ after trim/case-fold normalization.
 
 ## Cross-table rules
 
+The Week 9 integrated per-list table is `data/criterion.csv`. Its exact
+six-column schema, source mappings, and validation are documented in
+[`docs/criterion_table.md`](../docs/criterion_table.md). The primary 2025
+recognition column copies Chang `false_recognition_raw` (`CD_Raw`), explicitly
+selected by Phoebe on 2026-09-18. Bias-corrected recognition remains a separate
+secondary/robustness measure in the unchanged source CSV.
+
 List identifiers are compared after removing surrounding whitespace and
 ignoring letter case. Every list entered in Appendix B must have a matching
 list in Appendix A. During staged data entry, Appendix A may contain complete
