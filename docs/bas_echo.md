@@ -10,11 +10,13 @@ is studied word to critical lure. There is no normalization, weighting,
 parameter tuning, missing-value adjustment, or use of an outcome during echo
 construction.
 
-The primary analysis uses the already audited 51-list common support from the
-completed single-space baseline outputs. Reading that support does not rerun or
-score another representation. Published BAS itself is complete for all 55
-lists; Army, Citizen, City, and Rubber are excluded only because at least one
-other frozen space is incomplete, as recorded in `list_echoes.csv`.
+The primary analysis recomputes common support at runtime through
+`models/support.py`: all 15 pairs must be available in each of published BAS,
+TASA LSA, GloVe, bare DistilBERT, and phonology. It reads the approved representation
+caches directly, without outcome columns or saved baseline predictions. Current
+support remains 51 lists, excluding Army, Citizen, City, and Rubber; this is a
+verification result, not a hard-coded selection rule. Published BAS itself is
+complete for all 55 lists. See [the input audit](model_input_audit.md).
 
 False recall is joined only after all BAS echo values are constructed. Pearson
 and Spearman correlations compare raw echo with observed false recall. No
