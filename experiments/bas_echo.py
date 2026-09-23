@@ -14,12 +14,12 @@ import pandas as pd
 from scipy.stats import pearsonr, spearmanr
 
 from models.echo import ACTIVATION_EXPONENT, TRACE_COUNT, echo_intensity, trace_activation
+from models.support import SUPPORT_INPUT_PATHS, compute_primary_support
 from similarity.common import DEFAULT_APPENDIX_A, DEFAULT_APPENDIX_B, ROOT, normalize_word
 from similarity.published_bas import PublishedBASSpace
 
 
 DEFAULT_OUTPUT = ROOT / "results/bas_echo"
-DEFAULT_SUPPORT = ROOT / "results/single_space_baselines/list_predictions.csv"
 
 
 def _load_pairs(appendix_a=DEFAULT_APPENDIX_A, appendix_b=DEFAULT_APPENDIX_B):
@@ -57,31 +57,6 @@ def _load_pairs(appendix_a=DEFAULT_APPENDIX_A, appendix_b=DEFAULT_APPENDIX_B):
     )
 
 
-def _load_primary_support(path=DEFAULT_SUPPORT):
-    """Read the previously audited, outcome-independent five-space support."""
-    columns = [
-        "support_type",
-        "space",
-        "outcome",
-        "list",
-        "included",
-        "available_pairs",
-        "exclusion_reason",
-    ]
-    table = pd.read_csv(path, usecols=columns, keep_default_na=False)
-    table = table[
-        (table["support_type"] == "primary_common")
-        & (table["space"] == "bas")
-        & (table["outcome"] == "false_recall")
-    ].copy()
-    if len(table) != 55 or table["list"].duplicated().any():
-        raise ValueError("Audited support must contain one BAS row for each of 55 lists")
-    if set(table["available_pairs"]) != {TRACE_COUNT}:
-        raise ValueError("Published BAS must have all 15 pairs for every list")
-    table["included"] = table["included"].astype(bool)
-    return table[["list", "included", "exclusion_reason"]]
-
-
 def build_trace_table(appendix_a=DEFAULT_APPENDIX_A, appendix_b=DEFAULT_APPENDIX_B):
     """Build the BAS-only trace audit table without reading false recall."""
     pairs = _load_pairs(appendix_a, appendix_b)
@@ -94,7 +69,7 @@ def build_trace_table(appendix_a=DEFAULT_APPENDIX_A, appendix_b=DEFAULT_APPENDIX
     return pairs
 
 
-def build_list_echoes(trace_table, support_path=DEFAULT_SUPPORT):
+def build_list_echoes(trace_table):
     """Aggregate exactly 15 BAS trace activations and attach support status."""
     records = []
     for list_name, group in trace_table.groupby("list", sort=True):
@@ -112,10 +87,10 @@ def build_list_echoes(trace_table, support_path=DEFAULT_SUPPORT):
             }
         )
     echoes = pd.DataFrame(records)
-    support = _load_primary_support(support_path)
+    support = compute_primary_support()
     echoes = echoes.merge(support, on="list", how="left", validate="one_to_one")
-    if echoes["included"].isna().any() or int(echoes["included"].sum()) != 51:
-        raise ValueError("Expected the audited 51-list primary common support")
+    if set(echoes["list"]) != set(support["list"]) or echoes["included"].isna().any():
+        raise ValueError("Dynamic support must cover exactly the BAS lists")
     return echoes
 
 
@@ -146,8 +121,8 @@ def join_false_recall(echoes, appendix_b=DEFAULT_APPENDIX_B):
 
 def summarize(comparison):
     primary = comparison.loc[comparison["included"]].copy()
-    if len(primary) != 51 or primary["list"].duplicated().any():
-        raise ValueError("Primary comparison must have 51 unique lists")
+    if len(primary) < 2 or primary["list"].duplicated().any():
+        raise ValueError("Primary comparison must have at least two unique lists")
     pearson = pearsonr(primary["lure_echo"], primary["false_recall"])
     spearman = spearmanr(primary["lure_echo"], primary["false_recall"])
     return pd.DataFrame(
@@ -265,9 +240,14 @@ def run(output=DEFAULT_OUTPUT):
     scatter_plot(plot_input, summary, output)
 
     source_paths = [
-        ROOT / "data/v1.0/appendix_a.csv",
-        ROOT / "data/v1.0/appendix_b.csv",
-        ROOT / "results/single_space_baselines/list_predictions.csv",
+        *SUPPORT_INPUT_PATHS,
+        ROOT / "models/support.py",
+        ROOT / "similarity/common.py",
+        ROOT / "similarity/lsa.py",
+        ROOT / "similarity/static_embeddings.py",
+        ROOT / "similarity/transformer_embeddings.py",
+        ROOT / "similarity/phonological.py",
+        ROOT / "tools/correlate_similarity_spaces.py",
         ROOT / "models/SPEC.md",
         ROOT / "models/echo.py",
         ROOT / "similarity/published_bas.py",
@@ -290,7 +270,7 @@ def run(output=DEFAULT_OUTPUT):
             for name in ["numpy", "scipy", "pandas", "matplotlib"]
         },
         "similarity": "published Appendix A BAS, studied word -> critical lure",
-        "support": "audited primary common support read without behavioral-value columns",
+        "support": "dynamic complete-list intersection across five approved spaces; no outcome values",
         "hashes": {
             str(path.relative_to(ROOT)): _sha256(path) for path in source_paths
         },
