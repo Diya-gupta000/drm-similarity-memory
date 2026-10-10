@@ -57,13 +57,14 @@ Future held-out representation comparison and weighting analyses must follow
 E_lr = sum_{i=1}^{15} [s_r(c_l, w_li)]^3, with fixed, sign-preserving exponent 3.
 This is distinct from the completed linear A_lr baseline above; its documentation
 and descriptive/in-sample results remain valid and are not MINERVA-2 results.
-The cubic mechanism is specified but not yet implemented.
+The cubic mechanism is implemented in `models/echo.py`; the Week 11 recall
+runner applies it to all five spaces under [the CV design](recall_cv_design.md).
 
 Calibration has the shared affine form y_hat = a + b E. Fit coefficients separately
 for each space × outcome × training fold using training observations only, then
 apply unchanged to held-out intensity. Single-space and weighted comparisons
-must use identical outer test observations. The CV fold design remains unselected;
-no CV or weighting is implemented by this documentation update.
+must use identical outer test observations. The Week 11 recall CV design is now frozen in `docs/recall_cv_design.md`: shared
+LOOCV and paired list bootstrap. Weighting and recognition CV remain unimplemented.
 
 ## Outcomes and evaluation
 
@@ -77,8 +78,8 @@ prespecified metrics are:
 
 `eval/cross_validation.py` will own leakage-safe split and out-of-fold
 prediction logic. `eval/bootstrap.py` will own uncertainty estimation, and
-`eval/error_analysis.py` will own list-level diagnostics. These modules are
-currently architectural stubs, not completed analyses.
+`eval/error_analysis.py` will own list-level diagnostics. Cross-validation and bootstrap are implemented for Week 11 recall;
+error analysis remains an architectural stub.
 
 False recall and false recognition are separate confirmatory experiments so
 that neither outcome is used to tune or redefine the other.
