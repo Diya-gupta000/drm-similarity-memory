@@ -1,8 +1,1 @@
-[
-  {
-    "id": "asi-2026-10-14",
-    "project": "asi",
-    "date": "2026-10-14",
-    "text": "We initially paused headline preparation because the first checkout lacked finalized cross-validated outputs, then found the completed Week 11 recall work on its existing branch, verified all 260 tests and scientific-file reproduction, and pushed its existing commit unchanged. We have now completed the five-space 2025 recognition analysis using the approved CD_Raw criterion, after verifying all 55 criterion mappings and documenting the design and seed before viewing results. Bare DistilBERT produced the lowest held-out recognition RMSE (0.111217), closely followed by BAS (0.111430); their paired uncertainty interval includes zero, and phonological calibration predicted the training mean in every fold with negative prediction correlations. All 278 tests and source validations passed, two clean recognition runs reproduced all generated artifacts exactly, and the frozen inputs and existing recall outputs remain unchanged. The new recognition work remains uncommitted and unpushed, and we can next prepare the headline comparison and shared results paragraph with these uncertainty and calibration caveats."
-  }
-]
+[]
