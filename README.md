@@ -17,8 +17,9 @@ representation-specific complete support.
 The authoritative MINERVA-2 model for subsequent held-out representation
 comparison and weighting analyses is specified in
 [`models/SPEC.md`](models/SPEC.md): E_lr = sum_i [s_r(c_l, w_li)]^3.
-Its cubic mechanism is specified but not yet implemented. The CV fold design
-remains unselected. Recall and recognition remain separate continuous outcomes,
+The five-space cubic false-recall comparison is implemented with shared
+leave-one-list-out CV; see [the pre-specified design](docs/recall_cv_design.md)
+and [results](results/recall_cv/README.md). Recall and recognition remain separate continuous outcomes,
 evaluated with RMSE, MAE, Pearson correlation, and Spearman correlation.
 
 The common representation layer and its first four independently callable
@@ -68,3 +69,12 @@ From the repository root:
 .venv/bin/python -m pytest -q
 .venv/bin/python tools/verify_checksums.py data/v1.0/SHA256SUMS
 ```
+
+## Week 11 false-recall comparison
+
+Run `.venv/bin/python -m experiments.human_recall`. This regenerates cubic
+echo scores, training-only LOOCV predictions, pooled metrics, paired bootstrap
+intervals and the results note in `results/recall_cv/`. Use `--output-dir PATH`
+for a clean comparison run. RMSE is the primary ranking metric. Recognition
+is outside this runner. The Week 11 design finalizes the previously open CV
+procedure in SPEC without changing its model or similarity definitions.
