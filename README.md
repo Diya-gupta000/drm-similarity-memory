@@ -6,8 +6,9 @@ Deese-Roediger-McDermott (DRM) lists when the memory equation is held fixed.
 
 ## Current scientific scope
 
-The confirmatory analysis uses the verified Roediger et al. (2001) data in
-`data/v1.0/`. Each representation supplies 15 similarity values between a
+The analyses use verified Roediger et al. (2001) stimuli in
+`data/v1.0/`, 2001 recall, and the approved Chang et al. (2025) CD_Raw
+criterion for the new held-out recognition experiment. Each representation supplies 15 similarity values between a
 list's nonstudied critical lure and its 15 studied words. The completed linear
 baseline uses A_lr = sum_i s_r(c_l, w_li) with nonnegative-slope affine
 calibration. Its results are descriptive/in-sample, not held-out. Primary linear
@@ -78,3 +79,14 @@ intervals and the results note in `results/recall_cv/`. Use `--output-dir PATH`
 for a clean comparison run. RMSE is the primary ranking metric. Recognition
 is outside this runner. The Week 11 design finalizes the previously open CV
 procedure in SPEC without changing its model or similarity definitions.
+
+## 2025 false-recognition comparison
+
+Run `.venv/bin/python -m experiments.human_recognition`, optionally with
+`--output-dir PATH`. It reuses Week 11 support, fixed cubic echoes, training-only
+LOOCV and paired bootstrap with prespecified recognition seed 12001.
+The criterion is `false_recognition_2025 <- false_recognition_raw <- CD_Raw`;
+the historical 2001 baseline and CD_BiasCorrected are not used.
+See [design](docs/recognition_cv_design.md),
+[results](results/recognition_cv/README.md), and
+[reproducibility](results/recognition_cv/reproducibility.md).
