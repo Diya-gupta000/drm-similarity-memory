@@ -5,7 +5,7 @@ import pandas as pd
 from models.global_matching import fit_calibration
 
 
-def leave_one_list_out(scores, recall):
+def leave_one_list_out(scores, recall, *, outcome="false_recall"):
     """Accept list-indexed scores and outcomes; fit receives training copies only."""
     if (not scores.index.is_unique or not scores.columns.is_unique
             or not recall.index.is_unique or len(scores) < 3
@@ -30,11 +30,18 @@ def leave_one_list_out(scores, recall):
                              predicted_false_recall=prediction, training_count=int(train.sum()),
                              intercept=fit.intercept, slope=fit.slope,
                              out_of_range=prediction < 0 or prediction > 1))
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows).rename(columns={
+        "observed_false_recall": f"observed_{outcome}",
+        "predicted_false_recall": f"predicted_{outcome}",
+    })
 
 
-def validate_predictions(frame, lists, spaces):
+def validate_predictions(frame, lists, spaces, *, outcome="false_recall"):
     """Fail on missing, duplicate, inconsistent or nonfinite fold observations."""
+    frame = frame.rename(columns={
+        f"observed_{outcome}": "observed_false_recall",
+        f"predicted_{outcome}": "predicted_false_recall",
+    })
     lists = sorted(lists)
     if (len(set(lists)) != len(lists) or len(frame) != len(lists) * len(spaces)
             or set(frame.space) != set(spaces)
