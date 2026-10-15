@@ -90,3 +90,22 @@ the historical 2001 baseline and CD_BiasCorrected are not used.
 See [design](docs/recognition_cv_design.md),
 [results](results/recognition_cv/README.md), and
 [reproducibility](results/recognition_cv/reproducibility.md).
+
+## Week 13 headline comparison
+
+Run `.venv/bin/python run_all.py` after installing the pinned requirements.
+The command recomputes both finalized CV analyses into the ignored
+`.week13-derived/` directory, checks their scientific CSVs and READMEs against
+the approved outputs, and regenerates `results/headline_comparison.csv`,
+`results/headline_qc.csv`, `results/headline_audit.json`, `results/README.md`,
+and `figs/headline_comparison.png`. It preserves both historical CV directories.
+`--output-root PATH` and `--work-dir PATH` support isolated reproduction.
+The standalone presentation command is
+`.venv/bin/python -m tools.build_headline_figure`.
+
+See [headline results and reusable paragraph](results/README.md) and
+[Week 13 validation](docs/week13_validation.md). Exact PNG reproduction is
+verified in the recorded environment with pinned Matplotlib and its bundled
+DejaVu Sans font; other library/font versions require a new rendering check.
+The optional acquired Stadler dataset is documented but its robustness analysis
+has not been run.
