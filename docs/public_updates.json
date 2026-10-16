@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "id": "asi-2026-10-15",
+    "project": "asi",
+    "date": "2026-10-15",
+    "text": "We completed and reviewed an analysis that separates predicting which memory lists cause more false recall from selecting a critical lure within each list. BAS gave the strongest held-out list ranking, while a near-negative-one phonology result was confirmed to be a training-mean fallback artifact rather than meaningful inverse prediction. In the closed set of published lure candidates, GloVe had the highest point estimate, but its paired interval versus DistilBERT included zero; BAS identification remained unavailable because its table contains only associations to each known answer. We added explicit flags, counts, uncertainty intervals, coverage and tie checks, confirmed that two full output generations matched exactly, and kept clear that this does not test unrestricted intrusion generation."
+  }
+]

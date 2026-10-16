@@ -1,1 +1,7 @@
 # Research Log
+
+## 2026-10-15
+
+We completed and reviewed Task D while keeping across-list false-recall ranking separate from within-list critical-lure identification. We verified the 55 published lists, their 15 studied words, the Appendix B false-recall field, and the five-space complete intersection of 51 lists before running the fixed cubic echo model. BAS had the strongest held-out list-ranking correlation, but we confirmed that phonology's nearly negative-one correlation is a training-mean fallback artifact because 50 of 51 calibration slopes were zero; its raw echo correlation was near zero. In the closed set of 55 published critical lures, GloVe identified 45 of 51 lures, DistilBERT 42, LSA 37, and phonology 2, using identical lists and candidate pools, while BAS identification remained unavailable because its table contains only associations to each known lure. The paired bootstrap interval included zero for GloVe versus DistilBERT but excluded zero for GloVe versus LSA on this narrow benchmark, so we did not infer unrestricted lure-generation performance from the point estimates. We added explicit flags, counts, 5,000-resample percentile intervals, tie and coverage audits, and a revised figure, confirmed that two full generations matched byte-for-byte, and plan to keep the arbitrary-intrusion limitation prominent until observed intrusion data are available.
+
+Evidence: `results/task_d/TASK_D.md`, `results/task_d/ranking_metrics.csv`, `results/task_d/candidate_rankings.csv`, `results/task_d/task_d_comparison.png`
