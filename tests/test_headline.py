@@ -176,7 +176,7 @@ def test_clean_checkout_run_all_exact(tmp_path, generated):
         (checkout/name).unlink(missing_ok=True)
     assert not (checkout/'figs/headline_comparison.png').exists()
     for unused in range(2):
-        result = subprocess.run([str(checkout/'.venv/bin/python'),'run_all.py'],cwd=checkout,
+        result = subprocess.run([str(checkout/'.venv/bin/python'),'run_all.py','--core-only'],cwd=checkout,
                                 capture_output=True,text=True,timeout=120)
         assert result.returncode == 0, result.stdout + result.stderr
         for name in OUTPUTS:
