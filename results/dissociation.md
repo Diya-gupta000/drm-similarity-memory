@@ -107,7 +107,9 @@ No explicit dated December-fork list was found in the current repository.
 The options below are reconstructed only from the explicit plan in
 [`docs/project_plan.md`](../docs/project_plan.md), its referenced modules, the
 completed audit records, and the user's optional Stadler roadmap. They are
-meeting options, not previously agreed December commitments. No new scientific
+meeting options, not previously agreed December commitments. The approved
+project contains exactly five representations; orthographic similarity is
+outside scope and is not an additional fork or missing milestone. No new scientific
 fork is inferred from the ranking alone.
 
 | Option and source | Question answered | Current motivation/status | Additional work required | Risks/limits | Meeting recommendation |
@@ -117,7 +119,6 @@ fork is inferred from the ranking alone.
 | Use completed list-level diagnostics; project-plan Outcomes and evaluation, notes/residuals.md, results/task_d/TASK_D.md | Where do predictions fail, and how do susceptibility ranking and candidate identification differ? | Saved-prediction residual and closed-set lure audits are already completed; results/item_level.csv contains list-level outcomes. | Discuss existing examples first; specify any additional diagnostic question before computing it. | Selected residuals are exploratory; closed-set lure identification is not unrestricted generation; BAS candidate scoring is unavailable. | Use completed audits as limitations and hypothesis generators, not new dissociation evidence; do not rerun completed work by default. |
 | Representation mixtures/weights; project-plan Confirmatory/exploratory boundary and experiments/weighting_feasibility.py | Do combinations improve held-out performance beyond single spaces? | The plan explicitly reserves this exploratory scope; no weighting model is implemented. | Approve a nested training-only selection protocol, shared outer tests, baselines and fixed mechanism. | Overfitting and analysis-selection risk; small list sample; new scope. | Defer until a separate design and time budget are agreed. |
 | Transformer/LLM behavioral experiment; same plan section and experiments/transformer_comparison.py | Does a model's generated false-memory behavior resemble human behavior? | Explicitly planned as exploratory, distinct from embedding geometry; no such experiment is implemented. | Specify prompts, samples, outcomes and evaluation independently. | Does not validate the current embedding-based recognition comparison; substantial additional scope. | Keep separate and defer for the present decision point. |
-| Orthographic representation; project-plan Confirmatory representation comparison and similarity/orthographic.py | Does another similarity representation add explanatory coverage? | Orthographic similarity remains a planned sixth representation, outside the finalized five-space comparison. | Specify and validate a new representation and its coverage under a separately approved comparison. | Would create a new analysis; must not silently change the finalized support or headline. | Defer; preserve the existing five-space milestone. |
 
 There is no documented fork requiring us to replace the primary RMSE with a
 correlation metric, change calibration after the phonological fallback, or
@@ -148,7 +149,7 @@ record that the team has selected a fork or completed optional work.
   and which criterion and support would that separate analysis use?
 - Which already completed residual and closed-set examples best communicate
   limitations without conflating list susceptibility with lure identification?
-- Should weighting, orthographic comparison and LLM behavioral work remain
+- Should weighting and LLM behavioral work remain
   deferred until after the current presentation milestone?
 
 ## Sources, figure caption, and reproduction

@@ -4,5 +4,11 @@
     "project": "asi",
     "date": "2026-10-15",
     "text": "We completed and reviewed analyses that separate ranking list susceptibility, selecting a known critical lure, and diagnosing list-level prediction errors. BAS gave the strongest held-out false-recall list ranking, while phonology's near-negative-one result was confirmed to be a training-mean fallback artifact; in closed-set lure selection, GloVe had the highest point estimate but was not reliably above DistilBERT. The residual audit found repeated large errors for Window and Sleep in recall and Bitter and Swift in recognition. Verified gist ratings sometimes accompanied systematic underprediction, especially for recognition, but did not show a stable relationship with absolute prediction error, so the examples remain exploratory rather than evidence for a new mechanism. We saved reproducible list-level outputs, uncertainty intervals, source audits, and limitations while keeping clear that closed-set selection is not unrestricted intrusion generation."
+  },
+  {
+    "id": "asi-2026-10-16",
+    "project": "asi",
+    "date": "2026-10-16",
+    "text": "We independently reproduced the completed five-representation human-memory analyses and passed all 301 tests, finding no changed scientific result or coding error. We corrected outdated scope and implementation documentation and clarified that closed-set lure identification is different from predicting unrestricted human intrusions. We verified the documented cross-study stimulus differences and retained them as limitations, with any sensitivity analysis kept separate from the primary results. The scientific analyses are reproducible, while the complete presentation release still needs integration of the existing headline package and review of the final documentation."
   }
 ]

@@ -20,16 +20,20 @@ comparison and weighting analyses is specified in
 [`models/SPEC.md`](models/SPEC.md): E_lr = sum_i [s_r(c_l, w_li)]^3.
 The five-space cubic false-recall comparison is implemented with shared
 leave-one-list-out CV; see [the pre-specified design](docs/recall_cv_design.md)
-and [results](results/recall_cv/README.md). Recall and recognition remain separate continuous outcomes,
+and [results](results/recall_cv/README.md). The completed 2025 recognition
+comparison uses the same fixed mechanism and shared support; see its section
+below. Recall and recognition remain separate continuous outcomes,
 evaluated with RMSE, MAE, Pearson correlation, and Spearman correlation.
 
-The common representation layer and its first four independently callable
-spaces are implemented: USF backward associative strength (BAS), a public
-pretrained 300-dimensional TASA LSA space, and GloVe 6B 300d as the primary
-static word-embedding space, plus bare and neutral-carrier target-token
-DistilBERT embeddings for Space 4. See
-[`docs/similarity_spaces.md`](docs/similarity_spaces.md) for directionality,
-coverage, provenance, and usage. Later representation stubs remain separate.
+The project uses exactly five representations: USF backward associative
+strength (BAS), TASA LSA, GloVe, bare DistilBERT, and phonological similarity.
+Primary BAS scores are the frozen published Appendix A values, including
+source-specific norming entries; the acquired raw-USF lookup is separate QC,
+not an interchangeable replacement. Orthographic similarity is outside the
+approved project scope. A neutral-carrier DistilBERT variant is retained as
+resource/QC material, not a sixth primary representation. See
+[`docs/similarity_spaces.md`](docs/similarity_spaces.md) for definitions,
+coverage, and provenance.
 This is a continuous prediction project, not a classification task. An MLP is
 not part of the confirmatory model.
 
@@ -100,3 +104,19 @@ including deterministic worst-error ranks, training-mean comparisons, verified
 2025 gist ratings, and exploratory list-bootstrap intervals. These are
 list-level diagnostics for discussion, not participant-level predictions or a
 new confirmatory model comparison.
+
+## Completed Task D: list ranking and closed-set lure identification
+
+See [Task D results](results/task_d/TASK_D.md). Run
+`.venv/bin/python -m experiments.lure_ranking --output-dir PATH` for an isolated
+reproduction. Across-list ranking predicts which lists have higher published
+false-recall rates. Closed-set identification instead selects a known published
+lure from a fixed candidate vocabulary; it does not predict unrestricted human
+intrusions. BAS identification is unavailable because cross-candidate association
+scores are missing. Phonological negative held-out correlations primarily reflect
+a training-mean fallback, not meaningful inverse prediction.
+
+The [human-arm audit](docs/human_arm_audit.md) records independent reproduction,
+source discrepancies, five-space completion status, and limitations. Neither
+optional Stadler robustness, representation weighting, nor an LLM behavioral
+experiment is a missing required component of the completed human comparison.

@@ -1,0 +1,427 @@
+{
+  "audit_date": "2026-10-16",
+  "timezone": "America/Los_Angeles",
+  "branch": "phoebe/dissociation-figure-writeup",
+  "head": "efa6d9babc996bda2a10dfd3d0d421aa03216122",
+  "tests": {
+    "passed": 301,
+    "warnings": 244,
+    "new_tests_added": 0
+  },
+  "reproductions": [
+    {
+      "analysis": "recall",
+      "file": "README.md",
+      "canonical_sha256": "497a34729451946c02b09b340837d1e9e0bfad7373e173d5e92c9189163abe8e",
+      "regenerated_sha256": "497a34729451946c02b09b340837d1e9e0bfad7373e173d5e92c9189163abe8e",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recall",
+      "file": "bootstrap_intervals.csv",
+      "canonical_sha256": "1b55cd02781f776938e3c7acc1b94029433727bfaf38b39bd9f18c534e12c074",
+      "regenerated_sha256": "1b55cd02781f776938e3c7acc1b94029433727bfaf38b39bd9f18c534e12c074",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recall",
+      "file": "fold_predictions.csv",
+      "canonical_sha256": "b8cfb1bd181df08a15618e4537aa4e74bc9e940255e757d1422e461811221d41",
+      "regenerated_sha256": "b8cfb1bd181df08a15618e4537aa4e74bc9e940255e757d1422e461811221d41",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recall",
+      "file": "list_scores.csv",
+      "canonical_sha256": "e3b4f04328d3a4461b05dcb965228e810ce48286a3feae5d797d2b29b68ad176",
+      "regenerated_sha256": "e3b4f04328d3a4461b05dcb965228e810ce48286a3feae5d797d2b29b68ad176",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recall",
+      "file": "metrics.csv",
+      "canonical_sha256": "3a9560d9614493cc9413aa7619704e9b38945ce71f9b932a117e4cf1907e0816",
+      "regenerated_sha256": "3a9560d9614493cc9413aa7619704e9b38945ce71f9b932a117e4cf1907e0816",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recall",
+      "file": "pairwise_rmse_differences.csv",
+      "canonical_sha256": "627b81bc441638c66098df747bd19073e5e414ccf50057c8d992e0c01368e68c",
+      "regenerated_sha256": "627b81bc441638c66098df747bd19073e5e414ccf50057c8d992e0c01368e68c",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recall",
+      "file": "provenance.json",
+      "canonical_sha256": "649e4acef1389508b8d2aa092444260120d9cb65bb2c1d8407e478072ef94d42",
+      "regenerated_sha256": "43014029a15d1a700e99aa6bd333db7c257e9ef0292050aedfddfad5c7edcd86",
+      "byte_identical": false,
+      "changed_fields": [
+        "code_hashes",
+        "commit"
+      ]
+    },
+    {
+      "analysis": "recall",
+      "file": "support.csv",
+      "canonical_sha256": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac",
+      "regenerated_sha256": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "README.md",
+      "canonical_sha256": "44565d5bda856e4fc2d213f6b0acdf299a8a8a9ac2c575011cbc3a332bee0932",
+      "regenerated_sha256": "44565d5bda856e4fc2d213f6b0acdf299a8a8a9ac2c575011cbc3a332bee0932",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "bootstrap_intervals.csv",
+      "canonical_sha256": "c3f3a8b03d032d51521d588a5ba855a13ef8432814b28ed3cfc8989871e4744d",
+      "regenerated_sha256": "c3f3a8b03d032d51521d588a5ba855a13ef8432814b28ed3cfc8989871e4744d",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "fold_predictions.csv",
+      "canonical_sha256": "c3d3514ffa645c90785195563a3308bd7a0c4d0106e810b55d30a3d5d3f31f88",
+      "regenerated_sha256": "c3d3514ffa645c90785195563a3308bd7a0c4d0106e810b55d30a3d5d3f31f88",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "list_scores.csv",
+      "canonical_sha256": "e3b4f04328d3a4461b05dcb965228e810ce48286a3feae5d797d2b29b68ad176",
+      "regenerated_sha256": "e3b4f04328d3a4461b05dcb965228e810ce48286a3feae5d797d2b29b68ad176",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "metrics.csv",
+      "canonical_sha256": "9c80f5a32a5f17d9e8b454ab3db9f5bc811ac86ab0837d4b451f22dd4f8d6052",
+      "regenerated_sha256": "9c80f5a32a5f17d9e8b454ab3db9f5bc811ac86ab0837d4b451f22dd4f8d6052",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "pairwise_rmse_differences.csv",
+      "canonical_sha256": "33185277d8134163220e313de21e8dd77baa9e847877e625b43a67f241bad52b",
+      "regenerated_sha256": "33185277d8134163220e313de21e8dd77baa9e847877e625b43a67f241bad52b",
+      "byte_identical": true
+    },
+    {
+      "analysis": "recognition",
+      "file": "provenance.json",
+      "canonical_sha256": "c22e2965ec4c6a86dae18d8f3a3c712addb87106af8b7710dc881b7cf1b87ff3",
+      "regenerated_sha256": "433318176250fe309bf3bab1d064385046e07dcc96bfbfef552d3f3d4bb94a11",
+      "byte_identical": false,
+      "changed_fields": [
+        "code_hashes",
+        "commit"
+      ]
+    },
+    {
+      "analysis": "recognition",
+      "file": "support.csv",
+      "canonical_sha256": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac",
+      "regenerated_sha256": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "TASK_D.md",
+      "canonical_sha256": "3d8fb250ef0d875bbb84e92cb6124b435d5afa99d11410698664686097f9f82c",
+      "regenerated_sha256": "3d8fb250ef0d875bbb84e92cb6124b435d5afa99d11410698664686097f9f82c",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "candidate_coverage.csv",
+      "canonical_sha256": "133a89c92c8051b382332be62a3b5a74b8c9341241983f0a625ffcd6fb54f01b",
+      "regenerated_sha256": "133a89c92c8051b382332be62a3b5a74b8c9341241983f0a625ffcd6fb54f01b",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "candidate_rankings.csv",
+      "canonical_sha256": "aa9d10de2841fe006c0fe2f66b1b9a667fdeb721b75b8faa7a3617357ff1b28b",
+      "regenerated_sha256": "aa9d10de2841fe006c0fe2f66b1b9a667fdeb721b75b8faa7a3617357ff1b28b",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "list_lure_predictions.csv",
+      "canonical_sha256": "2f4963d30b22d33f21237991ec5e2c9135a56b2f472423882a447285a7c867c4",
+      "regenerated_sha256": "2f4963d30b22d33f21237991ec5e2c9135a56b2f472423882a447285a7c867c4",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "provenance.json",
+      "canonical_sha256": "f381090e2fa32b5a411b13b7215d932a09b5cbc820ee4cbe094753a366c9937c",
+      "regenerated_sha256": "46232ea33e71bf4ba452b51730ab00a19cd1bb15dbdde5e2450e689b76f27e9b",
+      "byte_identical": false,
+      "changed_fields": [
+        "code_commit"
+      ]
+    },
+    {
+      "analysis": "task_d",
+      "file": "ranking_metrics.csv",
+      "canonical_sha256": "b1db1a7dcec6a00b9b16c0d6e31dd601b9130768088e80a11dfe1ad9f308e49d",
+      "regenerated_sha256": "b1db1a7dcec6a00b9b16c0d6e31dd601b9130768088e80a11dfe1ad9f308e49d",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "task_d_comparison.png",
+      "canonical_sha256": "7f081d99d86fbd98fea294d8087230abd345941819bfba5305d87d9fc3285b17",
+      "regenerated_sha256": "7f081d99d86fbd98fea294d8087230abd345941819bfba5305d87d9fc3285b17",
+      "byte_identical": true
+    },
+    {
+      "analysis": "task_d",
+      "file": "task_d_comparison.svg",
+      "canonical_sha256": "a2d11fc90f7269426d77c2b3f84bfd5bcd7a7e84dc261c60d372ac69de2a2e3b",
+      "regenerated_sha256": "a2d11fc90f7269426d77c2b3f84bfd5bcd7a7e84dc261c60d372ac69de2a2e3b",
+      "byte_identical": true
+    },
+    {
+      "analysis": "residual_csv",
+      "file": "item_level.csv",
+      "canonical_sha256": "76f73f3f63e475546408e89cf2917fd4b50e97f7dcee4d8411eced0b5e720448",
+      "regenerated_sha256": "76f73f3f63e475546408e89cf2917fd4b50e97f7dcee4d8411eced0b5e720448",
+      "byte_identical": true
+    },
+    {
+      "analysis": "residual_note",
+      "file": "residuals.md",
+      "canonical_sha256": "0a079576b095bc8ac35dde69aee4b6ee51568f58220bc0ced0568bf2e2fa944f",
+      "regenerated_sha256": "0a079576b095bc8ac35dde69aee4b6ee51568f58220bc0ced0568bf2e2fa944f",
+      "byte_identical": true
+    }
+  ],
+  "independent_checks": {
+    "recall": {
+      "support": [
+        "Anger",
+        "Beautiful",
+        "Bitter",
+        "Black",
+        "Bread",
+        "Butterfly",
+        "Cabbage",
+        "Car",
+        "Carpet",
+        "Chair",
+        "Cold",
+        "Command",
+        "Cottage",
+        "Cup",
+        "Doctor",
+        "Flag",
+        "Foot",
+        "Fruit",
+        "Girl",
+        "Health",
+        "High",
+        "Justice",
+        "King",
+        "Lamp",
+        "Lion",
+        "Long",
+        "Man",
+        "Mountain",
+        "Music",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "River",
+        "Rough",
+        "Shirt",
+        "Sleep",
+        "Slow",
+        "Smell",
+        "Smoke",
+        "Soft",
+        "Spider",
+        "Stove",
+        "Sweet",
+        "Swift",
+        "Thief",
+        "Trash",
+        "Trouble",
+        "Whiskey",
+        "Whistle",
+        "Window",
+        "Wish"
+      ],
+      "folds": 255,
+      "seed": 11001,
+      "ranking": [
+        "bas",
+        "phonological",
+        "glove",
+        "transformer",
+        "lsa"
+      ],
+      "manual_calibration_and_metrics": "pass",
+      "manual_bootstrap": "pass"
+    },
+    "recognition": {
+      "support": [
+        "Anger",
+        "Beautiful",
+        "Bitter",
+        "Black",
+        "Bread",
+        "Butterfly",
+        "Cabbage",
+        "Car",
+        "Carpet",
+        "Chair",
+        "Cold",
+        "Command",
+        "Cottage",
+        "Cup",
+        "Doctor",
+        "Flag",
+        "Foot",
+        "Fruit",
+        "Girl",
+        "Health",
+        "High",
+        "Justice",
+        "King",
+        "Lamp",
+        "Lion",
+        "Long",
+        "Man",
+        "Mountain",
+        "Music",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "River",
+        "Rough",
+        "Shirt",
+        "Sleep",
+        "Slow",
+        "Smell",
+        "Smoke",
+        "Soft",
+        "Spider",
+        "Stove",
+        "Sweet",
+        "Swift",
+        "Thief",
+        "Trash",
+        "Trouble",
+        "Whiskey",
+        "Whistle",
+        "Window",
+        "Wish"
+      ],
+      "folds": 255,
+      "seed": 12001,
+      "ranking": [
+        "transformer",
+        "bas",
+        "glove",
+        "lsa",
+        "phonological"
+      ],
+      "manual_calibration_and_metrics": "pass",
+      "manual_bootstrap": "pass"
+    },
+    "residual_rows": {
+      "total": 550,
+      "eligible": 510
+    },
+    "bas_identification": "unavailable, not zero"
+  },
+  "stimulus_audit": {
+    "source_sha256": "d731000c39ca53b6733f02965576e41b489321c59297c8bf664c38c8a6fd6361",
+    "stimulus_discrepancies": [
+      {
+        "list": "Army",
+        "position": 3,
+        "chang": "united sates",
+        "roediger": "United States",
+        "primary_included": false
+      },
+      {
+        "list": "Flag",
+        "position": 15,
+        "chang": "pennant",
+        "roediger": "pendant",
+        "primary_included": true
+      },
+      {
+        "list": "High",
+        "position": 9,
+        "chang": "moon",
+        "roediger": "noon",
+        "primary_included": true
+      },
+      {
+        "list": "Lion",
+        "position": 4,
+        "chang": "tamber",
+        "roediger": "tamer",
+        "primary_included": true
+      },
+      {
+        "list": "Rough",
+        "position": 11,
+        "chang": "ragged",
+        "roediger": "rugged",
+        "primary_included": true
+      }
+    ],
+    "workbook_numeric_serialization": {
+      "false_recognition_raw": {
+        "max_abs_float_difference": 0.0,
+        "nonzero_float_differences": 0
+      },
+      "false_recognition_bias_corrected": {
+        "max_abs_float_difference": 0.0,
+        "nonzero_float_differences": 0
+      },
+      "mean_gist_strength": {
+        "max_abs_float_difference": 0.0,
+        "nonzero_float_differences": 0
+      }
+    },
+    "criterion_rows": 55
+  },
+  "environment": {
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.2",
+      "pytest": "8.4.2"
+    }
+  },
+  "initial_monitor_count": 184,
+  "unchanged_monitored_files": 182,
+  "editorial_monitor_exceptions": [
+    "results/dissociation.md",
+    "tools/build_dissociation_figure.py"
+  ],
+  "presentation_template_executable_structure_unchanged": true,
+  "scientific_errors_found": [],
+  "release_blocker": "Week 13 headline outputs and run_all.py absent from this branch; existing completed branch must be integrated separately",
+  "optional_work": [
+    "Stimulus-mismatch sensitivity",
+    "Stadler robustness",
+    "Weights/mixtures",
+    "Behavioral LLM experiment",
+    "Unrestricted intrusion prediction"
+  ]
+}
