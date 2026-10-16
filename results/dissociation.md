@@ -170,13 +170,14 @@ both `pairwise_rmse_differences.csv` files; verification reads `support.csv`,
 It verifies input/output hashes, shared support, saved-outcome identity,
 held-out metrics and paired-bootstrap calculations without fitting any model.
 
-The current base checkout (drm-similarity-memory) lacks Week 13's
-`results/headline_comparison.csv`, `results/headline_qc.csv`, `results/README.md`,
-`docs/week13_validation.md`, and `run_all.py`. Those artifacts were inspected
-in Git at the existing Week 13 branch; they are not restored, regenerated,
-merged, or modified by this task. The figure instead uses the explicitly allowed
-finalized per-behavior sources, retaining the same values. No existing
-recall/recognition outputs or scientific definitions are changed.
+Historical creation context (drm-similarity-memory, base 77e7565): the Week 13 headline
+files and run_all.py were absent when this memo was first produced; its figure
+therefore reads the finalized per-behavior CV sources directly. The combined
+human-arm release now incorporates the approved Week 13 package from commit
+5d379c4 without changing those scientific values. run_all.py reproduces recall,
+recognition, and the headline package only; Task D, residual/gist diagnostics,
+and this dissociation figure/memo use their separate documented commands.
+The original five-space criteria, support, uncertainty and results are retained.
 
 Run `.venv/bin/python -m tools.build_dissociation_figure` to regenerate both
 artifacts. The PNG uses Agg, DejaVu Sans, fixed 300 dpi and static metadata for

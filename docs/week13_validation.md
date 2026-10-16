@@ -121,3 +121,36 @@ Stadler's 36-list dataset is acquired, documented, checksum-protected and passes
 its source validator. It is available for planning a separately specified
 robustness analysis; that analysis has not been run. The required two-behavior
 headline milestone is complete independently of this optional extension.
+
+## Integrated human-arm release — 2026-10-16
+
+Status: **GREEN; original Week 13 packaging blocker RESOLVED**.
+This addendum preserves the original 299-test record above. The original
+“uncommitted and unpushed” description is historical; the approved Week 13
+milestone is committed at `5d379c40a960c656e1e2e23a5c8f32e160b118a8` and is now incorporated in this
+candidate after audit preservation commit `94aac90f3c96d83ceba279128632d434dc59700b`.
+Branch: `codex/human-arm-release-integration`. Merge `65fa7f5e24b75923c9ccfc89615a0e4305f1d8c9` is the combined candidate; this dated
+addendum follows in a release-validation commit; no push or main merge is authorized here.
+
+- Actual combined pytest count: **322 passed**, 244 existing warnings.
+- Both frozen source manifests, all four representation-cache hashes, complete
+  Appendix A/B/cross-table and Chang/Stadler/joined criterion checks passed.
+- The combined suite includes the clean temporary-checkout headline regeneration
+  test; two additional fresh command-line run_all.py invocations also passed.
+- Headline CSV, QC, audit JSON, results README and PNG match the approved Week 13
+  files byte-for-byte; ten rows, N=51 each, 100 matches, zero mismatches.
+- Headline PNG SHA-256 remains
+  `0a5a9eb6899d28bff9c9bfe7bbfa2f1150c0a308827b2d91827c7dcdf988d7c6`.
+- Fresh recall, recognition, Task D and residual commands match canonical
+  scientific outputs. Repeated dissociation runs match its preserved PNG and
+  editorially updated memo. The complete comparison has 30 exact matches and
+  three harmless commit/code-provenance differences.
+- All 142 protected source/method/test/scientific-output hashes are unchanged.
+  No method tuning, dataset, support, criterion or model change occurred.
+
+run_all.py remains the recall + recognition + headline orchestrator. It does
+not reproduce Task D, residual/gist diagnostics or dissociation outputs; those
+were verified separately with their existing command-line tools. See
+`human_arm_audit.md` and `human_arm_audit_evidence.json` for exact command and
+hash records, current release status and retained limitations. Original
+historical provenance and verification records have not been overwritten.

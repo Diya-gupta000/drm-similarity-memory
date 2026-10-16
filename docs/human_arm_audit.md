@@ -1,5 +1,54 @@
 # Human-memory arm: independent local audit and completion assessment
 
+## Integrated release validation — 2026-10-16
+
+**Current status: READY TO FREEZE for paper and presentation review. B1 is
+RESOLVED; no release-packaging or scientific blocker remains in this candidate.**
+The current review branch is `codex/human-arm-release-integration`. The reviewed audit was preserved
+separately in `94aac90f3c96d83ceba279128632d434dc59700b` before normally merging the approved Week 13
+commit `5d379c40a960c656e1e2e23a5c8f32e160b118a8`. Merge `65fa7f5e24b75923c9ccfc89615a0e4305f1d8c9` retains both histories; this dated addendum is
+recorded in a subsequent release-validation commit. No push or merge into main is part of this validation.
+
+The combined suite passed **322 tests**, with 244 existing plotting/parser
+warnings. Fresh command-line reproduction of recall, recognition, Task D,
+residual/gist diagnostics, headline outputs and dissociation artifacts yielded
+33 comparisons: **30 byte-identical, three provenance-only differences**.
+The latter contain only current commit/working-code hashes; original canonical
+provenance was not replaced. Two fresh run_all.py runs matched all five approved
+Week 13 headline artifacts exactly, including PNG SHA-256
+`0a5a9eb6899d28bff9c9bfe7bbfa2f1150c0a308827b2d91827c7dcdf988d7c6`.
+Two fresh dissociation runs also matched, including the editorially updated memo.
+
+Both frozen three-file source manifests, all four representation-cache hashes,
+complete Appendix A/B and cross-table validation, Chang/Stadler source validation,
+and all 275 joined criterion values passed. All 142 protected pre-integration
+file hashes remain unchanged. The headline table has ten behavior/space rows
+on common N=51 support, and all 100 QC values match with zero mismatches.
+No frozen data, representation, exponent, model specification, calibration,
+criterion, CV/statistical procedure or established scientific value changed.
+The README conflict was resolved by retaining both the audited documentation
+and the Week 13 instructions; no scientific file conflict occurred.
+
+`run_all.py` regenerates recall, recognition and the Week 13 headline package
+only. Task D, residual/gist diagnostics and the dissociation figure/memo are
+separately reproduced by their existing documented entry points; they are not
+silently added to run_all.py. The command lines and exact comparison hashes are
+in the evidence JSON's `integration_validation` record. Historical fields there
+retain the original 301-test pre-integration audit unchanged.
+
+The documented stimulus mismatches, published-versus-raw BAS provenance,
+conditional/unadjusted uncertainty, recognition near-tie, closed-set scope and
+phonological fallback remain reporting limitations, not unresolved computation
+errors. Stadler robustness and other exploratory extensions remain optional
+and were not run. The validated branch is available for review before any
+release tag, publication, push, or main integration is authorized.
+
+## Preserved pre-integration audit
+
+The following record describes the earlier audit at its stated HEAD. Its
+missing-package finding and original test/hash records are retained as history;
+the integrated validation above supersedes B1's prior unresolved status.
+
 Audit date: 2026-10-16 (America/Los_Angeles). Branch: `phoebe/dissociation-figure-writeup`.
 Audited HEAD: `efa6d9babc996bda2a10dfd3d0d421aa03216122`. The initial working tree was clean.
 This is a local verification independent of saved output values through fresh
@@ -7,7 +56,7 @@ execution and independent arithmetic, not an independent laboratory replication.
 No branch switch, merge, reset, commit, push, scientific fix, or new experiment
 was performed. Documentation changes remain uncommitted.
 
-## Decision
+## Historical pre-integration decision
 
 **The approved five-representation scientific arm is complete and reproducible
 for its stated published-norm tasks. No scientific coding error or changed
@@ -24,7 +73,7 @@ Documentation review and authorized integration should precede tagging the final
 combined release. No additional scientific experiment is required merely to
 repair that packaging gap.
 
-## Classified findings
+## Classified historical findings
 
 | ID | Classification | Finding and disposition |
 | --- | --- | --- |
