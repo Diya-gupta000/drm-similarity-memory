@@ -19,7 +19,18 @@ Normalization is limited to trimming, Unicode case-folding, and collapsing
 internal whitespace. There is no stemming, phrase composition, synonym
 substitution, supervised learning, or missing-value imputation.
 
-## Space 1: USF BAS
+## Approved project scope and primary BAS provenance
+
+Exactly five representations enter the primary human comparison: BAS, TASA LSA,
+GloVe, bare DistilBERT, and phonological similarity. Orthographic similarity is
+not part of the project. The primary runners use `PublishedBASSpace`, reading
+unchanged studied-word-to-lure `bas` from `data/v1.0/appendix_a.csv`.
+The `BASSpace` raw-USF implementation below is retained for provenance and QC;
+its available exact pairs do not reproduce every published value or cover all
+publisher-specific norming entries. These resources must not be conflated or
+silently exchanged. See `data/qc/appendixA_bas_crosscheck.md`.
+
+## Space 1: USF BAS audit resource
 
 `BASSpace` uses the acquired University of South Florida Free Association
 Norms. It looks up the directional USF forward strength

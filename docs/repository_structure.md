@@ -23,7 +23,7 @@ similarity/
     static_embeddings.py  GloVe/static-vector similarity
     transformer_embeddings.py  implemented Space 4 bare/carrier cache
     phonological.py        normalized phoneme edit-distance similarity
-    orthographic.py
+    orthographic.py       unused legacy placeholder; outside project scope
 
 models/
     SPEC.md               authoritative cubic MINERVA-2 specification
@@ -43,6 +43,7 @@ experiments/
     human_recall.py       five-space cubic recall LOOCV runner
     human_recognition.py  five-space 2025 CD_Raw recognition LOOCV runner
     residual_analysis.py  validated list-level residual and gist diagnostics
+    lure_ranking.py        list susceptibility and closed-set lure identification
     weighting_feasibility.py   exploratory, unimplemented
     transformer_comparison.py  exploratory, unimplemented
 
@@ -63,8 +64,11 @@ before analysis in [the design note](recall_cv_design.md). Outputs are under
 [its prespecified design](recognition_cv_design.md), writing `results/recognition_cv/`.
 List-level residual diagnostics reuse those saved, provenance-checked held-out
 predictions and write `results/item_level.csv` plus `notes/residuals.md`.
-Orthographic similarity and the remaining exploratory modules remain
-unimplemented. The implemented transformer representation
+The approved human arm contains exactly five representations; the orthographic
+placeholder is not a planned sixth representation or a missing milestone.
+Weighting and behavioral-LLM modules remain separately exploratory and
+unimplemented. Task D outputs are under `results/task_d/`; its closed-set
+identification is not unrestricted intrusion prediction. The implemented transformer representation
 supplies similarity geometry; `experiments/transformer_comparison.py`
 separately reserves a future transformer/LLM behavioral experiment.
 Similarity implementations calculate only representation scores and coverage;

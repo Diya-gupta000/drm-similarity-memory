@@ -4,5 +4,11 @@
     "project": "asi",
     "date": "2026-10-15",
     "text": "We completed and reviewed analyses that separate ranking list susceptibility, selecting a known critical lure, and diagnosing list-level prediction errors. BAS gave the strongest held-out false-recall list ranking, while phonology's near-negative-one result was confirmed to be a training-mean fallback artifact; in closed-set lure selection, GloVe had the highest point estimate but was not reliably above DistilBERT. The residual audit found repeated large errors for Window and Sleep in recall and Bitter and Swift in recognition. Verified gist ratings sometimes accompanied systematic underprediction, especially for recognition, but did not show a stable relationship with absolute prediction error, so the examples remain exploratory rather than evidence for a new mechanism. We saved reproducible list-level outputs, uncertainty intervals, source audits, and limitations while keeping clear that closed-set selection is not unrestricted intrusion generation."
+  },
+  {
+    "id": "asi-2026-10-16",
+    "project": "asi",
+    "date": "2026-10-16",
+    "text": "We independently reproduced the five-representation human-memory analyses, passed the original 301 tests, and corrected outdated scope and implementation documentation. We retained the documented cross-study stimulus differences, BAS source distinction, closed-set identification limits, and phonological fallback as reporting caveats rather than changing the scientific results. We preserved the audit separately and integrated the existing headline comparison and regeneration pipeline on a dedicated review branch, resolving the release-packaging blocker. All 322 combined tests and source checks passed, 30 artifact comparisons matched exactly with only three provenance-only differences, and protected scientific files remained unchanged. The complete human arm is ready for review and freezing; optional robustness work remains separate, and the validated integration has not been pushed or merged into main."
   }
 ]

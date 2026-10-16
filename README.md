@@ -20,16 +20,20 @@ comparison and weighting analyses is specified in
 [`models/SPEC.md`](models/SPEC.md): E_lr = sum_i [s_r(c_l, w_li)]^3.
 The five-space cubic false-recall comparison is implemented with shared
 leave-one-list-out CV; see [the pre-specified design](docs/recall_cv_design.md)
-and [results](results/recall_cv/README.md). Recall and recognition remain separate continuous outcomes,
+and [results](results/recall_cv/README.md). The completed 2025 recognition
+comparison uses the same fixed mechanism and shared support; see its section
+below. Recall and recognition remain separate continuous outcomes,
 evaluated with RMSE, MAE, Pearson correlation, and Spearman correlation.
 
-The common representation layer and its first four independently callable
-spaces are implemented: USF backward associative strength (BAS), a public
-pretrained 300-dimensional TASA LSA space, and GloVe 6B 300d as the primary
-static word-embedding space, plus bare and neutral-carrier target-token
-DistilBERT embeddings for Space 4. See
-[`docs/similarity_spaces.md`](docs/similarity_spaces.md) for directionality,
-coverage, provenance, and usage. Later representation stubs remain separate.
+The project uses exactly five representations: USF backward associative
+strength (BAS), TASA LSA, GloVe, bare DistilBERT, and phonological similarity.
+Primary BAS scores are the frozen published Appendix A values, including
+source-specific norming entries; the acquired raw-USF lookup is separate QC,
+not an interchangeable replacement. Orthographic similarity is outside the
+approved project scope. A neutral-carrier DistilBERT variant is retained as
+resource/QC material, not a sixth primary representation. See
+[`docs/similarity_spaces.md`](docs/similarity_spaces.md) for definitions,
+coverage, and provenance.
 This is a continuous prediction project, not a classification task. An MLP is
 not part of the confirmatory model.
 
@@ -100,3 +104,56 @@ including deterministic worst-error ranks, training-mean comparisons, verified
 2025 gist ratings, and exploratory list-bootstrap intervals. These are
 list-level diagnostics for discussion, not participant-level predictions or a
 new confirmatory model comparison.
+
+## Completed Task D: list ranking and closed-set lure identification
+
+See [Task D results](results/task_d/TASK_D.md). Run
+`.venv/bin/python -m experiments.lure_ranking --output-dir PATH` for an isolated
+reproduction. Across-list ranking predicts which lists have higher published
+false-recall rates. Closed-set identification instead selects a known published
+lure from a fixed candidate vocabulary; it does not predict unrestricted human
+intrusions. BAS identification is unavailable because cross-candidate association
+scores are missing. Phonological negative held-out correlations primarily reflect
+a training-mean fallback, not meaningful inverse prediction.
+
+The [human-arm audit](docs/human_arm_audit.md) records independent reproduction,
+source discrepancies, five-space completion status, and limitations. Neither
+optional Stadler robustness, representation weighting, nor an LLM behavioral
+experiment is a missing required component of the completed human comparison.
+
+## Week 13 headline comparison
+
+Run `.venv/bin/python run_all.py` after installing the pinned requirements.
+The command recomputes both finalized CV analyses into the ignored
+`.week13-derived/` directory, checks their scientific CSVs and READMEs against
+the approved outputs, and regenerates `results/headline_comparison.csv`,
+`results/headline_qc.csv`, `results/headline_audit.json`, `results/README.md`,
+and `figs/headline_comparison.png`. It preserves both historical CV directories.
+`--output-root PATH` and `--work-dir PATH` support isolated reproduction.
+The standalone presentation command is
+`.venv/bin/python -m tools.build_headline_figure`.
+
+See [headline results and reusable paragraph](results/README.md) and
+[Week 13 validation](docs/week13_validation.md). Exact PNG reproduction is
+verified in the recorded environment with pinned Matplotlib and its bundled
+DejaVu Sans font; other library/font versions require a new rendering check.
+The optional acquired Stadler dataset is documented but its robustness analysis
+has not been run.
+
+## Complete human-arm release reproduction
+
+`run_all.py` reproduces recall, recognition, and the Week 13 headline package
+only. It does not run Task D, residual/gist diagnostics, or the dissociation
+figure/memo. Reproduce those existing supplementary outputs separately, using
+fresh destinations so canonical records are not overwritten:
+
+```bash
+.venv/bin/python -m experiments.lure_ranking --output-dir /tmp/task-d-reproduction
+.venv/bin/python -m experiments.residual_analysis --item-output /tmp/residual-reproduction/item_level.csv --note-output /tmp/residual-reproduction/residuals.md
+.venv/bin/python -m tools.build_dissociation_figure --output-root /tmp/dissociation-reproduction
+```
+
+See the dated integrated-release addendum in
+[`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
+evidence for the verified combined state. Optional Stadler robustness and other
+exploratory extensions are not performed by these commands.

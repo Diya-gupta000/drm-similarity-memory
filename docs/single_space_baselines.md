@@ -17,14 +17,22 @@ Primary results share complete lists across all five representations. Secondary
 results use each representation's complete lists; their metrics do not compare
 identical samples. Support is calculated from pair availability, without outcomes.
 No coverage adjustment, missing-value imputation, weighting, or CV is performed.
-Future held-out representation comparison and weighting analyses must follow
+The completed held-out comparisons and any separately approved future
+weighting analysis follow
 [`models/SPEC.md`](../models/SPEC.md), whose distinct cubic mechanism is
-E_lr = sum_i [s_r(c_l, w_li)]^3. It is specified but not yet implemented.
+E_lr = sum_i [s_r(c_l, w_li)]^3. It is implemented in `models/echo.py`.
 Its calibration must be fitted on training observations only and applied unchanged
 to held-out intensities, with identical outer test observations for compared models.
-The CV fold design remains unselected. These completed linear results remain
+Shared LOOCV and paired list bootstrap are finalized in `recall_cv_design.md`
+and `recognition_cv_design.md`, with results in `results/recall_cv/` and
+`results/recognition_cv/`. These completed linear results remain
 valid descriptive/in-sample baselines; they are not relabeled as MINERVA-2 or
 held-out results.
+
+The historical linear baseline uses both 2001 Appendix B outcomes. The completed
+cubic recognition analysis instead uses Chang 2025 CD_Raw; these outcomes and
+analyses are not interchangeable. Exactly five spaces belong to the human arm;
+no orthographic representation is planned or required.
 
 Outputs in `results/single_space_baselines/`:
 
