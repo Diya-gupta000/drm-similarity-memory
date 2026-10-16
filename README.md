@@ -90,3 +90,13 @@ the historical 2001 baseline and CD_BiasCorrected are not used.
 See [design](docs/recognition_cv_design.md),
 [results](results/recognition_cv/README.md), and
 [reproducibility](results/recognition_cv/reproducibility.md).
+
+## List-level residual diagnostics
+
+Run `.venv/bin/python -m experiments.residual_analysis` to validate and analyze
+the saved recall and recognition held-out predictions on their shared 51-list
+support. The runner writes `results/item_level.csv` and `notes/residuals.md`,
+including deterministic worst-error ranks, training-mean comparisons, verified
+2025 gist ratings, and exploratory list-bootstrap intervals. These are
+list-level diagnostics for discussion, not participant-level predictions or a
+new confirmatory model comparison.

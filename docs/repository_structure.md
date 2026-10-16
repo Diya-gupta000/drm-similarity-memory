@@ -42,6 +42,7 @@ experiments/
     single_space_baselines.py  linear descriptive/in-sample two-outcome runner
     human_recall.py       five-space cubic recall LOOCV runner
     human_recognition.py  five-space 2025 CD_Raw recognition LOOCV runner
+    residual_analysis.py  validated list-level residual and gist diagnostics
     weighting_feasibility.py   exploratory, unimplemented
     transformer_comparison.py  exploratory, unimplemented
 
@@ -60,8 +61,10 @@ The Week 11 recall runner uses shared LOOCV and paired list bootstrap, specified
 before analysis in [the design note](recall_cv_design.md). Outputs are under
 `results/recall_cv/`. The 2025 recognition runner reuses this framework under
 [its prespecified design](recognition_cv_design.md), writing `results/recognition_cv/`.
-Orthographic similarity, error analysis,
-and exploratory modules remain unimplemented. The implemented transformer representation
+List-level residual diagnostics reuse those saved, provenance-checked held-out
+predictions and write `results/item_level.csv` plus `notes/residuals.md`.
+Orthographic similarity and the remaining exploratory modules remain
+unimplemented. The implemented transformer representation
 supplies similarity geometry; `experiments/transformer_comparison.py`
 separately reserves a future transformer/LLM behavioral experiment.
 Similarity implementations calculate only representation scores and coverage;
