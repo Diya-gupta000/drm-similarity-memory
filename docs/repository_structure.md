@@ -27,6 +27,8 @@ similarity/
 
 models/
     SPEC.md               authoritative cubic MINERVA-2 specification
+    echo.py               fixed cubic trace activation and summed echo
+    support.py            outcome-independent five-space common support
     global_matching.py    linear 15-term sum and constrained affine calibration
     weighting.py          exploratory-only weighting boundary
 
@@ -38,8 +40,8 @@ eval/
 
 experiments/
     single_space_baselines.py  linear descriptive/in-sample two-outcome runner
-    human_recall.py       recall scope documentation
-    human_recognition.py  recognition scope documentation
+    human_recall.py       five-space cubic recall LOOCV runner
+    human_recognition.py  five-space 2025 CD_Raw recognition LOOCV runner
     weighting_feasibility.py   exploratory, unimplemented
     transformer_comparison.py  exploratory, unimplemented
 
@@ -53,10 +55,13 @@ and DistilBERT Space 4 and normalized phonological representations are
 implemented. The linear baseline A_lr = sum_i s_r(c_l, w_li), continuous metrics,
 and descriptive/in-sample single-space runner are implemented. The cubic model
 E_lr = sum_i [s_r(c_l, w_li)]^3 is specified in
-[`models/SPEC.md`](../models/SPEC.md), but not yet implemented. Future held-out
-representation comparison and weighting analyses must follow that specification.
-The CV fold design remains unselected. Orthographic similarity, CV, bootstrap,
-error-analysis, and exploratory modules remain stubs. The implemented transformer representation
+[`models/SPEC.md`](../models/SPEC.md) and implemented in `models/echo.py`.
+The Week 11 recall runner uses shared LOOCV and paired list bootstrap, specified
+before analysis in [the design note](recall_cv_design.md). Outputs are under
+`results/recall_cv/`. The 2025 recognition runner reuses this framework under
+[its prespecified design](recognition_cv_design.md), writing `results/recognition_cv/`.
+Orthographic similarity, error analysis,
+and exploratory modules remain unimplemented. The implemented transformer representation
 supplies similarity geometry; `experiments/transformer_comparison.py`
 separately reserves a future transformer/LLM behavioral experiment.
 Similarity implementations calculate only representation scores and coverage;

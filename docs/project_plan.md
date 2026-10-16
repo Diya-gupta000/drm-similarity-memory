@@ -8,8 +8,10 @@ held fixed?
 
 The unit of analysis is one DRM list. The input for a representation is the
 similarity between that list's critical lure and each of its 15 studied words.
-The outcomes are the continuous published `false_recall` and
-`false_recognition` rates in `data/v1.0/appendix_b.csv`.
+The held-out outcomes are the continuous published 2001 `false_recall` rate
+and the finalized 2025 `false_recognition_2025` criterion in `data/criterion.csv`,
+exactly copied from Chang `false_recognition_raw` (CD_Raw). The historical
+linear baseline retains its separate 2001 recognition outcome unchanged.
 
 ## Confirmatory representation comparison
 
@@ -57,13 +59,17 @@ Future held-out representation comparison and weighting analyses must follow
 E_lr = sum_{i=1}^{15} [s_r(c_l, w_li)]^3, with fixed, sign-preserving exponent 3.
 This is distinct from the completed linear A_lr baseline above; its documentation
 and descriptive/in-sample results remain valid and are not MINERVA-2 results.
-The cubic mechanism is specified but not yet implemented.
+The cubic mechanism is implemented in `models/echo.py`; the Week 11 recall
+runner applies it to all five spaces under [the CV design](recall_cv_design.md).
 
 Calibration has the shared affine form y_hat = a + b E. Fit coefficients separately
 for each space × outcome × training fold using training observations only, then
 apply unchanged to held-out intensity. Single-space and weighted comparisons
-must use identical outer test observations. The CV fold design remains unselected;
-no CV or weighting is implemented by this documentation update.
+must use identical outer test observations. The Week 11 recall CV design is now frozen in `docs/recall_cv_design.md`: shared
+LOOCV and paired list bootstrap. The 2025 recognition extension reuses that
+framework under `docs/recognition_cv_design.md`, with seed 12001 fixed before
+results and the user-authorized CD_Raw criterion replacing the older SPEC
+outcome for this experiment only. Weighting remains unimplemented.
 
 ## Outcomes and evaluation
 
@@ -77,8 +83,8 @@ prespecified metrics are:
 
 `eval/cross_validation.py` will own leakage-safe split and out-of-fold
 prediction logic. `eval/bootstrap.py` will own uncertainty estimation, and
-`eval/error_analysis.py` will own list-level diagnostics. These modules are
-currently architectural stubs, not completed analyses.
+`eval/error_analysis.py` will own list-level diagnostics. Cross-validation and bootstrap are implemented for Week 11 recall and 2025 recognition;
+error analysis remains an architectural stub.
 
 False recall and false recognition are separate confirmatory experiments so
 that neither outcome is used to tune or redefine the other.
