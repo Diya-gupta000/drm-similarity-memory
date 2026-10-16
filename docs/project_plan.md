@@ -81,10 +81,12 @@ prespecified metrics are:
 - Pearson correlation; and
 - Spearman correlation.
 
-`eval/cross_validation.py` will own leakage-safe split and out-of-fold
-prediction logic. `eval/bootstrap.py` will own uncertainty estimation, and
-`eval/error_analysis.py` will own list-level diagnostics. Cross-validation and bootstrap are implemented for Week 11 recall and 2025 recognition;
-error analysis remains an architectural stub.
+`eval/cross_validation.py` owns leakage-safe split and out-of-fold prediction
+logic. `eval/bootstrap.py` owns uncertainty estimation, and
+`eval/error_analysis.py` owns list-level residual diagnostics. Cross-validation
+and bootstrap are implemented for Week 11 recall and 2025 recognition; the
+post hoc residual analysis reuses their validated out-of-fold predictions and
+keeps its gist comparisons exploratory.
 
 False recall and false recognition are separate confirmatory experiments so
 that neither outcome is used to tune or redefine the other.
