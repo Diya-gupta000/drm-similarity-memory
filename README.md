@@ -142,18 +142,36 @@ has not been run.
 
 ## Complete human-arm release reproduction
 
-`run_all.py` reproduces recall, recognition, and the Week 13 headline package
-only. It does not run Task D, residual/gist diagnostics, or the dissociation
-figure/memo. Reproduce those existing supplementary outputs separately, using
-fresh destinations so canonical records are not overwritten:
+Run the complete required human-memory package from the repository root:
 
 ```bash
-.venv/bin/python -m experiments.lure_ranking --output-dir /tmp/task-d-reproduction
-.venv/bin/python -m experiments.residual_analysis --item-output /tmp/residual-reproduction/item_level.csv --note-output /tmp/residual-reproduction/residuals.md
-.venv/bin/python -m tools.build_dissociation_figure --output-root /tmp/dissociation-reproduction
+.venv/bin/python run_all.py
 ```
 
-See the dated integrated-release addendum in
+By default this command regenerates **recall, recognition, and Week 13 headline
+outputs**, then independently runs **Task D, residual/gist diagnostics, and the
+dissociation figure/memo** in the ignored `.week13-derived/supplementary/`
+directory. It checks the regenerated scientific artifacts against the approved
+canonical files byte-for-byte. Existing generators and frozen scientific
+methods are unchanged; Task D's commit-dependent provenance file is retained
+in the temporary destination rather than compared as a scientific artifact.
+
+The residual runner reads the previously validated, canonical held-out CV
+predictions by design; its saved-prediction provenance and arithmetic checks
+are retained. The supplementary commands execute after the core CV
+regeneration and headline verification. The canonical supplementary outputs
+are **not overwritten**.
+
+Use `--core-only` to reproduce just the original recall, recognition and
+headline package. `--work-dir PATH` changes the isolated working directory;
+`--output-root PATH` changes where the Week 13 headline package is written.
+For a clean-checkout verification, install the pinned dependencies and run
+the complete command above, then run `.venv/bin/python -m pytest -q`.
+Byte-identical plot rendering depends on the recorded plotting environment.
+
+See the original dated integrated-release addendum in
 [`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
-evidence for the verified combined state. Optional Stadler robustness and other
-exploratory extensions are not performed by these commands.
+evidence for the previously verified combined state. The one-command extension
+requires its own clean-checkout execution and verification before being
+marked validated. Optional Stadler robustness and other exploratory extensions
+are not performed by this command.
