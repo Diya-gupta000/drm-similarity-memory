@@ -120,3 +120,40 @@ The [human-arm audit](docs/human_arm_audit.md) records independent reproduction,
 source discrepancies, five-space completion status, and limitations. Neither
 optional Stadler robustness, representation weighting, nor an LLM behavioral
 experiment is a missing required component of the completed human comparison.
+
+## Week 13 headline comparison
+
+Run `.venv/bin/python run_all.py` after installing the pinned requirements.
+The command recomputes both finalized CV analyses into the ignored
+`.week13-derived/` directory, checks their scientific CSVs and READMEs against
+the approved outputs, and regenerates `results/headline_comparison.csv`,
+`results/headline_qc.csv`, `results/headline_audit.json`, `results/README.md`,
+and `figs/headline_comparison.png`. It preserves both historical CV directories.
+`--output-root PATH` and `--work-dir PATH` support isolated reproduction.
+The standalone presentation command is
+`.venv/bin/python -m tools.build_headline_figure`.
+
+See [headline results and reusable paragraph](results/README.md) and
+[Week 13 validation](docs/week13_validation.md). Exact PNG reproduction is
+verified in the recorded environment with pinned Matplotlib and its bundled
+DejaVu Sans font; other library/font versions require a new rendering check.
+The optional acquired Stadler dataset is documented but its robustness analysis
+has not been run.
+
+## Complete human-arm release reproduction
+
+`run_all.py` reproduces recall, recognition, and the Week 13 headline package
+only. It does not run Task D, residual/gist diagnostics, or the dissociation
+figure/memo. Reproduce those existing supplementary outputs separately, using
+fresh destinations so canonical records are not overwritten:
+
+```bash
+.venv/bin/python -m experiments.lure_ranking --output-dir /tmp/task-d-reproduction
+.venv/bin/python -m experiments.residual_analysis --item-output /tmp/residual-reproduction/item_level.csv --note-output /tmp/residual-reproduction/residuals.md
+.venv/bin/python -m tools.build_dissociation_figure --output-root /tmp/dissociation-reproduction
+```
+
+See the dated integrated-release addendum in
+[`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
+evidence for the verified combined state. Optional Stadler robustness and other
+exploratory extensions are not performed by these commands.
