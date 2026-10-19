@@ -15,15 +15,19 @@ linear baseline retains its separate 2001 recognition outcome unchanged.
 
 ## Confirmatory representation comparison
 
-The planned comparison includes:
+The approved human-memory arm uses exactly five similarity representations:
 
-1. published association strength (BAS, with FAS handled only as specified in
-   the eventual preregistration);
-2. pretrained TASA latent semantic analysis (LSA);
-3. GloVe/static word embeddings;
-4. a prespecified transformer embedding representation;
-5. a prespecified phonological similarity measure; and
-6. a prespecified orthographic similarity measure.
+1. USF backward associative strength (BAS), operationalized by the frozen
+   published Roediger Appendix A BAS values in the primary comparison;
+2. pretrained TASA LSA;
+3. GloVe static embeddings;
+4. bare DistilBERT; and
+5. phonological similarity.
+
+Orthographic similarity is outside project scope, not a planned sixth space or
+a missing completion requirement. The unused code placeholder is retained for
+compatibility only. The separately acquired raw-USF lookup remains a BAS audit
+resource; it is not silently substituted for published Appendix A values.
 
 Every method must produce one lure-to-studied-word similarity for each of the
 15 positions. Representation-specific substitutes such as studied-word-to-
@@ -52,15 +56,20 @@ intercept=mean(y). Predictions are never clipped. This task fits on the full
 analysis sample: descriptive/in-sample calibrated baseline, not held-out or
 cross-validated performance. Pearson and Spearman compare raw activation to y.
 
-## Authoritative MINERVA-2 specification for subsequent analyses
+## Completed cubic human-memory comparisons
 
-Future held-out representation comparison and weighting analyses must follow
+The completed held-out representation comparisons and any separately approved
+future weighting analysis follow
 [`models/SPEC.md`](../models/SPEC.md):
 E_lr = sum_{i=1}^{15} [s_r(c_l, w_li)]^3, with fixed, sign-preserving exponent 3.
 This is distinct from the completed linear A_lr baseline above; its documentation
 and descriptive/in-sample results remain valid and are not MINERVA-2 results.
-The cubic mechanism is implemented in `models/echo.py`; the Week 11 recall
-runner applies it to all five spaces under [the CV design](recall_cv_design.md).
+The cubic mechanism is implemented in `models/echo.py`; the completed recall
+and 2025 recognition runners apply it to all five spaces under their respective
+[recall](recall_cv_design.md) and [recognition](recognition_cv_design.md) designs.
+Historical pending-implementation text in the preserved model specification
+predates these completed milestones; its equation and calibration constraints
+remain unchanged.
 
 Calibration has the shared affine form y_hat = a + b E. Fit coefficients separately
 for each space × outcome × training fold using training observations only, then
@@ -90,6 +99,19 @@ keeps its gist comparisons exploratory.
 
 False recall and false recognition are separate confirmatory experiments so
 that neither outcome is used to tune or redefine the other.
+
+## Completed supplementary human analyses
+
+Task D (`experiments/lure_ranking.py`, `results/task_d/TASK_D.md`) distinguishes
+across-list susceptibility ranking from closed-set identification among the
+published lure vocabulary. BAS candidate identification is unavailable because
+cross-candidate associations are missing; this is not zero accuracy. These
+results do not establish prediction of unrestricted human intrusions.
+
+The residual analysis (`results/item_level.csv`, `notes/residuals.md`) is a
+post hoc list-level diagnostic of saved held-out predictions, not participant-
+or trial-level intrusion prediction. Gist associations and selected errors are
+exploratory, and phonological zero-slope behavior is a training-mean fallback.
 
 ## Confirmatory/exploratory boundary
 

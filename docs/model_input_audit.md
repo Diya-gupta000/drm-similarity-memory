@@ -183,3 +183,13 @@ audit and are recorded in output provenance, but lack equivalent runtime hash
 pinning. Future resource changes require provenance review. No similarity,
 equation, criterion, structural parameter, or frozen input changed; no tuning,
 commit, or push occurred.
+
+## Current-status clarification (2026-10-16)
+
+The pending CV statements above describe the state at that historical audit.
+The five-space cubic recall and 2025 CD_Raw recognition comparisons are now
+completed under `docs/recall_cv_design.md` and `docs/recognition_cv_design.md`.
+Their finalized outputs, Task D, and residual diagnostics are independently
+checked in `docs/human_arm_audit.md`. The preserved model specification's old
+implementation-status wording does not add a missing experiment or a sixth
+representation. Its frozen equation and model constraints remain unchanged.

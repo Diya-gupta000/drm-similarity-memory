@@ -25,8 +25,9 @@ from experiments import (
     single_space_baselines,
 )
 from similarity.common import ROOT, normalize_word
-from tools import build_criterion_table, build_dissociation_figure
+from tools import build_criterion_table, build_dissociation_figure, build_headline_figure
 from tools import correlate_similarity_spaces
+from tools.build_headline_figure import SCIENTIFIC_FILES
 from tools.correlate_similarity_spaces import ORDER
 from tools.verify_checksums import verify_manifest
 
@@ -98,6 +99,13 @@ def _cv_artifacts(behavior: str):
 
 RECALL_ARTIFACTS = _cv_artifacts("recall")
 RECOGNITION_ARTIFACTS = _cv_artifacts("recognition")
+HEADLINE_ARTIFACTS = (
+    "results/headline_comparison.csv",
+    "results/headline_qc.csv",
+    "results/headline_audit.json",
+    "results/README.md",
+    "figs/headline_comparison.png",
+)
 TASK_D_ARTIFACTS = tuple(
     f"results/task_d/{name}"
     for name in (
@@ -122,6 +130,7 @@ FINAL_ARTIFACTS = (
     + LINEAR_BASELINE_ARTIFACTS
     + RECALL_ARTIFACTS
     + RECOGNITION_ARTIFACTS
+    + HEADLINE_ARTIFACTS
     + TASK_D_ARTIFACTS
     + RESIDUAL_ARTIFACTS
     + DISSOCIATION_ARTIFACTS
@@ -166,6 +175,17 @@ STAGES = (
         "held-out 2025 false-recognition comparison",
         RECOGNITION_ARTIFACTS,
         lambda work: human_recognition.run(work / "results/recognition_cv"),
+    ),
+    Stage(
+        "Week 13 headline comparison",
+        HEADLINE_ARTIFACTS,
+        lambda work: build_headline_figure.build(
+            work,
+            directories={
+                "recall": work / "results/recall_cv",
+                "recognition": work / "results/recognition_cv",
+            },
+        ),
     ),
     Stage(
         "Task D ranking and closed-set identification",
@@ -216,6 +236,8 @@ EXPECTED_ROWS = {
     "results/recognition_cv/pairwise_rmse_differences.csv": 10,
     "results/recognition_cv/support.csv": 55,
     "results/recognition_cv/list_scores.csv": 51,
+    "results/headline_comparison.csv": 10,
+    "results/headline_qc.csv": 100,
     "results/task_d/list_lure_predictions.csv": 550,
     "results/task_d/candidate_rankings.csv": 11545,
     "results/task_d/candidate_coverage.csv": 275,
@@ -355,13 +377,13 @@ def validate_results(root: Path = ROOT) -> None:
         elif "<svg" not in path.read_text(encoding="utf-8")[:1000]:
             raise ValueError(f"Unreadable SVG figure: {relative}")
 
-    readme_path = root / "results/README.md"
-    if not readme_path.is_file():
-        raise FileNotFoundError("results/README.md is required for the final inventory")
-    readme = readme_path.read_text(encoding="utf-8")
+    inventory_path = root / "results/INVENTORY.md"
+    if not inventory_path.is_file():
+        raise FileNotFoundError("results/INVENTORY.md is required for the final inventory")
+    readme = inventory_path.read_text(encoding="utf-8")
     undocumented = [relative for relative in FINAL_TABLES + FINAL_FIGURES if relative not in readme]
     if undocumented:
-        raise ValueError("results/README.md does not inventory: " + ", ".join(undocumented))
+        raise ValueError("results/INVENTORY.md does not inventory: " + ", ".join(undocumented))
     lower_readme = readme.lower()
     for phrase in ("held-out", "descriptive/in-sample", "exploratory", "cd_raw"):
         if phrase not in lower_readme:
@@ -399,6 +421,40 @@ def run() -> float:
     return elapsed
 
 
+def run_headline(output_root=ROOT, work_dir=None):
+    """Preserve origin/main's isolated recall/recognition headline workflow."""
+
+    output_root = Path(output_root).resolve()
+    work_dir = Path(work_dir).resolve() if work_dir else output_root / ".week13-derived"
+    canonical = {
+        behavior: ROOT / "results" / f"{behavior}_cv"
+        for behavior in ("recall", "recognition")
+    }
+    for protected in (
+        ROOT / "data",
+        ROOT / "models",
+        ROOT / "similarity",
+        ROOT / "eval",
+        ROOT / "experiments",
+        ROOT / "results",
+        ROOT / "docs",
+    ):
+        if work_dir == protected or protected in work_dir.parents:
+            raise ValueError("Work directory must be outside protected source/result directories")
+    directories = {}
+    for behavior, runner in (
+        ("recall", human_recall),
+        ("recognition", human_recognition),
+    ):
+        destination = work_dir / f"{behavior}_cv"
+        runner.run(destination)
+        for name in SCIENTIFIC_FILES:
+            if (destination / name).read_bytes() != (canonical[behavior] / name).read_bytes():
+                raise ValueError(f"{behavior}/{name}: differs from finalized analysis; stopping")
+        directories[behavior] = destination
+    return build_headline_figure.build(output_root, directories=directories)
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -406,12 +462,25 @@ def main(argv=None) -> int:
         action="store_true",
         help="validate required inputs and existing final outputs without regenerating",
     )
+    parser.add_argument(
+        "--headline-only",
+        action="store_true",
+        help="run the preserved isolated recall/recognition Week 13 headline workflow",
+    )
+    parser.add_argument("--output-root", type=Path, default=ROOT)
+    parser.add_argument("--work-dir", type=Path)
     args = parser.parse_args(argv)
     try:
         if args.check_only:
             validate_inputs()
             validate_results()
             print("Required inputs and all final outputs are valid.")
+        elif args.headline_only:
+            run_headline(args.output_root, args.work_dir)
+            print(
+                "Recomputed recall and recognition; scientific artifacts match. "
+                "Week 13 outputs regenerated."
+            )
         else:
             run()
     except Exception as error:

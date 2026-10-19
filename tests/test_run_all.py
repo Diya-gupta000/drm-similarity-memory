@@ -12,8 +12,8 @@ from similarity.common import ROOT
 
 def test_final_inventory_is_unique_relative_and_outside_data():
     assert len(run_all.FINAL_ARTIFACTS) == len(set(run_all.FINAL_ARTIFACTS))
-    assert len(run_all.FINAL_TABLES) == 31
-    assert len(run_all.FINAL_FIGURES) == 7
+    assert len(run_all.FINAL_TABLES) == 33
+    assert len(run_all.FINAL_FIGURES) == 8
     for artifact in run_all.FINAL_ARTIFACTS:
         path = Path(artifact)
         assert not path.is_absolute()
@@ -32,6 +32,9 @@ def test_stage_order_places_dependencies_before_consumers():
     assert names.index("held-out 2025 false-recognition comparison") < names.index(
         "recall-versus-recognition synthesis"
     )
+    assert names.index("held-out 2025 false-recognition comparison") < names.index(
+        "Week 13 headline comparison"
+    )
 
 
 def test_missing_dependency_fails_clearly(tmp_path):
@@ -39,8 +42,8 @@ def test_missing_dependency_fails_clearly(tmp_path):
         run_all.validate_inputs(tmp_path)
 
 
-def test_results_readme_inventories_every_final_table_and_figure():
-    readme = (ROOT / "results/README.md").read_text(encoding="utf-8")
+def test_results_inventory_lists_every_final_table_and_figure():
+    readme = (ROOT / "results/INVENTORY.md").read_text(encoding="utf-8")
     for artifact in run_all.FINAL_TABLES + run_all.FINAL_FIGURES:
         assert artifact in readme
 
