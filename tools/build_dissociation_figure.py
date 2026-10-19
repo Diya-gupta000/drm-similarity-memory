@@ -306,16 +306,19 @@ Historical creation context ({ROOT.name}, base 77e7565): the Week 13 headline
 files and run_all.py were absent when this memo was first produced; its figure
 therefore reads the finalized per-behavior CV sources directly. The combined
 human-arm release now incorporates the approved Week 13 package from commit
-5d379c4 without changing those scientific values. run_all.py reproduces recall,
-recognition, and the headline package only; Task D, residual/gist diagnostics,
-and this dissociation figure/memo use their separate documented commands.
-The original five-space criteria, support, uncertainty and results are retained.
+5d379c4 without changing those scientific values. The project-wide run_all.py
+now regenerates the finalized per-behavior sources, headline package, Task D,
+residual/gist diagnostics, and this dissociation figure in dependency order.
+The original five-space criteria, support, uncertainty, and results are retained.
 
 Run `.venv/bin/python -m tools.build_dissociation_figure` to regenerate both
 artifacts. The PNG uses Agg, DejaVu Sans, fixed 300 dpi and static metadata for
 deterministic rendering in the recorded dependency environment. This is a
 presentation/decision-support output; no optional robustness, weighting, or
 behavioral LLM experiment is performed.
+
+Run `python run_all.py` after activating the pinned environment to regenerate
+the complete final figure and table inventory in dependency order.
 '''
 
 

@@ -1,5 +1,14 @@
 # Week 13 validation record
 
+## Post-merge invocation note — 2026-10-19
+
+This record preserves the original Week 13 commands and hashes as historical
+evidence. After integration with the broader reproduction runner, use
+`.venv/bin/python run_all.py --headline-only` for the same isolated
+recall/recognition/headline workflow. The default `run_all.py` command now
+regenerates the complete final analysis inventory, including the headline as a
+validated stage; no Week 13 scientific value or criterion changed.
+
 Date: 2026-10-15 (America/Los_Angeles). Status: **GREEN**.
 Branch: phoebe/week13-headline-result. Base HEAD: a1bad455a0b63a209dcf3e667cc222766ab8773e.
 Presentation changes remain uncommitted and unpushed.

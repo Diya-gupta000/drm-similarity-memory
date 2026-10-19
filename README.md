@@ -39,12 +39,24 @@ not part of the confirmatory model.
 
 Similarity weighting and a transformer/LLM behavioral false-memory experiment
 are separate exploratory extensions. Neither changes the primary
-human-memory question, and neither is implemented here. Future weighting analyses
-must preserve the MINERVA-2 mechanism in `models/SPEC.md`.
+human-memory question, and neither is implemented here. The behavioral Qwen
+study is specified in the [transformer protocol](docs/transformer_protocol.md),
+and its connection to the completed human arm is traced in the
+[human-model audit](docs/human_model_audit.md). Future weighting analyses must
+preserve the MINERVA-2 mechanism in `models/SPEC.md`.
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
 and the completed linear baseline specification, and [`docs/repository_structure.md`](docs/repository_structure.md)
 for module responsibilities and implementation status.
+
+## Regenerate all final results
+
+After installing `requirements.txt` in the repository's virtual environment,
+run `python run_all.py`. The command validates all scientific dependencies,
+regenerates every finalized figure and table in dependency order, and confirms
+that `data/v1.0` remains unchanged. See the complete input, output, seed, and
+interpretation inventory in [`results/INVENTORY.md`](results/INVENTORY.md) and
+the generated Week 13 summary in [`results/README.md`](results/README.md).
 
 ## Data status
 
@@ -123,13 +135,14 @@ experiment is a missing required component of the completed human comparison.
 
 ## Week 13 headline comparison
 
-Run `.venv/bin/python run_all.py` after installing the pinned requirements.
-The command recomputes both finalized CV analyses into the ignored
+Run `.venv/bin/python run_all.py --headline-only` after installing the pinned
+requirements to preserve the isolated Week 13 workflow from `origin/main`.
+That compatibility path recomputes both finalized CV analyses into the ignored
 `.week13-derived/` directory, checks their scientific CSVs and READMEs against
 the approved outputs, and regenerates `results/headline_comparison.csv`,
 `results/headline_qc.csv`, `results/headline_audit.json`, `results/README.md`,
 and `figs/headline_comparison.png`. It preserves both historical CV directories.
-`--output-root PATH` and `--work-dir PATH` support isolated reproduction.
+`--output-root PATH` and `--work-dir PATH` support isolated headline reproduction.
 The standalone presentation command is
 `.venv/bin/python -m tools.build_headline_figure`.
 
@@ -142,10 +155,11 @@ has not been run.
 
 ## Complete human-arm release reproduction
 
-`run_all.py` reproduces recall, recognition, and the Week 13 headline package
-only. It does not run Task D, residual/gist diagnostics, or the dissociation
-figure/memo. Reproduce those existing supplementary outputs separately, using
-fresh destinations so canonical records are not overwritten:
+By default, `run_all.py` validates dependencies and regenerates the complete
+final inventory in dependency order: representation QC, BAS diagnostics, linear
+baselines, recall, recognition, the Week 13 headline, Task D, residual/gist
+diagnostics, and the dissociation figure/memo. The established standalone
+commands remain available for isolated reproduction:
 
 ```bash
 .venv/bin/python -m experiments.lure_ranking --output-dir /tmp/task-d-reproduction

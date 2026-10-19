@@ -1,5 +1,15 @@
 # Human-memory arm: independent local audit and completion assessment
 
+## Post-merge runner note — 2026-10-19
+
+The historical validation record below describes the narrower Week 13 runner
+before integration with the project-wide reproduction workflow. The current
+`run_all.py` default regenerates the complete final inventory, while
+`run_all.py --headline-only` preserves the independently validated recall plus
+recognition headline workflow, its protected-directory checks, and its optional
+`--output-root` and `--work-dir` paths. This packaging integration changes no
+criterion, support rule, model equation, calibration, or saved scientific value.
+
 ## Integrated release validation — 2026-10-16
 
 **Current status: READY TO FREEZE for paper and presentation review. B1 is

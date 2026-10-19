@@ -127,10 +127,17 @@ comparison. Their structural mechanism must follow
 [`models/SPEC.md`](../models/SPEC.md). `models/weighting.py` and `experiments/weighting_feasibility.py`
 reserve this scope; no weighting model is implemented.
 
-A transformer/LLM behavioral false-memory experiment is also exploratory. It is
-distinct from using transformer embeddings as a similarity representation for
-the primary human analysis. `experiments/transformer_comparison.py` reserves
-that extension and must not replace, tune, or contaminate the human outcomes.
+A transformer/LLM behavioral false-memory experiment is also exploratory. Its
+authoritative milestone-1 protocol is now
+[`docs/transformer_protocol.md`](transformer_protocol.md): it uses
+`Qwen/Qwen2.5-0.5B-Instruct` on the verified 51-list intersection, with 512-,
+2,048-, and 4,096-token full-list and zero-word documents, 10 filler versions,
+fresh task/probe calls, and 9,180 planned calls. The 2,048-token full-list
+condition is primary; the other lengths are analyzed separately. This experiment
+is distinct from using DistilBERT embeddings as a similarity representation for
+the human analysis. `experiments/transformer_comparison.py` remains an
+unimplemented placeholder and must not replace, tune, or contaminate human
+outcomes or held-out predictions.
 
 An MLP is neither required nor planned for the confirmatory analysis. If a
 future authoritative plan introduces one, it must be labeled exploratory and

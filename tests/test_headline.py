@@ -12,7 +12,7 @@ import pytest
 
 from similarity.common import ROOT
 from tools import build_headline_figure as headline
-from run_all import run
+from run_all import run_headline
 
 OUTPUTS = ('results/headline_comparison.csv', 'results/headline_qc.csv',
            'results/headline_audit.json', 'results/README.md', 'figs/headline_comparison.png')
@@ -152,9 +152,9 @@ def test_run_all_recomputes_and_is_deterministic(tmp_path, generated):
     before = protected_hashes()
     work = tmp_path / 'work'; (work/'recognition_cv').mkdir(parents=True)
     (work/'recognition_cv/metrics.csv').write_text('corrupt stale output\n')
-    run(tmp_path/'out', work)
+    run_headline(tmp_path/'out', work)
     first = {name: digest(tmp_path/'out'/name) for name in OUTPUTS}
-    run(tmp_path/'out', work)
+    run_headline(tmp_path/'out', work)
     assert first == {name: digest(tmp_path/'out'/name) for name in OUTPUTS}
     for name in OUTPUTS:
         assert (tmp_path/'out'/name).read_bytes() == (generated/name).read_bytes(), name
@@ -176,7 +176,7 @@ def test_clean_checkout_run_all_exact(tmp_path, generated):
         (checkout/name).unlink(missing_ok=True)
     assert not (checkout/'figs/headline_comparison.png').exists()
     for unused in range(2):
-        result = subprocess.run([str(checkout/'.venv/bin/python'),'run_all.py'],cwd=checkout,
+        result = subprocess.run([str(checkout/'.venv/bin/python'),'run_all.py','--headline-only'],cwd=checkout,
                                 capture_output=True,text=True,timeout=120)
         assert result.returncode == 0, result.stdout + result.stderr
         for name in OUTPUTS:
