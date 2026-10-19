@@ -8,6 +8,7 @@ import importlib.metadata
 import json
 from pathlib import Path
 import subprocess
+import sys
 
 import numpy as np
 import pandas as pd
@@ -203,7 +204,7 @@ def _sha256(path):
 def run(output=DEFAULT_OUTPUT):
     subprocess.run(
         [
-            str(ROOT / ".venv/bin/python"),
+            sys.executable,
             str(ROOT / "tools/verify_checksums.py"),
             str(ROOT / "data/v1.0/SHA256SUMS"),
         ],

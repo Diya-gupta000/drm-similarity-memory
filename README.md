@@ -35,12 +35,23 @@ not part of the confirmatory model.
 
 Similarity weighting and a transformer/LLM behavioral false-memory experiment
 are separate exploratory extensions. Neither changes the primary
-human-memory question, and neither is implemented here. Future weighting analyses
-must preserve the MINERVA-2 mechanism in `models/SPEC.md`.
+human-memory question, and neither is implemented here. The behavioral Qwen
+study is specified in the [transformer protocol](docs/transformer_protocol.md),
+and its connection to the completed human arm is traced in the
+[human-model audit](docs/human_model_audit.md). Future weighting analyses must
+preserve the MINERVA-2 mechanism in `models/SPEC.md`.
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
 and the completed linear baseline specification, and [`docs/repository_structure.md`](docs/repository_structure.md)
 for module responsibilities and implementation status.
+
+## Regenerate all final results
+
+After installing `requirements.txt` in the repository's virtual environment,
+run `python run_all.py`. The command validates all scientific dependencies,
+regenerates every finalized figure and table in dependency order, and confirms
+that `data/v1.0` remains unchanged. See the complete input, output, seed, and
+interpretation inventory in [`results/README.md`](results/README.md).
 
 ## Data status
 

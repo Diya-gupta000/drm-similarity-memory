@@ -169,16 +169,16 @@ both `pairwise_rmse_differences.csv` files; verification reads `support.csv`,
 It verifies input/output hashes, shared support, saved-outcome identity,
 held-out metrics and paired-bootstrap calculations without fitting any model.
 
-The current base checkout (drm-similarity-memory) lacks Week 13's
-`results/headline_comparison.csv`, `results/headline_qc.csv`, `results/README.md`,
-`docs/week13_validation.md`, and `run_all.py`. Those artifacts were inspected
-in Git at the existing Week 13 branch; they are not restored, regenerated,
-merged, or modified by this task. The figure instead uses the explicitly allowed
-finalized per-behavior sources, retaining the same values. No existing
-recall/recognition outputs or scientific definitions are changed.
+The project-wide inventory in `results/README.md` and `run_all.py` regenerate
+the finalized per-behavior sources before rebuilding this synthesis. This
+figure does not use the separate, superseded Week 13 headline branch artifacts.
+No recall/recognition scientific definition is changed.
 
 Run `.venv/bin/python -m tools.build_dissociation_figure` to regenerate both
 artifacts. The PNG uses Agg, DejaVu Sans, fixed 300 dpi and static metadata for
 deterministic rendering in the recorded dependency environment. This is a
 presentation/decision-support output; no optional robustness, weighting, or
 behavioral LLM experiment is performed.
+
+Run `python run_all.py` after activating the pinned environment to regenerate
+the complete final figure and table inventory in dependency order.

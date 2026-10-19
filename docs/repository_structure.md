@@ -49,6 +49,7 @@ experiments/
 tests/                    data and architecture tests
 tools/                    data acquisition, validation, and QC utilities
 docs/                     current plan and architecture documentation
+run_all.py                one-command final-results orchestration and validation
 ```
 
 The common similarity contract, USF BAS, pretrained TASA LSA, GloVe 6B 300d,

@@ -9,7 +9,7 @@
   },
   "calibration": "LOO training-only nonnegative-slope affine fit; negative slope or constant echo gives slope zero and training-mean intercept; no clipping",
   "candidate_pool": "55 unique published critical lures fixed globally; target-list studied words excluded; no answer added",
-  "code_commit": "53456c79b53b47ef38b30f1564fdcd89481c8389",
+  "code_commit": "169431428f649ad46120eb154fca6b5ba5120758",
   "command": ".venv/bin/python -m experiments.lure_ranking",
   "common_identification_lists": [
     "Anger",
@@ -142,7 +142,7 @@
     "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
     "eval/bootstrap.py": "b49e2f60b945fde06c8dba2fccc764563dfdd6c62af63f53fb277137f4560c5e",
     "eval/cross_validation.py": "1c181ce5fc8940a069492a21ffdced6a342909de903d8842860befb37eb4a7a9",
-    "experiments/lure_ranking.py": "a66381257f43906ee5d9f7144e333d7f4a39ead39798ff6eda9396c000483e19",
+    "experiments/lure_ranking.py": "09427516f7371f557e84997dd2b80d344fc423d68bf3e7ae90b13245ebfc62c8",
     "models/SPEC.md": "d5bdb42e78353ac05aa9ccba56febb5c27e4bc2c544dece6503096aefda052ba",
     "models/echo.py": "1d7dd3f80ca9552c277a57d95197ab42e5819f9af4be6fc124c8f683cb613697",
     "models/global_matching.py": "17ce6bc96a8b39d8255f3b7610249fff7d53fa4cefa24915ece97a02664a97d9",

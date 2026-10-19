@@ -1,7 +1,7 @@
 {
   "activation": "A_li = BAS(studied_word_i -> critical_lure)^3; E_l = sum_i A_li",
   "calibration": "not performed because the required training-only CV design is unapproved",
-  "code_commit": "c964755c437013a3f7fb28869bfbfd647ca6f179",
+  "code_commit": "169431428f649ad46120eb154fca6b5ba5120758",
   "command": ".venv/bin/python -m experiments.bas_echo",
   "excluded_lists": [
     {
@@ -30,7 +30,7 @@
     "data/transformer/required_vectors.npz": "85f451acddc935b4a81a42d2cfb75bad7ffc66e922f1a6dd869c6349f5e48be1",
     "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
     "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
-    "experiments/bas_echo.py": "6bb70f51a4e6729a18270bed2501f51b086554e81f00a5b8837b33a2c732d6a4",
+    "experiments/bas_echo.py": "1c257c434ce04c2f8590f87cd3d409660cc3b8daf60826aa5348c1448fdead21",
     "models/SPEC.md": "d5bdb42e78353ac05aa9ccba56febb5c27e4bc2c544dece6503096aefda052ba",
     "models/echo.py": "1d7dd3f80ca9552c277a57d95197ab42e5819f9af4be6fc124c8f683cb613697",
     "models/support.py": "1c3f413c9f088e3d90a03e1791f0777ee3481421c6a1b1a750064c873d657830",
