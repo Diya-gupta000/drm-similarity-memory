@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "handoff_files_byte_identical": 6,
+  "sha256_before": {
+    "week6_final_approval_for_phoebe_diya.md": "a05f128ad4e640d833213c96da4b7fb6801895bd7e5c30f5af38243125c76431",
+    "week7_technical_handoff.md": "2f11db01bbe558e314ce922486acc57be5ee630706f351573ab2f01e24937219",
+    "how_to_record_approvals.md": "4c4334c1ee68695751138de894733973717beca84802d3c0a24de1b0ae26456f",
+    "approval_records.json": "a8a8e61340e30d29574ccc1dc223ff397fba4923eb91295b46c01937bc17216d",
+    "generated_document_checksums.json": "f0275591659cd7f7bc4064c05f26e96a29360e018122bbd7b2fa0bd637b7e50c",
+    "preservation_baseline.json": "051255d4ee1c79d9bf7afa041f7b37985f3be9f2b336850a97fbee8fa5bc6091"
+  },
+  "sha256_after": {
+    "week6_final_approval_for_phoebe_diya.md": "a05f128ad4e640d833213c96da4b7fb6801895bd7e5c30f5af38243125c76431",
+    "week7_technical_handoff.md": "2f11db01bbe558e314ce922486acc57be5ee630706f351573ab2f01e24937219",
+    "how_to_record_approvals.md": "4c4334c1ee68695751138de894733973717beca84802d3c0a24de1b0ae26456f",
+    "approval_records.json": "a8a8e61340e30d29574ccc1dc223ff397fba4923eb91295b46c01937bc17216d",
+    "generated_document_checksums.json": "f0275591659cd7f7bc4064c05f26e96a29360e018122bbd7b2fa0bd637b7e50c",
+    "preservation_baseline.json": "051255d4ee1c79d9bf7afa041f7b37985f3be9f2b336850a97fbee8fa5bc6091"
+  },
+  "existing_final_review_artifacts_verified": 14,
+  "existing_tokenizer_artifacts_verified": 2,
+  "preserved_source_file_count": 127,
+  "actual_approval_decisions": 0,
+  "approved_manifest_generated": false,
+  "foil_search_rerun": false,
+  "Qwen_responses_collected": 0
+}

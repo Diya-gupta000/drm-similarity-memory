@@ -1,0 +1,27 @@
+{
+  "status": "NO APPROVALS; ACTUAL QWEN DOCUMENT VALIDATION BLOCKED",
+  "created_or_updated_files": {
+    "data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/README.md": "ffdd52c5ee5dcaf04cd62d6040bb2e21732c9c1079739a74883960f0720f623b",
+    "data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/focused_tests.txt": "526c15b41483de7c62878915d1c7910a5e461308f1ae24f472385b4bfc7dfe38",
+    "data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/integration_report.json": "c2c4ce6fb02bcb6cbea408c810ed6315c0d309a196bee71971643cdfe19bba56",
+    "data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/mock_document_preparation_checks.json": "adf9bc1b8a5380c862206d74b701e8658b583e2b8070f426db2b38671c92bddc",
+    "data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/reproducibility.json": "53ac71251cd723143bfa6a6d5b947c5d1237e4e292b8d1f4dfb928e6805a60bc",
+    "data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/scientific_approval_sheet.md": "4119afb8b0991e5b17adb15750ff47d2f3ee71b0bd4977073ecb9840ad567cec",
+    "data/qc/week6_2026-10-19/report.md": "d1f5dad873610c0e7e5043ce2f759fd93c18822ed1868488bb29986e983a257b",
+    "docs/project_plan.md": "8f31ec17b53b5310d21b785264772ae68cccdd95572e8e37cc94dc089e5afa19",
+    "docs/transformer_protocol_review.md": "04d3a4664d296a1fe514e62157bfcab5009a777cc3588ac5332b6381894f1c1c",
+    "docs/research_log.md": "54b81f7ba9551eff947e6c216a7b703dbb2001547fef7f705eb32fcd704b83a5",
+    "docs/public_updates.json": "59b52ca324ad4226d74d82add6f9b44777acc925394f87b6e0117f51f3b7c259",
+    "experiments/transformer_comparison.py": "e91b012cb82344f1e498dabff4c468782dd4f03010dc545c5adb25dc0299e871",
+    "tools/prepare_transformer_documents.py": "23d1f525a305926b19ae9cb3fb87c69467fb66add10e7f863b0f2f1ec41c1ad0",
+    "tools/prepare_week6_approval_document.py": "1961d94c102187c90a22dead337dcf34cd9ef756529932ff5ba82c3781cc5515",
+    "tools/audit_week6_document_preparation.py": "1e2645d55c8182b67c860090d0bf54af7605a3305b57c55be29f952c25b00c8f",
+    "tests/test_transformer_document_preparation.py": "0a2122fb41ff3b5b26657f8f81b39409669a42a984789e951e3b56a4b489f15c"
+  },
+  "manifest_sha256_unchanged": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e",
+  "focused_tests_passed": 94,
+  "mock_cases_repeated": 18,
+  "new_artifacts_reproduced": 3,
+  "actual_qwen_documents": 0,
+  "qwen_responses": 0
+}

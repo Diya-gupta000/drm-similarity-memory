@@ -1,0 +1,18 @@
+Command:
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m pytest tests/test_week6_provisional_manifest.py tests/test_document_contamination.py tests/test_week6_policy_comparison.py tests/test_week6_final_resolution.py tests/test_week6_independent_review.py tests/test_week6_approval_worksheet.py tests/test_week6_final_review.py tests/test_week6_foil_investigation.py tests/test_proposed_foils.py tests/test_week6_continuation.py tests/test_repository_structure.py -q --disable-warnings
+
+Final result: 62 passed in 4.09s. No remaining failures.
+33 prior focused checks + 5 new manifest checks + 24 document-gate tests.
+Initial isolated run: 20 passed, 1 failed because a test assumed madnesses was a protected source/plural term; replaced that unsupported derivation fixture with apps without changing the matching policy.
+Before adding explicit documented ebook spelling-alias cases, the combined suite passed 59 tests. The final alias coverage brings the total to 62.
+
+Reproduction command (bundled Python; no Qwen):
+OPENBLAS_NUM_THREADS=1 <bundled-python> -B -m tools.check_week6_provisional_reproducibility
+Result: four new artifacts byte-identical (manifest typed data, CSV, validation summary, synthetic report).
+Synthetic report: 102 clean fixtures and 51 deliberately contaminated fixtures all produced expected results. These are not actual generated experimental documents.
+Previous nine-artifact full51 policy-search reproducibility evidence is retained unchanged.
+
+Protected-path check:
+git diff --name-only -- data/v1.0 results data/embeddings/required_vectors.npz
+Result: no tracked changes.
+Branch remains codex/human-arm-one-command-reproduction.

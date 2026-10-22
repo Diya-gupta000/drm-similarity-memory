@@ -1,0 +1,17 @@
+test_actual_separate_decisions_and_blank_new_fields (test_week6_noun_revision.NounRevisionTests.test_actual_separate_decisions_and_blank_new_fields) ... ok
+test_approval_sheet_separate_and_blank (test_week6_noun_revision.NounRevisionTests.test_approval_sheet_separate_and_blank) ... ok
+test_exact_51_and_source_mappings (test_week6_noun_revision.NounRevisionTests.test_exact_51_and_source_mappings) ... ok
+test_grammar_failures_replaced_without_rare_noun_rescue (test_week6_noun_revision.NounRevisionTests.test_grammar_failures_replaced_without_rare_noun_rescue) ... ok
+test_long_exhaustive_pool_and_explicit_unresolved (test_week6_noun_revision.NounRevisionTests.test_long_exhaustive_pool_and_explicit_unresolved) ... ok
+test_numerical_scores_independently_recomputed (test_week6_noun_revision.NounRevisionTests.test_numerical_scores_independently_recomputed) ... ok
+test_original_scores_preserved_verbatim (test_week6_noun_revision.NounRevisionTests.test_original_scores_preserved_verbatim) ... ok
+test_preservation_hashes_and_resources (test_week6_noun_revision.NounRevisionTests.test_preservation_hashes_and_resources) ... ok
+test_rejected_pairings_not_reselected (test_week6_noun_revision.NounRevisionTests.test_rejected_pairings_not_reselected) ... ok
+test_report_semantic_limitations_not_claimed_as_proof (test_week6_noun_revision.NounRevisionTests.test_report_semantic_limitations_not_claimed_as_proof) ... ok
+test_seed_and_selection_provenance (test_week6_noun_revision.NounRevisionTests.test_seed_and_selection_provenance) ... ok
+test_uniqueness_protected_global55_and_noun_dictionary (test_week6_noun_revision.NounRevisionTests.test_uniqueness_protected_global55_and_noun_dictionary) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.598s
+
+OK

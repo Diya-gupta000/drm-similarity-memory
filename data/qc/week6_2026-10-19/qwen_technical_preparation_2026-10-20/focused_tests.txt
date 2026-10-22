@@ -1,0 +1,20 @@
+Isolated Python 3.12.14 tokenizer-only environment, no model weights/backends:
+USE_TORCH=0 USE_TF=0 USE_FLAX=0 data/transformer/.cache/week7-qwen/venv/bin/python -m pytest tests/test_qwen_technical_preparation.py tests/test_document_contamination.py tests/test_transformer_document_preparation.py -q --disable-warnings
+
+Result: 67 passed in 2.81s. No remaining failures.
+11 new actual-tokenizer checks (including parameterized lengths/conditions) + 24 existing contamination + 32 preparation/integration checks.
+Completed scientific foil/list audits were not reopened or rerun.
+
+Reproduction:
+data/transformer/.cache/week7-qwen/venv/bin/python -B -m tools.validate_qwen_technical_sample --reproduce
+Result: invented_documents.jsonl and actual_tokenizer_validation.json byte-identical after full reconstruction. Every individual document/prepared-prompt result was also rebuilt and compared at identical seeds.
+
+Actual Qwen tokenizer results:
+24 invented-list documents: 12 full-list, 12 zero-word; 8 each at 512/2048/4096 exact tokens.
+72 prepared prompts; maximum complete prompt 4141 tokens.
+Verified context limit 32768; diagnostic output reserve 8192; minimum remaining capacity 20435.
+Tokenizer metadata 131072 is not used as the checkpoint context limit.
+Whole-item phrase, substring-boundary and contamination negative checks pass.
+
+No final sample-validation failures. Negative tests intentionally reject excess capacity, contamination and invalid/insufficient factory input.
+No model weights downloaded/loaded and no Qwen responses generated. Illustrative invented foils only; no scientific assignments finalized.

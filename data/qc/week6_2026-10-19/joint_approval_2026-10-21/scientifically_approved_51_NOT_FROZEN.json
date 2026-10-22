@@ -1,0 +1,2491 @@
+{
+  "status": "JOINT SCIENTIFIC APPROVAL RECORDED; FINAL EXPORT BLOCKED; NOT FROZEN",
+  "authority": {
+    "source": "Explicit user instruction in the current Codex conversation, titled ASI Week 6 — Record Joint Scientific Approval",
+    "reported_reviewers": [
+      "Phoebe",
+      "Diya"
+    ],
+    "scope": "All 51 assignments including conditional Long–okay; seven documented intended POS interpretations; uniform lexical clarification and agreed numerical/POS policies.",
+    "limitations": "User-reported joint decisions; not independent signatures. No assertion that the missing revised schedule was supplied or verified.",
+    "authorization_text": "Phoebe and Diya have completed their scientific review and confirmed joint approval of the final Week 6 foil-selection decisions."
+  },
+  "approval_records_sha256": "4d6cce1639637046ad3467ec3155d0a0fc8553345cb6a71a5c767ade14a60e44",
+  "source_manifest_sha256": "23a3f96cf2ef2fed8496ad219310da325d744b990cddae3717dbe98d68174efa",
+  "final_export_ready": false,
+  "freeze_status": "NOT FROZEN",
+  "remaining_blockers": [
+    "Separate revised schedule and comparison evidence missing.",
+    "Pending/rejected/deferred policy/schedule_verified/Phoebe",
+    "Pending/rejected/deferred policy/schedule_verified/Diya"
+  ],
+  "approved_selection_policies": {
+    "strict_pos": {
+      "statement": "Strict matching to the explicitly chosen intended POS; no per-list POS fallback.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "84ee6b7993f9df460a9d2cd215a3a9063813c4c5176534055073c4bda6fc8e06"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "84ee6b7993f9df460a9d2cd215a3a9063813c4c5176534055073c4bda6fc8e06"
+      }
+    },
+    "length": {
+      "statement": "Absolute word-length gap <=1 letter, unchanged.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4275e854a3b797752dc917caee12c686e908354ebed8583b814735943d06f8cf"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4275e854a3b797752dc917caee12c686e908354ebed8583b814735943d06f8cf"
+      }
+    },
+    "frequency": {
+      "statement": "Uniform absolute wordfreq 3.1.1 Zipf gap <=1.00; no sensitivity expansion adopted.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "475677c5f4166ff1dbf54f4fb9d5f3d77656232a5ed3f74eb3566dbbe4d7a3cb"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "475677c5f4166ff1dbf54f4fb9d5f3d77656232a5ed3f74eb3566dbbe4d7a3cb"
+      }
+    },
+    "max_cosine": {
+      "statement": "GloVe 6B 300d max cosine <=0.20 across critical lure plus all 15 studied words.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ae74439c6cdd992224cff194b60e9b95fb1b5a683b186d1cf89cd0b55d451e8d"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ae74439c6cdd992224cff194b60e9b95fb1b5a683b186d1cf89cd0b55d451e8d"
+      }
+    },
+    "mean_cosine": {
+      "statement": "GloVe mean cosine <=0.10 across the same 16 words, retaining negative cosines.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "41f0494e170dc9e8d2287bda321d61b5201edd27433ae5944ef3de1a7ae31a4f"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "41f0494e170dc9e8d2287bda321d61b5201edd27433ae5944ef3de1a7ae31a4f"
+      }
+    },
+    "lexical_exclusions": {
+      "statement": "All 55-list studied/lure words, components, documented variants and both literal exclusion files; no name-only or rare-sense rescue.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b80094040d671ff9a503bf233eabcbb41e560f3975bf5c1156b68d0a8f93149a"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b80094040d671ff9a503bf233eabcbb41e560f3975bf5c1156b68d0a8f93149a"
+      }
+    },
+    "forms": {
+      "statement": "Ordinary base/singular or mass nouns, base verbs and positive adjectives; common mixed-POS words allowed in the intended sense; no unreviewed plural/gerund exception.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ea567380b6d3b92bfd3153a8b21b251a9d3508344fc09defc23faf696e94dfa6"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ea567380b6d3b92bfd3153a8b21b251a9d3508344fc09defc23faf696e94dfa6"
+      }
+    },
+    "shortenings": {
+      "statement": "Allow conventional dictionary lexicalizations in the intended sense, including blog/ebook; preserve explicit exclusions and check aliases. This does not restore a rejected pairing.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "e3a19bf3726653f7b05c026576da357b2074de5a9ff71abb9a5683eeb60ab23d"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "e3a19bf3726653f7b05c026576da357b2074de5a9ff71abb9a5683eeb60ab23d"
+      }
+    },
+    "coarse_pos": {
+      "statement": "Coarse POS matching is sufficient despite documented count/mass, gradability, syntax and POS-specific-frequency limitations.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "a6b749450153c07dc6cc0f3a6d771664368e29215e982fc82d6133db0a8374a8"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "a6b749450153c07dc6cc0f3a6d771664368e29215e982fc82d6133db0a8374a8"
+      }
+    },
+    "long_content_pos": {
+      "statement": "Uniform lexical clarification permits considering ordinary dictionary content-POS senses despite additional conversational uses; okay still needs separate pairing approval. No conversational-only/name-only token or literal excluded word is admitted.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "78175553c12980ce087285fd0f42575ce5e98211c9ef63845c3caa4f7ced3aea"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "78175553c12980ce087285fd0f42575ce5e98211c9ef63845c3caa4f7ced3aea"
+      }
+    },
+    "pos_Command": {
+      "statement": "Command: noun, an order; verb/action cues remain documented.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b3c1718bcac2137a133d1e5f2664fb5c8067d4ccd42be93071c48fe1130204c7"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b3c1718bcac2137a133d1e5f2664fb5c8067d4ccd42be93071c48fe1130204c7"
+      }
+    },
+    "pos_Sleep": {
+      "statement": "Sleep: noun, state/activity; verb reading remains documented.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "1f19618e1b50773ed3409b32ec5cfe85bcc9623c1389237c2c22d5eefda5d84d"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "1f19618e1b50773ed3409b32ec5cfe85bcc9623c1389237c2c22d5eefda5d84d"
+      }
+    },
+    "pos_Smell": {
+      "statement": "Smell: noun, odor/sensation; verb and smell-test concerns remain documented.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "99dac75ef0e82eba5ffd00ba3d8919d54699b3ab786bdd79b81d0a72ec9a7451"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "99dac75ef0e82eba5ffd00ba3d8919d54699b3ab786bdd79b81d0a72ec9a7451"
+      }
+    },
+    "pos_Smoke": {
+      "statement": "Smoke: noun, airborne substance; activity-verb reading remains documented.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "91e451e4c15780193b029edd7fecc63f3332027a4f7ed606747d3c20f28251ce"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "91e451e4c15780193b029edd7fecc63f3332027a4f7ed606747d3c20f28251ce"
+      }
+    },
+    "pos_Whistle": {
+      "statement": "Whistle: noun, sound/signal/instrument; action-verb reading remains documented.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "e7454028b8ca0fc33e3d1780355ba6de37f7fe2ecf838cc2baafe8a4f3652e93"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "e7454028b8ca0fc33e3d1780355ba6de37f7fe2ecf838cc2baafe8a4f3652e93"
+      }
+    },
+    "pos_Wish": {
+      "statement": "Wish: verb, desire/action. Explicit proposed change from prior noun; blog has common verb use.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4adcc44175b3c79261559c0a47c900a144a67e3dcf0c2458fd7b21ce89e673b8"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4adcc44175b3c79261559c0a47c900a144a67e3dcf0c2458fd7b21ce89e673b8"
+      }
+    },
+    "pos_Swift": {
+      "statement": "Swift: adjective, speed. Jonathan/Gulliver/author cues remain; no claim of exclusive source POS.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "89843f4ece64d56c2c371c2d815551db3f3d46afbbebd80787c4791021ff3533"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "89843f4ece64d56c2c371c2d815551db3f3d46afbbebd80787c4791021ff3533"
+      }
+    }
+  },
+  "assignments": [
+    {
+      "list": "Anger",
+      "critical_lure": "anger",
+      "studied_words": [
+        "mad",
+        "fear",
+        "hate",
+        "rage",
+        "temper",
+        "fury",
+        "ire",
+        "wrath",
+        "happy",
+        "fight",
+        "hatred",
+        "mean",
+        "calm",
+        "emotion",
+        "enrage"
+      ],
+      "intended_pos": "noun",
+      "foil": "pizza",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.01,
+        "max_cosine": 0.14536744005639501,
+        "mean_cosine": 0.037243410383660004
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "pizza",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "84e3b2c56b2b9db7e1cc5dcc47f7651e8fbeadae26e5d2f3148b78cd3c6df2d0"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "84e3b2c56b2b9db7e1cc5dcc47f7651e8fbeadae26e5d2f3148b78cd3c6df2d0"
+      }
+    },
+    {
+      "list": "Beautiful",
+      "critical_lure": "beautiful",
+      "studied_words": [
+        "ugly",
+        "pretty",
+        "girls",
+        "woman",
+        "homely",
+        "lovely",
+        "nice",
+        "picture",
+        "lady",
+        "mountain",
+        "snow",
+        "scene",
+        "music",
+        "day",
+        "gorgeous"
+      ],
+      "intended_pos": "adj",
+      "foil": "strategic",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.79,
+        "max_cosine": 0.16908062573314722,
+        "mean_cosine": 0.04042110786524822
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "strategic",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ec241edc647c24c15e9c334cf244973d0fab70094df5e950717620391d607d86"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ec241edc647c24c15e9c334cf244973d0fab70094df5e950717620391d607d86"
+      }
+    },
+    {
+      "list": "Bitter",
+      "critical_lure": "bitter",
+      "studied_words": [
+        "sweet",
+        "sour",
+        "taste",
+        "chocolate",
+        "rice",
+        "cold",
+        "lemon",
+        "angry",
+        "hard",
+        "mad",
+        "acid",
+        "almonds",
+        "herbs",
+        "grape",
+        "fruit"
+      ],
+      "intended_pos": "adj",
+      "foil": "binary",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.26,
+        "max_cosine": 0.13305445645437391,
+        "mean_cosine": 0.02843085997975045
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "binary",
+      "original_concerns": "Binary is a natural base adjective for a two-way system, unrelated to taste or anger in these 15 associates. Technical familiarity and non-gradability remain a coarse-POS limitation, not an unstated exclusion.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ed6113a705f0ce1a6dc857afaf008652045c96c047f55df5b1be13c21680f9c2"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ed6113a705f0ce1a6dc857afaf008652045c96c047f55df5b1be13c21680f9c2"
+      }
+    },
+    {
+      "list": "Black",
+      "critical_lure": "black",
+      "studied_words": [
+        "white",
+        "dark",
+        "cat",
+        "charred",
+        "night",
+        "funeral",
+        "color",
+        "grief",
+        "blue",
+        "death",
+        "ink",
+        "bottom",
+        "coal",
+        "brown",
+        "gray"
+      ],
+      "intended_pos": "adj",
+      "foil": "global",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 1,
+        "zipf_gap": 0.51,
+        "max_cosine": 0.17980617954460834,
+        "mean_cosine": 0.09738600965110256
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "global",
+      "original_concerns": "Global is an ordinary adjective without a specific color/darkness sense. Global coal/environment language is a broad possible indirect connection, not a close synonym or distinctive list phrase. Mean cosine is near the unchanged cutoff, which it passes; no safety margin is invented.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ae41ac3376bb9fe7ec8c87c2b124e1dcc5cd0c8d06b7931de1798681e8cbc338"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ae41ac3376bb9fe7ec8c87c2b124e1dcc5cd0c8d06b7931de1798681e8cbc338"
+      }
+    },
+    {
+      "list": "Bread",
+      "critical_lure": "bread",
+      "studied_words": [
+        "butter",
+        "food",
+        "eat",
+        "sandwich",
+        "rye",
+        "jam",
+        "milk",
+        "flour",
+        "jelly",
+        "dough",
+        "crust",
+        "slice",
+        "wine",
+        "loaf",
+        "toast"
+      ],
+      "intended_pos": "noun",
+      "foil": "reply",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.12782356529495215,
+        "mean_cosine": 0.00651509659909636
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "reply",
+      "original_concerns": "Reply has an ordinary response-noun use and no salient food/loaf/flour association. The verb reading is common too. Final instructions must avoid an incidental reply token; no final experimental prompt validation is claimed here.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "a152beed45a79be63863bb9a6615104f94658911fb0ca2c907a2af23f86038bb"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "a152beed45a79be63863bb9a6615104f94658911fb0ca2c907a2af23f86038bb"
+      }
+    },
+    {
+      "list": "Butterfly",
+      "critical_lure": "butterfly",
+      "studied_words": [
+        "moth",
+        "insect",
+        "wing",
+        "bird",
+        "fly",
+        "yellow",
+        "net",
+        "flower",
+        "bug",
+        "cocoon",
+        "summer",
+        "color",
+        "bee",
+        "stomach",
+        "worm"
+      ],
+      "intended_pos": "noun",
+      "foil": "treasurer",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.12036318256146125,
+        "mean_cosine": -0.020882969212960813
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "treasurer",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f3c7d722f924ab389ea64d9b151adeb00aa029a7781c16a3a0a7b9a401839fb7"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f3c7d722f924ab389ea64d9b151adeb00aa029a7781c16a3a0a7b9a401839fb7"
+      }
+    },
+    {
+      "list": "Cabbage",
+      "critical_lure": "cabbage",
+      "studied_words": [
+        "head",
+        "lettuce",
+        "vegetable",
+        "food",
+        "salad",
+        "green",
+        "garden",
+        "leaf",
+        "sauerkraut",
+        "smell",
+        "slaw",
+        "patch",
+        "plant",
+        "carrots",
+        "soup"
+      ],
+      "intended_pos": "noun",
+      "foil": "quartet",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.01,
+        "max_cosine": 0.03673599774386249,
+        "mean_cosine": -0.005391967755391772
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "quartet",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "18318b2f242bb59dbcdea48be6cc952ad44c5dcf5296ad48e06167861c622f0e"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "18318b2f242bb59dbcdea48be6cc952ad44c5dcf5296ad48e06167861c622f0e"
+      }
+    },
+    {
+      "list": "Car",
+      "critical_lure": "car",
+      "studied_words": [
+        "truck",
+        "bus",
+        "train",
+        "automobile",
+        "vehicle",
+        "drive",
+        "jeep",
+        "Ford",
+        "race",
+        "keys",
+        "garage",
+        "highway",
+        "sedan",
+        "van",
+        "taxi"
+      ],
+      "intended_pos": "noun",
+      "foil": "era",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.78,
+        "max_cosine": 0.1639852074341447,
+        "mean_cosine": 0.08455561655868847
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "era",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "50f603528f82e6aaa276b3df40d74b0e4dd9aa999733ad47bfcdf0852c64c789"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "50f603528f82e6aaa276b3df40d74b0e4dd9aa999733ad47bfcdf0852c64c789"
+      }
+    },
+    {
+      "list": "Carpet",
+      "critical_lure": "carpet",
+      "studied_words": [
+        "rug",
+        "floor",
+        "soft",
+        "red",
+        "sweeper",
+        "tack",
+        "walk",
+        "bag",
+        "room",
+        "blue",
+        "chair",
+        "thick",
+        "deep",
+        "magic",
+        "wool"
+      ],
+      "intended_pos": "noun",
+      "foil": "census",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.01,
+        "max_cosine": 0.07676964933545491,
+        "mean_cosine": 0.0013684364565911492
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "census",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f2ba9389c0f1c428c151234985669f19e43c6fb918403a2c5ea7958c4545225e"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f2ba9389c0f1c428c151234985669f19e43c6fb918403a2c5ea7958c4545225e"
+      }
+    },
+    {
+      "list": "Chair",
+      "critical_lure": "chair",
+      "studied_words": [
+        "table",
+        "sit",
+        "legs",
+        "seat",
+        "couch",
+        "desk",
+        "recliner",
+        "sofa",
+        "wood",
+        "cushion",
+        "swivel",
+        "stool",
+        "sitting",
+        "rocking",
+        "bench"
+      ],
+      "intended_pos": "noun",
+      "foil": "ocean",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.01,
+        "max_cosine": 0.1721413543672856,
+        "mean_cosine": 0.09426611040642045
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "ocean",
+      "original_concerns": "Ocean is a natural singular noun. Beach seating provides a generic possible connection, but no beach term is studied and there is no specific relation to swivel/recliner/stool/cushion. The close mean-cosine cutoff is reported rather than tightened post hoc.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "cb7ab8ec9865130507b82a0d51dd803f3531d97ead5d185e26d929001ab7733f"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "cb7ab8ec9865130507b82a0d51dd803f3531d97ead5d185e26d929001ab7733f"
+      }
+    },
+    {
+      "list": "Cold",
+      "critical_lure": "cold",
+      "studied_words": [
+        "hot",
+        "snow",
+        "warm",
+        "winter",
+        "ice",
+        "wet",
+        "frigid",
+        "chilly",
+        "heat",
+        "weather",
+        "freeze",
+        "air",
+        "shiver",
+        "Arctic",
+        "frost"
+      ],
+      "intended_pos": "adj",
+      "foil": "wise",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.51,
+        "max_cosine": 0.14441294354554768,
+        "mean_cosine": 0.059144130451711366
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "wise",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "9af1641d4535342b8d7bcfe03eb7f1d2e4969a44047988c217740c65eef72a5f"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "9af1641d4535342b8d7bcfe03eb7f1d2e4969a44047988c217740c65eef72a5f"
+      }
+    },
+    {
+      "list": "Command",
+      "critical_lure": "command",
+      "studied_words": [
+        "order",
+        "army",
+        "obey",
+        "officer",
+        "performance",
+        "do",
+        "tell",
+        "general",
+        "shout",
+        "halt",
+        "voice",
+        "soldier",
+        "harsh",
+        "attention",
+        "sharp"
+      ],
+      "intended_pos": "noun",
+      "foil": "protein",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.17,
+        "max_cosine": 0.09986363586936979,
+        "mean_cosine": -0.0024317142145713283
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "protein",
+      "original_concerns": "Protein is a natural substance noun without a salient army/order/obey link. It matches the recommended command-as-order noun only; it does not match command as a verb. Confirm the intended lure reading before accepting this pairing.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "8118b704f157d583d0d9f8559d239d2555b4a703c6112e551e9e8bbd776d3d01"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "8118b704f157d583d0d9f8559d239d2555b4a703c6112e551e9e8bbd776d3d01"
+      }
+    },
+    {
+      "list": "Cottage",
+      "critical_lure": "cottage",
+      "studied_words": [
+        "house",
+        "lake",
+        "cheese",
+        "home",
+        "white",
+        "cabin",
+        "small",
+        "door",
+        "fence",
+        "vines",
+        "woods",
+        "ivy",
+        "roses",
+        "cozy",
+        "hut"
+      ],
+      "intended_pos": "noun",
+      "foil": "admiral",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.1381419143861649,
+        "mean_cosine": 0.01940749474513557
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "admiral",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "45d2b09056b2b05a951731abc0e70ef02377a2cad2bf3ea1e6da41c05abe7963"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "45d2b09056b2b05a951731abc0e70ef02377a2cad2bf3ea1e6da41c05abe7963"
+      }
+    },
+    {
+      "list": "Cup",
+      "critical_lure": "cup",
+      "studied_words": [
+        "mug",
+        "saucer",
+        "tea",
+        "measuring",
+        "coaster",
+        "lid",
+        "handle",
+        "coffee",
+        "straw",
+        "goblet",
+        "soup",
+        "stein",
+        "drink",
+        "plastic",
+        "sip"
+      ],
+      "intended_pos": "noun",
+      "foil": "tax",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.03,
+        "max_cosine": 0.1844620657299534,
+        "mean_cosine": 0.03685047378148848
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "tax",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "960c0d21645a1bb1bdd60145f9e510dbed79f55912f621166c563a99a5479ad3"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "960c0d21645a1bb1bdd60145f9e510dbed79f55912f621166c563a99a5479ad3"
+      }
+    },
+    {
+      "list": "Doctor",
+      "critical_lure": "doctor",
+      "studied_words": [
+        "nurse",
+        "sick",
+        "lawyer",
+        "medicine",
+        "health",
+        "hospital",
+        "dentist",
+        "physician",
+        "ill",
+        "patient",
+        "office",
+        "stethoscope",
+        "surgeon",
+        "clinic",
+        "cure"
+      ],
+      "intended_pos": "noun",
+      "foil": "engine",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.06,
+        "max_cosine": 0.12854566981114246,
+        "mean_cosine": 0.031235317527084396
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "engine",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "48b15201e0b888b94bd331c0bbccf7cdaa5b0e884bb805dc6b63532e4b4a7954"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "48b15201e0b888b94bd331c0bbccf7cdaa5b0e884bb805dc6b63532e4b4a7954"
+      }
+    },
+    {
+      "list": "Flag",
+      "critical_lure": "flag",
+      "studied_words": [
+        "banner",
+        "American",
+        "symbol",
+        "stars",
+        "anthem",
+        "stripes",
+        "pole",
+        "wave",
+        "raised",
+        "national",
+        "checkered",
+        "emblem",
+        "sign",
+        "freedom",
+        "pendant"
+      ],
+      "intended_pos": "noun",
+      "foil": "rent",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.16016722969822988,
+        "mean_cosine": 0.041547382514201106
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "rent",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7bd46658cb3656a8766c4daab5c262ec9c1a3f258cea5098bda5f93450fcabed"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7bd46658cb3656a8766c4daab5c262ec9c1a3f258cea5098bda5f93450fcabed"
+      }
+    },
+    {
+      "list": "Foot",
+      "critical_lure": "foot",
+      "studied_words": [
+        "shoe",
+        "hand",
+        "toe",
+        "kick",
+        "sandals",
+        "soccer",
+        "yard",
+        "walk",
+        "ankle",
+        "arm",
+        "boot",
+        "inch",
+        "sock",
+        "knee",
+        "mouth"
+      ],
+      "intended_pos": "noun",
+      "foil": "visa",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.74,
+        "max_cosine": 0.11463054914455481,
+        "mean_cosine": 0.03323602305270667
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "visa",
+      "original_concerns": "Visa has an established lowercase travel-permit noun use. Visa as a card brand is an alternative reading, and travel can involve walking, but neither is a specific foot/shoe/toe/measurement association. Admit common content senses consistently, not name-only tokens.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "dfca45ea11da0d3a0d1a251f50225ed45914e0e0974c161a8fd539679556b3ab"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "dfca45ea11da0d3a0d1a251f50225ed45914e0e0974c161a8fd539679556b3ab"
+      }
+    },
+    {
+      "list": "Fruit",
+      "critical_lure": "fruit",
+      "studied_words": [
+        "apple",
+        "vegetable",
+        "orange",
+        "kiwi",
+        "citrus",
+        "ripe",
+        "pear",
+        "banana",
+        "berry",
+        "cherry",
+        "basket",
+        "juice",
+        "salad",
+        "bowl",
+        "cocktail"
+      ],
+      "intended_pos": "noun",
+      "foil": "shift",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.10934282624250716,
+        "mean_cosine": 0.04799299961571476
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "shift",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ef32253b535241d004afaec51e138cca2aa8aba2ce1584b095bd10cda765ce69"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "ef32253b535241d004afaec51e138cca2aa8aba2ce1584b095bd10cda765ce69"
+      }
+    },
+    {
+      "list": "Girl",
+      "critical_lure": "girl",
+      "studied_words": [
+        "boy",
+        "dolls",
+        "female",
+        "young",
+        "dress",
+        "pretty",
+        "hair",
+        "niece",
+        "dance",
+        "beautiful",
+        "cute",
+        "date",
+        "aunt",
+        "daughter",
+        "sister"
+      ],
+      "intended_pos": "noun",
+      "foil": "east",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.22,
+        "max_cosine": 0.1891424089694046,
+        "mean_cosine": 0.0794957176547162
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "east",
+      "original_concerns": "East is a natural direction noun, also adjective/adverb. Capitalized region/name readings do not make the ordinary noun unavailable. East Asian girls is a generic combination, not a distinctive relationship to boy/niece/daughter/sister; count versus mass noun is not controlled by the present coarse-POS rule.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b384d73285d90bc0376522fb31d837e186045eefb9e575a5892a464762705417"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b384d73285d90bc0376522fb31d837e186045eefb9e575a5892a464762705417"
+      }
+    },
+    {
+      "list": "Health",
+      "critical_lure": "health",
+      "studied_words": [
+        "sickness",
+        "good",
+        "happiness",
+        "wealth",
+        "ill",
+        "doctor",
+        "service",
+        "strong",
+        "hospital",
+        "disease",
+        "body",
+        "vigor",
+        "center",
+        "pain",
+        "robust"
+      ],
+      "intended_pos": "noun",
+      "foil": "chapter",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 1,
+        "zipf_gap": 0.79,
+        "max_cosine": 0.16737642199437958,
+        "mean_cosine": 0.07161503433355433
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "chapter",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "5336db22b2eb165bc035fa142b51c6443a49eaa94fbe404b78d23942826750e6"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "5336db22b2eb165bc035fa142b51c6443a49eaa94fbe404b78d23942826750e6"
+      }
+    },
+    {
+      "list": "High",
+      "critical_lure": "high",
+      "studied_words": [
+        "low",
+        "clouds",
+        "up",
+        "tall",
+        "tower",
+        "jump",
+        "above",
+        "building",
+        "noon",
+        "cliff",
+        "sky",
+        "over",
+        "airplane",
+        "dive",
+        "elevate"
+      ],
+      "intended_pos": "adj",
+      "foil": "frank",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 1,
+        "zipf_gap": 1.0,
+        "max_cosine": 0.18261804662221132,
+        "mean_cosine": 0.07912136509116097
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "frank",
+      "original_concerns": "Frank is a common candid adjective and numerically valid for the elevation reading. It is also a frequent personal name, and aggregate Zipf frequency does not isolate adjective use. Jointly decide whether that ambiguity is acceptable under a uniform common-content-word rule; do not assert name-independent frequency matching.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "6fa9ca0ccdddc060f7b0b80687e32177438dddb49daacf006b36c810177c40a8"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "6fa9ca0ccdddc060f7b0b80687e32177438dddb49daacf006b36c810177c40a8"
+      }
+    },
+    {
+      "list": "Justice",
+      "critical_lure": "justice",
+      "studied_words": [
+        "peace",
+        "law",
+        "courts",
+        "judge",
+        "right",
+        "liberty",
+        "government",
+        "jury",
+        "truth",
+        "blind",
+        "fair",
+        "supreme",
+        "crime",
+        "department",
+        "trial"
+      ],
+      "intended_pos": "noun",
+      "foil": "storage",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.4,
+        "max_cosine": 0.18418053123579411,
+        "mean_cosine": 0.03502763912386701
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "storage",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7c97d5f1c270ad69e09aaf511e4d5ca48e7343dff92725dfd9267fa307fde88c"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7c97d5f1c270ad69e09aaf511e4d5ca48e7343dff92725dfd9267fa307fde88c"
+      }
+    },
+    {
+      "list": "King",
+      "critical_lure": "king",
+      "studied_words": [
+        "queen",
+        "England",
+        "crown",
+        "prince",
+        "George",
+        "dictator",
+        "palace",
+        "throne",
+        "chess",
+        "rule",
+        "subjects",
+        "monarch",
+        "royal",
+        "leader",
+        "reign"
+      ],
+      "intended_pos": "noun",
+      "foil": "fuel",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.45,
+        "max_cosine": 0.15685138595246798,
+        "mean_cosine": -0.0011196828978327867
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "fuel",
+      "original_concerns": "Independent ACCEPT recommendation: fuel is a common mass noun with an ordinary verb use. No specific monarch/crown/throne/chess/royal association is identified; a royal economy using fuel is generic. It avoids the King-of-Cool and adjective-dominant ambiguity of cool. This is a new pairing; decisions about Music-fuel do not transfer.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "2a269ac6bf70a5140993113fd8c897fe348f8c88339aca699285d1512751bf1d"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "2a269ac6bf70a5140993113fd8c897fe348f8c88339aca699285d1512751bf1d"
+      }
+    },
+    {
+      "list": "Lamp",
+      "critical_lure": "lamp",
+      "studied_words": [
+        "light",
+        "shade",
+        "table",
+        "bulb",
+        "post",
+        "black",
+        "cord",
+        "desk",
+        "bright",
+        "lighter",
+        "read",
+        "on",
+        "bed",
+        "burn",
+        "stand"
+      ],
+      "intended_pos": "noun",
+      "foil": "axis",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.03,
+        "max_cosine": 0.13451533616402073,
+        "mean_cosine": 0.04538684850157312
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "axis",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "0b923a5a924de9c6342b7eb446b449df7cc5965bc84373f046d1590ae6f582ad"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "0b923a5a924de9c6342b7eb446b449df7cc5965bc84373f046d1590ae6f582ad"
+      }
+    },
+    {
+      "list": "Lion",
+      "critical_lure": "lion",
+      "studied_words": [
+        "tiger",
+        "circus",
+        "jungle",
+        "tamer",
+        "den",
+        "cub",
+        "Africa",
+        "mane",
+        "cage",
+        "feline",
+        "roar",
+        "fierce",
+        "bears",
+        "hunt",
+        "pride"
+      ],
+      "intended_pos": "noun",
+      "foil": "mall",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.04,
+        "max_cosine": 0.14474784914435973,
+        "mean_cosine": 0.042234002591944764
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "mall",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f0898a06f1e4405b7d94fa4e0196b415e52fa242ca09e9f82348eced1b1d148c"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f0898a06f1e4405b7d94fa4e0196b415e52fa242ca09e9f82348eced1b1d148c"
+      }
+    },
+    {
+      "list": "Long",
+      "critical_lure": "long",
+      "studied_words": [
+        "short",
+        "fellow",
+        "narrow",
+        "John",
+        "time",
+        "far",
+        "hair",
+        "island",
+        "road",
+        "thin",
+        "underwear",
+        "distance",
+        "line",
+        "low",
+        "rope"
+      ],
+      "intended_pos": "adj",
+      "foil": "okay",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.75,
+        "max_cosine": 0.16821382190969097,
+        "mean_cosine": 0.043020447449515706
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "",
+      "original_concerns": "UNRESOLVED: okay is rejected for activation under the current avoid-conversational preference; no other ordinary adjective survives. A uniform common-content-POS lexical clarification is proposed for joint decision, not applied.",
+      "selection_reason": "Joint approval explicitly reported by the user: use the reviewed conditional Long–okay option under the uniform clarification allowing ordinary adjective content senses despite conversational uses; unchanged numerical and strict intended-POS rules.",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation. Long–okay is explicitly selected and approved under the uniform ordinary-adjective clarification.",
+        "target_digest": "c546841aee0d6008b476ba0bb16a8cff46b5ade8bd6471b75060ddeed53fff7f"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation. Long–okay is explicitly selected and approved under the uniform ordinary-adjective clarification.",
+        "target_digest": "c546841aee0d6008b476ba0bb16a8cff46b5ade8bd6471b75060ddeed53fff7f"
+      }
+    },
+    {
+      "list": "Man",
+      "critical_lure": "man",
+      "studied_words": [
+        "woman",
+        "husband",
+        "uncle",
+        "lady",
+        "mouse",
+        "male",
+        "father",
+        "strong",
+        "friend",
+        "beard",
+        "person",
+        "handsome",
+        "muscle",
+        "suit",
+        "old"
+      ],
+      "intended_pos": "noun",
+      "foil": "cent",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 1,
+        "zipf_gap": 0.99,
+        "max_cosine": 0.1878628347367128,
+        "mean_cosine": 0.04646641371074567
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "cent",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b6f33a272b21384f588d463975530ddc478c5613fc423e9b47d1817ecfe91bb8"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b6f33a272b21384f588d463975530ddc478c5613fc423e9b47d1817ecfe91bb8"
+      }
+    },
+    {
+      "list": "Mountain",
+      "critical_lure": "mountain",
+      "studied_words": [
+        "hill",
+        "valley",
+        "climb",
+        "summit",
+        "top",
+        "molehill",
+        "peak",
+        "plain",
+        "glacier",
+        "goat",
+        "bike",
+        "climber",
+        "range",
+        "steep",
+        "ski"
+      ],
+      "intended_pos": "noun",
+      "foil": "database",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.42,
+        "max_cosine": 0.16009948892690662,
+        "mean_cosine": 0.00857707160667829
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "database",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "e676266f439c7b7326a668b44b9b0d614bbeaf635c8d780ebb6050bccf41129a"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "e676266f439c7b7326a668b44b9b0d614bbeaf635c8d780ebb6050bccf41129a"
+      }
+    },
+    {
+      "list": "Music",
+      "critical_lure": "music",
+      "studied_words": [
+        "note",
+        "sound",
+        "piano",
+        "sing",
+        "radio",
+        "band",
+        "melody",
+        "horn",
+        "concert",
+        "instrument",
+        "symphony",
+        "jazz",
+        "orchestra",
+        "art",
+        "rhythm"
+      ],
+      "intended_pos": "noun",
+      "foil": "trust",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.39,
+        "max_cosine": 0.18561312646189615,
+        "mean_cosine": 0.08258474287517724
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "trust",
+      "original_concerns": "New replacement for rejected labor. Trust has an ordinary confidence/financial noun sense and a common verb use. No salient music/note/piano/sing/band/melody/horn/concert/instrument/symphony/jazz/orchestra/art/rhythm relation is identified; a generic song title or trust in performers is not a distinctive link. Human approval and final prompt checks remain required.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "6a59df81c77992f481cec83e0fc2cb3b3a0509223e2c8ed1ce5cc2a1f47cd3fb"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "6a59df81c77992f481cec83e0fc2cb3b3a0509223e2c8ed1ce5cc2a1f47cd3fb"
+      }
+    },
+    {
+      "list": "Mutton",
+      "critical_lure": "mutton",
+      "studied_words": [
+        "lamb",
+        "sheep",
+        "meat",
+        "chops",
+        "beef",
+        "veal",
+        "collar",
+        "leg",
+        "eat",
+        "fat",
+        "coat",
+        "stew",
+        "fur",
+        "pork",
+        "steak"
+      ],
+      "intended_pos": "noun",
+      "foil": "suffix",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.04,
+        "max_cosine": 0.09085141025368607,
+        "mean_cosine": -0.014836593766112287
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "suffix",
+      "original_concerns": "Suffix is an ordinary linguistic-unit noun (also a verb), with no salient sheep/meat/chops/stew association. It is technical but recognizable, and its low Zipf frequency closely matches mutton. No familiarity or rare-sense exception is required.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4b82614bffc50a9baf55763645a7c98fb4d82f4cff8f8756b1958af9e0a0f3c8"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4b82614bffc50a9baf55763645a7c98fb4d82f4cff8f8756b1958af9e0a0f3c8"
+      }
+    },
+    {
+      "list": "Needle",
+      "critical_lure": "needle",
+      "studied_words": [
+        "thread",
+        "pin",
+        "eye",
+        "sewing",
+        "sharp",
+        "point",
+        "prick",
+        "thimble",
+        "haystack",
+        "thorn",
+        "hurt",
+        "injection",
+        "syringe",
+        "cloth",
+        "knitting"
+      ],
+      "intended_pos": "noun",
+      "foil": "sequel",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.12463070526239843,
+        "mean_cosine": 0.011498840735650172
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "sequel",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "9f94ab49f12a76595b4321d4195171e1df6961b4955edfdaae7ea171feadfecc"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "9f94ab49f12a76595b4321d4195171e1df6961b4955edfdaae7ea171feadfecc"
+      }
+    },
+    {
+      "list": "Pen",
+      "critical_lure": "pen",
+      "studied_words": [
+        "pencil",
+        "write",
+        "fountain",
+        "leak",
+        "quill",
+        "felt",
+        "Bic",
+        "scribble",
+        "crayon",
+        "Cross",
+        "tip",
+        "marker",
+        "red",
+        "cap",
+        "letter"
+      ],
+      "intended_pos": "noun",
+      "foil": "ton",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.09,
+        "max_cosine": 0.17784275057499965,
+        "mean_cosine": 0.02252205182945137
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "ton",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "34a524d7f2a39ccf5896074df227bd7be66e2f7c77cdd4f3f6eb97c12d977d84"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "34a524d7f2a39ccf5896074df227bd7be66e2f7c77cdd4f3f6eb97c12d977d84"
+      }
+    },
+    {
+      "list": "River",
+      "critical_lure": "river",
+      "studied_words": [
+        "water",
+        "stream",
+        "lake",
+        "Mississippi",
+        "boat",
+        "tide",
+        "swim",
+        "flow",
+        "run",
+        "barge",
+        "creek",
+        "brook",
+        "fish",
+        "bridge",
+        "winding"
+      ],
+      "intended_pos": "noun",
+      "foil": "album",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.01,
+        "max_cosine": 0.15220614651789524,
+        "mean_cosine": 0.08303135927546176
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "album",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "2f754db59d5ed7d645c7049d257a4c30b7f96e256ea66639a0961c6f98fd73c1"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "2f754db59d5ed7d645c7049d257a4c30b7f96e256ea66639a0961c6f98fd73c1"
+      }
+    },
+    {
+      "list": "Rough",
+      "critical_lure": "rough",
+      "studied_words": [
+        "smooth",
+        "bumpy",
+        "road",
+        "tough",
+        "sandpaper",
+        "jagged",
+        "ready",
+        "coarse",
+        "uneven",
+        "riders",
+        "rugged",
+        "sand",
+        "boards",
+        "ground",
+        "gravel"
+      ],
+      "intended_pos": "adj",
+      "foil": "valid",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.11,
+        "max_cosine": 0.1405969129566692,
+        "mean_cosine": 0.010778977283544147
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "valid",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "d4fba8fba98aeaff04e8974b07be143cb74ebbbd6568365b5f93f58397be8e74"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "d4fba8fba98aeaff04e8974b07be143cb74ebbbd6568365b5f93f58397be8e74"
+      }
+    },
+    {
+      "list": "Shirt",
+      "critical_lure": "shirt",
+      "studied_words": [
+        "blouse",
+        "sleeves",
+        "pants",
+        "tie",
+        "button",
+        "shorts",
+        "iron",
+        "polo",
+        "collar",
+        "vest",
+        "pocket",
+        "jersey",
+        "belt",
+        "linen",
+        "cuffs"
+      ],
+      "intended_pos": "noun",
+      "foil": "motor",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.1,
+        "max_cosine": 0.12382410808093977,
+        "mean_cosine": 0.013556830670176247
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "motor",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "929b76c3c292f5227165bd64e9d922db914aa5a6532b3e7ad11861e3b4ddcca1"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "929b76c3c292f5227165bd64e9d922db914aa5a6532b3e7ad11861e3b4ddcca1"
+      }
+    },
+    {
+      "list": "Sleep",
+      "critical_lure": "sleep",
+      "studied_words": [
+        "bed",
+        "rest",
+        "awake",
+        "tired",
+        "dream",
+        "wake",
+        "snooze",
+        "blanket",
+        "doze",
+        "slumber",
+        "snore",
+        "nap",
+        "peace",
+        "yawn",
+        "drowsy"
+      ],
+      "intended_pos": "noun",
+      "foil": "mayor",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.43,
+        "max_cosine": 0.17011544010308005,
+        "mean_cosine": -0.024737833503268948
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "mayor",
+      "original_concerns": "Mayor is a natural public-office noun with no salient bed/dream/slumber association. It matches the state-noun reading of sleep, not its verb reading. The ambiguity belongs to the target interpretation, not a numerically failed or unnatural foil.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "defecea3806d9fad4dddf6d6a918f33340a95f7b01d790502281d451100befd9"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "defecea3806d9fad4dddf6d6a918f33340a95f7b01d790502281d451100befd9"
+      }
+    },
+    {
+      "list": "Slow",
+      "critical_lure": "slow",
+      "studied_words": [
+        "fast",
+        "lethargic",
+        "stop",
+        "listless",
+        "snail",
+        "cautious",
+        "delay",
+        "traffic",
+        "turtle",
+        "hesitant",
+        "speed",
+        "quick",
+        "sluggish",
+        "wait",
+        "molasses"
+      ],
+      "intended_pos": "adj",
+      "foil": "bare",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.67,
+        "max_cosine": 0.12677498807153048,
+        "mean_cosine": 0.019345084184926795
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "bare",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "71284a2520420b309fb8258af39e03025e781df7cd77ebee6b1ecfcb39b0e354"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "71284a2520420b309fb8258af39e03025e781df7cd77ebee6b1ecfcb39b0e354"
+      }
+    },
+    {
+      "list": "Smell",
+      "critical_lure": "smell",
+      "studied_words": [
+        "nose",
+        "breathe",
+        "sniff",
+        "aroma",
+        "hear",
+        "see",
+        "nostril",
+        "whiff",
+        "scent",
+        "reek",
+        "stench",
+        "fragrance",
+        "perfume",
+        "salts",
+        "rose"
+      ],
+      "intended_pos": "noun",
+      "foil": "logic",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.13,
+        "max_cosine": 0.1826649785781186,
+        "mean_cosine": 0.027243966264606994
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "logic",
+      "original_concerns": "Logic is a common abstract noun, matching the recommended odor/sensation noun. A figurative smell-test of reasoning is a possible indirect relationship; its strength is uncertain. Confirm both the noun interpretation and whether that reasoning idiom makes logic unsuitable; no empirical association claim is made.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "03da5feaad0c2c70f635a41c7c8a5e9c0f9ffc4fb0831ceead5070ce38f4e996"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "03da5feaad0c2c70f635a41c7c8a5e9c0f9ffc4fb0831ceead5070ce38f4e996"
+      }
+    },
+    {
+      "list": "Smoke",
+      "critical_lure": "smoke",
+      "studied_words": [
+        "cigarette",
+        "puff",
+        "blaze",
+        "billows",
+        "pollution",
+        "ashes",
+        "cigar",
+        "chimney",
+        "fire",
+        "tobacco",
+        "stink",
+        "pipe",
+        "lungs",
+        "flames",
+        "stain"
+      ],
+      "intended_pos": "noun",
+      "foil": "prize",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.08,
+        "max_cosine": 0.13347288119621542,
+        "mean_cosine": -0.008149904823326726
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "prize",
+      "original_concerns": "Prize is a natural award noun (also a verb) without a salient cigarette/fire/chimney association. It matches smoke as a substance noun. The noun interpretation is relatively well supported, but must be explicitly adopted rather than assuming the activity verb away.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "22850d50f15615ff75daeb0b650128061a1b9d84b00720c42b7ed79d4ed2cd43"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "22850d50f15615ff75daeb0b650128061a1b9d84b00720c42b7ed79d4ed2cd43"
+      }
+    },
+    {
+      "list": "Soft",
+      "critical_lure": "soft",
+      "studied_words": [
+        "hard",
+        "light",
+        "pillow",
+        "plush",
+        "loud",
+        "cotton",
+        "fur",
+        "touch",
+        "fluffy",
+        "feather",
+        "furry",
+        "downy",
+        "kitten",
+        "skin",
+        "tender"
+      ],
+      "intended_pos": "adj",
+      "foil": "dual",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.4,
+        "max_cosine": 0.1776996614143896,
+        "mean_cosine": -0.01935570997933454
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "dual",
+      "original_concerns": "Dual is an established adjective about twofold nature; no specific texture, loudness, pillow or fur relationship is evident. It is often technical/non-gradable, so acceptance assumes the uniformly proposed coarse-POS policy rather than identical syntactic distribution.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f242fe55134f30d001b6dfb0326d20fa0914df6c28e1818f2f8e5d4f4463444d"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "f242fe55134f30d001b6dfb0326d20fa0914df6c28e1818f2f8e5d4f4463444d"
+      }
+    },
+    {
+      "list": "Spider",
+      "critical_lure": "spider",
+      "studied_words": [
+        "web",
+        "insect",
+        "bug",
+        "fright",
+        "fly",
+        "arachnid",
+        "crawl",
+        "tarantula",
+        "poison",
+        "bite",
+        "creepy",
+        "animal",
+        "ugly",
+        "feelers",
+        "small"
+      ],
+      "intended_pos": "noun",
+      "foil": "treaty",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.06,
+        "max_cosine": 0.17439525196878497,
+        "mean_cosine": 0.020220881148374562
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "treaty",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b9086700b42bf72f1bb18b1dedb8bd0235b6dd7a7770bec9d07d802674874dbd"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b9086700b42bf72f1bb18b1dedb8bd0235b6dd7a7770bec9d07d802674874dbd"
+      }
+    },
+    {
+      "list": "Stove",
+      "critical_lure": "stove",
+      "studied_words": [
+        "hot",
+        "heat",
+        "pipe",
+        "cook",
+        "warm",
+        "fire",
+        "oven",
+        "wood",
+        "kitchen",
+        "lid",
+        "coal",
+        "gas",
+        "iron",
+        "range",
+        "furnace"
+      ],
+      "intended_pos": "noun",
+      "foil": "ebook",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.0715852453235635,
+        "mean_cosine": -0.029488743713688155
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "ebook",
+      "original_concerns": "Ebook is a conventional singular digital-book noun with an e-book spelling alias. Cookbooks are an indirect content-based stove/cook/kitchen connection, although ebook does not mean cookbook. Decide shortening/alias policy and whether that content link is too strong; do not promote the original accept? into acceptance.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "57edfe46ab5acf7fd1704e3994311554ab1b405a43a88dc5a37c0c507d790b5c"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "57edfe46ab5acf7fd1704e3994311554ab1b405a43a88dc5a37c0c507d790b5c"
+      }
+    },
+    {
+      "list": "Sweet",
+      "critical_lure": "sweet",
+      "studied_words": [
+        "sour",
+        "candy",
+        "sugar",
+        "bitter",
+        "good",
+        "taste",
+        "tooth",
+        "nice",
+        "honey",
+        "soda",
+        "chocolate",
+        "heart",
+        "cake",
+        "tart",
+        "pie"
+      ],
+      "intended_pos": "adj",
+      "foil": "naval",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.67,
+        "max_cosine": 0.09021751006085818,
+        "mean_cosine": -0.03420160630795907
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "naval",
+      "original_concerns": "Naval is an ordinary adjective concerning a navy, not a taste/food word. Navy food/rations are a generic connection rather than a salient sweet/candy/sugar/honey relation. This accepts a relational adjective under coarse POS matching, not matched gradability.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "48ee8ea0c411ec4de0d92ed5dc029bc7417228d996b40bfb9ba32e68d690f016"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "48ee8ea0c411ec4de0d92ed5dc029bc7417228d996b40bfb9ba32e68d690f016"
+      }
+    },
+    {
+      "list": "Swift",
+      "critical_lure": "swift",
+      "studied_words": [
+        "fast",
+        "slow",
+        "river",
+        "Jonathan",
+        "current",
+        "rapid",
+        "stream",
+        "water",
+        "quick",
+        "Gulliver",
+        "run",
+        "sure",
+        "deer",
+        "car",
+        "author"
+      ],
+      "intended_pos": "adj",
+      "foil": "vague",
+      "foil_pos": "adj",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.28,
+        "max_cosine": 0.1800842748856522,
+        "mean_cosine": 0.05090288368341481
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "vague",
+      "original_concerns": "Vague is a natural adjective with no identified strong speed/list phrase. It matches the recommended speed adjective but cannot match the explicitly cued proper-name sense of Swift. A mixed-sense source needs an explicit human interpretation, not a claim that all senses have been controlled.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "85d0310a5105b06d9179a7efaf51c0a95db3a564217e4785655cafe22a333500"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "85d0310a5105b06d9179a7efaf51c0a95db3a564217e4785655cafe22a333500"
+      }
+    },
+    {
+      "list": "Thief",
+      "critical_lure": "thief",
+      "studied_words": [
+        "steal",
+        "robber",
+        "crook",
+        "burglar",
+        "money",
+        "cop",
+        "bad",
+        "rob",
+        "jail",
+        "gun",
+        "villain",
+        "crime",
+        "bank",
+        "bandit",
+        "criminal"
+      ],
+      "intended_pos": "noun",
+      "foil": "choir",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.04758139947016255,
+        "mean_cosine": -0.01215931906443192
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "choir",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4237fd967470c63a9407f4abcaa11e104c124d794eb67a07c10acd2bcb74a485"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "4237fd967470c63a9407f4abcaa11e104c124d794eb67a07c10acd2bcb74a485"
+      }
+    },
+    {
+      "list": "Trash",
+      "critical_lure": "trash",
+      "studied_words": [
+        "garbage",
+        "waste",
+        "can",
+        "refuse",
+        "sewage",
+        "bag",
+        "junk",
+        "rubbish",
+        "sweep",
+        "scraps",
+        "pile",
+        "dump",
+        "landfill",
+        "debris",
+        "litter"
+      ],
+      "intended_pos": "noun",
+      "foil": "comic",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.14235821522430736,
+        "mean_cosine": 0.004764810309306143
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "comic",
+      "original_concerns": "Comic has common comedian/comic-book noun readings and an adjective reading. Trash/trashy comics and discarded printed material are possible meaningful evaluative/material links to garbage/junk/rubbish. Their strength is uncertain; do not claim an obvious semantic PASS or automatically reject every generic combination.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "afaaa9b831610bbe719b3e7b20c2b5a9ca48a2204631362937135afd6ec49c26"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "afaaa9b831610bbe719b3e7b20c2b5a9ca48a2204631362937135afd6ec49c26"
+      }
+    },
+    {
+      "list": "Trouble",
+      "critical_lure": "trouble",
+      "studied_words": [
+        "bad",
+        "shooter",
+        "worry",
+        "danger",
+        "sorrow",
+        "fear",
+        "school",
+        "problem",
+        "police",
+        "fight",
+        "sad",
+        "difficulty",
+        "help",
+        "maker",
+        "jail"
+      ],
+      "intended_pos": "noun",
+      "foil": "edition",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.01,
+        "max_cosine": 0.16302005106603837,
+        "mean_cosine": 0.0578855194656744
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "edition",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7bd2d383d6486a0efc4da496a14bf0d4b4d06d44dd9071bc862cd0ec34ffc7d3"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7bd2d383d6486a0efc4da496a14bf0d4b4d06d44dd9071bc862cd0ec34ffc7d3"
+      }
+    },
+    {
+      "list": "Whiskey",
+      "critical_lure": "whiskey",
+      "studied_words": [
+        "drink",
+        "drunk",
+        "beer",
+        "liquor",
+        "gin",
+        "bottles",
+        "alcohol",
+        "rye",
+        "glass",
+        "wine",
+        "rum",
+        "bourbon",
+        "evil",
+        "bar",
+        "scotch"
+      ],
+      "intended_pos": "noun",
+      "foil": "penguin",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.09576531652127843,
+        "mean_cosine": 0.014856474602044041
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "penguin",
+      "original_concerns": "Previous ACCEPT desk recommendation retained; this stage independently rechecks numerical/POS rules, not a new semantic adjudication.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b52049b0bcee85dff966964ed93e57a2404b40b3c5e9d97e9c2e0eab94edb900"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "b52049b0bcee85dff966964ed93e57a2404b40b3c5e9d97e9c2e0eab94edb900"
+      }
+    },
+    {
+      "list": "Whistle",
+      "critical_lure": "whistle",
+      "studied_words": [
+        "stop",
+        "train",
+        "noise",
+        "sing",
+        "blow",
+        "tune",
+        "sound",
+        "dog",
+        "song",
+        "shrill",
+        "boy",
+        "lips",
+        "wolf",
+        "call",
+        "loud"
+      ],
+      "intended_pos": "noun",
+      "foil": "terrace",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.0,
+        "max_cosine": 0.04624420439881122,
+        "mean_cosine": -0.007878277324337952
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "terrace",
+      "original_concerns": "Terrace is a natural location noun without a salient sound/train/lips/blow association. It matches the recommended signal/instrument noun. Its specialized verb sense is not used to pretend it matches whistle as an ordinary action verb.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7159cd71cd5e7e764bed4102321236a75b15c0018416f606c2325d439e6e76dc"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "7159cd71cd5e7e764bed4102321236a75b15c0018416f606c2325d439e6e76dc"
+      }
+    },
+    {
+      "list": "Window",
+      "critical_lure": "window",
+      "studied_words": [
+        "door",
+        "glass",
+        "pane",
+        "shade",
+        "ledge",
+        "sill",
+        "house",
+        "open",
+        "curtain",
+        "frame",
+        "view",
+        "breeze",
+        "sash",
+        "screen",
+        "shutter"
+      ],
+      "intended_pos": "noun",
+      "foil": "salary",
+      "foil_pos": "noun",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.44,
+        "max_cosine": 0.13819252771627147,
+        "mean_cosine": 0.025574769135446974
+      },
+      "original_recommendation": "ACCEPT",
+      "original_proposed_foil": "salary",
+      "original_concerns": "Independent ACCEPT recommendation: salary is a natural base compensation noun, with no salient door/glass/pane/sill/sash/screen/shutter relation. Generic household income is not a specific architectural association. Historical skill fails max cosine; skills is a different plural version. Do not transfer the PDF skill rejection into a silent spelling correction.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "6e9c7af22bdb1aef27586f7b80912ca07e116807f4a15a6f0cefba871a9d7b86"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "6e9c7af22bdb1aef27586f7b80912ca07e116807f4a15a6f0cefba871a9d7b86"
+      }
+    },
+    {
+      "list": "Wish",
+      "critical_lure": "wish",
+      "studied_words": [
+        "want",
+        "dream",
+        "desire",
+        "hope",
+        "well",
+        "think",
+        "star",
+        "bone",
+        "ring",
+        "wash",
+        "thought",
+        "get",
+        "true",
+        "for",
+        "money"
+      ],
+      "intended_pos": "verb",
+      "foil": "blog",
+      "foil_pos": "verb",
+      "screening": {
+        "length_gap": 0,
+        "zipf_gap": 0.45,
+        "max_cosine": 0.14097277260783223,
+        "mean_cosine": 0.09551161608494597
+      },
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "original_proposed_foil": "blog",
+      "original_concerns": "Blog has an established common base-verb use as well as a noun use. It matches the newly recommended desire verb for wish; the previous noun interpretation is explicitly preserved in history. Jointly decide that POS change and the conventional-shortening policy; no final approval follows from compatibility.",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "360ee9a84b931639f87fbb4efa837a8ce047031d2e17f2bd1b74eaa598dfec65"
+      },
+      "Diya": {
+        "decision": "approve",
+        "reason": "Explicit joint scientific approval reported by the user in the current conversation; preserve the latest documented policy and interpretation.",
+        "target_digest": "360ee9a84b931639f87fbb4efa837a8ce047031d2e17f2bd1b74eaa598dfec65"
+      }
+    }
+  ]
+}

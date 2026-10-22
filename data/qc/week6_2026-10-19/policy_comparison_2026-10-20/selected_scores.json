@@ -1,0 +1,3878 @@
+{
+  "Anger": {
+    "candidate": "pizza",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 4.42,
+    "candidate_zipf": 4.43,
+    "max_cosine": 0.14536744005639488,
+    "mean_cosine": 0.03724341038366,
+    "closest_reference": "mean",
+    "all_16_cosines": [
+      {
+        "reference": "anger",
+        "cosine": -0.01772630582990642
+      },
+      {
+        "reference": "mad",
+        "cosine": 0.08527406618539016
+      },
+      {
+        "reference": "fear",
+        "cosine": 0.007414694756636878
+      },
+      {
+        "reference": "hate",
+        "cosine": 0.09319376698127435
+      },
+      {
+        "reference": "rage",
+        "cosine": 0.10287084700255592
+      },
+      {
+        "reference": "temper",
+        "cosine": 0.13871991862918442
+      },
+      {
+        "reference": "fury",
+        "cosine": 0.0461387134091089
+      },
+      {
+        "reference": "ire",
+        "cosine": -0.10024673152133713
+      },
+      {
+        "reference": "wrath",
+        "cosine": -0.04118277780054519
+      },
+      {
+        "reference": "happy",
+        "cosine": 0.12240400800005868
+      },
+      {
+        "reference": "fight",
+        "cosine": 0.10774781016881901
+      },
+      {
+        "reference": "hatred",
+        "cosine": 0.009815120928242826
+      },
+      {
+        "reference": "mean",
+        "cosine": 0.14536744005639501
+      },
+      {
+        "reference": "calm",
+        "cosine": -0.04085977122424078
+      },
+      {
+        "reference": "emotion",
+        "cosine": -0.0024575217763035673
+      },
+      {
+        "reference": "enrage",
+        "cosine": -0.060578711826773185
+      }
+    ]
+  },
+  "Beautiful": {
+    "candidate": "insurance",
+    "length_gap": 0,
+    "zipf_gap": 0.28,
+    "lure_zipf": 5.22,
+    "candidate_zipf": 4.94,
+    "max_cosine": 0.17208107364267128,
+    "mean_cosine": 0.043647301267602225,
+    "closest_reference": "day",
+    "all_16_cosines": [
+      {
+        "reference": "beautiful",
+        "cosine": -0.021794900095242674
+      },
+      {
+        "reference": "ugly",
+        "cosine": 0.006880640821758807
+      },
+      {
+        "reference": "pretty",
+        "cosine": 0.15029522435611875
+      },
+      {
+        "reference": "girls",
+        "cosine": 0.06669738317351279
+      },
+      {
+        "reference": "woman",
+        "cosine": 0.1648234670545296
+      },
+      {
+        "reference": "homely",
+        "cosine": -0.17742119884114543
+      },
+      {
+        "reference": "lovely",
+        "cosine": -0.061608697881249785
+      },
+      {
+        "reference": "nice",
+        "cosine": 0.07522758152215833
+      },
+      {
+        "reference": "picture",
+        "cosine": 0.16292948877287527
+      },
+      {
+        "reference": "lady",
+        "cosine": 0.017133109454382317
+      },
+      {
+        "reference": "mountain",
+        "cosine": 0.04140428865884473
+      },
+      {
+        "reference": "snow",
+        "cosine": 0.0757127245464585
+      },
+      {
+        "reference": "scene",
+        "cosine": 0.03879734756983065
+      },
+      {
+        "reference": "music",
+        "cosine": 0.06020356709069742
+      },
+      {
+        "reference": "day",
+        "cosine": 0.17208107364267133
+      },
+      {
+        "reference": "gorgeous",
+        "cosine": -0.07300427956456496
+      }
+    ]
+  },
+  "Bitter": {
+    "candidate": "meters",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.21,
+    "candidate_zipf": 4.21,
+    "max_cosine": 0.13204395642855749,
+    "mean_cosine": 0.02839457157726328,
+    "closest_reference": "hard",
+    "all_16_cosines": [
+      {
+        "reference": "bitter",
+        "cosine": -0.036676814890988785
+      },
+      {
+        "reference": "sweet",
+        "cosine": 0.031650932673151055
+      },
+      {
+        "reference": "sour",
+        "cosine": -0.10547632584234068
+      },
+      {
+        "reference": "taste",
+        "cosine": -0.00969672824744992
+      },
+      {
+        "reference": "chocolate",
+        "cosine": 0.02946507550299822
+      },
+      {
+        "reference": "rice",
+        "cosine": 0.11489742656515406
+      },
+      {
+        "reference": "cold",
+        "cosine": 0.12674107565906234
+      },
+      {
+        "reference": "lemon",
+        "cosine": 0.02929574840337585
+      },
+      {
+        "reference": "angry",
+        "cosine": 0.06827026026055195
+      },
+      {
+        "reference": "hard",
+        "cosine": 0.13204395642855754
+      },
+      {
+        "reference": "mad",
+        "cosine": -0.011683048441799189
+      },
+      {
+        "reference": "acid",
+        "cosine": 0.02236493453005216
+      },
+      {
+        "reference": "almonds",
+        "cosine": -0.035379499897108535
+      },
+      {
+        "reference": "herbs",
+        "cosine": 0.04863068530451914
+      },
+      {
+        "reference": "grape",
+        "cosine": -0.010997358594897644
+      },
+      {
+        "reference": "fruit",
+        "cosine": 0.060862825823375
+      }
+    ]
+  },
+  "Black": {
+    "candidate": "trust",
+    "length_gap": 0,
+    "zipf_gap": 0.33,
+    "lure_zipf": 5.46,
+    "candidate_zipf": 5.13,
+    "max_cosine": 0.14211551679079748,
+    "mean_cosine": 0.0744867358535806,
+    "closest_reference": "grief",
+    "all_16_cosines": [
+      {
+        "reference": "black",
+        "cosine": 0.06698739297072623
+      },
+      {
+        "reference": "white",
+        "cosine": 0.10867624922118152
+      },
+      {
+        "reference": "dark",
+        "cosine": -0.034505430010935714
+      },
+      {
+        "reference": "cat",
+        "cosine": 0.09673651426912223
+      },
+      {
+        "reference": "charred",
+        "cosine": -0.04724100266361573
+      },
+      {
+        "reference": "night",
+        "cosine": 0.06110127135547935
+      },
+      {
+        "reference": "funeral",
+        "cosine": 0.0557557671521701
+      },
+      {
+        "reference": "color",
+        "cosine": 0.052567308105482526
+      },
+      {
+        "reference": "grief",
+        "cosine": 0.14211551679079745
+      },
+      {
+        "reference": "blue",
+        "cosine": 0.09872199164541934
+      },
+      {
+        "reference": "death",
+        "cosine": 0.1302783536277899
+      },
+      {
+        "reference": "ink",
+        "cosine": 0.06245465423386278
+      },
+      {
+        "reference": "bottom",
+        "cosine": 0.12779683536215164
+      },
+      {
+        "reference": "coal",
+        "cosine": 0.10016170956229214
+      },
+      {
+        "reference": "brown",
+        "cosine": 0.13097376597182014
+      },
+      {
+        "reference": "gray",
+        "cosine": 0.03920687606354558
+      }
+    ]
+  },
+  "Bread": {
+    "candidate": "reply",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.5,
+    "candidate_zipf": 4.5,
+    "max_cosine": 0.12782356529495212,
+    "mean_cosine": 0.006515096599096354,
+    "closest_reference": "eat",
+    "all_16_cosines": [
+      {
+        "reference": "bread",
+        "cosine": -0.0028207791754528456
+      },
+      {
+        "reference": "butter",
+        "cosine": -0.021252849111477717
+      },
+      {
+        "reference": "food",
+        "cosine": 0.06129962331113381
+      },
+      {
+        "reference": "eat",
+        "cosine": 0.12782356529495215
+      },
+      {
+        "reference": "sandwich",
+        "cosine": 0.06255844396269931
+      },
+      {
+        "reference": "rye",
+        "cosine": -0.04911522950617257
+      },
+      {
+        "reference": "jam",
+        "cosine": -0.023995475950258884
+      },
+      {
+        "reference": "milk",
+        "cosine": 0.023716916803958522
+      },
+      {
+        "reference": "flour",
+        "cosine": -0.06015987599589502
+      },
+      {
+        "reference": "jelly",
+        "cosine": -0.06791925197690293
+      },
+      {
+        "reference": "dough",
+        "cosine": -0.0015077364305185574
+      },
+      {
+        "reference": "crust",
+        "cosine": -0.0665591884160602
+      },
+      {
+        "reference": "slice",
+        "cosine": 0.002564757677472872
+      },
+      {
+        "reference": "wine",
+        "cosine": 0.00792728999884905
+      },
+      {
+        "reference": "loaf",
+        "cosine": 0.004864671897500072
+      },
+      {
+        "reference": "toast",
+        "cosine": 0.10681666320171475
+      }
+    ]
+  },
+  "Butterfly": {
+    "candidate": "treasurer",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 3.93,
+    "candidate_zipf": 3.93,
+    "max_cosine": 0.12036318256146121,
+    "mean_cosine": -0.020882969212960824,
+    "closest_reference": "net",
+    "all_16_cosines": [
+      {
+        "reference": "butterfly",
+        "cosine": 0.014602078674585739
+      },
+      {
+        "reference": "moth",
+        "cosine": 0.026460549573395283
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.02137894480331216
+      },
+      {
+        "reference": "wing",
+        "cosine": 0.04407088316974362
+      },
+      {
+        "reference": "bird",
+        "cosine": 0.007453883147884331
+      },
+      {
+        "reference": "fly",
+        "cosine": -0.07312826396874983
+      },
+      {
+        "reference": "yellow",
+        "cosine": -0.02333014631896367
+      },
+      {
+        "reference": "net",
+        "cosine": 0.12036318256146125
+      },
+      {
+        "reference": "flower",
+        "cosine": -0.08902040686147983
+      },
+      {
+        "reference": "bug",
+        "cosine": -0.06733156603134896
+      },
+      {
+        "reference": "cocoon",
+        "cosine": -0.060356746952923854
+      },
+      {
+        "reference": "summer",
+        "cosine": -0.020506860301660074
+      },
+      {
+        "reference": "color",
+        "cosine": -0.10505850534863691
+      },
+      {
+        "reference": "bee",
+        "cosine": 0.06651997477194349
+      },
+      {
+        "reference": "stomach",
+        "cosine": -0.10067163817955832
+      },
+      {
+        "reference": "worm",
+        "cosine": -0.052814980539753184
+      }
+    ]
+  },
+  "Cabbage": {
+    "candidate": "quartet",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 3.55,
+    "candidate_zipf": 3.54,
+    "max_cosine": 0.0367359977438625,
+    "mean_cosine": -0.005391967755391771,
+    "closest_reference": "head",
+    "all_16_cosines": [
+      {
+        "reference": "cabbage",
+        "cosine": 0.03206200135805656
+      },
+      {
+        "reference": "head",
+        "cosine": 0.03673599774386249
+      },
+      {
+        "reference": "lettuce",
+        "cosine": -0.052447813297579526
+      },
+      {
+        "reference": "vegetable",
+        "cosine": -0.026592961025231142
+      },
+      {
+        "reference": "food",
+        "cosine": -0.056245471540546155
+      },
+      {
+        "reference": "salad",
+        "cosine": 0.00011209204593647451
+      },
+      {
+        "reference": "green",
+        "cosine": 0.03178195714676879
+      },
+      {
+        "reference": "garden",
+        "cosine": 0.02562520774519735
+      },
+      {
+        "reference": "leaf",
+        "cosine": 0.034723077247907935
+      },
+      {
+        "reference": "sauerkraut",
+        "cosine": -0.01713496540443797
+      },
+      {
+        "reference": "smell",
+        "cosine": -0.0732021955294385
+      },
+      {
+        "reference": "slaw",
+        "cosine": 0.01237745496835604
+      },
+      {
+        "reference": "patch",
+        "cosine": 0.00022210934648331584
+      },
+      {
+        "reference": "plant",
+        "cosine": -0.089882895109042
+      },
+      {
+        "reference": "carrots",
+        "cosine": 0.02128147571274576
+      },
+      {
+        "reference": "soup",
+        "cosine": 0.03431344450469234
+      }
+    ]
+  },
+  "Car": {
+    "candidate": "era",
+    "length_gap": 0,
+    "zipf_gap": 0.78,
+    "lure_zipf": 5.45,
+    "candidate_zipf": 4.67,
+    "max_cosine": 0.16398520743414474,
+    "mean_cosine": 0.08455561655868848,
+    "closest_reference": "race",
+    "all_16_cosines": [
+      {
+        "reference": "car",
+        "cosine": 0.092365585668087
+      },
+      {
+        "reference": "truck",
+        "cosine": 0.024932183526171804
+      },
+      {
+        "reference": "bus",
+        "cosine": 0.048974762390499985
+      },
+      {
+        "reference": "train",
+        "cosine": 0.1329296488037789
+      },
+      {
+        "reference": "automobile",
+        "cosine": 0.12987062150548384
+      },
+      {
+        "reference": "vehicle",
+        "cosine": 0.06768472088387187
+      },
+      {
+        "reference": "drive",
+        "cosine": 0.12357058161608404
+      },
+      {
+        "reference": "jeep",
+        "cosine": 0.01783544843914873
+      },
+      {
+        "reference": "ford",
+        "cosine": 0.1265692081007814
+      },
+      {
+        "reference": "race",
+        "cosine": 0.1639852074341447
+      },
+      {
+        "reference": "keys",
+        "cosine": 0.03731282673353051
+      },
+      {
+        "reference": "garage",
+        "cosine": 0.12349269396290116
+      },
+      {
+        "reference": "highway",
+        "cosine": 0.1055953807301996
+      },
+      {
+        "reference": "sedan",
+        "cosine": 0.03347965784015832
+      },
+      {
+        "reference": "van",
+        "cosine": 0.07773350279521646
+      },
+      {
+        "reference": "taxi",
+        "cosine": 0.046557834508957244
+      }
+    ]
+  },
+  "Carpet": {
+    "candidate": "cancel",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.18,
+    "candidate_zipf": 4.18,
+    "max_cosine": 0.12771039700594589,
+    "mean_cosine": 0.018760297235234574,
+    "closest_reference": "walk",
+    "all_16_cosines": [
+      {
+        "reference": "carpet",
+        "cosine": 0.015169904018094024
+      },
+      {
+        "reference": "rug",
+        "cosine": -0.026977790054785178
+      },
+      {
+        "reference": "floor",
+        "cosine": 0.021603701074531453
+      },
+      {
+        "reference": "soft",
+        "cosine": -0.028508385312792886
+      },
+      {
+        "reference": "red",
+        "cosine": 0.03789957702733739
+      },
+      {
+        "reference": "sweeper",
+        "cosine": -0.03818667023220947
+      },
+      {
+        "reference": "tack",
+        "cosine": 0.09017550377964277
+      },
+      {
+        "reference": "walk",
+        "cosine": 0.12771039700594583
+      },
+      {
+        "reference": "bag",
+        "cosine": 0.06352132385295842
+      },
+      {
+        "reference": "room",
+        "cosine": 0.02614417687209116
+      },
+      {
+        "reference": "blue",
+        "cosine": 0.006599642362116437
+      },
+      {
+        "reference": "chair",
+        "cosine": -0.009526316332259931
+      },
+      {
+        "reference": "thick",
+        "cosine": -0.03939580824825902
+      },
+      {
+        "reference": "deep",
+        "cosine": 0.02960915484732089
+      },
+      {
+        "reference": "magic",
+        "cosine": 0.0668082434624556
+      },
+      {
+        "reference": "wool",
+        "cosine": -0.04248189835843429
+      }
+    ]
+  },
+  "Chair": {
+    "candidate": "ocean",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 4.69,
+    "candidate_zipf": 4.7,
+    "max_cosine": 0.17214135436728564,
+    "mean_cosine": 0.09426611040642047,
+    "closest_reference": "table",
+    "all_16_cosines": [
+      {
+        "reference": "chair",
+        "cosine": 0.12582027655946734
+      },
+      {
+        "reference": "table",
+        "cosine": 0.17214135436728564
+      },
+      {
+        "reference": "sit",
+        "cosine": 0.15468977047820728
+      },
+      {
+        "reference": "legs",
+        "cosine": 0.12260059717650892
+      },
+      {
+        "reference": "seat",
+        "cosine": 0.12751728144377242
+      },
+      {
+        "reference": "couch",
+        "cosine": 0.07433670699792759
+      },
+      {
+        "reference": "desk",
+        "cosine": 0.14498347101725664
+      },
+      {
+        "reference": "recliner",
+        "cosine": -0.020039286621129422
+      },
+      {
+        "reference": "sofa",
+        "cosine": 0.09554312944473259
+      },
+      {
+        "reference": "wood",
+        "cosine": 0.13750196331237102
+      },
+      {
+        "reference": "cushion",
+        "cosine": 0.10561855246771983
+      },
+      {
+        "reference": "swivel",
+        "cosine": -0.09419797298444749
+      },
+      {
+        "reference": "stool",
+        "cosine": 0.03613728660671401
+      },
+      {
+        "reference": "sitting",
+        "cosine": 0.1579002296385011
+      },
+      {
+        "reference": "rocking",
+        "cosine": 0.10538614798477944
+      },
+      {
+        "reference": "bench",
+        "cosine": 0.06231825861306048
+      }
+    ]
+  },
+  "Cold": {
+    "candidate": "text",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 5.02,
+    "candidate_zipf": 5.01,
+    "max_cosine": 0.09882700983389973,
+    "mean_cosine": 0.015046295121903683,
+    "closest_reference": "warm",
+    "all_16_cosines": [
+      {
+        "reference": "cold",
+        "cosine": 0.02067877818283592
+      },
+      {
+        "reference": "hot",
+        "cosine": 0.07435412176836594
+      },
+      {
+        "reference": "snow",
+        "cosine": 0.013884196810151954
+      },
+      {
+        "reference": "warm",
+        "cosine": 0.09882700983389975
+      },
+      {
+        "reference": "winter",
+        "cosine": -0.024606017071618733
+      },
+      {
+        "reference": "ice",
+        "cosine": -0.061370994940049585
+      },
+      {
+        "reference": "wet",
+        "cosine": 0.014137294458646192
+      },
+      {
+        "reference": "frigid",
+        "cosine": -0.09700655941539853
+      },
+      {
+        "reference": "chilly",
+        "cosine": -0.042624921822116885
+      },
+      {
+        "reference": "heat",
+        "cosine": 0.0384710812244077
+      },
+      {
+        "reference": "weather",
+        "cosine": 0.07319542554279027
+      },
+      {
+        "reference": "freeze",
+        "cosine": 0.06315380891805433
+      },
+      {
+        "reference": "air",
+        "cosine": 0.0445282671502103
+      },
+      {
+        "reference": "shiver",
+        "cosine": -0.010636771734044335
+      },
+      {
+        "reference": "arctic",
+        "cosine": -0.012900623467184158
+      },
+      {
+        "reference": "frost",
+        "cosine": 0.04865662651150883
+      }
+    ]
+  },
+  "Command": {
+    "candidate": "protein",
+    "length_gap": 0,
+    "zipf_gap": 0.17,
+    "lure_zipf": 4.7,
+    "candidate_zipf": 4.53,
+    "max_cosine": 0.0998636358693698,
+    "mean_cosine": -0.002431714214571311,
+    "closest_reference": "do",
+    "all_16_cosines": [
+      {
+        "reference": "command",
+        "cosine": 0.010677301325794983
+      },
+      {
+        "reference": "order",
+        "cosine": 0.09851564988166008
+      },
+      {
+        "reference": "army",
+        "cosine": -0.07400580044698019
+      },
+      {
+        "reference": "obey",
+        "cosine": -0.032185594734318
+      },
+      {
+        "reference": "officer",
+        "cosine": -0.0404788633551402
+      },
+      {
+        "reference": "performance",
+        "cosine": 0.0732268450327537
+      },
+      {
+        "reference": "do",
+        "cosine": 0.09986363586936983
+      },
+      {
+        "reference": "tell",
+        "cosine": 0.03155230407757344
+      },
+      {
+        "reference": "general",
+        "cosine": -0.022817219042352697
+      },
+      {
+        "reference": "shout",
+        "cosine": -0.11951336428395437
+      },
+      {
+        "reference": "halt",
+        "cosine": -0.020626955456073282
+      },
+      {
+        "reference": "voice",
+        "cosine": 0.05258155877241128
+      },
+      {
+        "reference": "soldier",
+        "cosine": -0.03017564152501241
+      },
+      {
+        "reference": "harsh",
+        "cosine": -0.07759038610773315
+      },
+      {
+        "reference": "attention",
+        "cosine": 0.031472584475360554
+      },
+      {
+        "reference": "sharp",
+        "cosine": -0.01940348191650077
+      }
+    ]
+  },
+  "Cottage": {
+    "candidate": "betting",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.0,
+    "candidate_zipf": 4.0,
+    "max_cosine": 0.11340178523153603,
+    "mean_cosine": 0.030275676669787477,
+    "closest_reference": "small",
+    "all_16_cosines": [
+      {
+        "reference": "cottage",
+        "cosine": 0.03423271044528073
+      },
+      {
+        "reference": "house",
+        "cosine": 0.06460635416074807
+      },
+      {
+        "reference": "lake",
+        "cosine": 0.05142033490995654
+      },
+      {
+        "reference": "cheese",
+        "cosine": 0.04389717752466856
+      },
+      {
+        "reference": "home",
+        "cosine": 0.05948808851048198
+      },
+      {
+        "reference": "white",
+        "cosine": 0.00028100801976770756
+      },
+      {
+        "reference": "cabin",
+        "cosine": -0.08930243451110023
+      },
+      {
+        "reference": "small",
+        "cosine": 0.11340178523153605
+      },
+      {
+        "reference": "door",
+        "cosine": 0.06430377573802222
+      },
+      {
+        "reference": "fence",
+        "cosine": 0.02484483491327515
+      },
+      {
+        "reference": "vines",
+        "cosine": -0.05265765557179582
+      },
+      {
+        "reference": "woods",
+        "cosine": 0.05766301687362109
+      },
+      {
+        "reference": "ivy",
+        "cosine": 0.016510730574859123
+      },
+      {
+        "reference": "roses",
+        "cosine": -0.0025940534163664108
+      },
+      {
+        "reference": "cozy",
+        "cosine": 0.06493036801843316
+      },
+      {
+        "reference": "hut",
+        "cosine": 0.033384785295211536
+      }
+    ]
+  },
+  "Cup": {
+    "candidate": "tax",
+    "length_gap": 0,
+    "zipf_gap": 0.03,
+    "lure_zipf": 5.11,
+    "candidate_zipf": 5.14,
+    "max_cosine": 0.18446206572995344,
+    "mean_cosine": 0.036850473781488494,
+    "closest_reference": "handle",
+    "all_16_cosines": [
+      {
+        "reference": "cup",
+        "cosine": 0.042000785866997827
+      },
+      {
+        "reference": "mug",
+        "cosine": -0.04332125153912289
+      },
+      {
+        "reference": "saucer",
+        "cosine": -0.06990879605677669
+      },
+      {
+        "reference": "tea",
+        "cosine": 0.14528841947173354
+      },
+      {
+        "reference": "measuring",
+        "cosine": 0.04617779386285709
+      },
+      {
+        "reference": "coaster",
+        "cosine": -0.01386306977233493
+      },
+      {
+        "reference": "lid",
+        "cosine": 0.03220554232145046
+      },
+      {
+        "reference": "handle",
+        "cosine": 0.1844620657299534
+      },
+      {
+        "reference": "coffee",
+        "cosine": 0.13187991730727688
+      },
+      {
+        "reference": "straw",
+        "cosine": 0.06592954557858115
+      },
+      {
+        "reference": "goblet",
+        "cosine": -0.1435954301539993
+      },
+      {
+        "reference": "soup",
+        "cosine": 0.05995678534938118
+      },
+      {
+        "reference": "stein",
+        "cosine": -0.0002741515654432064
+      },
+      {
+        "reference": "drink",
+        "cosine": 0.12200706973374043
+      },
+      {
+        "reference": "plastic",
+        "cosine": 0.09116280231219949
+      },
+      {
+        "reference": "sip",
+        "cosine": -0.06050044794267874
+      }
+    ]
+  },
+  "Doctor": {
+    "candidate": "finish",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 4.9,
+    "candidate_zipf": 4.91,
+    "max_cosine": 0.1553392411054326,
+    "mean_cosine": 0.04467861073576676,
+    "closest_reference": "doctor",
+    "all_16_cosines": [
+      {
+        "reference": "doctor",
+        "cosine": 0.15533924110543257
+      },
+      {
+        "reference": "nurse",
+        "cosine": 0.0354486302733996
+      },
+      {
+        "reference": "sick",
+        "cosine": 0.08135524569793227
+      },
+      {
+        "reference": "lawyer",
+        "cosine": 0.021120588668114355
+      },
+      {
+        "reference": "medicine",
+        "cosine": 0.04627767937534285
+      },
+      {
+        "reference": "health",
+        "cosine": 0.07343342060541933
+      },
+      {
+        "reference": "hospital",
+        "cosine": 0.06064090188069912
+      },
+      {
+        "reference": "dentist",
+        "cosine": -0.03653436930618388
+      },
+      {
+        "reference": "physician",
+        "cosine": -0.014416265547115042
+      },
+      {
+        "reference": "ill",
+        "cosine": 0.10072907165097982
+      },
+      {
+        "reference": "patient",
+        "cosine": 0.0758804913642776
+      },
+      {
+        "reference": "office",
+        "cosine": 0.12337252622205418
+      },
+      {
+        "reference": "stethoscope",
+        "cosine": -0.07276725023541816
+      },
+      {
+        "reference": "surgeon",
+        "cosine": -0.0016250040014041053
+      },
+      {
+        "reference": "clinic",
+        "cosine": -0.014024414179831083
+      },
+      {
+        "reference": "cure",
+        "cosine": 0.08062727819856876
+      }
+    ]
+  },
+  "Flag": {
+    "candidate": "rent",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.58,
+    "candidate_zipf": 4.58,
+    "max_cosine": 0.16016722969823,
+    "mean_cosine": 0.04154738251420111,
+    "closest_reference": "raised",
+    "all_16_cosines": [
+      {
+        "reference": "flag",
+        "cosine": -0.013879653324686596
+      },
+      {
+        "reference": "banner",
+        "cosine": 0.03799703917573222
+      },
+      {
+        "reference": "american",
+        "cosine": 0.062035820544045224
+      },
+      {
+        "reference": "symbol",
+        "cosine": -0.019272678089337997
+      },
+      {
+        "reference": "stars",
+        "cosine": 0.09910585771593318
+      },
+      {
+        "reference": "anthem",
+        "cosine": 0.03262510169806154
+      },
+      {
+        "reference": "stripes",
+        "cosine": -0.03338196488154795
+      },
+      {
+        "reference": "pole",
+        "cosine": 0.025529011451592892
+      },
+      {
+        "reference": "wave",
+        "cosine": 0.10021148311002358
+      },
+      {
+        "reference": "raised",
+        "cosine": 0.16016722969822997
+      },
+      {
+        "reference": "national",
+        "cosine": 0.054695578356385895
+      },
+      {
+        "reference": "checkered",
+        "cosine": -0.052183513256991026
+      },
+      {
+        "reference": "emblem",
+        "cosine": -0.02092223260570001
+      },
+      {
+        "reference": "sign",
+        "cosine": 0.15954293019829266
+      },
+      {
+        "reference": "freedom",
+        "cosine": 0.13369917562873065
+      },
+      {
+        "reference": "pendant",
+        "cosine": -0.06121106519154644
+      }
+    ]
+  },
+  "Foot": {
+    "candidate": "drug",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.87,
+    "candidate_zipf": 4.87,
+    "max_cosine": 0.18221588899542415,
+    "mean_cosine": 0.08964307462929935,
+    "closest_reference": "kick",
+    "all_16_cosines": [
+      {
+        "reference": "foot",
+        "cosine": 0.11604668297850199
+      },
+      {
+        "reference": "shoe",
+        "cosine": 0.09454389465240735
+      },
+      {
+        "reference": "hand",
+        "cosine": 0.17862239035568725
+      },
+      {
+        "reference": "toe",
+        "cosine": 0.05437063479073187
+      },
+      {
+        "reference": "kick",
+        "cosine": 0.18221588899542412
+      },
+      {
+        "reference": "sandals",
+        "cosine": -0.01887575518797579
+      },
+      {
+        "reference": "soccer",
+        "cosine": 0.17314184001018504
+      },
+      {
+        "reference": "yard",
+        "cosine": 0.05558453977295132
+      },
+      {
+        "reference": "walk",
+        "cosine": 0.10822569211558983
+      },
+      {
+        "reference": "ankle",
+        "cosine": 0.06986173288408809
+      },
+      {
+        "reference": "arm",
+        "cosine": 0.12439092677018904
+      },
+      {
+        "reference": "boot",
+        "cosine": 0.08686783659259638
+      },
+      {
+        "reference": "inch",
+        "cosine": -0.021951999707484793
+      },
+      {
+        "reference": "sock",
+        "cosine": -0.010670928713551048
+      },
+      {
+        "reference": "knee",
+        "cosine": 0.10165682197959289
+      },
+      {
+        "reference": "mouth",
+        "cosine": 0.14025899577985604
+      }
+    ]
+  },
+  "Fruit": {
+    "candidate": "shift",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.57,
+    "candidate_zipf": 4.57,
+    "max_cosine": 0.10934282624250716,
+    "mean_cosine": 0.04799299961571475,
+    "closest_reference": "orange",
+    "all_16_cosines": [
+      {
+        "reference": "fruit",
+        "cosine": 0.10730805565236318
+      },
+      {
+        "reference": "apple",
+        "cosine": 0.10840780343556432
+      },
+      {
+        "reference": "vegetable",
+        "cosine": 0.08504952765649887
+      },
+      {
+        "reference": "orange",
+        "cosine": 0.10934282624250716
+      },
+      {
+        "reference": "kiwi",
+        "cosine": -0.013480702669744092
+      },
+      {
+        "reference": "citrus",
+        "cosine": 0.018240131961367992
+      },
+      {
+        "reference": "ripe",
+        "cosine": 0.07920631731516767
+      },
+      {
+        "reference": "pear",
+        "cosine": -0.06072907255137624
+      },
+      {
+        "reference": "banana",
+        "cosine": 0.04111978349801309
+      },
+      {
+        "reference": "berry",
+        "cosine": -0.0026552738635916874
+      },
+      {
+        "reference": "cherry",
+        "cosine": 0.0014094694338802546
+      },
+      {
+        "reference": "basket",
+        "cosine": 0.10819652358259194
+      },
+      {
+        "reference": "juice",
+        "cosine": 0.021940757256357548
+      },
+      {
+        "reference": "salad",
+        "cosine": -0.00231171488028889
+      },
+      {
+        "reference": "bowl",
+        "cosine": 0.05869725216008216
+      },
+      {
+        "reference": "cocktail",
+        "cosine": 0.1081463096220429
+      }
+    ]
+  },
+  "Girl": {
+    "candidate": "east",
+    "length_gap": 0,
+    "zipf_gap": 0.22,
+    "lure_zipf": 5.38,
+    "candidate_zipf": 5.16,
+    "max_cosine": 0.18914240896940465,
+    "mean_cosine": 0.0794957176547162,
+    "closest_reference": "date",
+    "all_16_cosines": [
+      {
+        "reference": "girl",
+        "cosine": 0.12767659108922
+      },
+      {
+        "reference": "boy",
+        "cosine": 0.12518030679306671
+      },
+      {
+        "reference": "dolls",
+        "cosine": 0.01621796471916065
+      },
+      {
+        "reference": "female",
+        "cosine": 0.10346041350732955
+      },
+      {
+        "reference": "young",
+        "cosine": 0.1595346479735979
+      },
+      {
+        "reference": "dress",
+        "cosine": 0.028392614297908007
+      },
+      {
+        "reference": "pretty",
+        "cosine": 0.06320684431118513
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.09140387573603535
+      },
+      {
+        "reference": "niece",
+        "cosine": -0.04351179085725555
+      },
+      {
+        "reference": "dance",
+        "cosine": 0.11583903360042809
+      },
+      {
+        "reference": "beautiful",
+        "cosine": 0.14252048128969014
+      },
+      {
+        "reference": "cute",
+        "cosine": -0.1517039633366502
+      },
+      {
+        "reference": "date",
+        "cosine": 0.1891424089694046
+      },
+      {
+        "reference": "aunt",
+        "cosine": 0.03970752921601115
+      },
+      {
+        "reference": "daughter",
+        "cosine": 0.11376672053718562
+      },
+      {
+        "reference": "sister",
+        "cosine": 0.15109780462914207
+      }
+    ]
+  },
+  "Health": {
+    "candidate": "artists",
+    "length_gap": 1,
+    "zipf_gap": 0.77,
+    "lure_zipf": 5.44,
+    "candidate_zipf": 4.67,
+    "max_cosine": 0.18510449223897768,
+    "mean_cosine": 0.06346337491090855,
+    "closest_reference": "good",
+    "all_16_cosines": [
+      {
+        "reference": "health",
+        "cosine": 0.06712888949953644
+      },
+      {
+        "reference": "sickness",
+        "cosine": -0.027049190995068823
+      },
+      {
+        "reference": "good",
+        "cosine": 0.18510449223897774
+      },
+      {
+        "reference": "happiness",
+        "cosine": 0.061416395845032966
+      },
+      {
+        "reference": "wealth",
+        "cosine": 0.11156284659231434
+      },
+      {
+        "reference": "ill",
+        "cosine": 0.016452957910308832
+      },
+      {
+        "reference": "doctor",
+        "cosine": 0.061005229689940335
+      },
+      {
+        "reference": "service",
+        "cosine": 0.08035955531241695
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.11499487705220197
+      },
+      {
+        "reference": "hospital",
+        "cosine": 0.039249587275868386
+      },
+      {
+        "reference": "disease",
+        "cosine": 0.05963325634345985
+      },
+      {
+        "reference": "body",
+        "cosine": 0.08095741208635929
+      },
+      {
+        "reference": "vigor",
+        "cosine": -0.030762625675778324
+      },
+      {
+        "reference": "center",
+        "cosine": 0.15445253590758942
+      },
+      {
+        "reference": "pain",
+        "cosine": 0.11306271920794439
+      },
+      {
+        "reference": "robust",
+        "cosine": -0.07215493971656706
+      }
+    ]
+  },
+  "High": {
+    "candidate": "funny",
+    "length_gap": 1,
+    "zipf_gap": 0.73,
+    "lure_zipf": 5.75,
+    "candidate_zipf": 5.02,
+    "max_cosine": 0.1793439932045398,
+    "mean_cosine": 0.07686138037267345,
+    "closest_reference": "jump",
+    "all_16_cosines": [
+      {
+        "reference": "high",
+        "cosine": 0.0631090388307747
+      },
+      {
+        "reference": "low",
+        "cosine": 0.12116554161435253
+      },
+      {
+        "reference": "clouds",
+        "cosine": 0.07345069011781664
+      },
+      {
+        "reference": "up",
+        "cosine": 0.1763591230435217
+      },
+      {
+        "reference": "tall",
+        "cosine": 0.17126949008722342
+      },
+      {
+        "reference": "tower",
+        "cosine": -0.0422221582255944
+      },
+      {
+        "reference": "jump",
+        "cosine": 0.17934399320453975
+      },
+      {
+        "reference": "above",
+        "cosine": 0.07573982504140134
+      },
+      {
+        "reference": "building",
+        "cosine": 0.004776899693126653
+      },
+      {
+        "reference": "noon",
+        "cosine": 0.05591259961319926
+      },
+      {
+        "reference": "cliff",
+        "cosine": 0.07048386123225012
+      },
+      {
+        "reference": "sky",
+        "cosine": 0.10559479969978361
+      },
+      {
+        "reference": "over",
+        "cosine": 0.04341493409443996
+      },
+      {
+        "reference": "airplane",
+        "cosine": 0.09816083990285389
+      },
+      {
+        "reference": "dive",
+        "cosine": 0.0561178974614999
+      },
+      {
+        "reference": "elevate",
+        "cosine": -0.022895289448414003
+      }
+    ]
+  },
+  "Justice": {
+    "candidate": "species",
+    "length_gap": 0,
+    "zipf_gap": 0.12,
+    "lure_zipf": 4.97,
+    "candidate_zipf": 4.85,
+    "max_cosine": 0.12293061342692388,
+    "mean_cosine": 0.05296060708597898,
+    "closest_reference": "law",
+    "all_16_cosines": [
+      {
+        "reference": "justice",
+        "cosine": 0.017412359253962652
+      },
+      {
+        "reference": "peace",
+        "cosine": 0.041204782072921324
+      },
+      {
+        "reference": "law",
+        "cosine": 0.12293061342692381
+      },
+      {
+        "reference": "courts",
+        "cosine": 0.03873995833328853
+      },
+      {
+        "reference": "judge",
+        "cosine": 0.018655633714130867
+      },
+      {
+        "reference": "right",
+        "cosine": 0.08992712738518871
+      },
+      {
+        "reference": "liberty",
+        "cosine": -0.0023821898799064913
+      },
+      {
+        "reference": "government",
+        "cosine": 0.07356857888249513
+      },
+      {
+        "reference": "jury",
+        "cosine": -0.007385240312234996
+      },
+      {
+        "reference": "truth",
+        "cosine": 0.018729496480525902
+      },
+      {
+        "reference": "blind",
+        "cosine": 0.09604901430828797
+      },
+      {
+        "reference": "fair",
+        "cosine": 0.04093538341805594
+      },
+      {
+        "reference": "supreme",
+        "cosine": 0.07948820979256759
+      },
+      {
+        "reference": "crime",
+        "cosine": 0.10916108153377893
+      },
+      {
+        "reference": "department",
+        "cosine": 0.08024284302110421
+      },
+      {
+        "reference": "trial",
+        "cosine": 0.030092061944573652
+      }
+    ]
+  },
+  "King": {
+    "candidate": "cool",
+    "length_gap": 0,
+    "zipf_gap": 0.02,
+    "lure_zipf": 5.17,
+    "candidate_zipf": 5.15,
+    "max_cosine": 0.13682168000263586,
+    "mean_cosine": 0.05675011978528933,
+    "closest_reference": "england",
+    "all_16_cosines": [
+      {
+        "reference": "king",
+        "cosine": 0.0754547015652223
+      },
+      {
+        "reference": "queen",
+        "cosine": 0.10663283318764501
+      },
+      {
+        "reference": "england",
+        "cosine": 0.13682168000263598
+      },
+      {
+        "reference": "crown",
+        "cosine": 0.021012436155558638
+      },
+      {
+        "reference": "prince",
+        "cosine": 0.07023913856256504
+      },
+      {
+        "reference": "george",
+        "cosine": 0.0808083544056222
+      },
+      {
+        "reference": "dictator",
+        "cosine": 0.0023767978628353274
+      },
+      {
+        "reference": "palace",
+        "cosine": 0.05137817120932958
+      },
+      {
+        "reference": "throne",
+        "cosine": 0.02990495604128262
+      },
+      {
+        "reference": "chess",
+        "cosine": 0.020376575524214985
+      },
+      {
+        "reference": "rule",
+        "cosine": 0.13530358311347346
+      },
+      {
+        "reference": "subjects",
+        "cosine": 0.07446727312078774
+      },
+      {
+        "reference": "monarch",
+        "cosine": -0.04487099655655323
+      },
+      {
+        "reference": "royal",
+        "cosine": 0.04046234750815636
+      },
+      {
+        "reference": "leader",
+        "cosine": 0.06602376295280243
+      },
+      {
+        "reference": "reign",
+        "cosine": 0.041610301909050754
+      }
+    ]
+  },
+  "Lamp": {
+    "candidate": "axis",
+    "length_gap": 0,
+    "zipf_gap": 0.03,
+    "lure_zipf": 4.05,
+    "candidate_zipf": 4.02,
+    "max_cosine": 0.13451533616402073,
+    "mean_cosine": 0.04538684850157313,
+    "closest_reference": "light",
+    "all_16_cosines": [
+      {
+        "reference": "lamp",
+        "cosine": 0.025354016301019217
+      },
+      {
+        "reference": "light",
+        "cosine": 0.13451533616402075
+      },
+      {
+        "reference": "shade",
+        "cosine": 0.06832136883727963
+      },
+      {
+        "reference": "table",
+        "cosine": 0.03962195533232401
+      },
+      {
+        "reference": "bulb",
+        "cosine": 0.1296396037915173
+      },
+      {
+        "reference": "post",
+        "cosine": 0.059503063409980364
+      },
+      {
+        "reference": "black",
+        "cosine": -0.02116786804563952
+      },
+      {
+        "reference": "cord",
+        "cosine": 0.06562706405352636
+      },
+      {
+        "reference": "desk",
+        "cosine": 0.0267949749718601
+      },
+      {
+        "reference": "bright",
+        "cosine": 0.014252298759104404
+      },
+      {
+        "reference": "lighter",
+        "cosine": -0.031100164797368657
+      },
+      {
+        "reference": "read",
+        "cosine": -0.017074744190312807
+      },
+      {
+        "reference": "on",
+        "cosine": 0.08881467298280929
+      },
+      {
+        "reference": "bed",
+        "cosine": 0.0009955311957598675
+      },
+      {
+        "reference": "burn",
+        "cosine": 0.04865715429144878
+      },
+      {
+        "reference": "stand",
+        "cosine": 0.09343531296784081
+      }
+    ]
+  },
+  "Lion": {
+    "candidate": "vary",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.25,
+    "candidate_zipf": 4.25,
+    "max_cosine": 0.0907128169477891,
+    "mean_cosine": -0.0015694948885432887,
+    "closest_reference": "bears",
+    "all_16_cosines": [
+      {
+        "reference": "lion",
+        "cosine": 0.03713654711015949
+      },
+      {
+        "reference": "tiger",
+        "cosine": -0.02125274736248936
+      },
+      {
+        "reference": "circus",
+        "cosine": -0.03411038940025236
+      },
+      {
+        "reference": "jungle",
+        "cosine": 0.011183000547494382
+      },
+      {
+        "reference": "tamer",
+        "cosine": 0.02633568062074784
+      },
+      {
+        "reference": "den",
+        "cosine": -0.08970839653183657
+      },
+      {
+        "reference": "cub",
+        "cosine": -0.024645810992038615
+      },
+      {
+        "reference": "africa",
+        "cosine": 0.07761397059843901
+      },
+      {
+        "reference": "mane",
+        "cosine": -0.02976944015403305
+      },
+      {
+        "reference": "cage",
+        "cosine": -0.032910736541030085
+      },
+      {
+        "reference": "feline",
+        "cosine": 0.04912029380395222
+      },
+      {
+        "reference": "roar",
+        "cosine": -0.07899696401558032
+      },
+      {
+        "reference": "fierce",
+        "cosine": 0.04430229932699311
+      },
+      {
+        "reference": "bears",
+        "cosine": 0.09071281694778911
+      },
+      {
+        "reference": "hunt",
+        "cosine": -0.07584912361403928
+      },
+      {
+        "reference": "pride",
+        "cosine": 0.025727081439031817
+      }
+    ]
+  },
+  "Long": {
+    "candidate": "app",
+    "length_gap": 1,
+    "zipf_gap": 0.95,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.86,
+    "max_cosine": 0.08377307016767063,
+    "mean_cosine": 0.001618809044986215,
+    "closest_reference": "underwear",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": -0.0009485339493107321
+      },
+      {
+        "reference": "short",
+        "cosine": 0.02614874026649795
+      },
+      {
+        "reference": "fellow",
+        "cosine": -0.08109406125945917
+      },
+      {
+        "reference": "narrow",
+        "cosine": -0.06372728103778938
+      },
+      {
+        "reference": "john",
+        "cosine": -0.03335045095823378
+      },
+      {
+        "reference": "time",
+        "cosine": 0.05240279838699217
+      },
+      {
+        "reference": "far",
+        "cosine": 0.060350762764344076
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.0027013264693967406
+      },
+      {
+        "reference": "island",
+        "cosine": -0.031399928608649694
+      },
+      {
+        "reference": "road",
+        "cosine": 0.018725613073833258
+      },
+      {
+        "reference": "thin",
+        "cosine": -0.06850282227704266
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.08377307016767065
+      },
+      {
+        "reference": "distance",
+        "cosine": 0.028202381928680974
+      },
+      {
+        "reference": "line",
+        "cosine": 0.010309235313915963
+      },
+      {
+        "reference": "low",
+        "cosine": 0.027691070295640434
+      },
+      {
+        "reference": "rope",
+        "cosine": -0.005380975856707276
+      }
+    ]
+  },
+  "Man": {
+    "candidate": "cent",
+    "length_gap": 1,
+    "zipf_gap": 0.99,
+    "lure_zipf": 5.82,
+    "candidate_zipf": 4.83,
+    "max_cosine": 0.1878628347367128,
+    "mean_cosine": 0.04646641371074566,
+    "closest_reference": "male",
+    "all_16_cosines": [
+      {
+        "reference": "man",
+        "cosine": 0.06452791405153373
+      },
+      {
+        "reference": "woman",
+        "cosine": 0.04800224595795361
+      },
+      {
+        "reference": "husband",
+        "cosine": 0.031214538570558788
+      },
+      {
+        "reference": "uncle",
+        "cosine": -0.020569377017877664
+      },
+      {
+        "reference": "lady",
+        "cosine": 0.05040250790095689
+      },
+      {
+        "reference": "mouse",
+        "cosine": -0.007095413615744631
+      },
+      {
+        "reference": "male",
+        "cosine": 0.18786283473671284
+      },
+      {
+        "reference": "father",
+        "cosine": -0.00590134331530124
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.1031498042346688
+      },
+      {
+        "reference": "friend",
+        "cosine": -0.006984406257898234
+      },
+      {
+        "reference": "beard",
+        "cosine": -0.011254866240478898
+      },
+      {
+        "reference": "person",
+        "cosine": 0.15511964385669152
+      },
+      {
+        "reference": "handsome",
+        "cosine": 0.016875934243530354
+      },
+      {
+        "reference": "muscle",
+        "cosine": 0.024466117445046502
+      },
+      {
+        "reference": "suit",
+        "cosine": 0.08064986083483404
+      },
+      {
+        "reference": "old",
+        "cosine": 0.03299662398674421
+      }
+    ]
+  },
+  "Mountain": {
+    "candidate": "database",
+    "length_gap": 0,
+    "zipf_gap": 0.42,
+    "lure_zipf": 4.73,
+    "candidate_zipf": 4.31,
+    "max_cosine": 0.16009948892690679,
+    "mean_cosine": 0.008577071606678293,
+    "closest_reference": "range",
+    "all_16_cosines": [
+      {
+        "reference": "mountain",
+        "cosine": 0.005168675177881919
+      },
+      {
+        "reference": "hill",
+        "cosine": -0.024393405620280785
+      },
+      {
+        "reference": "valley",
+        "cosine": 0.03767242838294127
+      },
+      {
+        "reference": "climb",
+        "cosine": -0.009310975981822761
+      },
+      {
+        "reference": "summit",
+        "cosine": -0.034304069387707845
+      },
+      {
+        "reference": "top",
+        "cosine": 0.11578677172843874
+      },
+      {
+        "reference": "molehill",
+        "cosine": -0.09118828692038987
+      },
+      {
+        "reference": "peak",
+        "cosine": 0.04296411334646355
+      },
+      {
+        "reference": "plain",
+        "cosine": 0.03921991090352358
+      },
+      {
+        "reference": "glacier",
+        "cosine": 0.039396777445398365
+      },
+      {
+        "reference": "goat",
+        "cosine": -0.06269150979317849
+      },
+      {
+        "reference": "bike",
+        "cosine": 0.04850769569560049
+      },
+      {
+        "reference": "climber",
+        "cosine": -0.07009961558974077
+      },
+      {
+        "reference": "range",
+        "cosine": 0.16009948892690667
+      },
+      {
+        "reference": "steep",
+        "cosine": -0.04083660451250837
+      },
+      {
+        "reference": "ski",
+        "cosine": -0.018758248094673004
+      }
+    ]
+  },
+  "Music": {
+    "candidate": "fuel",
+    "length_gap": 1,
+    "zipf_gap": 0.8,
+    "lure_zipf": 5.52,
+    "candidate_zipf": 4.72,
+    "max_cosine": 0.12296956413834946,
+    "mean_cosine": 0.010853122407582547,
+    "closest_reference": "instrument",
+    "all_16_cosines": [
+      {
+        "reference": "music",
+        "cosine": 0.04192080014318755
+      },
+      {
+        "reference": "note",
+        "cosine": 0.06266835143592163
+      },
+      {
+        "reference": "sound",
+        "cosine": 0.10989007145667609
+      },
+      {
+        "reference": "piano",
+        "cosine": -0.05034386732375651
+      },
+      {
+        "reference": "sing",
+        "cosine": -0.07098526977601236
+      },
+      {
+        "reference": "radio",
+        "cosine": 0.09960439781325281
+      },
+      {
+        "reference": "band",
+        "cosine": 0.0604530479809441
+      },
+      {
+        "reference": "melody",
+        "cosine": -0.08666647694066562
+      },
+      {
+        "reference": "horn",
+        "cosine": 0.0631659717862324
+      },
+      {
+        "reference": "concert",
+        "cosine": 0.02960427415814791
+      },
+      {
+        "reference": "instrument",
+        "cosine": 0.12296956413834947
+      },
+      {
+        "reference": "symphony",
+        "cosine": -0.12323166075742227
+      },
+      {
+        "reference": "jazz",
+        "cosine": -0.004721787282813899
+      },
+      {
+        "reference": "orchestra",
+        "cosine": -0.10592575423429737
+      },
+      {
+        "reference": "art",
+        "cosine": 0.042194862663266594
+      },
+      {
+        "reference": "rhythm",
+        "cosine": -0.01694656673968991
+      }
+    ]
+  },
+  "Mutton": {
+    "candidate": "stylus",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 3.01,
+    "candidate_zipf": 3.02,
+    "max_cosine": 0.09373912268680373,
+    "mean_cosine": 0.005981753465592952,
+    "closest_reference": "chops",
+    "all_16_cosines": [
+      {
+        "reference": "mutton",
+        "cosine": 0.031053486454681534
+      },
+      {
+        "reference": "lamb",
+        "cosine": 0.004322928098485258
+      },
+      {
+        "reference": "sheep",
+        "cosine": -0.026511834465983472
+      },
+      {
+        "reference": "meat",
+        "cosine": -0.014637373722801286
+      },
+      {
+        "reference": "chops",
+        "cosine": 0.09373912268680379
+      },
+      {
+        "reference": "beef",
+        "cosine": -0.05084103762749541
+      },
+      {
+        "reference": "veal",
+        "cosine": 0.08100220248964086
+      },
+      {
+        "reference": "collar",
+        "cosine": 0.06200207028644339
+      },
+      {
+        "reference": "leg",
+        "cosine": 0.015665959742379866
+      },
+      {
+        "reference": "eat",
+        "cosine": -0.09723916598067422
+      },
+      {
+        "reference": "fat",
+        "cosine": 0.0016182704090513186
+      },
+      {
+        "reference": "coat",
+        "cosine": 0.03834017683110429
+      },
+      {
+        "reference": "stew",
+        "cosine": -0.02048494260446808
+      },
+      {
+        "reference": "fur",
+        "cosine": -0.02279631598266901
+      },
+      {
+        "reference": "pork",
+        "cosine": -0.08847965535530081
+      },
+      {
+        "reference": "steak",
+        "cosine": 0.08895416419028912
+      }
+    ]
+  },
+  "Needle": {
+    "candidate": "sequel",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 3.98,
+    "candidate_zipf": 3.98,
+    "max_cosine": 0.12463070526239849,
+    "mean_cosine": 0.011498840735650169,
+    "closest_reference": "eye",
+    "all_16_cosines": [
+      {
+        "reference": "needle",
+        "cosine": -0.010444997341031766
+      },
+      {
+        "reference": "thread",
+        "cosine": 0.03194602999295808
+      },
+      {
+        "reference": "pin",
+        "cosine": -0.028718161477551317
+      },
+      {
+        "reference": "eye",
+        "cosine": 0.12463070526239847
+      },
+      {
+        "reference": "sewing",
+        "cosine": -0.03921446201061789
+      },
+      {
+        "reference": "sharp",
+        "cosine": 0.05758720559870078
+      },
+      {
+        "reference": "point",
+        "cosine": 0.07533516720920932
+      },
+      {
+        "reference": "prick",
+        "cosine": -0.02929367997055546
+      },
+      {
+        "reference": "thimble",
+        "cosine": 0.0017835994984812843
+      },
+      {
+        "reference": "haystack",
+        "cosine": -0.0653230053884721
+      },
+      {
+        "reference": "thorn",
+        "cosine": 0.05479324966945211
+      },
+      {
+        "reference": "hurt",
+        "cosine": 0.07384078814025812
+      },
+      {
+        "reference": "injection",
+        "cosine": 0.039610030244378897
+      },
+      {
+        "reference": "syringe",
+        "cosine": -0.10058892290146085
+      },
+      {
+        "reference": "cloth",
+        "cosine": -0.023099884462833377
+      },
+      {
+        "reference": "knitting",
+        "cosine": 0.021137789707088458
+      }
+    ]
+  },
+  "Pen": {
+    "candidate": "ton",
+    "length_gap": 0,
+    "zipf_gap": 0.09,
+    "lure_zipf": 4.38,
+    "candidate_zipf": 4.29,
+    "max_cosine": 0.17784275057499954,
+    "mean_cosine": 0.022522051829451377,
+    "closest_reference": "cap",
+    "all_16_cosines": [
+      {
+        "reference": "pen",
+        "cosine": 0.013647876532984285
+      },
+      {
+        "reference": "pencil",
+        "cosine": -0.007558259606009969
+      },
+      {
+        "reference": "write",
+        "cosine": 0.06287324158950805
+      },
+      {
+        "reference": "fountain",
+        "cosine": -0.06794951260983767
+      },
+      {
+        "reference": "leak",
+        "cosine": 0.10252049310288079
+      },
+      {
+        "reference": "quill",
+        "cosine": -0.014292161493475744
+      },
+      {
+        "reference": "felt",
+        "cosine": -0.06441912364209057
+      },
+      {
+        "reference": "bic",
+        "cosine": 0.019780587104317772
+      },
+      {
+        "reference": "scribble",
+        "cosine": -0.033935205278230865
+      },
+      {
+        "reference": "crayon",
+        "cosine": -0.0809301098743079
+      },
+      {
+        "reference": "cross",
+        "cosine": 0.04797974639476097
+      },
+      {
+        "reference": "tip",
+        "cosine": 0.09081405146123747
+      },
+      {
+        "reference": "marker",
+        "cosine": 0.06196602931202336
+      },
+      {
+        "reference": "red",
+        "cosine": 0.0353647389922711
+      },
+      {
+        "reference": "cap",
+        "cosine": 0.17784275057499965
+      },
+      {
+        "reference": "letter",
+        "cosine": 0.01664768671019118
+      }
+    ]
+  },
+  "River": {
+    "candidate": "album",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 5.03,
+    "candidate_zipf": 5.02,
+    "max_cosine": 0.15220614651789513,
+    "mean_cosine": 0.08303135927546176,
+    "closest_reference": "run",
+    "all_16_cosines": [
+      {
+        "reference": "river",
+        "cosine": 0.11598305615807974
+      },
+      {
+        "reference": "water",
+        "cosine": 0.09735635820402336
+      },
+      {
+        "reference": "stream",
+        "cosine": 0.08256592955652807
+      },
+      {
+        "reference": "lake",
+        "cosine": 0.10872508199755476
+      },
+      {
+        "reference": "mississippi",
+        "cosine": 0.0751830698701087
+      },
+      {
+        "reference": "boat",
+        "cosine": 0.07486456533158829
+      },
+      {
+        "reference": "tide",
+        "cosine": 0.03369249695753403
+      },
+      {
+        "reference": "swim",
+        "cosine": 0.05760009457252183
+      },
+      {
+        "reference": "flow",
+        "cosine": 0.08656980547077811
+      },
+      {
+        "reference": "run",
+        "cosine": 0.15220614651789524
+      },
+      {
+        "reference": "barge",
+        "cosine": -0.00965297780217924
+      },
+      {
+        "reference": "creek",
+        "cosine": 0.10132368107027864
+      },
+      {
+        "reference": "brook",
+        "cosine": 0.07504081455708217
+      },
+      {
+        "reference": "fish",
+        "cosine": 0.12302892339245854
+      },
+      {
+        "reference": "bridge",
+        "cosine": 0.13070358244335278
+      },
+      {
+        "reference": "winding",
+        "cosine": 0.023311120109783083
+      }
+    ]
+  },
+  "Rough": {
+    "candidate": "forum",
+    "length_gap": 0,
+    "zipf_gap": 0.11,
+    "lure_zipf": 4.49,
+    "candidate_zipf": 4.38,
+    "max_cosine": 0.19818937874726014,
+    "mean_cosine": 0.00213044655769158,
+    "closest_reference": "boards",
+    "all_16_cosines": [
+      {
+        "reference": "rough",
+        "cosine": -0.03051214026538874
+      },
+      {
+        "reference": "smooth",
+        "cosine": 0.03518382785294804
+      },
+      {
+        "reference": "bumpy",
+        "cosine": -0.09419637860723314
+      },
+      {
+        "reference": "road",
+        "cosine": 0.09511337981934814
+      },
+      {
+        "reference": "tough",
+        "cosine": 0.11938373691828354
+      },
+      {
+        "reference": "sandpaper",
+        "cosine": -0.14204943467843079
+      },
+      {
+        "reference": "jagged",
+        "cosine": -0.10173652643591671
+      },
+      {
+        "reference": "ready",
+        "cosine": 0.1913311929936559
+      },
+      {
+        "reference": "coarse",
+        "cosine": -0.07958314873149971
+      },
+      {
+        "reference": "uneven",
+        "cosine": -0.019039873137254304
+      },
+      {
+        "reference": "riders",
+        "cosine": -0.026063450911566945
+      },
+      {
+        "reference": "rugged",
+        "cosine": -0.09395808286223756
+      },
+      {
+        "reference": "sand",
+        "cosine": -0.018439011642868524
+      },
+      {
+        "reference": "boards",
+        "cosine": 0.19818937874726006
+      },
+      {
+        "reference": "ground",
+        "cosine": 0.05086984773691144
+      },
+      {
+        "reference": "gravel",
+        "cosine": -0.05040617187294565
+      }
+    ]
+  },
+  "Shirt": {
+    "candidate": "motor",
+    "length_gap": 0,
+    "zipf_gap": 0.1,
+    "lure_zipf": 4.63,
+    "candidate_zipf": 4.53,
+    "max_cosine": 0.12382410808093972,
+    "mean_cosine": 0.01355683067017622,
+    "closest_reference": "belt",
+    "all_16_cosines": [
+      {
+        "reference": "shirt",
+        "cosine": -0.006695477377214591
+      },
+      {
+        "reference": "blouse",
+        "cosine": -0.14583379987938266
+      },
+      {
+        "reference": "sleeves",
+        "cosine": -0.054757892457555635
+      },
+      {
+        "reference": "pants",
+        "cosine": 0.01659126642157253
+      },
+      {
+        "reference": "tie",
+        "cosine": 0.04728126496602451
+      },
+      {
+        "reference": "button",
+        "cosine": 0.12373422471934023
+      },
+      {
+        "reference": "shorts",
+        "cosine": -0.0415757689450595
+      },
+      {
+        "reference": "iron",
+        "cosine": 0.11186102906430513
+      },
+      {
+        "reference": "polo",
+        "cosine": 0.09711790590409627
+      },
+      {
+        "reference": "collar",
+        "cosine": 0.07854027346196134
+      },
+      {
+        "reference": "vest",
+        "cosine": -0.09715643197558005
+      },
+      {
+        "reference": "pocket",
+        "cosine": 0.006170142775180677
+      },
+      {
+        "reference": "jersey",
+        "cosine": 0.11264020120853202
+      },
+      {
+        "reference": "belt",
+        "cosine": 0.12382410808093977
+      },
+      {
+        "reference": "linen",
+        "cosine": -0.04423607353991765
+      },
+      {
+        "reference": "cuffs",
+        "cosine": -0.11059568170442237
+      }
+    ]
+  },
+  "Sleep": {
+    "candidate": "photo",
+    "length_gap": 0,
+    "zipf_gap": 0.08,
+    "lure_zipf": 5.05,
+    "candidate_zipf": 4.97,
+    "max_cosine": 0.1846317059465775,
+    "mean_cosine": 0.006117900654508929,
+    "closest_reference": "dream",
+    "all_16_cosines": [
+      {
+        "reference": "sleep",
+        "cosine": 0.012543074977798017
+      },
+      {
+        "reference": "bed",
+        "cosine": 0.16418094306760467
+      },
+      {
+        "reference": "rest",
+        "cosine": 0.07565538734894407
+      },
+      {
+        "reference": "awake",
+        "cosine": -0.11286446308806419
+      },
+      {
+        "reference": "tired",
+        "cosine": 0.10620490779136078
+      },
+      {
+        "reference": "dream",
+        "cosine": 0.1846317059465776
+      },
+      {
+        "reference": "wake",
+        "cosine": 0.07026719870636494
+      },
+      {
+        "reference": "snooze",
+        "cosine": -0.0941509584286776
+      },
+      {
+        "reference": "blanket",
+        "cosine": 0.1008341775816988
+      },
+      {
+        "reference": "doze",
+        "cosine": -0.18769363371132194
+      },
+      {
+        "reference": "slumber",
+        "cosine": -0.06207985998113631
+      },
+      {
+        "reference": "snore",
+        "cosine": -0.16636406341813506
+      },
+      {
+        "reference": "nap",
+        "cosine": 0.03590179986376098
+      },
+      {
+        "reference": "peace",
+        "cosine": 0.1149873144802584
+      },
+      {
+        "reference": "yawn",
+        "cosine": -0.06212116646468094
+      },
+      {
+        "reference": "drowsy",
+        "cosine": -0.08204595420020887
+      }
+    ]
+  },
+  "Slow": {
+    "candidate": "hall",
+    "length_gap": 0,
+    "zipf_gap": 0.02,
+    "lure_zipf": 4.85,
+    "candidate_zipf": 4.87,
+    "max_cosine": 0.15700880601401224,
+    "mean_cosine": 0.020312094085592876,
+    "closest_reference": "stop",
+    "all_16_cosines": [
+      {
+        "reference": "slow",
+        "cosine": 0.07417015927288258
+      },
+      {
+        "reference": "fast",
+        "cosine": 0.12678565181562143
+      },
+      {
+        "reference": "lethargic",
+        "cosine": -0.18566893881209218
+      },
+      {
+        "reference": "stop",
+        "cosine": 0.15700880601401226
+      },
+      {
+        "reference": "listless",
+        "cosine": -0.13521422180513484
+      },
+      {
+        "reference": "snail",
+        "cosine": -0.022011869748672766
+      },
+      {
+        "reference": "cautious",
+        "cosine": -0.04312950488867329
+      },
+      {
+        "reference": "delay",
+        "cosine": 0.07448389133225049
+      },
+      {
+        "reference": "traffic",
+        "cosine": 0.11661228730866417
+      },
+      {
+        "reference": "turtle",
+        "cosine": 0.05601927294821629
+      },
+      {
+        "reference": "hesitant",
+        "cosine": -0.10406580725306834
+      },
+      {
+        "reference": "speed",
+        "cosine": 0.10806507212954002
+      },
+      {
+        "reference": "quick",
+        "cosine": 0.1296218759898824
+      },
+      {
+        "reference": "sluggish",
+        "cosine": -0.10209231898240229
+      },
+      {
+        "reference": "wait",
+        "cosine": 0.13878600774488953
+      },
+      {
+        "reference": "molasses",
+        "cosine": -0.06437685769642956
+      }
+    ]
+  },
+  "Smell": {
+    "candidate": "logic",
+    "length_gap": 0,
+    "zipf_gap": 0.13,
+    "lure_zipf": 4.49,
+    "candidate_zipf": 4.36,
+    "max_cosine": 0.1826649785781187,
+    "mean_cosine": 0.027243966264606994,
+    "closest_reference": "see",
+    "all_16_cosines": [
+      {
+        "reference": "smell",
+        "cosine": 0.04911964288891198
+      },
+      {
+        "reference": "nose",
+        "cosine": -0.014295265412339714
+      },
+      {
+        "reference": "breathe",
+        "cosine": -0.04644923824150482
+      },
+      {
+        "reference": "sniff",
+        "cosine": 0.07024381615880207
+      },
+      {
+        "reference": "aroma",
+        "cosine": 0.025772558768037076
+      },
+      {
+        "reference": "hear",
+        "cosine": 0.15247208306550633
+      },
+      {
+        "reference": "see",
+        "cosine": 0.1826649785781186
+      },
+      {
+        "reference": "nostril",
+        "cosine": -0.01410901810215056
+      },
+      {
+        "reference": "whiff",
+        "cosine": -0.0200978661749363
+      },
+      {
+        "reference": "scent",
+        "cosine": 0.06050457438040174
+      },
+      {
+        "reference": "reek",
+        "cosine": 0.007994152826714299
+      },
+      {
+        "reference": "stench",
+        "cosine": -0.05407643583933028
+      },
+      {
+        "reference": "fragrance",
+        "cosine": -0.009780011992530636
+      },
+      {
+        "reference": "perfume",
+        "cosine": -0.04060394364973649
+      },
+      {
+        "reference": "salts",
+        "cosine": 0.02701673536390563
+      },
+      {
+        "reference": "rose",
+        "cosine": 0.059526697615842984
+      }
+    ]
+  },
+  "Smoke": {
+    "candidate": "drama",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.67,
+    "candidate_zipf": 4.67,
+    "max_cosine": 0.10553014405917553,
+    "mean_cosine": 0.014125218000635875,
+    "closest_reference": "ashes",
+    "all_16_cosines": [
+      {
+        "reference": "smoke",
+        "cosine": 0.07078854718218627
+      },
+      {
+        "reference": "cigarette",
+        "cosine": -0.012509062625890813
+      },
+      {
+        "reference": "puff",
+        "cosine": -0.05675254959611712
+      },
+      {
+        "reference": "blaze",
+        "cosine": 0.08030634285543146
+      },
+      {
+        "reference": "billows",
+        "cosine": -0.06232532966575184
+      },
+      {
+        "reference": "pollution",
+        "cosine": 0.010799389976207635
+      },
+      {
+        "reference": "ashes",
+        "cosine": 0.10553014405917552
+      },
+      {
+        "reference": "cigar",
+        "cosine": -0.01344068110801487
+      },
+      {
+        "reference": "chimney",
+        "cosine": -0.03693063839109395
+      },
+      {
+        "reference": "fire",
+        "cosine": 0.10540332655799481
+      },
+      {
+        "reference": "tobacco",
+        "cosine": -0.009677313246504924
+      },
+      {
+        "reference": "stink",
+        "cosine": -0.01993019897669629
+      },
+      {
+        "reference": "pipe",
+        "cosine": 0.022871657062411073
+      },
+      {
+        "reference": "lungs",
+        "cosine": -0.012680359788730276
+      },
+      {
+        "reference": "flames",
+        "cosine": 0.08326150432711973
+      },
+      {
+        "reference": "stain",
+        "cosine": -0.028711290611552392
+      }
+    ]
+  },
+  "Soft": {
+    "candidate": "mile",
+    "length_gap": 0,
+    "zipf_gap": 0.09,
+    "lure_zipf": 4.68,
+    "candidate_zipf": 4.59,
+    "max_cosine": 0.1528745162075482,
+    "mean_cosine": 0.04082531547862573,
+    "closest_reference": "light",
+    "all_16_cosines": [
+      {
+        "reference": "soft",
+        "cosine": 0.0243879853896282
+      },
+      {
+        "reference": "hard",
+        "cosine": 0.1189773434124923
+      },
+      {
+        "reference": "light",
+        "cosine": 0.15287451620754822
+      },
+      {
+        "reference": "pillow",
+        "cosine": 0.005538364714686921
+      },
+      {
+        "reference": "plush",
+        "cosine": 0.06297329237819553
+      },
+      {
+        "reference": "loud",
+        "cosine": 0.09872722395984952
+      },
+      {
+        "reference": "cotton",
+        "cosine": 0.030198043637217762
+      },
+      {
+        "reference": "fur",
+        "cosine": 0.021484545950151698
+      },
+      {
+        "reference": "touch",
+        "cosine": 0.0654616932023568
+      },
+      {
+        "reference": "fluffy",
+        "cosine": 0.01467567563015569
+      },
+      {
+        "reference": "feather",
+        "cosine": 0.07696986444340262
+      },
+      {
+        "reference": "furry",
+        "cosine": -0.03694086191910453
+      },
+      {
+        "reference": "downy",
+        "cosine": -0.05874625700601491
+      },
+      {
+        "reference": "kitten",
+        "cosine": 0.003239414600129723
+      },
+      {
+        "reference": "skin",
+        "cosine": 0.06861880934287641
+      },
+      {
+        "reference": "tender",
+        "cosine": 0.0047653937144397085
+      }
+    ]
+  },
+  "Spider": {
+    "candidate": "treaty",
+    "length_gap": 0,
+    "zipf_gap": 0.06,
+    "lure_zipf": 4.25,
+    "candidate_zipf": 4.31,
+    "max_cosine": 0.17439525196878514,
+    "mean_cosine": 0.020220881148374583,
+    "closest_reference": "poison",
+    "all_16_cosines": [
+      {
+        "reference": "spider",
+        "cosine": -0.04418083898594635
+      },
+      {
+        "reference": "web",
+        "cosine": 0.04449740046207033
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.02291067705786042
+      },
+      {
+        "reference": "bug",
+        "cosine": 0.030634232870413423
+      },
+      {
+        "reference": "fright",
+        "cosine": -0.034243658973157495
+      },
+      {
+        "reference": "fly",
+        "cosine": 0.08439472984766663
+      },
+      {
+        "reference": "arachnid",
+        "cosine": -0.0016228109456629903
+      },
+      {
+        "reference": "crawl",
+        "cosine": -0.052911848384397206
+      },
+      {
+        "reference": "tarantula",
+        "cosine": -0.11644517701340934
+      },
+      {
+        "reference": "poison",
+        "cosine": 0.17439525196878494
+      },
+      {
+        "reference": "bite",
+        "cosine": 0.0359337712318251
+      },
+      {
+        "reference": "creepy",
+        "cosine": -0.03323584327238396
+      },
+      {
+        "reference": "animal",
+        "cosine": 0.07269339908758704
+      },
+      {
+        "reference": "ugly",
+        "cosine": -0.0024149757143699987
+      },
+      {
+        "reference": "feelers",
+        "cosine": 0.07513179579399377
+      },
+      {
+        "reference": "small",
+        "cosine": 0.11381934745883951
+      }
+    ]
+  },
+  "Stove": {
+    "candidate": "ebook",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 3.71,
+    "candidate_zipf": 3.71,
+    "max_cosine": 0.07158524532356346,
+    "mean_cosine": -0.02948874371368817,
+    "closest_reference": "oven",
+    "all_16_cosines": [
+      {
+        "reference": "stove",
+        "cosine": 0.05797232740916511
+      },
+      {
+        "reference": "hot",
+        "cosine": -0.04776212773340486
+      },
+      {
+        "reference": "heat",
+        "cosine": -0.033821290148245337
+      },
+      {
+        "reference": "pipe",
+        "cosine": -0.06004888106025629
+      },
+      {
+        "reference": "cook",
+        "cosine": -0.09981376324148208
+      },
+      {
+        "reference": "warm",
+        "cosine": -0.13618904389466713
+      },
+      {
+        "reference": "fire",
+        "cosine": -0.01985088010700164
+      },
+      {
+        "reference": "oven",
+        "cosine": 0.0715852453235635
+      },
+      {
+        "reference": "wood",
+        "cosine": -0.14262309925533873
+      },
+      {
+        "reference": "kitchen",
+        "cosine": 0.004237081041115684
+      },
+      {
+        "reference": "lid",
+        "cosine": 0.0010890083980919577
+      },
+      {
+        "reference": "coal",
+        "cosine": -0.05957709275157595
+      },
+      {
+        "reference": "gas",
+        "cosine": -0.014002383490150896
+      },
+      {
+        "reference": "iron",
+        "cosine": -0.05260718531850614
+      },
+      {
+        "reference": "range",
+        "cosine": 0.030014822750720295
+      },
+      {
+        "reference": "furnace",
+        "cosine": 0.029577362658961964
+      }
+    ]
+  },
+  "Sweet": {
+    "candidate": "coast",
+    "length_gap": 0,
+    "zipf_gap": 0.04,
+    "lure_zipf": 4.91,
+    "candidate_zipf": 4.87,
+    "max_cosine": 0.1829572561137895,
+    "mean_cosine": 0.034840375451367644,
+    "closest_reference": "heart",
+    "all_16_cosines": [
+      {
+        "reference": "sweet",
+        "cosine": 0.0409262327299533
+      },
+      {
+        "reference": "sour",
+        "cosine": -0.009706356423906153
+      },
+      {
+        "reference": "candy",
+        "cosine": -0.05468174371662976
+      },
+      {
+        "reference": "sugar",
+        "cosine": 0.14475774987253678
+      },
+      {
+        "reference": "bitter",
+        "cosine": 0.07929317123987804
+      },
+      {
+        "reference": "good",
+        "cosine": 0.17638565064724243
+      },
+      {
+        "reference": "taste",
+        "cosine": 0.07011590495592952
+      },
+      {
+        "reference": "tooth",
+        "cosine": -0.015083105786090817
+      },
+      {
+        "reference": "nice",
+        "cosine": 0.09136036981512345
+      },
+      {
+        "reference": "honey",
+        "cosine": 0.008179547210916304
+      },
+      {
+        "reference": "soda",
+        "cosine": -0.0221003581106467
+      },
+      {
+        "reference": "chocolate",
+        "cosine": 0.024693818275158624
+      },
+      {
+        "reference": "heart",
+        "cosine": 0.1829572561137895
+      },
+      {
+        "reference": "cake",
+        "cosine": -0.011696836963328898
+      },
+      {
+        "reference": "tart",
+        "cosine": -0.0948020994405637
+      },
+      {
+        "reference": "pie",
+        "cosine": -0.05315319319747959
+      }
+    ]
+  },
+  "Swift": {
+    "candidate": "clerk",
+    "length_gap": 0,
+    "zipf_gap": 0.15,
+    "lure_zipf": 4.15,
+    "candidate_zipf": 4.0,
+    "max_cosine": 0.14224187354834283,
+    "mean_cosine": 0.04282593437219777,
+    "closest_reference": "author",
+    "all_16_cosines": [
+      {
+        "reference": "swift",
+        "cosine": -0.002622440389518855
+      },
+      {
+        "reference": "fast",
+        "cosine": 0.06040866821916996
+      },
+      {
+        "reference": "slow",
+        "cosine": 0.04237129586593563
+      },
+      {
+        "reference": "river",
+        "cosine": -0.02258622539695097
+      },
+      {
+        "reference": "jonathan",
+        "cosine": 0.10096647241885345
+      },
+      {
+        "reference": "current",
+        "cosine": 0.10405113720598677
+      },
+      {
+        "reference": "rapid",
+        "cosine": -0.024964898562391955
+      },
+      {
+        "reference": "stream",
+        "cosine": 0.03587172671201276
+      },
+      {
+        "reference": "water",
+        "cosine": 0.030706492852643298
+      },
+      {
+        "reference": "quick",
+        "cosine": 0.11551346189278339
+      },
+      {
+        "reference": "gulliver",
+        "cosine": -0.08527445934501411
+      },
+      {
+        "reference": "run",
+        "cosine": 0.05021144373438016
+      },
+      {
+        "reference": "sure",
+        "cosine": 0.08581719104268565
+      },
+      {
+        "reference": "deer",
+        "cosine": -0.07941354671461817
+      },
+      {
+        "reference": "car",
+        "cosine": 0.13191675687086452
+      },
+      {
+        "reference": "author",
+        "cosine": 0.1422418735483429
+      }
+    ]
+  },
+  "Thief": {
+    "candidate": "choir",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 3.88,
+    "candidate_zipf": 3.88,
+    "max_cosine": 0.04758139947016254,
+    "mean_cosine": -0.012159319064431937,
+    "closest_reference": "bank",
+    "all_16_cosines": [
+      {
+        "reference": "thief",
+        "cosine": 0.03434386550325399
+      },
+      {
+        "reference": "steal",
+        "cosine": -0.11142377612894118
+      },
+      {
+        "reference": "robber",
+        "cosine": -0.03325174203332798
+      },
+      {
+        "reference": "crook",
+        "cosine": -0.02204828911602109
+      },
+      {
+        "reference": "burglar",
+        "cosine": -0.006228000138748864
+      },
+      {
+        "reference": "money",
+        "cosine": 0.011201382833156734
+      },
+      {
+        "reference": "cop",
+        "cosine": -0.04311153610934816
+      },
+      {
+        "reference": "bad",
+        "cosine": -0.04915714363286487
+      },
+      {
+        "reference": "rob",
+        "cosine": 0.023864847493008535
+      },
+      {
+        "reference": "jail",
+        "cosine": 0.003306734422188505
+      },
+      {
+        "reference": "gun",
+        "cosine": 0.002579625038031051
+      },
+      {
+        "reference": "villain",
+        "cosine": -0.0032394975364385403
+      },
+      {
+        "reference": "crime",
+        "cosine": -0.0001484438067494336
+      },
+      {
+        "reference": "bank",
+        "cosine": 0.04758139947016255
+      },
+      {
+        "reference": "bandit",
+        "cosine": -0.03426441902082698
+      },
+      {
+        "reference": "criminal",
+        "cosine": -0.014554112267445022
+      }
+    ]
+  },
+  "Trash": {
+    "candidate": "comic",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 4.42,
+    "candidate_zipf": 4.42,
+    "max_cosine": 0.14235821522430733,
+    "mean_cosine": 0.004764810309306155,
+    "closest_reference": "can",
+    "all_16_cosines": [
+      {
+        "reference": "trash",
+        "cosine": 0.09211447061484818
+      },
+      {
+        "reference": "garbage",
+        "cosine": 0.018648137311636385
+      },
+      {
+        "reference": "waste",
+        "cosine": -0.009225251848659967
+      },
+      {
+        "reference": "can",
+        "cosine": 0.14235821522430736
+      },
+      {
+        "reference": "refuse",
+        "cosine": -0.016022293088888584
+      },
+      {
+        "reference": "sewage",
+        "cosine": -0.06605713926704128
+      },
+      {
+        "reference": "bag",
+        "cosine": 0.0920263814793138
+      },
+      {
+        "reference": "junk",
+        "cosine": 0.013137578077584647
+      },
+      {
+        "reference": "rubbish",
+        "cosine": 0.05020648893546756
+      },
+      {
+        "reference": "sweep",
+        "cosine": 0.024930658796248673
+      },
+      {
+        "reference": "scraps",
+        "cosine": -0.04403396749513472
+      },
+      {
+        "reference": "pile",
+        "cosine": 0.014003231707351002
+      },
+      {
+        "reference": "dump",
+        "cosine": -0.06544490664777416
+      },
+      {
+        "reference": "landfill",
+        "cosine": -0.08614952108920237
+      },
+      {
+        "reference": "debris",
+        "cosine": -0.04458183757350359
+      },
+      {
+        "reference": "litter",
+        "cosine": -0.03967328018765462
+      }
+    ]
+  },
+  "Trouble": {
+    "candidate": "edition",
+    "length_gap": 0,
+    "zipf_gap": 0.01,
+    "lure_zipf": 4.79,
+    "candidate_zipf": 4.8,
+    "max_cosine": 0.16302005106603848,
+    "mean_cosine": 0.05788551946567441,
+    "closest_reference": "school",
+    "all_16_cosines": [
+      {
+        "reference": "trouble",
+        "cosine": 0.030582438665937954
+      },
+      {
+        "reference": "bad",
+        "cosine": 0.09376018162157677
+      },
+      {
+        "reference": "shooter",
+        "cosine": 0.09573482418249896
+      },
+      {
+        "reference": "worry",
+        "cosine": -0.01943059601231876
+      },
+      {
+        "reference": "danger",
+        "cosine": 0.03590914394160773
+      },
+      {
+        "reference": "sorrow",
+        "cosine": -0.0037172082062384426
+      },
+      {
+        "reference": "fear",
+        "cosine": 0.01885775244010556
+      },
+      {
+        "reference": "school",
+        "cosine": 0.16302005106603829
+      },
+      {
+        "reference": "problem",
+        "cosine": 0.10533780152451394
+      },
+      {
+        "reference": "police",
+        "cosine": 0.07197936249304807
+      },
+      {
+        "reference": "fight",
+        "cosine": 0.06869361120965622
+      },
+      {
+        "reference": "sad",
+        "cosine": 0.04489781658717801
+      },
+      {
+        "reference": "difficulty",
+        "cosine": 0.05294055159766272
+      },
+      {
+        "reference": "help",
+        "cosine": 0.03656558958194005
+      },
+      {
+        "reference": "maker",
+        "cosine": 0.13021200085341283
+      },
+      {
+        "reference": "jail",
+        "cosine": 0.0008249899041703895
+      }
+    ]
+  },
+  "Whiskey": {
+    "candidate": "penguin",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 3.78,
+    "candidate_zipf": 3.78,
+    "max_cosine": 0.09576531652127838,
+    "mean_cosine": 0.014856474602044045,
+    "closest_reference": "rye",
+    "all_16_cosines": [
+      {
+        "reference": "whiskey",
+        "cosine": 0.04271584837698031
+      },
+      {
+        "reference": "drink",
+        "cosine": 0.018549548345346216
+      },
+      {
+        "reference": "drunk",
+        "cosine": -0.045684130920938926
+      },
+      {
+        "reference": "beer",
+        "cosine": 0.02311936900730229
+      },
+      {
+        "reference": "liquor",
+        "cosine": -0.0940978905609834
+      },
+      {
+        "reference": "gin",
+        "cosine": -0.0324532709327004
+      },
+      {
+        "reference": "bottles",
+        "cosine": 0.04438969802483925
+      },
+      {
+        "reference": "alcohol",
+        "cosine": -0.11283520283948428
+      },
+      {
+        "reference": "rye",
+        "cosine": 0.09576531652127841
+      },
+      {
+        "reference": "glass",
+        "cosine": -0.029436648021004392
+      },
+      {
+        "reference": "wine",
+        "cosine": 0.06618107025060134
+      },
+      {
+        "reference": "rum",
+        "cosine": 0.02650319534360545
+      },
+      {
+        "reference": "bourbon",
+        "cosine": 0.04762946449474663
+      },
+      {
+        "reference": "evil",
+        "cosine": 0.04488776205858384
+      },
+      {
+        "reference": "bar",
+        "cosine": 0.07346771992451104
+      },
+      {
+        "reference": "scotch",
+        "cosine": 0.06900174456002132
+      }
+    ]
+  },
+  "Whistle": {
+    "candidate": "terrace",
+    "length_gap": 0,
+    "zipf_gap": 0.0,
+    "lure_zipf": 3.88,
+    "candidate_zipf": 3.88,
+    "max_cosine": 0.04624420439881129,
+    "mean_cosine": -0.00787827732433796,
+    "closest_reference": "dog",
+    "all_16_cosines": [
+      {
+        "reference": "whistle",
+        "cosine": -0.034979894055024996
+      },
+      {
+        "reference": "stop",
+        "cosine": 0.020275748231184325
+      },
+      {
+        "reference": "train",
+        "cosine": 0.03214380849422924
+      },
+      {
+        "reference": "noise",
+        "cosine": 0.02975806994207636
+      },
+      {
+        "reference": "sing",
+        "cosine": 0.04246878622417573
+      },
+      {
+        "reference": "blow",
+        "cosine": -0.13195431703503127
+      },
+      {
+        "reference": "tune",
+        "cosine": -0.018040721954283447
+      },
+      {
+        "reference": "sound",
+        "cosine": 0.03925113163472266
+      },
+      {
+        "reference": "dog",
+        "cosine": 0.04624420439881123
+      },
+      {
+        "reference": "song",
+        "cosine": 0.02038233218354022
+      },
+      {
+        "reference": "shrill",
+        "cosine": -0.11501461274080649
+      },
+      {
+        "reference": "boy",
+        "cosine": -0.0009995160275919658
+      },
+      {
+        "reference": "lips",
+        "cosine": -0.036944372121306995
+      },
+      {
+        "reference": "wolf",
+        "cosine": -0.025078517604246432
+      },
+      {
+        "reference": "call",
+        "cosine": -0.001788549951137454
+      },
+      {
+        "reference": "loud",
+        "cosine": 0.008223983191282102
+      }
+    ]
+  },
+  "Window": {
+    "candidate": "skills",
+    "length_gap": 0,
+    "zipf_gap": 0.03,
+    "lure_zipf": 4.8,
+    "candidate_zipf": 4.77,
+    "max_cosine": 0.17955763835066987,
+    "mean_cosine": 0.024458918255559563,
+    "closest_reference": "screen",
+    "all_16_cosines": [
+      {
+        "reference": "window",
+        "cosine": 0.05884919658714959
+      },
+      {
+        "reference": "door",
+        "cosine": 0.09756286841006132
+      },
+      {
+        "reference": "glass",
+        "cosine": 0.07271613560208222
+      },
+      {
+        "reference": "pane",
+        "cosine": -0.11625376146769083
+      },
+      {
+        "reference": "shade",
+        "cosine": 0.006237381212836714
+      },
+      {
+        "reference": "ledge",
+        "cosine": -0.037326066757217224
+      },
+      {
+        "reference": "sill",
+        "cosine": -0.05005716842090273
+      },
+      {
+        "reference": "house",
+        "cosine": 0.07854578497593352
+      },
+      {
+        "reference": "open",
+        "cosine": 0.11023251263258342
+      },
+      {
+        "reference": "curtain",
+        "cosine": -0.03739984195046418
+      },
+      {
+        "reference": "frame",
+        "cosine": 0.09348695321429976
+      },
+      {
+        "reference": "view",
+        "cosine": 0.16682096073510533
+      },
+      {
+        "reference": "breeze",
+        "cosine": -0.0620433197923416
+      },
+      {
+        "reference": "sash",
+        "cosine": -0.07451882139718727
+      },
+      {
+        "reference": "screen",
+        "cosine": 0.1795576383506699
+      },
+      {
+        "reference": "shutter",
+        "cosine": -0.09506775984596494
+      }
+    ]
+  },
+  "Wish": {
+    "candidate": "blog",
+    "length_gap": 0,
+    "zipf_gap": 0.45,
+    "lure_zipf": 5.18,
+    "candidate_zipf": 4.73,
+    "max_cosine": 0.14097277260783225,
+    "mean_cosine": 0.09551161608494599,
+    "closest_reference": "wish",
+    "all_16_cosines": [
+      {
+        "reference": "wish",
+        "cosine": 0.14097277260783223
+      },
+      {
+        "reference": "want",
+        "cosine": 0.12579723797074432
+      },
+      {
+        "reference": "dream",
+        "cosine": 0.11917330458894429
+      },
+      {
+        "reference": "desire",
+        "cosine": 0.04335979067072766
+      },
+      {
+        "reference": "hope",
+        "cosine": 0.07179950285985727
+      },
+      {
+        "reference": "well",
+        "cosine": 0.12985940549964667
+      },
+      {
+        "reference": "think",
+        "cosine": 0.13467577679283252
+      },
+      {
+        "reference": "star",
+        "cosine": 0.1333475498705379
+      },
+      {
+        "reference": "bone",
+        "cosine": 0.017582792738666694
+      },
+      {
+        "reference": "ring",
+        "cosine": 0.05050238683887172
+      },
+      {
+        "reference": "wash",
+        "cosine": -0.025478040924572308
+      },
+      {
+        "reference": "thought",
+        "cosine": 0.13164343092595568
+      },
+      {
+        "reference": "get",
+        "cosine": 0.11358218115351698
+      },
+      {
+        "reference": "true",
+        "cosine": 0.10163340891850958
+      },
+      {
+        "reference": "for",
+        "cosine": 0.13312664648198744
+      },
+      {
+        "reference": "money",
+        "cosine": 0.10660771036507675
+      }
+    ]
+  }
+}

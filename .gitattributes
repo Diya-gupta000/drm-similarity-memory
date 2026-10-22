@@ -1,0 +1,6 @@
+# Preserve byte-for-byte audit CSV exports, including their original CRLF.
+data/qc/week6_2026-10-19/**/*.csv -text whitespace=cr-at-eol
+# Archived approval sheets are checksum-bound and retain their original final blank line.
+data/qc/week6_2026-10-19/approval_and_integration_2026-10-20/scientific_approval_sheet.md whitespace=-blank-at-eof
+data/qc/week6_2026-10-19/noun_only_2026-10-21/scientific_approval_sheet.md whitespace=-blank-at-eof
+data/qc/week6_2026-10-19/pos_matching_2026-10-21/scientific_approval_sheet.md whitespace=-blank-at-eof

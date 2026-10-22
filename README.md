@@ -2,7 +2,8 @@
 
 This ASI/ISEF project asks which representation of similarity best predicts
 published human false-recall and false-recognition rates across the 55
-Deese-Roediger-McDermott (DRM) lists when the memory equation is held fixed.
+Deese-Roediger-McDermott (DRM) source lists when the memory equation is held fixed.
+The primary comparison uses their 51-list complete intersection across all five spaces.
 
 ## Current scientific scope
 
@@ -171,3 +172,7 @@ See the dated integrated-release addendum in
 [`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
 evidence for the verified combined state. Optional Stadler robustness and other
 exploratory extensions are not performed by these commands.
+
+## Week 6 approved foil release
+
+The [frozen 51-foil manifest](data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json) and [completion report](data/qc/week6_2026-10-19/final_release_2026-10-21/README.md) preserve joint approval and the revised 9,180-call schedule. After installing the ordinary requirements, run `python tools/verify_week6_release.py` to verify the manifest, approved screening scores, signed source snapshots and unchanged main-branch human files without external search caches or model calls. See the [GitHub submission notes](data/qc/week6_2026-10-19/github_submission_2026-10-21/README.md) for tests and historical replay limitations. This freezes the foils, not final experimental prompts or outcomes.

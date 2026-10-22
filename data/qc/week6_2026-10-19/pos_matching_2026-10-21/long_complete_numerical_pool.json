@@ -1,0 +1,62 @@
+[
+  {
+    "candidate": "okay",
+    "length_gap": 0,
+    "zipf_gap": 0.75,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 5.06,
+    "max_cosine": 0.16821382190969117,
+    "mean_cosine": 0.04302044744951573,
+    "closest_reference": "time"
+  },
+  {
+    "candidate": "dude",
+    "length_gap": 0,
+    "zipf_gap": 1.0,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.81,
+    "max_cosine": 0.18938374994133492,
+    "mean_cosine": 0.026425803240623963,
+    "closest_reference": "hair"
+  },
+  {
+    "candidate": "hey",
+    "length_gap": 1,
+    "zipf_gap": 0.69,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 5.12,
+    "max_cosine": 0.17963838227708562,
+    "mean_cosine": 0.07753862959920949,
+    "closest_reference": "hair"
+  },
+  {
+    "candidate": "wow",
+    "length_gap": 1,
+    "zipf_gap": 0.85,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.96,
+    "max_cosine": 0.13185182475185345,
+    "mean_cosine": 0.03581175090452159,
+    "closest_reference": "hair"
+  },
+  {
+    "candidate": "app",
+    "length_gap": 1,
+    "zipf_gap": 0.95,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.86,
+    "max_cosine": 0.08377307016767063,
+    "mean_cosine": 0.001618809044986215,
+    "closest_reference": "underwear"
+  },
+  {
+    "candidate": "click",
+    "length_gap": 1,
+    "zipf_gap": 0.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.82,
+    "max_cosine": 0.14284464387592052,
+    "mean_cosine": 0.04793074406998549,
+    "closest_reference": "time"
+  }
+]

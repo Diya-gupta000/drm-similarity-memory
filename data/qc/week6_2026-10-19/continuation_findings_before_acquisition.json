@@ -1,0 +1,42 @@
+{
+  "status": "PROPOSED",
+  "seed": 20261019,
+  "generated_candidates": 0,
+  "unresolved_assignments": 51,
+  "vocabulary": {
+    "package": "wordfreq==3.1.1",
+    "installed": false,
+    "source": "https://pypi.org/project/wordfreq/3.1.1/",
+    "data": "English large list, top 50000; Zipf frequencies for both lures and candidates",
+    "required_actions": [
+      "Install into an isolated environment with resolved dependencies; record versions and package hashes",
+      "Hash the packaged English frequency file and exported pool; record filters and source licenses"
+    ]
+  },
+  "embeddings": {
+    "model": "glove.6B.300d",
+    "full_vectors_present": false,
+    "source": "https://nlp.stanford.edu/data/glove.6B.zip",
+    "archive_sha256_expected_from_repository": "617afb2fe6cbd085c235baf7a465b96f4112bd7f7ccb2b2cbd649fed9cbcf2fb",
+    "vector_sha256_expected_from_repository": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+    "checksum_authority": "Existing repository provenance, not publisher-certified checksum",
+    "required_member": "glove.6B.300d.txt",
+    "download_size_note": "Stanford lists the 6B archive as 822 MB; extraction needs additional disk space",
+    "required_actions": [
+      "Acquire archive or verified 300d member",
+      "Verify repository-recorded checksum and agreement with existing DRM vectors",
+      "Extract only candidate vectors into a separate proposed-foil artifact; preserve frozen caches"
+    ]
+  },
+  "schedule": {
+    "available": false,
+    "required_document": "ASI Research Schedule \u2014 Revised Transformer Plan (October 2026)",
+    "substitute_is_authoritative": false
+  },
+  "recognition_only_calls": 7650,
+  "full_list_only_recall_plus_recognition_calls": 9180,
+  "both_conditions_recall_plus_recognition_calls": 10710,
+  "prior_validation": "validation.json and tests.txt retained; original source validation not repeated",
+  "new_downloads_attempted": false,
+  "download_note": "Resources are not locally available; this continuation reports prerequisites under the requested unavailable-data alternative. Network download success has not been tested."
+}

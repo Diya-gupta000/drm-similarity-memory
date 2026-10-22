@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-19",
+  "wordfreq_source": "https://pypi.org/project/wordfreq/3.1.1/",
+  "pip_index": "https://pypi.org/simple",
+  "wheel_sha256": {
+    "ftfy-6.3.1-py3-none-any.whl": "7c70eb532015cd2f9adb53f101fb6c7945988d023a085d127d1573dc49dd0083",
+    "langcodes-3.5.1-py3-none-any.whl": "b6a9c25c603804e2d169165091d0cdb23934610524a21d226e4f463e8e958a72",
+    "locate-1.1.1-py3-none-any.whl": "9e5e2f3516639240f4d975c08e95ae6a24ff4dd63d228f927541cdec30105755",
+    "msgpack-1.1.2-cp39-cp39-macosx_11_0_arm64.whl": "9fba231af7a933400238cb357ecccf8ab5d51535ea95d94fc35b7806218ff844",
+    "regex-2026.1.15-cp39-cp39-macosx_11_0_arm64.whl": "0057de9eaef45783ff69fa94ae9f0fd906d629d0bd4c3217048f46d1daa32e9b",
+    "wcwidth-0.9.2-py3-none-any.whl": "89ca642c5bf0101157a09366be69fad0379db1f700ae39a920e103234573670e",
+    "wordfreq-3.1.1-py3-none-any.whl": "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473"
+  },
+  "wordfreq_install_directory": "data/embeddings/.cache/week6-wordfreq/packages",
+  "glove_directory": "data/embeddings/.cache/week6-glove-6b",
+  "initial_local_search": "No matching files in repository, GitHub workspaces, Codex directories, Downloads, user .cache, or /private/tmp before acquisition",
+  "initial_network_result": "Sandbox DNS lookup failed for both resources; authorized network execution successfully acquired wheels and started Stanford download",
+  "status": "COMPLETE",
+  "licenses": "wordfreq code Apache-2.0; consult packaged data notices for source-specific data terms; Stanford GloVe vectors PDDL 1.0",
+  "wheel_directory": "data/embeddings/.cache/week6-wordfreq/wheels",
+  "glove": {
+    "archive": "glove.6B.zip",
+    "archive_sha256": "617afb2fe6cbd085c235baf7a465b96f4112bd7f7ccb2b2cbd649fed9cbcf2fb",
+    "authoritative_checksum_available": false,
+    "dimensions": 300,
+    "download_date": "2026-10-19",
+    "downloaded_now": true,
+    "model": "glove.6B.300d",
+    "source_url": "https://nlp.stanford.edu/data/glove.6B.zip",
+    "vector_file": "glove.6B.300d.txt",
+    "vector_file_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed"
+  },
+  "frozen_drm_vectors_compared": 776,
+  "max_normalized_vector_delta": 1.8177244431871742e-08,
+  "retention": "Resources moved, not copied, from temporary acquisition paths into the existing Git-ignored embedding cache. Reuse before redownloading."
+}

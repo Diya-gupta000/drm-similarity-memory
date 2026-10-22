@@ -1,0 +1,20 @@
+{
+  "all_scientific_artifacts_match": true,
+  "first_run": {
+    "review_payload.json": "4a43ab3565b47e033269315966d014655b2c40df1dccc3d76d54d8aff8e05dde",
+    "source_rows.json": "1e1658e278c0db0a5c38ee126c0af2880f5611b0778daa034629cb88bc8d1a8f",
+    "disagreements.json": "69be407c184da43abaf36c098061d78e653d2f248447e6232d83e6b89d78ac81",
+    "search_top100.json": "51a4ef0bfc08fb1f68c4e96bc67f0541928fd6f496d7f89de65c6e0e5198efd8",
+    "replacement_vectors.npz": "b34ec70e21de18d748e9b9ca872c018956eaaef0cfb117f3ca08e679872a0843",
+    "independent_review_summary.json": "c43624776f6fa72dc0652cd685a0b7f086c72e5c1e57bf46b40bf88a1af86b11"
+  },
+  "second_run": {
+    "review_payload.json": "4a43ab3565b47e033269315966d014655b2c40df1dccc3d76d54d8aff8e05dde",
+    "source_rows.json": "1e1658e278c0db0a5c38ee126c0af2880f5611b0778daa034629cb88bc8d1a8f",
+    "disagreements.json": "69be407c184da43abaf36c098061d78e653d2f248447e6232d83e6b89d78ac81",
+    "search_top100.json": "51a4ef0bfc08fb1f68c4e96bc67f0541928fd6f496d7f89de65c6e0e5198efd8",
+    "replacement_vectors.npz": "b34ec70e21de18d748e9b9ca872c018956eaaef0cfb117f3ca08e679872a0843",
+    "independent_review_summary.json": "c43624776f6fa72dc0652cd685a0b7f086c72e5c1e57bf46b40bf88a1af86b11"
+  },
+  "note": "Scientific JSON, score shortlist and vector artifacts compared; XLSX container bytes not treated as scientific reproducibility."
+}

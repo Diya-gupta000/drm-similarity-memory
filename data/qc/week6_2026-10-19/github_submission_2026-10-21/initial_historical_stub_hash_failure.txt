@@ -1,0 +1,29 @@
+........................................................................ [ 84%]
+.F...........                                                            [100%]
+=================================== FAILURES ===================================
+_________ test_integration_evidence_separates_mock_and_actual_blockers _________
+
+    def test_integration_evidence_separates_mock_and_actual_blockers():
+        d=OUT/'approval_and_integration_2026-10-20'
+        report=json.loads((d/'integration_report.json').read_text())
+        assert report['actual_qwen_documents_generated']==report['qwen_responses_collected']==0
+        assert all(v=='BLOCKED / NOT RUN' for v in report['actual_document_tests'].values())
+        mock=json.loads((d/'mock_document_preparation_checks.json').read_text())
+        assert mock['fixture_count']==len(mock['results'])==18 and mock['all_repeat_equal']
+        assert 'MOCK' in mock['kind'] and 'NOT QWEN' in mock['kind']
+        for r in mock['results']:
+            assert r['target_fake_tokens']==r['observed_fake_document_tokens']
+            assert r['intentional_study_occurrences']==(15 if r['condition']=='full_list' else 0)
+            assert all(p['remaining_capacity']>=0 for p in r['prompt_budgets'])
+        from tools.propose_week6_foils import sha
+>       for path,h in mock['code_sha256'].items():assert sha(ROOT/path)==h
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert 'b03ebae5bd5e...13e4cf93d8197' == 'e91b012cb823...b25dc0299e871'
+E
+E         - e91b012cb82344f1e498dabff4c468782dd4f03010dc545c5adb25dc0299e871
+E         + b03ebae5bd5ef2ea346a9b641115d2370e8f4754cb02545e73f13e4cf93d8197
+
+tests/test_transformer_document_preparation.py:154: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_transformer_document_preparation.py::test_integration_evidence_separates_mock_and_actual_blockers
+1 failed, 84 passed in 2.54s

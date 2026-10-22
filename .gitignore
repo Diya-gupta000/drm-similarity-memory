@@ -10,3 +10,13 @@ data/lsa/.cache/
 data/transformer/.cache/
 
 .week13-derived/
+
+# Week 6 regenerable screening caches and spreadsheet inspection dumps
+/data/qc/week6_2026-10-19/foil_screening.csv.gz
+/data/qc/week6_2026-10-19/final_resolution_2026-10-20/numerical_candidates_all51.json
+/data/qc/week6_2026-10-19/final_resolution_2026-10-20/vectors.npz
+/data/qc/week6_2026-10-19/independent_review/updated_51_foil_review.xlsx.inspect.ndjson
+/data/qc/week6_2026-10-19/policy_comparison_2026-10-20/approval_comparison_51.xlsx.inspect.ndjson
+# Also ignore local-only cache symlinks used for submission verification.
+/data/embeddings/.cache
+/data/transformer/.cache
