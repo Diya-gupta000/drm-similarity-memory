@@ -34,3 +34,5 @@ Included: Week 6 audit history, frozen manifest/approval receipt, schedule and c
 ## Submission test results
 
 The original release checkout reran all 99 tests (18 approval/receipt, 14 final POS review, 67 invented-list technical). The main-based submission passed 85 selected release/approval/document/tokenizer tests. With all five local-only resource/cache symlinks removed and ordinary pinned NumPy 1.26.4 requirements, 74 selected tests passed and one entire actual-tokenizer module was explicitly skipped because transformers/assets were unavailable; portable final screening still passed with maximum numerical difference 1.94e-16. The cache symlinks were restored locally afterward and remain untracked. Historical intermediate-stage replay is not claimed as executed on the newer main provenance baseline.
+
+Git attributes preserve the original checksum-bound CSV CRLF bytes and final blank lines in three archived approval sheets; scientific artifacts were not whitespace-normalized for submission.

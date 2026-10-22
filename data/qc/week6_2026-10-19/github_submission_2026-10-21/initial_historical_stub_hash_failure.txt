@@ -19,7 +19,7 @@ _________ test_integration_evidence_separates_mock_and_actual_blockers _________
 >       for path,h in mock['code_sha256'].items():assert sha(ROOT/path)==h
                                                   ^^^^^^^^^^^^^^^^^^^^^^^^
 E       AssertionError: assert 'b03ebae5bd5e...13e4cf93d8197' == 'e91b012cb823...b25dc0299e871'
-E         
+E
 E         - e91b012cb82344f1e498dabff4c468782dd4f03010dc545c5adb25dc0299e871
 E         + b03ebae5bd5ef2ea346a9b641115d2370e8f4754cb02545e73f13e4cf93d8197
 
