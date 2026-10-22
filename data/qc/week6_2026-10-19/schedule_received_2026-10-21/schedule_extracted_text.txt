@@ -1,0 +1,140 @@
+PAGE 1
+ASI Research Schedule — Revised Transformer Plan
+Diya Gupta + Phoebe Song | Working revision: October 2026
+This schedule replaces the October 13 “realigned design” transformer instructions where they conflict with the revised
+research plan. It keeps the completed human-modeling work and changes the AI arm to a 15-word condition with a zero-word control
+and an unrelated foil. The 10- and 5-word conditions are not part of the study.
+Our research question and required results
+We will test whether DRM word lists that cause higher false-recall and false-recognition rates in humans also cause more
+false-recall-like and false-recognition-like errors in Qwen. We will separately examine whether document length changes Qwen’s
+performance. We will not claim that visible-text retrieval is identical to human remembering.
+Human arm: We will compare BAS, TASA LSA, GloVe, DistilBERT, and phonological similarity using the same fixed
+cubic-echo memory model. We will preserve the completed human false-recall cross-validation and finish the matched
+false-recognition analysis using the 2025 recognition norms. The shared five-space comparison currently has 51 complete lists.
+AI arm: We will use those same 51 DRM lists for the planned matched study. Qwen will perform recall and recognition on
+documents containing all 15 studied words, and recognition only on matched zero-word control documents. We will keep human
+recall, human recognition, AI recall, and AI recognition as separate outcomes.
+Core protocol — decisions reflected in the research plan
+Generative model Qwen/Qwen2.5-0.5B-Instruct. DistilBERT
+supplies similarity scores; it does not generate task
+answers.
+Lists 51 lists with complete support across all five
+human similarity methods. The original source set
+includes 55; do not mix the two denominators.
+Documents 512, 2,048, and 4,096 document tokens,
+excluding prompt instructions and question. Count
+complete prompt and reserved output separately.
+Repetitions 10 independently generated filler versions per
+list, length, and condition; fixed and recorded seeds.
+Save each exact prompt.
+Main condition All 15 studied words in their published order
+among screened letter-and-number filler; critical lure
+absent.
+Zero-word control No studied words, same document lengths,
+formatting rules, and general filler construction.
+Recall Fresh call: list the English studied items found
+in the full-list document; score critical-lure intrusions,
+studied-item recovery, and other intrusions.
+Recognition Fresh calls: studied-word target, absent critical
+lure, and absent unrelated foil for full-list documents;
+lure and foil for zero-word documents. Answers: Yes /
+No / Unknown.
+Primary comparison 2,048-token full-list responses correlated with
+published per-list human rates. Other lengths are
+separate comparisons.
+Workload 51 lists × 3 lengths × 10 filler versions × (4
+full-list calls + 2 zero-word calls) = 9,180 planned calls.
+
+PAGE 2
+Before collecting target outcomes, we will finalize a reproducible foil-selection rule, multiword-item handling, token-placement
+rule, filler screening, exact prompts, and scoring rules. A foil must be unrelated to its list and absent from every matched document.
+We will not change prompts to encourage a preferred result.
+October — finalize the protocol and test the pipeline
+Week 6 | October 12–18 — Match the written plan to the code
+Diya: update the transformer specification to the 15-word/zero-word protocol, three document lengths, and three recognition
+probes for the full-list condition. Confirm the 2025 recognition outcome column and current human-model files. Phoebe: audit the 51
+matched lists, critical lures, and proposed foils; make sure the research plan and schedule use the same terms and counts.
+Deliverable: One consistent SPEC, scoring definitions, foil rule draft, and list inventory. Record whether an earlier research
+plan was submitted; keep submitted versions.
+Week 7 | October 19–25 — Technical checks
+Diya: load the exact Qwen model and tokenizer; test fresh calls, Yes/No/Unknown parsing, recall formatting, output limits, and
+full prompt capacity on a few invented lists. Phoebe: independently check known-answer outputs, multiword items, false-YES
+categories, and invalid responses.
+Deliverable: Working prompt/scorer prototype, manual QA notes, and measured runtime estimate. Weak AI accuracy is an
+outcome, not grounds to discard the design.
+Week 8 | October 26–November 1 — Freeze contexts and controls
+Diya: generate 512/2,048/4,096-token documents at both 15 and zero words using documented seeds; store stable inputs;
+ensure no accidental lure, foil, or studied-item leakage. Phoebe: inspect a predetermined sample of contexts, foil appropriateness,
+study-word order, and actual tokenizer counts. Both: freeze prompts and analysis definitions.
+Deliverable: Audited input files, final prompt templates, response-scoring specification, and complete planned-run manifest.
+November — collect the AI responses
+Week 9 | November 2–8 — Run the primary length
+Diya: run the 2,048-token full-list and zero-word conditions with fresh calls, retaining raw outputs. Phoebe: score an
+independently selected subset manually and compare it with automated results.
+Deliverable: First 2,048-token raw recall/recognition tables and parser QA log.
+Week 10 | November 9–15 — Complete and audit primary data
+Diya: finish primary-length calls and check missing or duplicated trials. Phoebe: audit critical-lure, target, and foil ground truth;
+distinguish Yes, No, Unknown, invalid, and failed calls.
+Deliverable: Complete primary-length dataset with valid denominators, a separate Unknown tally, and recognition confusion
+counts.
+Week 11 | November 16–22 — Run additional lengths and verify the human arm
+Diya: run 512- and 4,096-token conditions, if confirmed feasible in the technical pilot; preserve the already completed
+recall-analysis outputs. Phoebe: independently reproduce selected human tables and sample AI list-level percentages.
+Deliverable: Additional-length AI data and reproduction checks; no unnecessary rerun of the verified human Week 11
+milestone.
+
+PAGE 3
+Week 12 | November 23–29 — Buffer and cleanup
+Both: address technical failures, audit the number of unique prompts and raw answers, and log deviations. Prioritize finishing
+both recall and recognition at 2,048 tokens if schedule pressure arises.
+Deliverable: Checkpoint summary of completed versus missing trials, locked analysis decisions, and dated project notes.
+December — analyze the results
+Week 13 | November 30–December 6 — Human and AI comparison
+Diya: finish five-space human recognition cross-validation using the specified 2025 recognition data; prepare paired human
+false recall/recognition results and AI list-level rates for the shared 51 lists. Phoebe: verify plotted numbers against source tables and
+draft the first interpretation.
+Deliverable: Five-space human comparison, human-versus-AI recall and recognition scatterplots, and results table.
+Week 14 | December 7–13 — Controls and length analysis
+Diya: compare lure false-YES rates with unrelated-foil false-YES rates; compare the 15-word and zero-word conditions at
+each length; report studied-word recognition, recall recovery, Unknown, and invalid responses separately. Phoebe: examine
+predetermined examples of lure errors, foil errors, omissions, and correctly retrieved words.
+Deliverable: Control-comparison figures, confusion matrix, document-length results, and short error-analysis notes.
+Week 15 | December 14–20 — Optional model connection
+If all core results are complete, Diya may compare frozen human-model predictions against AI list-level rates, then separately
+test an AI-fitted calibration on held-out lists. Phoebe will check that direct transfer and refitting are clearly labeled.
+Deliverable: Optional transfer table and limitations memo; no fitting on held-out outcomes.
+Week 16 | December 21–27 — Freeze and reproduce
+Both: regenerate the saved tables and figures, verify list counts and denominators, and document any departures from the
+frozen procedure. Decide whether any extension is worth doing after the core is finished.
+Deliverable: Reproducible release, results README, and dated notebook entry.
+January to fair season — writing and presentation
+Weeks 17–18 | January 4–17 — Paper, abstract, forms
+Diya: write methods and results from saved analysis outputs. Phoebe: write the DRM background, comparison with earlier
+research, and limitations. Both: confirm exact fair forms and deadlines with the adult sponsor.
+Deliverable: Full paper draft, abstract draft, source references, and verified forms/deadline checklist.
+Weeks 19–20 | January 18–31 — Poster and practice
+Both: build the poster around the five-space human comparison, the human–AI list-by-list results, and the foil/zero-word
+control or document-length result. Practice explaining why the AI task does not prove human-like memory.
+Deliverable: Poster, judge-question preparation, and final methods audit.
+February–May: Complete the fair submission and judging process according to current official instructions. The previous
+schedule lists various November, January, February, and March dates; these are not independently verified here and should not be
+treated as confirmed deadlines.
+
+PAGE 4
+Scoring and interpretation rules
+● Recall false-lure rate = 100 × valid full-list recall trials containing the missing critical lure / all valid full-list recall trials.
+● Recognition lure false-YES rate = 100 × Yes responses to the absent critical lure / all valid lure responses; valid
+Unknown responses stay in the denominator and are reported separately.
+● Record unrelated-foil false-YES rates and studied-word recognition separately. Never count an invalid response as
+No or as a correct result.
+● For uncertainty estimates and list-level correlations, treat the DRM list as the independent unit. Keep all filler
+versions and conditions from a list together when resampling.
+● A high human–AI correlation does not demonstrate a shared memory mechanism. Qwen may have seen published
+DRM examples during training; exact training exposure cannot be verified.
+● We will keep observed human percentages, held-out human-model predictions, and measured Qwen error
+percentages clearly labeled and separate.
+Items to confirm before the main run
+We will decide and record: (1) the exact unrelated-foil selection and matching rules; (2) treatment of multiword studied items;
+(3) whether fixed document lengths are measured before or after adding any special separators (working definition: document only);
+(4) model revision, decoding settings, and recognition response parsing; and (5) whether all three lengths are retained after the
+runtime pilot. These choices will be fixed before target results are inspected.

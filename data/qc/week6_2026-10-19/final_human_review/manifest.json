@@ -1,0 +1,83 @@
+{
+  "status": "PROPOSED",
+  "approval_status": "NOT APPROVED",
+  "scope": "Human-review recommendations only; no new candidate selection or threshold changes",
+  "scenario": "proposed_frequency_0.80_lexical_refinement",
+  "length_tolerance": 1,
+  "original_zipf_tolerance": 0.5,
+  "proposed_zipf_tolerance": 0.8,
+  "max_cosine_threshold": 0.2,
+  "mean_cosine_threshold": 0.1,
+  "seed": 20261019,
+  "effects": {
+    "UNCHANGED": 45,
+    "NEWLY FILLED": 3,
+    "CHANGED ASSIGNMENT": 3
+  },
+  "unique_pair_count": 54,
+  "unique_pair_recommendations": {
+    "MANUAL REVIEW": 27,
+    "ACCEPT": 20,
+    "REJECT": 7
+  },
+  "original_recommendations": {
+    "MANUAL REVIEW": 24,
+    "ACCEPT": 18,
+    "REJECT": 6
+  },
+  "proposed_recommendations": {
+    "MANUAL REVIEW": 26,
+    "ACCEPT": 19,
+    "REJECT": 6
+  },
+  "priority_pairs": [
+    {
+      "list": "High",
+      "foil": "lord",
+      "recommendation": "REJECT"
+    },
+    {
+      "list": "Long",
+      "foil": "hey",
+      "recommendation": "MANUAL REVIEW"
+    },
+    {
+      "list": "Man",
+      "foil": "okay",
+      "recommendation": "MANUAL REVIEW"
+    },
+    {
+      "list": "Pen",
+      "foil": "jay",
+      "recommendation": "REJECT"
+    },
+    {
+      "list": "Rough",
+      "foil": "filed",
+      "recommendation": "REJECT"
+    },
+    {
+      "list": "Spider",
+      "foil": "jumped",
+      "recommendation": "REJECT"
+    },
+    {
+      "list": "Wish",
+      "foil": "cent",
+      "recommendation": "REJECT"
+    }
+  ],
+  "input_sha256": {
+    "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+    "alternative_search_all_lists.csv": "0839672372ca4d403c638ea98a30ffa3a9486c4692c9b713c839fc64305ea7e9"
+  },
+  "lexical_policy_sha256": {
+    "foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+    "sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f"
+  },
+  "code_sha256": "3efd9d974098a4e5a3f24a2eb3bfaf5e98fc007f9d746369d76e159990929bf1",
+  "output_sha256": {
+    "comparison_all_51.csv": "f23ff90c417e19674d91ca882e4db719e453be2b97c55228f72230929e00abdc",
+    "pair_review_all_54.csv": "1f9ed5ffbef4c6a82309539d1c1b2d88466c5e641b6cd5c50fcbf64abb321e4b"
+  }
+}

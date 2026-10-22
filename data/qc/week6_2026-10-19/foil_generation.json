@@ -1,0 +1,431 @@
+{
+  "pool_rule": {
+    "source": "wordfreq 3.1.1 English large top 50000",
+    "ascii_letters_only": true,
+    "minimum_length": 3,
+    "maximum_length": 12,
+    "minimum_zipf": 3
+  },
+  "missing_embedding_words": [
+    "antifa",
+    "blockchain",
+    "blowjob",
+    "brexit",
+    "clit",
+    "cmon",
+    "covid",
+    "csgo",
+    "damnit",
+    "dickhead",
+    "dumbass",
+    "emoji",
+    "ethereum",
+    "fortnite",
+    "gamergate",
+    "gtfo",
+    "gunna",
+    "hahah",
+    "hahaha",
+    "hahahaha",
+    "idk",
+    "isil",
+    "lmao",
+    "nbsp",
+    "nsfw",
+    "ofcourse",
+    "oneplus",
+    "patreon",
+    "pornhub",
+    "prolly",
+    "pussies",
+    "selfie",
+    "selfies",
+    "shitting",
+    "shouldnt",
+    "smartwatch",
+    "tbh",
+    "titties",
+    "vape",
+    "vaping",
+    "youve"
+  ],
+  "screened_pairs": 111369,
+  "thresholds": {
+    "length_gap_max": 1,
+    "zipf_gap_max": 0.5,
+    "max_cosine": 0.2,
+    "mean_cosine": 0.1
+  },
+  "status": "PROPOSED",
+  "approval_status": "NOT APPROVED",
+  "seed": 20261019,
+  "assigned": 48,
+  "unassigned": [
+    "Health",
+    "Long",
+    "Man"
+  ],
+  "no_eligible_candidates": [
+    "Health",
+    "Long",
+    "Man"
+  ],
+  "counts": {
+    "Anger": {
+      "length_frequency_matches": 2384,
+      "vector_covered": 2383,
+      "eligible": 1086
+    },
+    "Beautiful": {
+      "length_frequency_matches": 288,
+      "vector_covered": 288,
+      "eligible": 8
+    },
+    "Bitter": {
+      "length_frequency_matches": 3685,
+      "vector_covered": 3681,
+      "eligible": 1883
+    },
+    "Black": {
+      "length_frequency_matches": 469,
+      "vector_covered": 469,
+      "eligible": 7
+    },
+    "Bread": {
+      "length_frequency_matches": 2128,
+      "vector_covered": 2127,
+      "eligible": 1257
+    },
+    "Butterfly": {
+      "length_frequency_matches": 4122,
+      "vector_covered": 4121,
+      "eligible": 2785
+    },
+    "Cabbage": {
+      "length_frequency_matches": 8705,
+      "vector_covered": 8688,
+      "eligible": 7019
+    },
+    "Car": {
+      "length_frequency_matches": 226,
+      "vector_covered": 226,
+      "eligible": 17
+    },
+    "Carpet": {
+      "length_frequency_matches": 3821,
+      "vector_covered": 3817,
+      "eligible": 1985
+    },
+    "Chair": {
+      "length_frequency_matches": 1688,
+      "vector_covered": 1687,
+      "eligible": 647
+    },
+    "Cold": {
+      "length_frequency_matches": 740,
+      "vector_covered": 740,
+      "eligible": 191
+    },
+    "Command": {
+      "length_frequency_matches": 1918,
+      "vector_covered": 1918,
+      "eligible": 177
+    },
+    "Cottage": {
+      "length_frequency_matches": 5113,
+      "vector_covered": 5108,
+      "eligible": 3056
+    },
+    "Cup": {
+      "length_frequency_matches": 330,
+      "vector_covered": 330,
+      "eligible": 80
+    },
+    "Doctor": {
+      "length_frequency_matches": 1449,
+      "vector_covered": 1449,
+      "eligible": 279
+    },
+    "Flag": {
+      "length_frequency_matches": 1325,
+      "vector_covered": 1322,
+      "eligible": 458
+    },
+    "Foot": {
+      "length_frequency_matches": 910,
+      "vector_covered": 910,
+      "eligible": 201
+    },
+    "Fruit": {
+      "length_frequency_matches": 1950,
+      "vector_covered": 1949,
+      "eligible": 1239
+    },
+    "Girl": {
+      "length_frequency_matches": 434,
+      "vector_covered": 434,
+      "eligible": 17
+    },
+    "Health": {
+      "length_frequency_matches": 455,
+      "vector_covered": 455,
+      "eligible": 0
+    },
+    "High": {
+      "length_frequency_matches": 230,
+      "vector_covered": 230,
+      "eligible": 1
+    },
+    "Justice": {
+      "length_frequency_matches": 1173,
+      "vector_covered": 1173,
+      "eligible": 65
+    },
+    "King": {
+      "length_frequency_matches": 604,
+      "vector_covered": 604,
+      "eligible": 96
+    },
+    "Lamp": {
+      "length_frequency_matches": 2594,
+      "vector_covered": 2589,
+      "eligible": 1495
+    },
+    "Lion": {
+      "length_frequency_matches": 2016,
+      "vector_covered": 2012,
+      "eligible": 1282
+    },
+    "Long": {
+      "length_frequency_matches": 204,
+      "vector_covered": 204,
+      "eligible": 0
+    },
+    "Man": {
+      "length_frequency_matches": 132,
+      "vector_covered": 132,
+      "eligible": 0
+    },
+    "Mountain": {
+      "length_frequency_matches": 1499,
+      "vector_covered": 1499,
+      "eligible": 406
+    },
+    "Music": {
+      "length_frequency_matches": 429,
+      "vector_covered": 429,
+      "eligible": 33
+    },
+    "Mutton": {
+      "length_frequency_matches": 5582,
+      "vector_covered": 5567,
+      "eligible": 4706
+    },
+    "Needle": {
+      "length_frequency_matches": 4958,
+      "vector_covered": 4952,
+      "eligible": 3364
+    },
+    "Pen": {
+      "length_frequency_matches": 849,
+      "vector_covered": 846,
+      "eligible": 464
+    },
+    "River": {
+      "length_frequency_matches": 1030,
+      "vector_covered": 1030,
+      "eligible": 193
+    },
+    "Rough": {
+      "length_frequency_matches": 2157,
+      "vector_covered": 2156,
+      "eligible": 859
+    },
+    "Shirt": {
+      "length_frequency_matches": 1808,
+      "vector_covered": 1807,
+      "eligible": 969
+    },
+    "Sleep": {
+      "length_frequency_matches": 1001,
+      "vector_covered": 1001,
+      "eligible": 111
+    },
+    "Slow": {
+      "length_frequency_matches": 935,
+      "vector_covered": 935,
+      "eligible": 260
+    },
+    "Smell": {
+      "length_frequency_matches": 2157,
+      "vector_covered": 2156,
+      "eligible": 958
+    },
+    "Smoke": {
+      "length_frequency_matches": 1725,
+      "vector_covered": 1724,
+      "eligible": 876
+    },
+    "Soft": {
+      "length_frequency_matches": 1179,
+      "vector_covered": 1177,
+      "eligible": 379
+    },
+    "Spider": {
+      "length_frequency_matches": 3506,
+      "vector_covered": 3502,
+      "eligible": 1647
+    },
+    "Stove": {
+      "length_frequency_matches": 5505,
+      "vector_covered": 5497,
+      "eligible": 4009
+    },
+    "Sweet": {
+      "length_frequency_matches": 1242,
+      "vector_covered": 1242,
+      "eligible": 209
+    },
+    "Swift": {
+      "length_frequency_matches": 3319,
+      "vector_covered": 3314,
+      "eligible": 1273
+    },
+    "Thief": {
+      "length_frequency_matches": 4567,
+      "vector_covered": 4561,
+      "eligible": 2912
+    },
+    "Trash": {
+      "length_frequency_matches": 2384,
+      "vector_covered": 2383,
+      "eligible": 1004
+    },
+    "Trouble": {
+      "length_frequency_matches": 1632,
+      "vector_covered": 1632,
+      "eligible": 107
+    },
+    "Whiskey": {
+      "length_frequency_matches": 6737,
+      "vector_covered": 6729,
+      "eligible": 4909
+    },
+    "Whistle": {
+      "length_frequency_matches": 5912,
+      "vector_covered": 5906,
+      "eligible": 3373
+    },
+    "Window": {
+      "length_frequency_matches": 1684,
+      "vector_covered": 1684,
+      "eligible": 300
+    },
+    "Wish": {
+      "length_frequency_matches": 594,
+      "vector_covered": 594,
+      "eligible": 10
+    }
+  },
+  "pool_size": 25941,
+  "vector_covered_pool": 25900,
+  "max_drm_cache_delta": 1.8177244431871742e-08,
+  "drm_cache_vectors_compared": 776,
+  "libraries": {
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "numpy": "1.26.4"
+  },
+  "vector_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+  "package_data_sha256": {
+    "ftfy-6.3.1.dist-info/METADATA": "83f67c6280377637c560b5e8802a00ba6ee512b0a1ea1dae5dff1e745b19d1df",
+    "langcodes-3.5.1.dist-info/METADATA": "c1e79a1eef9696524333265dabe4f15fc96d65c0fc71a358529e7ac7554e8af8",
+    "locate-1.1.1.dist-info/METADATA": "9f5e781fd06d10745fd5d25701c6f15f840cdd5e234c55c0ca7c6bc66ed1c503",
+    "msgpack-1.1.2.dist-info/METADATA": "856c42ca5c61ed8b440a0e8b10b3ffcc9557397a500ee223c10d9ff9945bf80b",
+    "regex-2026.1.15.dist-info/METADATA": "6de31b0cdd7d53d62c690678752310d8fc658cba1476186e3a5c121f3f889e24",
+    "wcwidth-0.9.2.dist-info/METADATA": "cce73426c72bcd655c08f6229262e5868bf69c1e9e10130119b275ebd200e2b8",
+    "wordfreq/data/_chinese_mapping.msgpack.gz": "26712429f9c2c76ad412e38d5cf5e510a7c78b681e9e81eb04043f36e0d0073e",
+    "wordfreq/data/jieba_zh.txt": "cb653136f9abb53fde1f2450429aa58b8710b9f3c06cc1e69f7749e9b5489b45",
+    "wordfreq/data/jieba_zh_orig.txt": "7197c3211ddd98962b036cdf40324d1ea2bfaa12bd028e68faa70111a88e12a8",
+    "wordfreq/data/large_ar.msgpack.gz": "aa12410764f1946f21d986a920c289c22accb069d9b287d71b61657005516eec",
+    "wordfreq/data/large_bn.msgpack.gz": "d10ed5ca1e61a6bf210324424ee25c53ff71175398833067d810ccc6c826d581",
+    "wordfreq/data/large_ca.msgpack.gz": "386451032613893f6a72ab8b6de52faef4aea1a61b8e089f6a1fb97092ed5b5b",
+    "wordfreq/data/large_cs.msgpack.gz": "3971d2ea15c0d0218fb31cdf4f109dfa4027d8f4ea52bd7b574a2b7678f1e60f",
+    "wordfreq/data/large_de.msgpack.gz": "8ef04d3f4a28fb48d800d25fa80a96d90a5f80c8496c9a453f99f887c6ad3c12",
+    "wordfreq/data/large_en.msgpack.gz": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+    "wordfreq/data/large_es.msgpack.gz": "14f326b4f68d517f9b8b99c1e26ef56a508d2dc8d0ee7a9e6e8732ddab1aa65e",
+    "wordfreq/data/large_fi.msgpack.gz": "98fb498142d5cb4ff47df65d6c4784dff4fa2fc6d191a0b26cf6341101922151",
+    "wordfreq/data/large_fr.msgpack.gz": "6f16cd80b9b66c5698ed002becea83ae30d0584c3205f1cf01714ad562c00c8b",
+    "wordfreq/data/large_he.msgpack.gz": "4b35ef0a8e6226e4f062d3220c9b2982f4c70a5c90f60864e16e7ed98bbfb3d9",
+    "wordfreq/data/large_it.msgpack.gz": "0b5500e425a50e0f1fefb256d9125e74f586ac6b2f2a6e41bc96634bd5613cc7",
+    "wordfreq/data/large_ja.msgpack.gz": "e6ab743b939c1802fc03791f1d58dee2861e822ceecdcdee3f0e05b863ef26d8",
+    "wordfreq/data/large_mk.msgpack.gz": "edec2769d3f093adc82da15c16177f29c29955dc2c2bcf6dc5393c2b6cb7a2c8",
+    "wordfreq/data/large_nb.msgpack.gz": "8ac61baa0d7619b2d7529dcab18b6ad32e5f8915a1bf8619fe25779a2ad8386f",
+    "wordfreq/data/large_nl.msgpack.gz": "cfdae01b2ccd5bc94be046645b6ba8682e65d6709beedf6ab98d7bdc5414d671",
+    "wordfreq/data/large_pl.msgpack.gz": "fac63e49c49ea2e39dd8a48152d7e54cec0920abbc59993088063ed5d9b528c2",
+    "wordfreq/data/large_pt.msgpack.gz": "7d764586bca6262f554d5fa77ad8e6841ef42534776e70558065140853660ce2",
+    "wordfreq/data/large_ru.msgpack.gz": "0440613cc765c14a20fb9483225f2fec4d85e66672809076bcec9b29119f9b43",
+    "wordfreq/data/large_sv.msgpack.gz": "16971de5b9c6731b0dc3647743f93357bd7ead336f783aa3f747db6855e36a90",
+    "wordfreq/data/large_uk.msgpack.gz": "0a7d525ef5b9d2c84cd3ccd1064b02eb6a07232e5d1e465df40cc00168fdaac2",
+    "wordfreq/data/large_zh.msgpack.gz": "e079d7aaff1cfb92874850cb3ffbc7b611af939d9d671c1cbda932d968467cdd",
+    "wordfreq/data/small_ar.msgpack.gz": "a132f33543885d96dab7255ae8a4e6eab0b89cb3f79b2c7240787181ee4785cc",
+    "wordfreq/data/small_bg.msgpack.gz": "b19e0a302b7c50439af94ed72b4e3d049b5233db9956add43f16922349fca359",
+    "wordfreq/data/small_bn.msgpack.gz": "5dd9f6f83be5389dcda4b037e96d6d7f659793c8a344d4a7531e903131534a31",
+    "wordfreq/data/small_ca.msgpack.gz": "13fa468e915d70f3b2991244f71fa5c160ab1d097d3f084546b8a7f15e8a5f03",
+    "wordfreq/data/small_cs.msgpack.gz": "213812b32ab2b2cdb626e5e1ced308d0d89e2990ae1eb5cf183c5e1f16d52940",
+    "wordfreq/data/small_da.msgpack.gz": "80db682ff7bb30e7c8fd3e5dac2b9fe8c12faa206c45438f1a799a048ab10d8b",
+    "wordfreq/data/small_de.msgpack.gz": "2115b5bb4adb671a3352555a480b9c2f5b03493e9f7e4047997361d62310017a",
+    "wordfreq/data/small_el.msgpack.gz": "9ec327293a1657eac51518d6506e387dda453b548e506f47ef6e720592c1d9c9",
+    "wordfreq/data/small_en.msgpack.gz": "f94a80cba6a3857b260d0666b5432bb7ea9b85315574dee9c306e87f61298247",
+    "wordfreq/data/small_es.msgpack.gz": "ff5853040f65bcc9cb3ed3721d1d09d4405389c1741ebbf529612220829ff5af",
+    "wordfreq/data/small_fa.msgpack.gz": "bfb503f6b0d6bdddce720ee8154faf1c79d8b0417e6c865643da3b17b7638057",
+    "wordfreq/data/small_fi.msgpack.gz": "7c33d07743908b9ae43347d96f60e4d1d30fa3529f59fdefcbf16441040183d7",
+    "wordfreq/data/small_fil.msgpack.gz": "e18224d2efa12c3ca6e8eaee76ec4eae0cf4c437988545e8e8dae36a1a7a940d",
+    "wordfreq/data/small_fr.msgpack.gz": "8fbbf619ff2e6ff5b3d99d41e69c105daf5795771ce8ef36529f210d571abe6e",
+    "wordfreq/data/small_he.msgpack.gz": "b68a4d94dbda037255c3992d4c3ae7250ac6a67aedcf90246afc020681a462e5",
+    "wordfreq/data/small_hi.msgpack.gz": "92ccbf70297d28e97af55a2a517b95c3d8b599e4cc943fb6d4612a3d44a86992",
+    "wordfreq/data/small_hu.msgpack.gz": "84130f74f9ea8f097bfb25d3778d03d26449dba255df7e60f42bbef463fdc582",
+    "wordfreq/data/small_id.msgpack.gz": "6fd891027cd6395b5c038c0e6402fa7e107ffd8973f862053246b897beb1bcd3",
+    "wordfreq/data/small_is.msgpack.gz": "2c4d79aa407c827278c145d394e4843c6ce3b7c7d56847fba548b9170def87a4",
+    "wordfreq/data/small_it.msgpack.gz": "07a4355d735d9cc864ce9fe679d94a13dee4cefa2495b6b013ecdb214b231c66",
+    "wordfreq/data/small_ja.msgpack.gz": "cb86d1b139615d650573ee66ada5f6cb61ff0825557943de9db46f5f3f0e71f9",
+    "wordfreq/data/small_ko.msgpack.gz": "01014287a9e779d232f965d054a9cb5eb10b0bc46ee464fbd42935a5df7c8319",
+    "wordfreq/data/small_lt.msgpack.gz": "36ea5906d64376a4ad1eef03b4d03f5f86b374a50018a1ac7b45dc49dd8f2044",
+    "wordfreq/data/small_lv.msgpack.gz": "fa1996db4bb977099205d4fb57aa9181f320573cab9ac477c89b90cf4a67c639",
+    "wordfreq/data/small_mk.msgpack.gz": "9960970cc6ea2323ba42c2c352542c39cfd892bee3d6f89b5ab0949fdc4ccd18",
+    "wordfreq/data/small_ms.msgpack.gz": "dca0d42e666ae1998b74685963570d35407fb3d7c4a4796b21b3cd33954ffc1a",
+    "wordfreq/data/small_nb.msgpack.gz": "f979e2d16f41758572ce8c3992047f015cbef65c012702a86e7c416ab8d83659",
+    "wordfreq/data/small_nl.msgpack.gz": "ae0d64f10e9d11898b2b9481c0b20698ec40c79b8025edfdd70856bd593ad4b0",
+    "wordfreq/data/small_pl.msgpack.gz": "95691a55cc2afe0719c11f187fe55a8956bef0654ec476e945af3c495b4aa285",
+    "wordfreq/data/small_pt.msgpack.gz": "fe4e551f6da739583d66cd5ef4fca28a1ccfa2ae5a53a5cbf48aa73dd7c91e0c",
+    "wordfreq/data/small_ro.msgpack.gz": "c17fe82952ed209bb45b95c56cb5c7f077ca921a84578c3807d48ddc1dd842e2",
+    "wordfreq/data/small_ru.msgpack.gz": "ddb45281a609f8c5c4bf3ece7b045c540f76fe36bb438a108e2a45c6f593a078",
+    "wordfreq/data/small_sh.msgpack.gz": "aea3996335662bd8101383ba69d49123f7b5bc82d7f907f69f477d040bf74d89",
+    "wordfreq/data/small_sk.msgpack.gz": "ed772a1d7efd8125d025b2ee21736cfcf186847e059ada62ea3fd7ecf4437a71",
+    "wordfreq/data/small_sl.msgpack.gz": "68fa0bfb6c083e90cef397435832fd744f7e7a6b90e60319ab969fb266124ae1",
+    "wordfreq/data/small_sv.msgpack.gz": "a7c52a3d3576db1b7d4280be47aafccabdc70f9a56c5a40bc94b9139e271adf6",
+    "wordfreq/data/small_ta.msgpack.gz": "68ed68a8bd703e1aafe8c0adc3827dada57eb3226837dabf26716187fb796547",
+    "wordfreq/data/small_tr.msgpack.gz": "10980704ee3ac5b52f226579251905412a04ead57092a12182dd0b8be6a765df",
+    "wordfreq/data/small_uk.msgpack.gz": "c8cc895dd13da4a905d268d96382f2675f49fed770e89804c4f8f114a2564dec",
+    "wordfreq/data/small_ur.msgpack.gz": "2587f23e5974e940e4dbeff64e9d3c918b5bd81b5089020cb6803f3c09626ac6",
+    "wordfreq/data/small_vi.msgpack.gz": "bde76e2846f38fc8f4ad5112493d524c0c7f5e5545072b4de773d0a83159f15f",
+    "wordfreq/data/small_zh.msgpack.gz": "441ce2e01370185606f0e3c5da47f64887981758b0f65ae511c0a5927b1ab359",
+    "wordfreq-3.1.1.dist-info/METADATA": "fab1698966706a4b5fbfc9e50f7b4eafd96d78b21f75d491235b477bc26081e1"
+  },
+  "dependencies": {
+    "ftfy": "6.3.1",
+    "wordfreq": "3.1.1",
+    "wcwidth": "0.9.2",
+    "regex": "2026.1.15",
+    "msgpack": "1.1.2",
+    "locate": "1.1.1",
+    "langcodes": "3.5.1"
+  },
+  "output_sha256": {
+    "foil_candidate_pool.json": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "foil_screening.csv.gz": "e32d673aa305de3b00ec9dd336ea8c1829f737a93750c656a0541141a10b28d5",
+    "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+    "proposed_foil_vectors.npz": "ec21abf2b274cefc39790bb42150a1867c12d8bb5e06fac7eb14e7aa2d2f7ed9"
+  },
+  "lexical_exclusions_sha256": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+  "code_sha256": "dde06d84ef0fb7a9736043bc4efb34576e33e81425d7ae385539a8d204a95b36"
+}

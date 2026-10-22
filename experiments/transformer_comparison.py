@@ -1,6 +1,13 @@
-"""Reserved entry point for the behavioral Qwen DRM experiment.
+"""Exploratory transformer/LLM behavioral false-memory experiment.
 
-The milestone-1 protocol is in docs/transformer_protocol.md. This exploratory
-extension is separate from DistilBERT similarity embeddings and cannot replace
-or tune the primary human-memory analysis. It remains unimplemented.
+This possible extension compares model behavior with human DRM false memory.
+It is separate from transformer embeddings as a similarity representation and
+cannot replace or tune the primary human-memory analysis. Response collection
+is unimplemented.
+
+Document preparation now delegates to the fail-closed data-only gate below.
+It needs supplied filler/placement, tokenizer, prompt templates and capacity
+settings; response collection remains unimplemented. Importing it loads no model.
 """
+
+from tools.prepare_transformer_documents import prepare_batch as prepare_documents

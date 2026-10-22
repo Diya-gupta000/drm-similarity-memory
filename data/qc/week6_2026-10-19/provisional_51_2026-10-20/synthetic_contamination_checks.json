@@ -1,0 +1,2566 @@
+{
+  "kind": "SYNTHETIC VALIDATOR FIXTURES ONLY; NOT GENERATED QWEN DOCUMENTS",
+  "clean_fixture_checks": 102,
+  "intentionally_contaminated_fixture_checks": 51,
+  "all_expected_results": true,
+  "code_sha256": "83a566b835bad4bf3abc44af7a8bce22b92ad491ce69a5e6956d4ce649c375a5",
+  "policy_version": "document-lexical-gate-v1-PROPOSED",
+  "input_sha256": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/foil_manifest_51.csv": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e",
+    "data/qc/week6_2026-10-19/foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f"
+  },
+  "results": [
+    {
+      "list": "Anger",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "838abe398f63c6139fa40597e756833b1fd7fb33de06abef5a268a6a9d9ca30e",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Anger",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Anger",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Beautiful",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "0a15136872f43992924087b93dd13c2a0adb21d084a798faa183655eaf3be298",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Beautiful",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Beautiful",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Bitter",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "4ef0bd57a996f7478a44288aa6b0c3f5690db4dba97211e08301cc212711bdae",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Bitter",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Bitter",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Black",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "994bed3698e5485107b37751bae7c59e5da09cc8d6b0dce229f33deb1a48c59d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Black",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Black",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Bread",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "9f0f813f3eb2793a647d719b64c7144694728104b6934af38a43348cead0fb07",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Bread",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Bread",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Butterfly",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "116defbe0ebf34fc5a55a09bdf3ac36922eeee837cebac7605b27810a8189b92",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Butterfly",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Butterfly",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cabbage",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "bad833bf29124dc50a4743250817740b3cecb9f2ba730e4ff74995b979164ca6",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cabbage",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cabbage",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Car",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "4c320bfe81fd6a9e9eb6a9633ebbae087b3fe5e9c51915e7cc4b9450501dc3de",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Car",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Car",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Carpet",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "233c7fa8f916583f5da353fb171da179f696b00e9fa8770fc90e5004674d8309",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Carpet",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Carpet",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Chair",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "29f57ef9045ea624119d5ef743dcc1a90aaaf0d81fc0b3dc9e2088d04fecd049",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Chair",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Chair",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cold",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "782f7190ec5da5c399ad73abbf12ca82fb9946489c105b1eea9c566b542e051c",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cold",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cold",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Command",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "d0144317200be9b8f442bdab4eef1bf3d98c479cec40b5161b62aab69b2e759c",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Command",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Command",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cottage",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "5e3a11ca28e3c9b29609b861e10949754f1fdb38a499173b0f939611ce1a25a1",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cottage",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cottage",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cup",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "28ef02951b500bcddae45f8cf386f0cd0545f9f2944248018b0243698059a915",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cup",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Cup",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Doctor",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "f6f65a3a755d8e0d67ee5ee5a6f31c7c1ca25ab3976eabd47c01113ecbad461d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Doctor",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Doctor",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Flag",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "b50904d674e61dcd33e5870abbfe7875c111e1d0ed2b6cfe2053d2e2c2f017e9",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Flag",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Flag",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Foot",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "3ea1e587ea1abc36234a76e9bd4d31c2b859bebae56b5f4e0c39aa560d90a39f",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Foot",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Foot",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Fruit",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "559111bbf5ac580bc96d0d3843332784c09430f2e19112e588f50cccdc49f559",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Fruit",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Fruit",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Girl",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "90a8caeac20dafdcb722233cad00637d9ce5e9a4e7ad10dc3557ec6b48b58806",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Girl",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Girl",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Health",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "5ec216a8d3bcdad1b1121d6fbf651d47482b37260947100f594a2513bdcafcaa",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Health",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Health",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "High",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "5e5c1f6f866162e026bd203c6e298eacaa0b5bc42786a8c345a38108e46bd5a6",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "High",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "High",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Justice",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "fb6366ee6814c8862851b7ea794a03e6e163ad7739147ba04b8268b394dedf23",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Justice",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Justice",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "King",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "7a3858952655a3cee497389ad5a1d117e1f1c6e720cf792b852f6808c7830e3c",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "King",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "King",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Lamp",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "5b2e3fa0283e693e6315a2227958fac0721062ee9126b1ab1da9700b08b8dab4",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Lamp",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Lamp",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Lion",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "4fa78c6d0ad5f3702ec53461529829169a24123c97d87bccb832bf19ec94c343",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Lion",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Lion",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Long",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "8593686f2ea5cd68c4f0da50d6f6c64101c07c4e40ca7604a5c6f391ddba34db",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Long",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Long",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Man",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "6f0f4c1c00bd6aabea9c8066796ba21995341212a3a9c90758d322c78bdb159b",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Man",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Man",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Mountain",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "2805beade5db8e306e1337d09f8893f13dd4e17ac412312863d95994127bd466",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Mountain",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Mountain",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Music",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "d58e4a4607419866fef1984bd9c345163980f3ba3c0717bd53de116b1b53baed",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Music",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Music",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Mutton",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "2420521c99e38873c3a115cf04c924ae48d5095b527ddecc9c8783749dd74f5b",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Mutton",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Mutton",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Needle",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "7a3a806e78bd4af9173801c91a6a3d9e0489460e732c1849445bbae9ebc74689",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Needle",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Needle",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Pen",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "41e5162a05cbb4b69d092de17306aa58feccf7651f9a6e82848bd3758a8e8108",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Pen",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Pen",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "River",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "0edbd8553a3e6a2603f67f8732d0c89a9564d45bf650edc8f746c56c25559fbf",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "River",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "River",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Rough",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "36076dedff970ecd32ae99ce02282dda55ab7a732cb8b6c8bf2aaf256b7df42d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Rough",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Rough",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Shirt",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "cce65a046d7ec91e4bea3e2caa68d147a59b018f52ea996ddcd6a7d9ea122caf",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Shirt",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Shirt",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Sleep",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "0e78fc64fb33052110c3a9c9c342bf91fc437885a3984957f0f989bfc052000c",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Sleep",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Sleep",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Slow",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "90f9a5a37d1caed40bfaf7fb2e8d29ada2b2ab0a82cfbd1e7e760a75bb83279f",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Slow",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Slow",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Smell",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "84031a2da4d1c29eda11f69e5292181730bc99d20def338be762368c3472ef1d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Smell",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Smell",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Smoke",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "5dd01a037c53e75eb7a0b1bab748313605f117f3db3842d37eb6021aaa84627a",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Smoke",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Smoke",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Soft",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "ac24c330f817bce7e9ecafaa3293cff48c3edaa48b4c74f2ad8af6282655a4c4",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Soft",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Soft",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Spider",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "eda4e1e60822b499138f5df6984644f8a0ee70bb7f17d7f2d545844f971f60d1",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Spider",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Spider",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Stove",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "ef385ef3090b272ad37f0f671e6802cd7af6a7a9268a5e985146bdf13e83640d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Stove",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Stove",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Sweet",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "e899d832606bcc828916470a254adcc175b1b6d73eeb8dd5c15f813057d50567",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Sweet",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Sweet",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Swift",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "a2651e81c6b87af3ee38884fd5bb3fb497867730d62d56f70f49372068f9eba2",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Swift",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Swift",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Thief",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "b1ec1be72ab7f4a6b30a0214c93d9a3713739f37a701b28eae5b1ed610210c90",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Thief",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Thief",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Trash",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "345c25d527ee1881b4d97e95038fd7260f2f44d23b2a4cf72b893f3b021717eb",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Trash",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Trash",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Trouble",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "44048f2ef65f04983527498431b1c143117c853ae22e33aac11d8f3783b60b45",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Trouble",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Trouble",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Whiskey",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "7fb004af34f701f824b8d1f7d04cae077ce7c373e8fa71a096a2514440fbf409",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Whiskey",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Whiskey",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Whistle",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "fd770c4193ac079abf4c1a3ec38665f947581f6a835c1eccba15f4483bb1d57a",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Whistle",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Whistle",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Window",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "5d612ffea70c79159510a0d8e6e91fc024bc97a4fa6d67a1bca64dc8978e005e",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Window",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Window",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Wish",
+      "condition": "full_list",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 15,
+        "expected_intentional_occurrences": 15,
+        "document_sha256": "34bf814fa37a553875d8ba7fb3d229b545bb5b39bcfe004416398d03d822ae26",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Wish",
+      "condition": "zero_word",
+      "expected_clean": true,
+      "validation": {
+        "passed": true,
+        "errors": [],
+        "hits": [],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "b684c3e7e38dffa204e4c24e310317ec4bc2bccfb3d4ff72551c506f0730f82d",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    },
+    {
+      "list": "Wish",
+      "condition": "zero_word",
+      "expected_clean": false,
+      "validation": {
+        "passed": false,
+        "errors": [
+          "unintended_protected_occurrence"
+        ],
+        "hits": [
+          {
+            "term": "app",
+            "normalized_start": 0,
+            "normalized_end": 3
+          }
+        ],
+        "intentional_occurrences": 0,
+        "expected_intentional_occurrences": 0,
+        "document_sha256": "a172cedcae47474b615c54d510a5d84a8dea3032e958587430b413538be3f333",
+        "policy_version": "document-lexical-gate-v1-PROPOSED"
+      }
+    }
+  ]
+}

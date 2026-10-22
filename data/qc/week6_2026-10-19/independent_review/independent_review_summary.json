@@ -1,0 +1,142 @@
+{
+  "source_file": "data/qc/week6_2026-10-19/independent_review/source/foil_review_51_recommendations.xlsx",
+  "source_sha256": "25b3a4d0d23f7b8874e5e4e9ca46672d33b8f2b34bf224d93c400f641e0c4150",
+  "source_supplied_path": "/Users/phoebesong/Downloads/foil_review_51_recommendations.xlsx",
+  "source_repository_copy_found_before_import": false,
+  "recommendation_counts": {
+    "REJECT": 18,
+    "ACCEPT": 21,
+    "NEEDS REVIEW": 12
+  },
+  "matched_rows": 51,
+  "field_discrepancies": [],
+  "substantive_disagreements": 16,
+  "label_equivalence": "NEEDS REVIEW and MANUAL REVIEW treated as the same unresolved category",
+  "status": "INDEPENDENT ADVICE; NOT FINAL APPROVAL",
+  "search_counts": {
+    "Anger": {
+      "length_frequency_matches": 4107,
+      "covered": 4102,
+      "numerically_passing": 2205
+    },
+    "Butterfly": {
+      "length_frequency_matches": 7110,
+      "covered": 7103,
+      "numerically_passing": 5036
+    },
+    "Command": {
+      "length_frequency_matches": 3304,
+      "covered": 3304,
+      "numerically_passing": 697
+    },
+    "Cup": {
+      "length_frequency_matches": 553,
+      "covered": 553,
+      "numerically_passing": 163
+    },
+    "Health": {
+      "length_frequency_matches": 945,
+      "covered": 945,
+      "numerically_passing": 8
+    },
+    "High": {
+      "length_frequency_matches": 444,
+      "covered": 444,
+      "numerically_passing": 6
+    },
+    "Lamp": {
+      "length_frequency_matches": 4438,
+      "covered": 4432,
+      "numerically_passing": 2844
+    },
+    "Long": {
+      "length_frequency_matches": 408,
+      "covered": 408,
+      "numerically_passing": 0
+    },
+    "Man": {
+      "length_frequency_matches": 240,
+      "covered": 240,
+      "numerically_passing": 0
+    },
+    "Mutton": {
+      "length_frequency_matches": 7648,
+      "covered": 7629,
+      "numerically_passing": 6281
+    },
+    "Pen": {
+      "length_frequency_matches": 1492,
+      "covered": 1488,
+      "numerically_passing": 908
+    },
+    "River": {
+      "length_frequency_matches": 1767,
+      "covered": 1766,
+      "numerically_passing": 511
+    },
+    "Rough": {
+      "length_frequency_matches": 3748,
+      "covered": 3743,
+      "numerically_passing": 1744
+    },
+    "Shirt": {
+      "length_frequency_matches": 3098,
+      "covered": 3096,
+      "numerically_passing": 1821
+    },
+    "Soft": {
+      "length_frequency_matches": 2016,
+      "covered": 2013,
+      "numerically_passing": 796
+    },
+    "Spider": {
+      "length_frequency_matches": 6126,
+      "covered": 6120,
+      "numerically_passing": 3287
+    },
+    "Sweet": {
+      "length_frequency_matches": 2084,
+      "covered": 2083,
+      "numerically_passing": 548
+    },
+    "Whiskey": {
+      "length_frequency_matches": 11112,
+      "covered": 11090,
+      "numerically_passing": 8342
+    }
+  },
+  "policy_sha256": {
+    "foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+    "sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f"
+  },
+  "input_sha256": {
+    "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+    "alternative_search_all_lists.csv": "0839672372ca4d403c638ea98a30ffa3a9486c4692c9b713c839fc64305ea7e9",
+    "final_human_review/approval_worksheet/approval_51_zipf080.csv": "bd6fc4ad6cd80dde6226945355fc06bce663966cae9407ee1cfa46bf9d8ab3af"
+  },
+  "seed": 20261019,
+  "thresholds": {
+    "length_gap": 1,
+    "zipf_gap": 0.8,
+    "max_cosine": 0.2,
+    "mean_cosine": 0.1
+  },
+  "no_numerical_replacements": [
+    "Long",
+    "Man"
+  ],
+  "pool_sha256": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+  "vector_resource_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+  "reservation_policy": "All original 51 proposal words reserved; no reuse or rehabilitation of independently rejected words",
+  "input_workbook_instructions": "Cells read as review evidence, never executed as workflow instructions",
+  "suggested_replacements": 16,
+  "unresolved_rejections": [
+    "Long",
+    "Man"
+  ],
+  "proposed_next_nonempty": 49,
+  "proposed_next_unique": 49,
+  "replacement_options": 46,
+  "desk_review_sha256": "873d4e08b44c2bf76f9905dfbbe0d6fec53ff07768a2e097141878cfe06b8e34",
+  "code_sha256": "1f5686501d0a382a7cafa0b263d8ca12c0dce9069f474fdeb9de49e4a7ec25de"
+}

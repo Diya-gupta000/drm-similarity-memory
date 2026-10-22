@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "artifacts_compared": 15,
+  "byte_identical": true,
+  "sha256_before": {
+    "foil_pos_audit_51.csv": "f99b5867653615270ec760c9453c58bd080e12c45961b13c9f6722c716b1bc76",
+    "long_all_numerical_candidates.json": "b98d2b10446eac95d65a655bae618a5b248f89e9c3695bc544f076f21c7da8fa",
+    "noun_candidate_counts.json": "a8f3f6ce35c2fcb2d01f620a19c162db250d478537112215fcab38592f715a02",
+    "noun_manifest_data.json": "340e0c79666725ab6846b49acd6681293b264d4b82bf57da45f865c741ca0ca3",
+    "noun_replacement_review.md": "4611b6a34cef718fd1294e02b1c7340dad2c80588180f7bb43660fcd7bb7e042",
+    "pos_audit_data.json": "d5f4ef231d3a3b7f54809129a2c3f1964c2f091a38a8583bdb886bf0cf40d13a",
+    "preservation_baseline.json": "81b18a835ad434c6261e3872ccc743f6d8a7f039b725c3ac7551e1d0d5be4e42",
+    "proposed_noun_only_51.csv": "c6e922938f6342a20de4c14fae7c14b6c460a5ef7a60cebd5d757b4bd06230a1",
+    "provenance.json": "eef2649763df5d34d601e89fc21c25a493e5c253726c14ae5fd57d5d1631d603",
+    "replacement_alternatives.json": "984ff748f83a063cec30d2c559ce37ed6ec9002f408f86f083276666b10ada69",
+    "reviewer_decisions.json": "a4fb59a8c81954e8fce9f44006c9381c5e2bd4c957472bfcf9119cd664da4d88",
+    "scientific_approval_sheet.md": "ac6910ff19490c16bbb7f9852779686fbd1735d99cac0ff63c8394aaa430d4fd",
+    "selected_screening.json": "8599d6f87b44ffe7503295833fb506832a60f4d3c6c7103132c1525ddf8037b6",
+    "summary.json": "e3ccebab9c6c93e7b588d33061e647d991dd417e6e2e922cc764c2d9c6a35d3d",
+    "wordnet_original_senses.json": "834933a56e435c3fa9c8c7a465f5c0fdb5e3bee7eb04e0c99ac0f017113aefe9"
+  },
+  "sha256_after": {
+    "foil_pos_audit_51.csv": "f99b5867653615270ec760c9453c58bd080e12c45961b13c9f6722c716b1bc76",
+    "long_all_numerical_candidates.json": "b98d2b10446eac95d65a655bae618a5b248f89e9c3695bc544f076f21c7da8fa",
+    "noun_candidate_counts.json": "a8f3f6ce35c2fcb2d01f620a19c162db250d478537112215fcab38592f715a02",
+    "noun_manifest_data.json": "340e0c79666725ab6846b49acd6681293b264d4b82bf57da45f865c741ca0ca3",
+    "noun_replacement_review.md": "4611b6a34cef718fd1294e02b1c7340dad2c80588180f7bb43660fcd7bb7e042",
+    "pos_audit_data.json": "d5f4ef231d3a3b7f54809129a2c3f1964c2f091a38a8583bdb886bf0cf40d13a",
+    "preservation_baseline.json": "81b18a835ad434c6261e3872ccc743f6d8a7f039b725c3ac7551e1d0d5be4e42",
+    "proposed_noun_only_51.csv": "c6e922938f6342a20de4c14fae7c14b6c460a5ef7a60cebd5d757b4bd06230a1",
+    "provenance.json": "eef2649763df5d34d601e89fc21c25a493e5c253726c14ae5fd57d5d1631d603",
+    "replacement_alternatives.json": "984ff748f83a063cec30d2c559ce37ed6ec9002f408f86f083276666b10ada69",
+    "reviewer_decisions.json": "a4fb59a8c81954e8fce9f44006c9381c5e2bd4c957472bfcf9119cd664da4d88",
+    "scientific_approval_sheet.md": "ac6910ff19490c16bbb7f9852779686fbd1735d99cac0ff63c8394aaa430d4fd",
+    "selected_screening.json": "8599d6f87b44ffe7503295833fb506832a60f4d3c6c7103132c1525ddf8037b6",
+    "summary.json": "e3ccebab9c6c93e7b588d33061e647d991dd417e6e2e922cc764c2d9c6a35d3d",
+    "wordnet_original_senses.json": "834933a56e435c3fa9c8c7a465f5c0fdb5e3bee7eb04e0c99ac0f017113aefe9"
+  },
+  "method": "Repeat preparation, ArtifactTool CSV publication and narrative generation; no Qwen calls.",
+  "preservation_guard": "Every frozen/source file in preservation_baseline.json rechecked in preparation."
+}

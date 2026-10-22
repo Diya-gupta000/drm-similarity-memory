@@ -1,0 +1,58 @@
+{
+  "files": {
+    "numerical_candidates_all51.json": {
+      "before": "c3a821289e513ca7a7c013617fba7f9ab6dd06777ca83f2fb7a094b052d7f3e1",
+      "after": "c3a821289e513ca7a7c013617fba7f9ab6dd06777ca83f2fb7a094b052d7f3e1"
+    },
+    "long_man_sensitivity.json": {
+      "before": "884e20c897f5f7afd619221d7ad9b20267478a44d14e33beb7ecaeb895261ec6",
+      "after": "884e20c897f5f7afd619221d7ad9b20267478a44d14e33beb7ecaeb895261ec6"
+    },
+    "long_man_constraint_counts.json": {
+      "before": "15a9f225ac73faa051b757ff4c00d22b339755b4229014d92ecfdaa793cafc19",
+      "after": "15a9f225ac73faa051b757ff4c00d22b339755b4229014d92ecfdaa793cafc19"
+    },
+    "vectors.npz": {
+      "before": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab",
+      "after": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab"
+    },
+    "adjudications_all51.json": {
+      "before": "02e3ce7d3b4f7b37ee5eaebc41d79e0ebbc329014add2ecb58cd6f4e5219a762",
+      "after": "02e3ce7d3b4f7b37ee5eaebc41d79e0ebbc329014add2ecb58cd6f4e5219a762"
+    },
+    "replacement_reviews_all46.json": {
+      "before": "af1fa05c19c2f93dc18d31b84b1e293b8748437b28b9c70f00353356e0ac966d",
+      "after": "af1fa05c19c2f93dc18d31b84b1e293b8748437b28b9c70f00353356e0ac966d"
+    },
+    "selected_screening.json": {
+      "before": "25a265115f7f51826a5496de740949e4786bea017741ad58171933b4dc124fdb",
+      "after": "25a265115f7f51826a5496de740949e4786bea017741ad58171933b4dc124fdb"
+    },
+    "manifest_data.json": {
+      "before": "765c794bc220f36c2879106b73761ad3c18af48ba04a1e7e59e657e6379131de",
+      "after": "765c794bc220f36c2879106b73761ad3c18af48ba04a1e7e59e657e6379131de"
+    },
+    "matching_options.json": {
+      "before": "0b578463ee48d6debae1240d123b45ddb8bdd3e97a95393ea3246ec44ef0e4d4",
+      "after": "0b578463ee48d6debae1240d123b45ddb8bdd3e97a95393ea3246ec44ef0e4d4"
+    },
+    "global_reassignment_sensitivity.json": {
+      "before": "6425bdf70c0c3f594a27f06a0a4b8bc0e767abc041676615226c5d354e825fe7",
+      "after": "6425bdf70c0c3f594a27f06a0a4b8bc0e767abc041676615226c5d354e825fe7"
+    },
+    "sensitivity_content_shortlist.json": {
+      "before": "930a7e399874d0cdad8d9ec6f6e1fda097fdb238461c9a5dc574ef5c7b291a1c",
+      "after": "930a7e399874d0cdad8d9ec6f6e1fda097fdb238461c9a5dc574ef5c7b291a1c"
+    },
+    "summary.json": {
+      "before": "607c5aaff0fcbb8319cee4b00635c7e083e53322aa8f1a2dc62d47f0043bc12d",
+      "after": "607c5aaff0fcbb8319cee4b00635c7e083e53322aa8f1a2dc62d47f0043bc12d"
+    },
+    "README.md": {
+      "before": "9a46271aaf92fbe7f043b0e49da485e30c8b799b7fc858db15ac1a7e985da31d",
+      "after": "9a46271aaf92fbe7f043b0e49da485e30c8b799b7fc858db15ac1a7e985da31d"
+    }
+  },
+  "all_equal": true,
+  "scope": "Full GloVe search + desk adjudication + matching regenerated; CSV independently compared with authored typed matrix in focused tests. No model outcomes used."
+}

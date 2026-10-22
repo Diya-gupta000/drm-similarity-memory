@@ -1,5 +1,11 @@
 # Behavioral Qwen DRM protocol
 
+## Week 6 release addendum — 2026-10-21
+
+The 51 unrelated foils, numerical/lexical rules and intended-POS matching have now received joint scientific approval. Both reviewers confirmed the revised schedule, all nine protocol counts agree, and the final manifest is frozen at `data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json` with a checksum receipt and 99 passing release tests. The fixed-tokenizer evidence uses checkpoint revision `7ae557604adf67be50417f59c2c2f167def9a775`; the inference runtime, final settings and actual-stimulus dry run are still Week 7 preparation. The milestone-1 “foil unresolved” status below is historical; the other outstanding choices are not silently approved. Use `tools/verify_week6_release.py` for portable verification and the dated submission README for the resource-dependent historical checks.
+
+## Preserved milestone-1 protocol
+
 Status: milestone-1 specification only. No prompts have been finalized, no
 experimental pipeline is implemented, and no Qwen responses have been
 collected. This document is authoritative for the planned behavioral-LLM

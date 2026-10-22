@@ -1,0 +1,32 @@
+[
+  {
+    "path": "data/qc/week6_2026-10-19/foil_screening.csv.gz",
+    "bytes": 19858579,
+    "sha256": "e32d673aa305de3b00ec9dd336ea8c1829f737a93750c656a0541141a10b28d5",
+    "reason": "Regenerable bulk screening/vector cache"
+  },
+  {
+    "path": "data/qc/week6_2026-10-19/final_resolution_2026-10-20/numerical_candidates_all51.json",
+    "bytes": 186497914,
+    "sha256": "c3a821289e513ca7a7c013617fba7f9ab6dd06777ca83f2fb7a094b052d7f3e1",
+    "reason": "Regenerable bulk screening/vector cache"
+  },
+  {
+    "path": "data/qc/week6_2026-10-19/final_resolution_2026-10-20/vectors.npz",
+    "bytes": 49072052,
+    "sha256": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab",
+    "reason": "Regenerable bulk screening/vector cache"
+  },
+  {
+    "path": "data/qc/week6_2026-10-19/independent_review/updated_51_foil_review.xlsx.inspect.ndjson",
+    "bytes": 946319,
+    "sha256": "2c9513bfcd9f4e9222d6bd23dddc02f4b6e49cb1eb465b078075cb51b16bd0f2",
+    "reason": "Temporary spreadsheet inspection dump"
+  },
+  {
+    "path": "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/approval_comparison_51.xlsx.inspect.ndjson",
+    "bytes": 402352,
+    "sha256": "74bdeb2b9809b9afff197c658183ead66630ba57052c66f53bedc7f641afae0c",
+    "reason": "Temporary spreadsheet inspection dump"
+  }
+]

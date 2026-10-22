@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "artifacts_compared": 14,
+  "byte_identical": true,
+  "sha256_before": {
+    "ambiguous_lure_recommendations.json": "ecb514a89c57717cf5fee1076e7752164a17dee4a4c4b917605890006682607f",
+    "final_human_review.md": "824551244478c9b2653774ceef6a8caecb41e432e7b3e0ae83c861236b5a36eb",
+    "final_manifest_data.json": "23a3f96cf2ef2fed8496ad219310da325d744b990cddae3717dbe98d68174efa",
+    "final_pos_matched_51_proposed.csv": "c01a432b74ae104115ffa82124446fd3100fac4676e3dfb7f76e5193f2c30edb",
+    "final_scientific_decisions.md": "9403ec1cd89368c13efe8f27022846670504cbfe19099fb31515d38efeea5267",
+    "global_matching_certificate.json": "d81971b231b04778c3255013f3d58b65e58e0a6c82a1d3f97fc301f024967038",
+    "independent_flagged20_review.json": "21abf89bef45bfa64e36b3adca602611fdce0ededa35f5062e8209337274742f",
+    "long_current_rules.json": "ec55f45bdac21ba5bbaee9163b348162959aa7074d47ac2122851ef3718dff27",
+    "long_frequency_sensitivity_NOT_ADOPTED.json": "cdb3872789677e1b6a35b19588f660563b39127e218afcb9409579cec3cba925",
+    "long_search_provenance.json": "30105c659c8e6c0fa5d0b4adf4c7c75dae18b9168c3ce9811fe3d3ebf4d25048",
+    "preservation_baseline.json": "12be9c64b5242cbb242781cb4635de22265a1e460867121c55cb36a83f3c2bdc",
+    "provenance.json": "a2c355c85d903947a97bd6ab804d620d68e664672a8073a128c9865c1b913e03",
+    "selected_screening.json": "62057084b46073c94a1e400da3570f66b3d397267072b013731433ee6aca712a",
+    "summary.json": "13073d2e4f99071d37762a9806f6c370ab337e5e28c3e635a2ae68689648a4a7"
+  },
+  "sha256_after": {
+    "ambiguous_lure_recommendations.json": "ecb514a89c57717cf5fee1076e7752164a17dee4a4c4b917605890006682607f",
+    "final_human_review.md": "824551244478c9b2653774ceef6a8caecb41e432e7b3e0ae83c861236b5a36eb",
+    "final_manifest_data.json": "23a3f96cf2ef2fed8496ad219310da325d744b990cddae3717dbe98d68174efa",
+    "final_pos_matched_51_proposed.csv": "c01a432b74ae104115ffa82124446fd3100fac4676e3dfb7f76e5193f2c30edb",
+    "final_scientific_decisions.md": "9403ec1cd89368c13efe8f27022846670504cbfe19099fb31515d38efeea5267",
+    "global_matching_certificate.json": "d81971b231b04778c3255013f3d58b65e58e0a6c82a1d3f97fc301f024967038",
+    "independent_flagged20_review.json": "21abf89bef45bfa64e36b3adca602611fdce0ededa35f5062e8209337274742f",
+    "long_current_rules.json": "ec55f45bdac21ba5bbaee9163b348162959aa7074d47ac2122851ef3718dff27",
+    "long_frequency_sensitivity_NOT_ADOPTED.json": "cdb3872789677e1b6a35b19588f660563b39127e218afcb9409579cec3cba925",
+    "long_search_provenance.json": "30105c659c8e6c0fa5d0b4adf4c7c75dae18b9168c3ce9811fe3d3ebf4d25048",
+    "preservation_baseline.json": "12be9c64b5242cbb242781cb4635de22265a1e460867121c55cb36a83f3c2bdc",
+    "provenance.json": "a2c355c85d903947a97bd6ab804d620d68e664672a8073a128c9865c1b913e03",
+    "selected_screening.json": "62057084b46073c94a1e400da3570f66b3d397267072b013731433ee6aca712a",
+    "summary.json": "13073d2e4f99071d37762a9806f6c370ab337e5e28c3e635a2ae68689648a4a7"
+  },
+  "commands": [
+    [
+      "/Users/phoebesong/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "tools/finalize_week6_pos_review.py"
+    ],
+    [
+      "/Users/phoebesong/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "tools/build_week6_final_pos_review.mjs"
+    ],
+    [
+      "/Users/phoebesong/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-B",
+      "tools/document_week6_final_pos_review.py"
+    ]
+  ],
+  "canonical_GloVe_rescanned_and_checksum_verified": true,
+  "no_Qwen_responses": true
+}

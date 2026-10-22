@@ -1,0 +1,4 @@
+list,lure_zipf,current_length_frequency_vector_matches,fails_max_only,fails_mean_only,fails_both,passes_both,smallest_max_cosine_with_mean_held,max_only_candidate,minimum_frequency_gap_with_semantics_held
+Health,5.44,455,11,0,444,0,0.24353764319896185,league,0.51
+Long,5.81,204,1,0,203,0,0.2204161276116698,thank,0.69
+Man,5.82,132,2,0,130,0,0.3049168644973299,data,0.73

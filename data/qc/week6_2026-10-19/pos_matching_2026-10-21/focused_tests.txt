@@ -1,0 +1,19 @@
+test_csv_round_trip_and_scientific_sheet_fields (test_week6_pos_matching.POSMatchingTests.test_csv_round_trip_and_scientific_sheet_fields) ... ok
+test_dictionary_pos_and_explicit_contextual_ambiguity (test_week6_pos_matching.POSMatchingTests.test_dictionary_pos_and_explicit_contextual_ambiguity) ... ok
+test_every_numerical_guard_recomputed_against_all16 (test_week6_pos_matching.POSMatchingTests.test_every_numerical_guard_recomputed_against_all16) ... ok
+test_exact_source_mappings_and_studied_order (test_week6_pos_matching.POSMatchingTests.test_exact_source_mappings_and_studied_order) ... ok
+test_historical_decisions_never_transfer_or_change (test_week6_pos_matching.POSMatchingTests.test_historical_decisions_never_transfer_or_change) ... ok
+test_king_common_noun_replacement_and_lure_semantics (test_week6_pos_matching.POSMatchingTests.test_king_common_noun_replacement_and_lure_semantics) ... ok
+test_long_is_adjective_but_not_silently_cleared (test_week6_pos_matching.POSMatchingTests.test_long_is_adjective_but_not_silently_cleared) ... ok
+test_previous_noun_only_errors_are_detected (test_week6_pos_matching.POSMatchingTests.test_previous_noun_only_errors_are_detected) ... ok
+test_previous_package_frozen_data_and_results_hashes (test_week6_pos_matching.POSMatchingTests.test_previous_package_frozen_data_and_results_hashes) ... ok
+test_review_flags_and_no_semantic_proof_claim (test_week6_pos_matching.POSMatchingTests.test_review_flags_and_no_semantic_proof_claim) ... ok
+test_seed_tie_breaks_and_fixed_preference_tiers (test_week6_pos_matching.POSMatchingTests.test_seed_tie_breaks_and_fixed_preference_tiers) ... ok
+test_status_totals_and_conditional_completeness (test_week6_pos_matching.POSMatchingTests.test_status_totals_and_conditional_completeness) ... ok
+test_uniqueness_and_all55_global_variant_exclusions (test_week6_pos_matching.POSMatchingTests.test_uniqueness_and_all55_global_variant_exclusions) ... ok
+test_window_singular_cannot_be_silently_substituted (test_week6_pos_matching.POSMatchingTests.test_window_singular_cannot_be_silently_substituted) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.330s
+
+OK

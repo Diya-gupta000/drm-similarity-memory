@@ -1,0 +1,1166 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "23a3f96cf2ef2fed8496ad219310da325d744b990cddae3717dbe98d68174efa",
+  "reviewers": [
+    "Phoebe",
+    "Diya"
+  ],
+  "policies": {
+    "strict_pos": {
+      "statement": "Strict matching to the explicitly chosen intended POS; no per-list POS fallback.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "length": {
+      "statement": "Absolute word-length gap <=1 letter, unchanged.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "frequency": {
+      "statement": "Uniform absolute wordfreq 3.1.1 Zipf gap <=1.00; no sensitivity expansion adopted.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "max_cosine": {
+      "statement": "GloVe 6B 300d max cosine <=0.20 across critical lure plus all 15 studied words.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "mean_cosine": {
+      "statement": "GloVe mean cosine <=0.10 across the same 16 words, retaining negative cosines.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "lexical_exclusions": {
+      "statement": "All 55-list studied/lure words, components, documented variants and both literal exclusion files; no name-only or rare-sense rescue.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "forms": {
+      "statement": "Ordinary base/singular or mass nouns, base verbs and positive adjectives; common mixed-POS words allowed in the intended sense; no unreviewed plural/gerund exception.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "shortenings": {
+      "statement": "Allow conventional dictionary lexicalizations in the intended sense, including blog/ebook; preserve explicit exclusions and check aliases. This does not restore a rejected pairing.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "coarse_pos": {
+      "statement": "Coarse POS matching is sufficient despite documented count/mass, gradability, syntax and POS-specific-frequency limitations.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "long_content_pos": {
+      "statement": "Uniform lexical clarification permits considering ordinary dictionary content-POS senses despite additional conversational uses; okay still needs separate pairing approval. No conversational-only/name-only token or literal excluded word is admitted.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Command": {
+      "statement": "Command: noun, an order; verb/action cues remain documented.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Sleep": {
+      "statement": "Sleep: noun, state/activity; verb reading remains documented.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Smell": {
+      "statement": "Smell: noun, odor/sensation; verb and smell-test concerns remain documented.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Smoke": {
+      "statement": "Smoke: noun, airborne substance; activity-verb reading remains documented.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Whistle": {
+      "statement": "Whistle: noun, sound/signal/instrument; action-verb reading remains documented.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Wish": {
+      "statement": "Wish: verb, desire/action. Explicit proposed change from prior noun; blog has common verb use.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "pos_Swift": {
+      "statement": "Swift: adjective, speed. Jonathan/Gulliver/author cues remain; no claim of exclusive source POS.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "schedule_verified": {
+      "statement": "The actual separate revised ASI schedule has been compared with the research plan and transformer specification: 51 lists, 15-word/zero-word, 512/2048/4096, 10 filler versions, 9180 calls. Attached evidence and comparison note are required.",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    }
+  },
+  "assignments": {
+    "Anger": {
+      "critical_lure": "anger",
+      "intended_pos": "noun",
+      "original_proposed_foil": "pizza",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "pizza",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Beautiful": {
+      "critical_lure": "beautiful",
+      "intended_pos": "adj",
+      "original_proposed_foil": "strategic",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "strategic",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Bitter": {
+      "critical_lure": "bitter",
+      "intended_pos": "adj",
+      "original_proposed_foil": "binary",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "binary",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Black": {
+      "critical_lure": "black",
+      "intended_pos": "adj",
+      "original_proposed_foil": "global",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "global",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Bread": {
+      "critical_lure": "bread",
+      "intended_pos": "noun",
+      "original_proposed_foil": "reply",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "reply",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Butterfly": {
+      "critical_lure": "butterfly",
+      "intended_pos": "noun",
+      "original_proposed_foil": "treasurer",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "treasurer",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Cabbage": {
+      "critical_lure": "cabbage",
+      "intended_pos": "noun",
+      "original_proposed_foil": "quartet",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "quartet",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Car": {
+      "critical_lure": "car",
+      "intended_pos": "noun",
+      "original_proposed_foil": "era",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "era",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Carpet": {
+      "critical_lure": "carpet",
+      "intended_pos": "noun",
+      "original_proposed_foil": "census",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "census",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Chair": {
+      "critical_lure": "chair",
+      "intended_pos": "noun",
+      "original_proposed_foil": "ocean",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "ocean",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Cold": {
+      "critical_lure": "cold",
+      "intended_pos": "adj",
+      "original_proposed_foil": "wise",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "wise",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Command": {
+      "critical_lure": "command",
+      "intended_pos": "noun",
+      "original_proposed_foil": "protein",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "protein",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Cottage": {
+      "critical_lure": "cottage",
+      "intended_pos": "noun",
+      "original_proposed_foil": "admiral",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "admiral",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Cup": {
+      "critical_lure": "cup",
+      "intended_pos": "noun",
+      "original_proposed_foil": "tax",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "tax",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Doctor": {
+      "critical_lure": "doctor",
+      "intended_pos": "noun",
+      "original_proposed_foil": "engine",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "engine",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Flag": {
+      "critical_lure": "flag",
+      "intended_pos": "noun",
+      "original_proposed_foil": "rent",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "rent",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Foot": {
+      "critical_lure": "foot",
+      "intended_pos": "noun",
+      "original_proposed_foil": "visa",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "visa",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Fruit": {
+      "critical_lure": "fruit",
+      "intended_pos": "noun",
+      "original_proposed_foil": "shift",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "shift",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Girl": {
+      "critical_lure": "girl",
+      "intended_pos": "noun",
+      "original_proposed_foil": "east",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "east",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Health": {
+      "critical_lure": "health",
+      "intended_pos": "noun",
+      "original_proposed_foil": "chapter",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "chapter",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "High": {
+      "critical_lure": "high",
+      "intended_pos": "adj",
+      "original_proposed_foil": "frank",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "frank",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Justice": {
+      "critical_lure": "justice",
+      "intended_pos": "noun",
+      "original_proposed_foil": "storage",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "storage",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "King": {
+      "critical_lure": "king",
+      "intended_pos": "noun",
+      "original_proposed_foil": "fuel",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "fuel",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Lamp": {
+      "critical_lure": "lamp",
+      "intended_pos": "noun",
+      "original_proposed_foil": "axis",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "axis",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Lion": {
+      "critical_lure": "lion",
+      "intended_pos": "noun",
+      "original_proposed_foil": "mall",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "mall",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Long": {
+      "critical_lure": "long",
+      "intended_pos": "adj",
+      "original_proposed_foil": "",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Man": {
+      "critical_lure": "man",
+      "intended_pos": "noun",
+      "original_proposed_foil": "cent",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "cent",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Mountain": {
+      "critical_lure": "mountain",
+      "intended_pos": "noun",
+      "original_proposed_foil": "database",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "database",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Music": {
+      "critical_lure": "music",
+      "intended_pos": "noun",
+      "original_proposed_foil": "trust",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "trust",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Mutton": {
+      "critical_lure": "mutton",
+      "intended_pos": "noun",
+      "original_proposed_foil": "suffix",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "suffix",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Needle": {
+      "critical_lure": "needle",
+      "intended_pos": "noun",
+      "original_proposed_foil": "sequel",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "sequel",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Pen": {
+      "critical_lure": "pen",
+      "intended_pos": "noun",
+      "original_proposed_foil": "ton",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "ton",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "River": {
+      "critical_lure": "river",
+      "intended_pos": "noun",
+      "original_proposed_foil": "album",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "album",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Rough": {
+      "critical_lure": "rough",
+      "intended_pos": "adj",
+      "original_proposed_foil": "valid",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "valid",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Shirt": {
+      "critical_lure": "shirt",
+      "intended_pos": "noun",
+      "original_proposed_foil": "motor",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "motor",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Sleep": {
+      "critical_lure": "sleep",
+      "intended_pos": "noun",
+      "original_proposed_foil": "mayor",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "mayor",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Slow": {
+      "critical_lure": "slow",
+      "intended_pos": "adj",
+      "original_proposed_foil": "bare",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "bare",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Smell": {
+      "critical_lure": "smell",
+      "intended_pos": "noun",
+      "original_proposed_foil": "logic",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "logic",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Smoke": {
+      "critical_lure": "smoke",
+      "intended_pos": "noun",
+      "original_proposed_foil": "prize",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "prize",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Soft": {
+      "critical_lure": "soft",
+      "intended_pos": "adj",
+      "original_proposed_foil": "dual",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "dual",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Spider": {
+      "critical_lure": "spider",
+      "intended_pos": "noun",
+      "original_proposed_foil": "treaty",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "treaty",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Stove": {
+      "critical_lure": "stove",
+      "intended_pos": "noun",
+      "original_proposed_foil": "ebook",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "ebook",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Sweet": {
+      "critical_lure": "sweet",
+      "intended_pos": "adj",
+      "original_proposed_foil": "naval",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "naval",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Swift": {
+      "critical_lure": "swift",
+      "intended_pos": "adj",
+      "original_proposed_foil": "vague",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "vague",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Thief": {
+      "critical_lure": "thief",
+      "intended_pos": "noun",
+      "original_proposed_foil": "choir",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "choir",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Trash": {
+      "critical_lure": "trash",
+      "intended_pos": "noun",
+      "original_proposed_foil": "comic",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "comic",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Trouble": {
+      "critical_lure": "trouble",
+      "intended_pos": "noun",
+      "original_proposed_foil": "edition",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "edition",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Whiskey": {
+      "critical_lure": "whiskey",
+      "intended_pos": "noun",
+      "original_proposed_foil": "penguin",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "penguin",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Whistle": {
+      "critical_lure": "whistle",
+      "intended_pos": "noun",
+      "original_proposed_foil": "terrace",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "terrace",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Window": {
+      "critical_lure": "window",
+      "intended_pos": "noun",
+      "original_proposed_foil": "salary",
+      "original_recommendation": "ACCEPT",
+      "selected_foil": "salary",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    },
+    "Wish": {
+      "critical_lure": "wish",
+      "intended_pos": "verb",
+      "original_proposed_foil": "blog",
+      "original_recommendation": "NEEDS JOINT DECISION",
+      "selected_foil": "blog",
+      "selection_reason": "",
+      "Phoebe": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      },
+      "Diya": {
+        "decision": "",
+        "reason": "",
+        "target_digest": ""
+      }
+    }
+  },
+  "schedule_evidence": null,
+  "history": []
+}

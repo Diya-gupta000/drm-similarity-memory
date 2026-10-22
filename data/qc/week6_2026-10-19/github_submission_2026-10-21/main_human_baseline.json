@@ -1,0 +1,106 @@
+{
+  "base_main_commit": "8a176cdcbe09f0132077cc68bd0b3b84176ce35a",
+  "sha256": {
+    "data/v1.0/README.md": "4ee56c511292640b0ea8ba01f96cb04f6b05b4dff8da1859aa9fef4bbbc1e3ac",
+    "data/v1.0/SHA256SUMS": "713d7bfebbc109bbfbe521df09dc2a6683de92609893e72d265625da5db99117",
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
+    "results/README.md": "c31e7aca42b9419602bf2b89df0898d0cbbc916b94418c28d875a54e1c4edf1f",
+    "results/bas_echo/bas_echo_false_recall.png": "1da23dfde4ce5c0976497dbc5c9f342e341af865ee69de2712a42ef3e3b8718e",
+    "results/bas_echo/bas_echo_false_recall.svg": "7adfafc7583bf60b7c1c98e9f99b2263956869e288cbdb03e2e210b0e3af5d0e",
+    "results/bas_echo/false_recall_comparison.csv": "ba46784b185efcb6a0a47c49bb33894600057335d16a5d8364375c1a37f9a100",
+    "results/bas_echo/list_echoes.csv": "80d32495d633010438a51ae80368f8b4cf003d221ec50d5d96f760f17d2c273a",
+    "results/bas_echo/provenance.json": "0f6d82d4f31590ffc12de4893c1c4a6849cf838401929e42b709bbd90fc77722",
+    "results/bas_echo/summary_statistics.csv": "bf8f19be040aca56ad5ef767c26b633dea9118047dbfec3a552d1b84ad7cc2f4",
+    "results/bas_echo/trace_activations.csv": "4e56f3a60e0a7bcff6791800adcfdfbdc75405b622b734976bb200c79c0c67a5",
+    "results/dissociation.md": "73723cd9b96ae2de5eea1c5b936d7bb2fcadcdacc0fe3eafc33d90c4c59804c5",
+    "results/headline_audit.json": "7a3ea884739bd92af3a6e6bf2a898bc3038e32419e77632b9e81c024f347d331",
+    "results/headline_comparison.csv": "16832c9f102f03b695382998244e0b95136e918b5f71fd19bf77838f87f32dcc",
+    "results/headline_qc.csv": "8d326b1fa8a9ec604c156741f32a7917ffd4ee8185051b05fe077c640081c680",
+    "results/item_level.csv": "22f6a275cc293535e070f185d1d3cd3bbb80aa71de69c87b84ad6fb9f1fc0f08",
+    "results/recall_cv/README.md": "497a34729451946c02b09b340837d1e9e0bfad7373e173d5e92c9189163abe8e",
+    "results/recall_cv/bootstrap_intervals.csv": "1b55cd02781f776938e3c7acc1b94029433727bfaf38b39bd9f18c534e12c074",
+    "results/recall_cv/fold_predictions.csv": "b8cfb1bd181df08a15618e4537aa4e74bc9e940255e757d1422e461811221d41",
+    "results/recall_cv/list_scores.csv": "e3b4f04328d3a4461b05dcb965228e810ce48286a3feae5d797d2b29b68ad176",
+    "results/recall_cv/metrics.csv": "3a9560d9614493cc9413aa7619704e9b38945ce71f9b932a117e4cf1907e0816",
+    "results/recall_cv/pairwise_rmse_differences.csv": "627b81bc441638c66098df747bd19073e5e414ccf50057c8d992e0c01368e68c",
+    "results/recall_cv/provenance.json": "7808b1b838119b72db447c0aae84753b8acf1adf6f857900857d19d6b0564826",
+    "results/recall_cv/reproducibility.md": "dadc8437ccc6af768271698f2b218c545d4992574edd1b56698e10d41b33def2",
+    "results/recall_cv/support.csv": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac",
+    "results/recognition_cv/README.md": "44565d5bda856e4fc2d213f6b0acdf299a8a8a9ac2c575011cbc3a332bee0932",
+    "results/recognition_cv/bootstrap_intervals.csv": "c3f3a8b03d032d51521d588a5ba855a13ef8432814b28ed3cfc8989871e4744d",
+    "results/recognition_cv/fold_predictions.csv": "c3d3514ffa645c90785195563a3308bd7a0c4d0106e810b55d30a3d5d3f31f88",
+    "results/recognition_cv/list_scores.csv": "e3b4f04328d3a4461b05dcb965228e810ce48286a3feae5d797d2b29b68ad176",
+    "results/recognition_cv/metrics.csv": "9c80f5a32a5f17d9e8b454ab3db9f5bc811ac86ab0837d4b451f22dd4f8d6052",
+    "results/recognition_cv/pairwise_rmse_differences.csv": "33185277d8134163220e313de21e8dd77baa9e847877e625b43a67f241bad52b",
+    "results/recognition_cv/provenance.json": "1361dd221aef7cac8c1fe3e14842a627445dfd4b07d10d7bf78c0039b476d30e",
+    "results/recognition_cv/reproducibility.md": "c55843885e57c9e35b70893ed676109b335b2fd1efefde3036e581f2999fa053",
+    "results/recognition_cv/support.csv": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac",
+    "results/single_space_baselines/list_predictions.csv": "4b7939b5f860bc8d14ab21df9eea66c43639d80da7a82076f6668346354632b6",
+    "results/single_space_baselines/missing_pairs.csv": "b6e37b505eed3f4f10c5de9e46cb6085153ee25d509a2e56d0672a41960de444",
+    "results/single_space_baselines/pair_similarities.csv": "d3fbd78eb00f2ffd19006da5847411f3cf817c92003699da93d53020d2f683b3",
+    "results/single_space_baselines/primary_common_metrics.csv": "0d71189d6221a9908f80f94739aae63577f05cc0c9d213049f0188352167bbe9",
+    "results/single_space_baselines/provenance.json": "d84758abce0a1f9c15b0aa310604c5883d5b42c2cbecfcb8bbe155b32836789b",
+    "results/single_space_baselines/secondary_space_specific_metrics.csv": "c68535d60c64a16cff0a1b244bdc60acbf9091318e0a21acc7bb21009d73a95f",
+    "results/space_correlations/common_support_heatmap.png": "270d5a5941f92a49705cfd89baf7ab4e38895d10afbfdb7e22fe6b115397266d",
+    "results/space_correlations/common_support_heatmap.svg": "17337bae4c12e1c61a7eb101ba5c338e34de921decc6ae33bb2ee32c2d22d109",
+    "results/space_correlations/common_support_pearson.csv": "9f99f7cd838f978b834d600aea82229b4a048f39ef052adeb875da1eeb3ce6b4",
+    "results/space_correlations/coverage.csv": "675e23fe8192b78f0a37cc551ac4f826c14b42e90a69d9384d1699cae786f91c",
+    "results/space_correlations/pair_similarities.csv": "dbc30265531bd1ff392c69b2bc6b841d1058c8072b37ed4f8786e0bd5160ec11",
+    "results/space_correlations/pairwise_complete_n.csv": "1e1ee32cc1334a8fc78fc5a2520477e2bddffed6720d5e52a9ef5498dcf57558",
+    "results/space_correlations/pairwise_complete_pearson.csv": "4003692d759d5b4e669f987e4cb778e1d5f88b2ca9124c36495dd2fe5e4f7433",
+    "results/space_correlations/summary.txt": "412835c450bd86e6c389693211d9a842b38210b6a64c3c2ff861cdecb90c2f9a",
+    "results/task_d/TASK_D.md": "3d8fb250ef0d875bbb84e92cb6124b435d5afa99d11410698664686097f9f82c",
+    "results/task_d/candidate_coverage.csv": "133a89c92c8051b382332be62a3b5a74b8c9341241983f0a625ffcd6fb54f01b",
+    "results/task_d/candidate_rankings.csv": "aa9d10de2841fe006c0fe2f66b1b9a667fdeb721b75b8faa7a3617357ff1b28b",
+    "results/task_d/list_lure_predictions.csv": "2f4963d30b22d33f21237991ec5e2c9135a56b2f472423882a447285a7c867c4",
+    "results/task_d/provenance.json": "241b7d4175af98a8edfe11c3cb6a7f4a151745aca66e6a09fb19608fd44d07ce",
+    "results/task_d/ranking_metrics.csv": "b1db1a7dcec6a00b9b16c0d6e31dd601b9130768088e80a11dfe1ad9f308e49d",
+    "results/task_d/task_d_comparison.png": "7f081d99d86fbd98fea294d8087230abd345941819bfba5305d87d9fc3285b17",
+    "results/task_d/task_d_comparison.svg": "a2d11fc90f7269426d77c2b3f84bfd5bcd7a7e84dc261c60d372ac69de2a2e3b"
+  },
+  "preexisting_base_differences": [
+    {
+      "path": "results/bas_echo/provenance.json",
+      "prior_checkout_sha256": "4446100a3a4ed2750b25c2c6d5cdb6cf2ac076ff22b848d19dc08538c07180cb",
+      "base_main_sha256": "0f6d82d4f31590ffc12de4893c1c4a6849cf838401929e42b709bbd90fc77722",
+      "classification": "Existing main-branch provenance file; not changed by this submission."
+    },
+    {
+      "path": "results/dissociation.md",
+      "prior_checkout_sha256": "7be02ace2b9e1e492be7570b44e9d9ab5246e75f7d3f6969342e6b214c85a10d",
+      "base_main_sha256": "73723cd9b96ae2de5eea1c5b936d7bb2fcadcdacc0fe3eafc33d90c4c59804c5",
+      "classification": "Existing main-branch reproduction documentation; not changed by this submission."
+    },
+    {
+      "path": "results/item_level.csv",
+      "prior_checkout_sha256": "76f73f3f63e475546408e89cf2917fd4b50e97f7dcee4d8411eced0b5e720448",
+      "base_main_sha256": "22f6a275cc293535e070f185d1d3cd3bbb80aa71de69c87b84ad6fb9f1fc0f08",
+      "classification": "Only prediction_commit differs; all scientific columns are identical."
+    },
+    {
+      "path": "results/recall_cv/provenance.json",
+      "prior_checkout_sha256": "649e4acef1389508b8d2aa092444260120d9cb65bb2c1d8407e478072ef94d42",
+      "base_main_sha256": "7808b1b838119b72db447c0aae84753b8acf1adf6f857900857d19d6b0564826",
+      "classification": "Existing main-branch provenance file; not changed by this submission."
+    },
+    {
+      "path": "results/recognition_cv/provenance.json",
+      "prior_checkout_sha256": "c22e2965ec4c6a86dae18d8f3a3c712addb87106af8b7710dc881b7cf1b87ff3",
+      "base_main_sha256": "1361dd221aef7cac8c1fe3e14842a627445dfd4b07d10d7bf78c0039b476d30e",
+      "classification": "Existing main-branch provenance file; not changed by this submission."
+    },
+    {
+      "path": "results/single_space_baselines/provenance.json",
+      "prior_checkout_sha256": "e549d5a9ed1b6e1725f705bdbacab6f5591d0b09f17f7f7379ec9ce983f7178d",
+      "base_main_sha256": "d84758abce0a1f9c15b0aa310604c5883d5b42c2cbecfcb8bbe155b32836789b",
+      "classification": "Existing main-branch provenance file; not changed by this submission."
+    },
+    {
+      "path": "results/task_d/provenance.json",
+      "prior_checkout_sha256": "f381090e2fa32b5a411b13b7215d932a09b5cbc820ee4cbe094753a366c9937c",
+      "base_main_sha256": "241b7d4175af98a8edfe11c3cb6a7f4a151745aca66e6a09fb19608fd44d07ce",
+      "classification": "Existing main-branch provenance file; not changed by this submission."
+    }
+  ]
+}

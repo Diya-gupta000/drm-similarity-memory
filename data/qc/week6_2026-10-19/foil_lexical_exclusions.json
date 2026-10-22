@@ -1,0 +1,66 @@
+{
+  "status": "PROPOSED",
+  "approval_status": "NOT APPROVED",
+  "basis": "Lexical suitability review of initial numerical proposals; no Qwen or human outcomes used. Not an exhaustive dictionary of unsuitable terms.",
+  "excluded": {
+    "http": "web/month abbreviation",
+    "https": "web/month abbreviation",
+    "feb": "web/month abbreviation",
+    "claire": "proper name or geographic name identified in initial lexical review",
+    "allison": "proper name or geographic name identified in initial lexical review",
+    "victor": "proper name or geographic name identified in initial lexical review",
+    "romeo": "proper name or geographic name identified in initial lexical review",
+    "costa": "proper name or geographic name identified in initial lexical review",
+    "hawaii": "proper name or geographic name identified in initial lexical review",
+    "vegas": "proper name or geographic name identified in initial lexical review",
+    "gonna": "colloquial form excluded from proposed experimental vocabulary",
+    "yeah": "colloquial form excluded from proposed experimental vocabulary",
+    "fuck": "profanity excluded from proposed experimental vocabulary",
+    "fucking": "profanity excluded from proposed experimental vocabulary",
+    "fucks": "profanity excluded from proposed experimental vocabulary",
+    "fucked": "profanity excluded from proposed experimental vocabulary",
+    "fucker": "profanity excluded from proposed experimental vocabulary",
+    "fuckers": "profanity excluded from proposed experimental vocabulary",
+    "shit": "profanity excluded from proposed experimental vocabulary",
+    "shitty": "profanity excluded from proposed experimental vocabulary",
+    "shits": "profanity excluded from proposed experimental vocabulary",
+    "bullshit": "profanity excluded from proposed experimental vocabulary",
+    "bitch": "profanity excluded from proposed experimental vocabulary",
+    "bitches": "profanity excluded from proposed experimental vocabulary",
+    "cunt": "profanity excluded from proposed experimental vocabulary",
+    "cunts": "profanity excluded from proposed experimental vocabulary",
+    "motherfucker": "profanity excluded from proposed experimental vocabulary",
+    "motherfuckers": "profanity excluded from proposed experimental vocabulary",
+    "wanna": "colloquial form excluded from proposed experimental vocabulary",
+    "vienna": "geographic name identified in lexical review",
+    "calgary": "geographic name identified in lexical review",
+    "martha": "proper name identified in lexical review",
+    "romania": "geographic name identified in lexical review"
+  },
+  "irregular_variants": {
+    "woman": [
+      "women"
+    ],
+    "man": [
+      "men"
+    ],
+    "person": [
+      "people"
+    ],
+    "child": [
+      "children"
+    ],
+    "foot": [
+      "feet"
+    ],
+    "tooth": [
+      "teeth"
+    ],
+    "mouse": [
+      "mice"
+    ],
+    "goose": [
+      "geese"
+    ]
+  }
+}

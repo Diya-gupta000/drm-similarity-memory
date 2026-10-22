@@ -1,0 +1,36 @@
+{
+  "status": "ACTUAL QWEN TOKENIZER VALIDATION; INVENTED LISTS ONLY; NO MODEL RESPONSES",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "tokenizer_class": "Qwen2TokenizerFast",
+  "tokenizer_model_max_length_metadata": 131072,
+  "verified_context_limit": 32768,
+  "reserved_output_tokens_per_fixture_call": 8192,
+  "reserve_scope": "Capacity stress check, not final experimental decoding settings",
+  "documents": 24,
+  "full_list_documents": 12,
+  "zero_word_documents": 12,
+  "length_counts": {
+    "512": 8,
+    "2048": 8,
+    "4096": 8
+  },
+  "prepared_prompt_count": 72,
+  "maximum_complete_prompt_tokens": 4141,
+  "minimum_remaining_context_after_reservation": 20435,
+  "all_exact_lengths": true,
+  "all_repeats_equal": true,
+  "whole_item_multiword_checks_passed": true,
+  "experimental_qwen_responses": 0,
+  "weights_loaded": false,
+  "scientific_foil_assignments_used": false,
+  "filler": "Seeded random ASCII letters and digits, whitespace-separated chunks; 15 ordered slots and a filler-only tail fitted by actual token boundaries.",
+  "placement_and_prompts": "Documented technical fixture choices, not finalized experimental methods.",
+  "code_sha256": {
+    "tools/alphanumeric_documents.py": "a17aec3c82738d926a665086044322e773d5970ae988c39a6f34c3bd037e75a0",
+    "tools/validate_qwen_technical_sample.py": "957a53db424aaac39c512527b5204a39a8038abe10999378bfa5436fd187264e",
+    "tools/prepare_transformer_documents.py": "23d1f525a305926b19ae9cb3fb87c69467fb66add10e7f863b0f2f1ec41c1ad0",
+    "tools/document_contamination.py": "83a566b835bad4bf3abc44af7a8bce22b92ad491ce69a5e6956d4ce649c375a5"
+  },
+  "documents_sha256": "c8bb3115a21d64671bd75d2a672d1fb4f26cba1f3da354b3f2bfa9bf5a1a0e05"
+}

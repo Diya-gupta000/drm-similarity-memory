@@ -1,0 +1,19 @@
+test_50_unique_proposals_long_blank_not_forced (test_week6_final_pos_review.FinalPOSReviewTests.test_50_unique_proposals_long_blank_not_forced) ... ok
+test_all51_source_identities_order_and_lures (test_week6_final_pos_review.FinalPOSReviewTests.test_all51_source_identities_order_and_lures) ... ok
+test_all_numerics_from_independent_cache_recalculation (test_week6_final_pos_review.FinalPOSReviewTests.test_all_numerics_from_independent_cache_recalculation) ... ok
+test_csv_roundtrip_and_scientific_decision_blanks (test_week6_final_pos_review.FinalPOSReviewTests.test_csv_roundtrip_and_scientific_decision_blanks) ... ok
+test_exact20_independent_reviews_and_original_score_preservation (test_week6_final_pos_review.FinalPOSReviewTests.test_exact20_independent_reviews_and_original_score_preservation) ... ok
+test_final_counts_no_approval_or_claim_of_complete_set (test_week6_final_pos_review.FinalPOSReviewTests.test_final_counts_no_approval_or_claim_of_complete_set) ... ok
+test_fresh_long_result_and_unadopted_frequency_sensitivity (test_week6_final_pos_review.FinalPOSReviewTests.test_fresh_long_result_and_unadopted_frequency_sensitivity) ... ok
+test_frozen_data_results_and_prior_packages_hashes (test_week6_final_pos_review.FinalPOSReviewTests.test_frozen_data_results_and_prior_packages_hashes) ... ok
+test_global_matching_certificate_has_empty_long_neighborhood (test_week6_final_pos_review.FinalPOSReviewTests.test_global_matching_certificate_has_empty_long_neighborhood) ... ok
+test_independent_window_king_accept_advice_only (test_week6_final_pos_review.FinalPOSReviewTests.test_independent_window_king_accept_advice_only) ... ok
+test_original_decisions_preserved_and_all_final_fields_blank (test_week6_final_pos_review.FinalPOSReviewTests.test_original_decisions_preserved_and_all_final_fields_blank) ... ok
+test_protected_variants_and_dictionary_intended_pos (test_week6_final_pos_review.FinalPOSReviewTests.test_protected_variants_and_dictionary_intended_pos) ... ok
+test_rejected_labor_replaced_without_confusing_historical_review (test_week6_final_pos_review.FinalPOSReviewTests.test_rejected_labor_replaced_without_confusing_historical_review) ... ok
+test_seven_interpretations_and_one_explicit_proposed_change (test_week6_final_pos_review.FinalPOSReviewTests.test_seven_interpretations_and_one_explicit_proposed_change) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.339s
+
+OK

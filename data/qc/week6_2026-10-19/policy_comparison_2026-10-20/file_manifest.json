@@ -1,0 +1,31 @@
+{
+  "status": "SENSITIVITY COMPARISON; POLICY NOT ADOPTED; NOT APPROVED",
+  "created_or_updated_files": {
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/README.md": "be1f290437c18de86f8a09805c23b035473f458fbaa09bafc469c05d7be92e5b",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/approval_comparison_51.csv": "66bf8caca645bd8cfc2c45e0532d0344f54fc8a18f8e54711974988ae5a5e554",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/approval_comparison_51.xlsx": "d69294551756fbbdb3a685d9ec044f08d9fff58b3ee8d692fdec5f79ae4a78a1",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/approval_comparison_51.xlsx.inspect.ndjson": "74bdeb2b9809b9afff197c658183ead66630ba57052c66f53bedc7f641afae0c",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/candidate_counts_all51.json": "4a26e01a5c15505b0059bfc712013aa8803756d0dccc0d84cddbd68a412ce62c",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/click_scenario_assignment.json": "9e3e5b399df1a38abf1799b7f4111c39b6b1922a7e8afd89b781a8f8d0d96026",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/comparison_data.json": "b3311c2a9160f7fe44e11eeae4156a25c2e6b9e1c751ad86f612b6397b4fc6ee",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/focused_tests.txt": "7cc651c7080dbed4bd75193c26e01fd5378f9ec074af87db917d2a96b33ed030",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/matching_options.json": "efa2b30e78eaafc4d1c90fd771714f2a236bec82a087ad8ba8b87fffc0bfbbaf",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/numerical_candidates_100.json.gz": "66a1aec8a526f7b1661e74aa5f009ed1411d3956619ac4b50a898fda6c65d2af",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/pair_reviews.json": "d0b17378374a6a595b7a5c70a2742218aeae0f2acfe4d580e19f9b241388540f",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/reproducibility.json": "71f19f7795cf44091b1dc308ed5c675ebc3cf9e7d4527892bcfd3713506b8ea5",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/selected_scores.json": "5a9813fa7997dd88782086d92782279509ee8d4e609130617cc5595888cff40c",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/summary.json": "eceefc3e54f89d0c543eaa5ba282f67ea84a061934862fb2bb0877722fb87555",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/vectors.npz": "2e095c2325e8725b3a5e92caabf577358fe9b85b07d13e5fca74e459169212c1",
+    "data/qc/week6_2026-10-19/report.md": "210421f53e548f913ff403e015b251d2d23e5fb4e809bb71129e2da826dc426f",
+    "docs/project_plan.md": "205ce6b9043127734b004347a6a804e202eb1cd11c67db27a03d2b6f30a57c3d",
+    "docs/transformer_protocol_review.md": "72267766d1cc997d38b84aa7ba26356b35bd85f7e34ec52fc3a99d4fbeb7487a",
+    "docs/research_log.md": "f33c2882eae3194bb6925610869844837f5417cfed4d5afcb83140d0d1ffa0bb",
+    "docs/public_updates.json": "83a79b03cbf4cc60a36c9eba3f793a967251e8b30927a973fdfc3da1f42afbd0",
+    "tools/compare_week6_foil_policies.py": "0a8f5f52b9c259339394194acdc4f979392b313c726268da88b0c652cb73cf8c",
+    "tools/build_week6_policy_comparison.mjs": "e04aa49f1bbb6e2365bcbd536dd4f79762e3ff83feca2d73945c8b585c34e0f7",
+    "tests/test_week6_policy_comparison.py": "92a3a36a534c2db269a5efb5e38760b6fbb459b33a8afddb6ce9017f646e3f0b"
+  },
+  "focused_tests_passed": 33,
+  "reproduced_scientific_artifacts": 9,
+  "prior_080_manifest_sha256": "9fb1659e0ad825cee5cdb7ba2b7951312de425a20a8f4ad65a5c143ba8860dd0"
+}

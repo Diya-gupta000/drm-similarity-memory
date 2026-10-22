@@ -1,0 +1,3793 @@
+[
+  {
+    "candidate": "dumb",
+    "length_gap": 0,
+    "zipf_gap": 1.27,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.54,
+    "max_cosine": 0.13820694995144572,
+    "mean_cosine": 0.05227823147746031,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mum",
+    "length_gap": 1,
+    "zipf_gap": 1.4,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.41,
+    "max_cosine": 0.14164079451304998,
+    "mean_cosine": 0.01863496322825533,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "scary",
+    "length_gap": 1,
+    "zipf_gap": 1.44,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.37,
+    "max_cosine": 0.19359608928532446,
+    "mean_cosine": 0.07943073181598989,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "nazi",
+    "length_gap": 0,
+    "zipf_gap": 1.53,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.28,
+    "max_cosine": 0.19603475627251754,
+    "mean_cosine": 0.06586560186388472,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "oral",
+    "length_gap": 0,
+    "zipf_gap": 1.55,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.26,
+    "max_cosine": 0.17733648209809155,
+    "mean_cosine": 0.07919283602219933,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "rude",
+    "length_gap": 0,
+    "zipf_gap": 1.56,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.25,
+    "max_cosine": 0.18219095642857697,
+    "mean_cosine": 0.032730445679195,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "alpha",
+    "length_gap": 1,
+    "zipf_gap": 1.56,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.25,
+    "max_cosine": 0.14794312131729317,
+    "mean_cosine": 0.05197518324819755,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lazy",
+    "length_gap": 0,
+    "zipf_gap": 1.57,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.24,
+    "max_cosine": 0.14670941014928368,
+    "mean_cosine": 0.08293509683966552,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "pussy",
+    "length_gap": 1,
+    "zipf_gap": 1.57,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.24,
+    "max_cosine": 0.11533863354307108,
+    "mean_cosine": -0.04567877798648362,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "noble",
+    "length_gap": 1,
+    "zipf_gap": 1.57,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.24,
+    "max_cosine": 0.18203526905286552,
+    "mean_cosine": 0.08687319868843535,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "beta",
+    "length_gap": 0,
+    "zipf_gap": 1.61,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.2,
+    "max_cosine": 0.13439418075035447,
+    "mean_cosine": 0.04195796800748597,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hated",
+    "length_gap": 1,
+    "zipf_gap": 1.61,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.2,
+    "max_cosine": 0.1755610783604536,
+    "mean_cosine": 0.05611795616293019,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bias",
+    "length_gap": 0,
+    "zipf_gap": 1.63,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.18,
+    "max_cosine": 0.16647072893648665,
+    "mean_cosine": 0.08242101101978186,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "liver",
+    "length_gap": 1,
+    "zipf_gap": 1.63,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.18,
+    "max_cosine": 0.18880288359302322,
+    "mean_cosine": 0.04581168563943824,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "thai",
+    "length_gap": 0,
+    "zipf_gap": 1.64,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.17,
+    "max_cosine": 0.16473862823238422,
+    "mean_cosine": 0.08965242648350555,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "cruel",
+    "length_gap": 1,
+    "zipf_gap": 1.69,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.12,
+    "max_cosine": 0.1287089112220137,
+    "mean_cosine": 0.048969956119467806,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "viral",
+    "length_gap": 1,
+    "zipf_gap": 1.73,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.08,
+    "max_cosine": 0.16588274588614862,
+    "mean_cosine": 0.04105589880158184,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "petty",
+    "length_gap": 1,
+    "zipf_gap": 1.74,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.07,
+    "max_cosine": 0.14882598498333488,
+    "mean_cosine": 0.03819764604857222,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bust",
+    "length_gap": 0,
+    "zipf_gap": 1.77,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.04,
+    "max_cosine": 0.18157596585739827,
+    "mean_cosine": 0.08850183512291995,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "void",
+    "length_gap": 0,
+    "zipf_gap": 1.8,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.01,
+    "max_cosine": 0.17588667596294316,
+    "mean_cosine": 0.045552823666770784,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "stark",
+    "length_gap": 1,
+    "zipf_gap": 1.8,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.01,
+    "max_cosine": 0.17053132075526523,
+    "mean_cosine": 0.08049475684013901,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "indie",
+    "length_gap": 1,
+    "zipf_gap": 1.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.0,
+    "max_cosine": 0.1530870511305093,
+    "mean_cosine": 0.050556549133496546,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hindu",
+    "length_gap": 1,
+    "zipf_gap": 1.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.0,
+    "max_cosine": 0.16110993270651291,
+    "mean_cosine": 0.07305614352282198,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "civic",
+    "length_gap": 1,
+    "zipf_gap": 1.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.0,
+    "max_cosine": 0.18466386047587502,
+    "mean_cosine": 0.052720042734657996,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "deaf",
+    "length_gap": 0,
+    "zipf_gap": 1.82,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.99,
+    "max_cosine": 0.17545022398698198,
+    "mean_cosine": 0.04451081549354999,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sneak",
+    "length_gap": 1,
+    "zipf_gap": 1.82,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.99,
+    "max_cosine": 0.14194069712548085,
+    "mean_cosine": 0.0713722599739195,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "neo",
+    "length_gap": 1,
+    "zipf_gap": 1.82,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.99,
+    "max_cosine": 0.15790109022587467,
+    "mean_cosine": 0.0005823456152180802,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "ruby",
+    "length_gap": 0,
+    "zipf_gap": 1.83,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.98,
+    "max_cosine": 0.16091648009291099,
+    "mean_cosine": 0.051369267276556156,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "handy",
+    "length_gap": 1,
+    "zipf_gap": 1.84,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.97,
+    "max_cosine": 0.14981283420299546,
+    "mean_cosine": 0.08401708298361983,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "polar",
+    "length_gap": 1,
+    "zipf_gap": 1.85,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.96,
+    "max_cosine": 0.19492090702295337,
+    "mean_cosine": 0.09540994675660602,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "anal",
+    "length_gap": 0,
+    "zipf_gap": 1.87,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.94,
+    "max_cosine": 0.19101928787681327,
+    "mean_cosine": 0.03803086261612384,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sober",
+    "length_gap": 1,
+    "zipf_gap": 1.87,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.94,
+    "max_cosine": 0.15854260463399836,
+    "mean_cosine": 0.057018614614368884,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sonic",
+    "length_gap": 1,
+    "zipf_gap": 1.88,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.93,
+    "max_cosine": 0.14697996122114357,
+    "mean_cosine": 0.04672674394758417,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sixty",
+    "length_gap": 1,
+    "zipf_gap": 1.88,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.93,
+    "max_cosine": 0.19375461180504966,
+    "mean_cosine": 0.07058730584665032,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mint",
+    "length_gap": 0,
+    "zipf_gap": 1.89,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.92,
+    "max_cosine": 0.19527751587364892,
+    "mean_cosine": 0.03309992764036136,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mod",
+    "length_gap": 1,
+    "zipf_gap": 1.9,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.91,
+    "max_cosine": 0.0838214374983936,
+    "mean_cosine": -0.01728950405870091,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sworn",
+    "length_gap": 1,
+    "zipf_gap": 1.91,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.9,
+    "max_cosine": 0.16410500643628206,
+    "mean_cosine": 0.02113933550184216,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "stern",
+    "length_gap": 1,
+    "zipf_gap": 1.91,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.9,
+    "max_cosine": 0.19458887596456392,
+    "mean_cosine": 0.08869444760896435,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fond",
+    "length_gap": 0,
+    "zipf_gap": 1.92,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.89,
+    "max_cosine": 0.18290575475980958,
+    "mean_cosine": 0.06033962811207396,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "wee",
+    "length_gap": 1,
+    "zipf_gap": 1.94,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.87,
+    "max_cosine": 0.14214248226088255,
+    "mean_cosine": 0.032977243895271874,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "roast",
+    "length_gap": 1,
+    "zipf_gap": 1.94,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.87,
+    "max_cosine": 0.14392626007729648,
+    "mean_cosine": 0.030720717587156388,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bully",
+    "length_gap": 1,
+    "zipf_gap": 1.94,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.87,
+    "max_cosine": 0.15271260542305748,
+    "mean_cosine": 0.028340158201622962,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hardy",
+    "length_gap": 1,
+    "zipf_gap": 1.95,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.86,
+    "max_cosine": 0.18788189357639803,
+    "mean_cosine": 0.08310034216795167,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mock",
+    "length_gap": 0,
+    "zipf_gap": 1.96,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.85,
+    "max_cosine": 0.1275847733053381,
+    "mean_cosine": 0.05595958205791837,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "utter",
+    "length_gap": 1,
+    "zipf_gap": 1.96,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.85,
+    "max_cosine": 0.10348633448674414,
+    "mean_cosine": 0.01316679464691686,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "vii",
+    "length_gap": 1,
+    "zipf_gap": 1.97,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.84,
+    "max_cosine": 0.1415015853942148,
+    "mean_cosine": 0.012340447064221605,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sage",
+    "length_gap": 0,
+    "zipf_gap": 1.98,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.83,
+    "max_cosine": 0.11646854361181883,
+    "mean_cosine": 0.011224306629854987,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "merry",
+    "length_gap": 1,
+    "zipf_gap": 1.98,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.83,
+    "max_cosine": 0.12189714877198889,
+    "mean_cosine": 0.04025241951320987,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bats",
+    "length_gap": 0,
+    "zipf_gap": 1.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.82,
+    "max_cosine": 0.1859957213426001,
+    "mean_cosine": 0.0882994442832278,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "token",
+    "length_gap": 1,
+    "zipf_gap": 1.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.82,
+    "max_cosine": 0.13738668793898162,
+    "mean_cosine": 0.08232945282191409,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "woody",
+    "length_gap": 1,
+    "zipf_gap": 1.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.82,
+    "max_cosine": 0.17298202395660803,
+    "mean_cosine": 0.08409115858903898,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hindi",
+    "length_gap": 1,
+    "zipf_gap": 1.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.82,
+    "max_cosine": 0.18515294191881626,
+    "mean_cosine": 0.018961604515328943,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "wan",
+    "length_gap": 1,
+    "zipf_gap": 2.01,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.8,
+    "max_cosine": 0.15016296950864744,
+    "mean_cosine": 0.05789174689591954,
+    "closest_reference": "road",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "wired",
+    "length_gap": 1,
+    "zipf_gap": 2.01,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.8,
+    "max_cosine": 0.15605299223896912,
+    "mean_cosine": 0.07848995466857363,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fatty",
+    "length_gap": 1,
+    "zipf_gap": 2.01,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.8,
+    "max_cosine": 0.18504401394944192,
+    "mean_cosine": 0.05067968001586702,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "flush",
+    "length_gap": 1,
+    "zipf_gap": 2.01,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.8,
+    "max_cosine": 0.19134840423642024,
+    "mean_cosine": 0.06217905590968923,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "jade",
+    "length_gap": 0,
+    "zipf_gap": 2.03,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.78,
+    "max_cosine": 0.11210498359874428,
+    "mean_cosine": 0.003434799958069149,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "flint",
+    "length_gap": 1,
+    "zipf_gap": 2.04,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.77,
+    "max_cosine": 0.12175807503110914,
+    "mean_cosine": 0.033913385074949814,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lunar",
+    "length_gap": 1,
+    "zipf_gap": 2.04,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.77,
+    "max_cosine": 0.1847029018762737,
+    "mean_cosine": 0.0810660074287664,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "queer",
+    "length_gap": 1,
+    "zipf_gap": 2.05,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.76,
+    "max_cosine": 0.11699898858852781,
+    "mean_cosine": -0.0006781236518896023,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bum",
+    "length_gap": 1,
+    "zipf_gap": 2.06,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.75,
+    "max_cosine": 0.1533959528314199,
+    "mean_cosine": 0.017422474757784176,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "vivid",
+    "length_gap": 1,
+    "zipf_gap": 2.06,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.75,
+    "max_cosine": 0.15607976911898053,
+    "mean_cosine": 0.059731825426163024,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "naive",
+    "length_gap": 1,
+    "zipf_gap": 2.06,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.75,
+    "max_cosine": 0.18014407694068707,
+    "mean_cosine": 0.060328485103376274,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "vain",
+    "length_gap": 0,
+    "zipf_gap": 2.07,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.74,
+    "max_cosine": 0.18051436971426066,
+    "mean_cosine": 0.08955423757304884,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "cured",
+    "length_gap": 1,
+    "zipf_gap": 2.07,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.74,
+    "max_cosine": 0.1494935433321478,
+    "mean_cosine": 0.022892169655793576,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "aided",
+    "length_gap": 1,
+    "zipf_gap": 2.07,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.74,
+    "max_cosine": 0.19869483893155196,
+    "mean_cosine": 0.08071248540575453,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "null",
+    "length_gap": 0,
+    "zipf_gap": 2.08,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.73,
+    "max_cosine": 0.07347872138976126,
+    "mean_cosine": -0.011695692794419777,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "xxx",
+    "length_gap": 1,
+    "zipf_gap": 2.08,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.73,
+    "max_cosine": 0.02975689017084611,
+    "mean_cosine": -0.051163570561071355,
+    "closest_reference": "line",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "negro",
+    "length_gap": 1,
+    "zipf_gap": 2.08,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.73,
+    "max_cosine": 0.12001130072751859,
+    "mean_cosine": 0.025744951494873474,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "viii",
+    "length_gap": 0,
+    "zipf_gap": 2.09,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.72,
+    "max_cosine": 0.15799329022219394,
+    "mean_cosine": -0.0008414003268352446,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "amino",
+    "length_gap": 1,
+    "zipf_gap": 2.09,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.72,
+    "max_cosine": 0.10086260380165582,
+    "mean_cosine": 0.021013818343607653,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "macro",
+    "length_gap": 1,
+    "zipf_gap": 2.1,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.71,
+    "max_cosine": 0.1224520999196731,
+    "mean_cosine": -0.005065244209098183,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "shady",
+    "length_gap": 1,
+    "zipf_gap": 2.1,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.71,
+    "max_cosine": 0.1788665141643552,
+    "mean_cosine": 0.035773902797755226,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "cubic",
+    "length_gap": 1,
+    "zipf_gap": 2.1,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.71,
+    "max_cosine": 0.18999585208867692,
+    "mean_cosine": 0.06409253718910735,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "akin",
+    "length_gap": 0,
+    "zipf_gap": 2.11,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.7,
+    "max_cosine": 0.10310875918357976,
+    "mean_cosine": 0.018283443523569035,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "moody",
+    "length_gap": 1,
+    "zipf_gap": 2.11,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.7,
+    "max_cosine": 0.15113612861273518,
+    "mean_cosine": 0.042097548327020465,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "juicy",
+    "length_gap": 1,
+    "zipf_gap": 2.11,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.7,
+    "max_cosine": 0.17784706615735582,
+    "mean_cosine": 0.0145019114088119,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "grim",
+    "length_gap": 0,
+    "zipf_gap": 2.12,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.69,
+    "max_cosine": 0.18108835063485446,
+    "mean_cosine": 0.07093170231647544,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "apt",
+    "length_gap": 1,
+    "zipf_gap": 2.12,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.69,
+    "max_cosine": 0.14084042006942124,
+    "mean_cosine": 0.03350099919920469,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "obese",
+    "length_gap": 1,
+    "zipf_gap": 2.13,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.68,
+    "max_cosine": 0.1884475491182364,
+    "mean_cosine": 0.0423990098162282,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sane",
+    "length_gap": 0,
+    "zipf_gap": 2.14,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.67,
+    "max_cosine": 0.07839060621972727,
+    "mean_cosine": -0.000301024958853108,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "rash",
+    "length_gap": 0,
+    "zipf_gap": 2.14,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.67,
+    "max_cosine": 0.17713092312960846,
+    "mean_cosine": 0.053582350161387314,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "noisy",
+    "length_gap": 1,
+    "zipf_gap": 2.14,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.67,
+    "max_cosine": 0.17076971968143353,
+    "mean_cosine": 0.08714736175101206,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mute",
+    "length_gap": 0,
+    "zipf_gap": 2.15,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.66,
+    "max_cosine": 0.07237255029566789,
+    "mean_cosine": 0.009236736427982142,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dire",
+    "length_gap": 0,
+    "zipf_gap": 2.15,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.66,
+    "max_cosine": 0.19647116864208167,
+    "mean_cosine": 0.06507830732458958,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "wed",
+    "length_gap": 1,
+    "zipf_gap": 2.15,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.66,
+    "max_cosine": 0.0887648255827614,
+    "mean_cosine": -0.01675102500305676,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "manly",
+    "length_gap": 1,
+    "zipf_gap": 2.15,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.66,
+    "max_cosine": 0.1423171032669771,
+    "mean_cosine": 0.04793066036470385,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "kin",
+    "length_gap": 1,
+    "zipf_gap": 2.16,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.65,
+    "max_cosine": 0.08577451380833395,
+    "mean_cosine": 0.0028521486782807303,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dread",
+    "length_gap": 1,
+    "zipf_gap": 2.17,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.64,
+    "max_cosine": 0.08932952701663814,
+    "mean_cosine": -0.009786336481300777,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dummy",
+    "length_gap": 1,
+    "zipf_gap": 2.17,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.64,
+    "max_cosine": 0.14641730984494727,
+    "mean_cosine": 0.04167829150637146,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lyric",
+    "length_gap": 1,
+    "zipf_gap": 2.18,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.63,
+    "max_cosine": 0.1524648192414148,
+    "mean_cosine": 0.021806530156681367,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "attic",
+    "length_gap": 1,
+    "zipf_gap": 2.18,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.63,
+    "max_cosine": 0.1824994185771675,
+    "mean_cosine": 0.05474880001786936,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "vile",
+    "length_gap": 0,
+    "zipf_gap": 2.19,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.62,
+    "max_cosine": 0.024187164952625878,
+    "mean_cosine": -0.05203289216803308,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "gaga",
+    "length_gap": 0,
+    "zipf_gap": 2.22,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.59,
+    "max_cosine": 0.1607825299360571,
+    "mean_cosine": -0.0026161003366480208,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "saxon",
+    "length_gap": 1,
+    "zipf_gap": 2.23,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.58,
+    "max_cosine": 0.1340015980771429,
+    "mean_cosine": 0.027084223253072505,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "needy",
+    "length_gap": 1,
+    "zipf_gap": 2.23,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.58,
+    "max_cosine": 0.14642024805453913,
+    "mean_cosine": 0.049507081095929426,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fiery",
+    "length_gap": 1,
+    "zipf_gap": 2.24,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.57,
+    "max_cosine": 0.16333296660303137,
+    "mean_cosine": 0.06367640463678922,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "jolly",
+    "length_gap": 1,
+    "zipf_gap": 2.24,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.57,
+    "max_cosine": 0.16706862533334377,
+    "mean_cosine": 0.012396113751094427,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "pagan",
+    "length_gap": 1,
+    "zipf_gap": 2.25,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.56,
+    "max_cosine": 0.051811814432585666,
+    "mean_cosine": -0.02041479758850327,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lush",
+    "length_gap": 0,
+    "zipf_gap": 2.26,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.55,
+    "max_cosine": 0.1897573564232456,
+    "mean_cosine": 0.07328896261977724,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "yummy",
+    "length_gap": 1,
+    "zipf_gap": 2.27,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.54,
+    "max_cosine": 0.06339867884581839,
+    "mean_cosine": -0.08049012967984753,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lax",
+    "length_gap": 1,
+    "zipf_gap": 2.27,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.54,
+    "max_cosine": 0.12335249479361113,
+    "mean_cosine": 0.05334474921690062,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hazel",
+    "length_gap": 1,
+    "zipf_gap": 2.27,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.54,
+    "max_cosine": 0.1584551178384871,
+    "mean_cosine": 0.030116383164063766,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mono",
+    "length_gap": 0,
+    "zipf_gap": 2.28,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.53,
+    "max_cosine": 0.03432622421271682,
+    "mean_cosine": -0.02126788918072377,
+    "closest_reference": "line",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lite",
+    "length_gap": 0,
+    "zipf_gap": 2.28,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.53,
+    "max_cosine": 0.07497465224134921,
+    "mean_cosine": -0.015504317799910938,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "numb",
+    "length_gap": 0,
+    "zipf_gap": 2.28,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.53,
+    "max_cosine": 0.16578915888645332,
+    "mean_cosine": 0.02236136853048746,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fore",
+    "length_gap": 0,
+    "zipf_gap": 2.29,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.52,
+    "max_cosine": 0.17601497668320346,
+    "mean_cosine": 0.07535187118392166,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "unfit",
+    "length_gap": 1,
+    "zipf_gap": 2.29,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.52,
+    "max_cosine": 0.08752338503388725,
+    "mean_cosine": 0.024493380939080194,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "matte",
+    "length_gap": 1,
+    "zipf_gap": 2.29,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.52,
+    "max_cosine": 0.17674860249610475,
+    "mean_cosine": -0.01937264250560381,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "avid",
+    "length_gap": 0,
+    "zipf_gap": 2.31,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.5,
+    "max_cosine": 0.1847186516155713,
+    "mean_cosine": 0.048603025265299936,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hind",
+    "length_gap": 0,
+    "zipf_gap": 2.31,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.5,
+    "max_cosine": 0.19504839527486376,
+    "mean_cosine": 0.08147210690585664,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tai",
+    "length_gap": 1,
+    "zipf_gap": 2.31,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.5,
+    "max_cosine": 0.11666938434469322,
+    "mean_cosine": 0.026340994747024758,
+    "closest_reference": "road",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "humid",
+    "length_gap": 1,
+    "zipf_gap": 2.31,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.5,
+    "max_cosine": 0.1868579897852072,
+    "mean_cosine": 0.04034618227035106,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bland",
+    "length_gap": 1,
+    "zipf_gap": 2.31,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.5,
+    "max_cosine": 0.18958883882328206,
+    "mean_cosine": 0.047504647626194205,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "brag",
+    "length_gap": 0,
+    "zipf_gap": 2.32,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.49,
+    "max_cosine": 0.12604314909094194,
+    "mean_cosine": -0.04379465292341732,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "mural",
+    "length_gap": 1,
+    "zipf_gap": 2.32,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.49,
+    "max_cosine": 0.0933862888692361,
+    "mean_cosine": 0.016871918301590832,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "quasi",
+    "length_gap": 1,
+    "zipf_gap": 2.32,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.49,
+    "max_cosine": 0.09661892192432227,
+    "mean_cosine": -0.0016812198280907326,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "squat",
+    "length_gap": 1,
+    "zipf_gap": 2.33,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.48,
+    "max_cosine": 0.1687364797259404,
+    "mean_cosine": 0.03602732763071111,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "alto",
+    "length_gap": 0,
+    "zipf_gap": 2.34,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.47,
+    "max_cosine": 0.11572695987009116,
+    "mean_cosine": 0.034472639849653944,
+    "closest_reference": "line",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "taboo",
+    "length_gap": 1,
+    "zipf_gap": 2.34,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.47,
+    "max_cosine": 0.17518962464648513,
+    "mean_cosine": 0.03807778213033482,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "ain",
+    "length_gap": 1,
+    "zipf_gap": 2.35,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.46,
+    "max_cosine": 0.03941998286689963,
+    "mean_cosine": -0.04589708304578066,
+    "closest_reference": "road",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "privy",
+    "length_gap": 1,
+    "zipf_gap": 2.35,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.46,
+    "max_cosine": 0.08734704893830755,
+    "mean_cosine": -0.006340318284969648,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "penal",
+    "length_gap": 1,
+    "zipf_gap": 2.35,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.46,
+    "max_cosine": 0.17338887519226123,
+    "mean_cosine": 0.0023807817418921226,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sham",
+    "length_gap": 0,
+    "zipf_gap": 2.36,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.45,
+    "max_cosine": 0.07190672044941955,
+    "mean_cosine": -0.012177181321129642,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "boon",
+    "length_gap": 0,
+    "zipf_gap": 2.36,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.45,
+    "max_cosine": 0.11885458732041454,
+    "mean_cosine": 0.024725429020485648,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "xii",
+    "length_gap": 1,
+    "zipf_gap": 2.36,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.45,
+    "max_cosine": 0.1653165988161791,
+    "mean_cosine": -0.029060440614778367,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "daft",
+    "length_gap": 0,
+    "zipf_gap": 2.37,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.44,
+    "max_cosine": 0.05689532555409951,
+    "mean_cosine": -0.04927448727822041,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "xiii",
+    "length_gap": 0,
+    "zipf_gap": 2.37,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.44,
+    "max_cosine": 0.08857612731897192,
+    "mean_cosine": -0.07123906264368131,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "renal",
+    "length_gap": 1,
+    "zipf_gap": 2.37,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.44,
+    "max_cosine": 0.05473965497359479,
+    "mean_cosine": -0.02562706085072515,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bogus",
+    "length_gap": 1,
+    "zipf_gap": 2.38,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.43,
+    "max_cosine": 0.06899932300993944,
+    "mean_cosine": 0.01718780257967769,
+    "closest_reference": "road",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dizzy",
+    "length_gap": 1,
+    "zipf_gap": 2.38,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.43,
+    "max_cosine": 0.10670555619808168,
+    "mean_cosine": 0.027849005105819634,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bleak",
+    "length_gap": 1,
+    "zipf_gap": 2.38,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.43,
+    "max_cosine": 0.1932973192643537,
+    "mean_cosine": 0.06710722394593004,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "brute",
+    "length_gap": 1,
+    "zipf_gap": 2.39,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.42,
+    "max_cosine": 0.1435788769349878,
+    "mean_cosine": 0.009650209422502713,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "natal",
+    "length_gap": 1,
+    "zipf_gap": 2.4,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.41,
+    "max_cosine": 0.10954217189106116,
+    "mean_cosine": -0.009461784998973722,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "agile",
+    "length_gap": 1,
+    "zipf_gap": 2.4,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.41,
+    "max_cosine": 0.16840992384201942,
+    "mean_cosine": 0.038089416468903875,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "posh",
+    "length_gap": 0,
+    "zipf_gap": 2.41,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.4,
+    "max_cosine": 0.14977801699635895,
+    "mean_cosine": 0.011488632757625291,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sly",
+    "length_gap": 1,
+    "zipf_gap": 2.41,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.4,
+    "max_cosine": 0.11101774205961473,
+    "mean_cosine": 0.010533386008039476,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fetal",
+    "length_gap": 1,
+    "zipf_gap": 2.41,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.4,
+    "max_cosine": 0.15503923816609988,
+    "mean_cosine": 0.007345131120507678,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "xvi",
+    "length_gap": 1,
+    "zipf_gap": 2.41,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.4,
+    "max_cosine": 0.1732636066340943,
+    "mean_cosine": 0.001412631989083578,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "finer",
+    "length_gap": 1,
+    "zipf_gap": 2.41,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.4,
+    "max_cosine": 0.18653688053914508,
+    "mean_cosine": 0.04245683086719193,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tenor",
+    "length_gap": 1,
+    "zipf_gap": 2.41,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.4,
+    "max_cosine": 0.1994698959110066,
+    "mean_cosine": 0.04117177832215081,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "quits",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.06568624940632806,
+    "mean_cosine": -0.038171652902942374,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fab",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.08297503210015489,
+    "mean_cosine": -0.04177365098167372,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "misty",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.09657556824178651,
+    "mean_cosine": 0.020788306419918683,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "xiv",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.10374774013150195,
+    "mean_cosine": -0.04742121619198188,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "cocky",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.1304615891950954,
+    "mean_cosine": 0.006870099078321713,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "liv",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.14514997706811567,
+    "mean_cosine": -0.02213530226627401,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "aft",
+    "length_gap": 1,
+    "zipf_gap": 2.42,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.39,
+    "max_cosine": 0.1637717430895949,
+    "mean_cosine": 0.035168711566952934,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "midi",
+    "length_gap": 0,
+    "zipf_gap": 2.43,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.38,
+    "max_cosine": 0.09609100010481822,
+    "mean_cosine": -0.04573758988280405,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "jumbo",
+    "length_gap": 1,
+    "zipf_gap": 2.43,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.38,
+    "max_cosine": 0.09488145728615147,
+    "mean_cosine": 0.026217453004834627,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "arid",
+    "length_gap": 0,
+    "zipf_gap": 2.44,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.37,
+    "max_cosine": 0.1722880992637231,
+    "mean_cosine": 0.03493530726705092,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "butch",
+    "length_gap": 1,
+    "zipf_gap": 2.44,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.37,
+    "max_cosine": 0.16583825065180374,
+    "mean_cosine": 0.017816737582644855,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sikh",
+    "length_gap": 0,
+    "zipf_gap": 2.46,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.35,
+    "max_cosine": 0.11497795233926231,
+    "mean_cosine": 0.015297383313848237,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "azure",
+    "length_gap": 1,
+    "zipf_gap": 2.46,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.35,
+    "max_cosine": 0.08218500577983533,
+    "mean_cosine": -0.03069128052195271,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "phony",
+    "length_gap": 1,
+    "zipf_gap": 2.46,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.35,
+    "max_cosine": 0.14880502527042339,
+    "mean_cosine": 0.014893494702676317,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "picky",
+    "length_gap": 1,
+    "zipf_gap": 2.47,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.34,
+    "max_cosine": 0.06059856666785121,
+    "mean_cosine": -0.01991395476941389,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "prima",
+    "length_gap": 1,
+    "zipf_gap": 2.47,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.34,
+    "max_cosine": 0.09106428442942927,
+    "mean_cosine": -0.05084738973989889,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "boxed",
+    "length_gap": 1,
+    "zipf_gap": 2.47,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.34,
+    "max_cosine": 0.11765182927962445,
+    "mean_cosine": 0.030779241990814193,
+    "closest_reference": "line",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "regal",
+    "length_gap": 1,
+    "zipf_gap": 2.47,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.34,
+    "max_cosine": 0.11973580509332277,
+    "mean_cosine": 0.012041666209491821,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dun",
+    "length_gap": 1,
+    "zipf_gap": 2.48,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.33,
+    "max_cosine": 0.10271731720271685,
+    "mean_cosine": -0.03186631022812326,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "eerie",
+    "length_gap": 1,
+    "zipf_gap": 2.48,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.33,
+    "max_cosine": 0.12574800434987315,
+    "mean_cosine": 0.030388603368982754,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bowed",
+    "length_gap": 1,
+    "zipf_gap": 2.48,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.33,
+    "max_cosine": 0.16260392849247363,
+    "mean_cosine": 0.06508672394197046,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "smoky",
+    "length_gap": 1,
+    "zipf_gap": 2.48,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.33,
+    "max_cosine": 0.19159325664799715,
+    "mean_cosine": 0.05102899843900897,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "meek",
+    "length_gap": 0,
+    "zipf_gap": 2.49,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.32,
+    "max_cosine": 0.09171039026877882,
+    "mean_cosine": 0.005473138237607844,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dodgy",
+    "length_gap": 1,
+    "zipf_gap": 2.49,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.32,
+    "max_cosine": 0.03752349656930073,
+    "mean_cosine": -0.055736969608146905,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "manic",
+    "length_gap": 1,
+    "zipf_gap": 2.49,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.32,
+    "max_cosine": 0.11294269710819536,
+    "mean_cosine": 0.016695131067919304,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "buggy",
+    "length_gap": 1,
+    "zipf_gap": 2.49,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.32,
+    "max_cosine": 0.1564090479922199,
+    "mean_cosine": 0.02026251102298023,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "smug",
+    "length_gap": 0,
+    "zipf_gap": 2.5,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.31,
+    "max_cosine": 0.0894416193213822,
+    "mean_cosine": -0.022424167681195373,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "cosy",
+    "length_gap": 0,
+    "zipf_gap": 2.5,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.31,
+    "max_cosine": 0.12247280250236779,
+    "mean_cosine": -0.05144483211722517,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hex",
+    "length_gap": 1,
+    "zipf_gap": 2.5,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.31,
+    "max_cosine": 0.07526784833429268,
+    "mean_cosine": -0.055508918223562465,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "pious",
+    "length_gap": 1,
+    "zipf_gap": 2.5,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.31,
+    "max_cosine": 0.08929981703777204,
+    "mean_cosine": 0.0023286422616269793,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "overt",
+    "length_gap": 1,
+    "zipf_gap": 2.5,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.31,
+    "max_cosine": 0.13983274350939046,
+    "mean_cosine": -0.0037884143671703674,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lousy",
+    "length_gap": 1,
+    "zipf_gap": 2.5,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.31,
+    "max_cosine": 0.16216603383319234,
+    "mean_cosine": 0.04680788234787272,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "piggy",
+    "length_gap": 1,
+    "zipf_gap": 2.51,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.3,
+    "max_cosine": 0.056990372643627385,
+    "mean_cosine": -0.023251553543856177,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tudor",
+    "length_gap": 1,
+    "zipf_gap": 2.51,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.3,
+    "max_cosine": 0.11726812540447029,
+    "mean_cosine": 0.0007732517176729375,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "leafy",
+    "length_gap": 1,
+    "zipf_gap": 2.51,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.3,
+    "max_cosine": 0.16821981990062662,
+    "mean_cosine": 0.040000707659275395,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "undue",
+    "length_gap": 1,
+    "zipf_gap": 2.52,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.29,
+    "max_cosine": 0.09812885689055303,
+    "mean_cosine": -0.0007445001438601221,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "feral",
+    "length_gap": 1,
+    "zipf_gap": 2.52,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.29,
+    "max_cosine": 0.13049165100129065,
+    "mean_cosine": -0.01972498101398187,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "hasty",
+    "length_gap": 1,
+    "zipf_gap": 2.52,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.29,
+    "max_cosine": 0.13288572604636606,
+    "mean_cosine": 0.030119928033906528,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "husky",
+    "length_gap": 1,
+    "zipf_gap": 2.52,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.29,
+    "max_cosine": 0.1404275152604757,
+    "mean_cosine": 0.007766377002724835,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "wacky",
+    "length_gap": 1,
+    "zipf_gap": 2.52,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.29,
+    "max_cosine": 0.16338545403198865,
+    "mean_cosine": 0.021991648692165165,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "rosy",
+    "length_gap": 0,
+    "zipf_gap": 2.53,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.28,
+    "max_cosine": 0.18621032805865212,
+    "mean_cosine": 0.043769623570067404,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fishy",
+    "length_gap": 1,
+    "zipf_gap": 2.53,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.28,
+    "max_cosine": 0.0696469936323583,
+    "mean_cosine": -0.07214350073748725,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "stung",
+    "length_gap": 1,
+    "zipf_gap": 2.53,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.28,
+    "max_cosine": 0.12186337866476718,
+    "mean_cosine": 0.008233172139133141,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lao",
+    "length_gap": 1,
+    "zipf_gap": 2.54,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.27,
+    "max_cosine": 0.07899664228531522,
+    "mean_cosine": -0.020461691774867306,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lucid",
+    "length_gap": 1,
+    "zipf_gap": 2.54,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.27,
+    "max_cosine": 0.11690155794639757,
+    "mean_cosine": 0.012105463302297507,
+    "closest_reference": "short",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lowly",
+    "length_gap": 1,
+    "zipf_gap": 2.54,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.27,
+    "max_cosine": 0.16260138724303858,
+    "mean_cosine": -0.00418792709663892,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "maxi",
+    "length_gap": 0,
+    "zipf_gap": 2.55,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.26,
+    "max_cosine": 0.09242783383191307,
+    "mean_cosine": -0.01971284437103489,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dank",
+    "length_gap": 0,
+    "zipf_gap": 2.55,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.26,
+    "max_cosine": 0.18183468405683736,
+    "mean_cosine": -0.026302249389004332,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "godly",
+    "length_gap": 1,
+    "zipf_gap": 2.55,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.26,
+    "max_cosine": 0.08189176819504199,
+    "mean_cosine": -0.07316292982483112,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "potty",
+    "length_gap": 1,
+    "zipf_gap": 2.55,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.26,
+    "max_cosine": 0.13393908780157582,
+    "mean_cosine": -0.003315934760711477,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "macho",
+    "length_gap": 1,
+    "zipf_gap": 2.55,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.26,
+    "max_cosine": 0.15957188906896697,
+    "mean_cosine": 0.02400055533566007,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "teal",
+    "length_gap": 0,
+    "zipf_gap": 2.56,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.25,
+    "max_cosine": 0.07089665074666165,
+    "mean_cosine": -0.0272100090074473,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dandy",
+    "length_gap": 1,
+    "zipf_gap": 2.56,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.25,
+    "max_cosine": 0.08357065011009004,
+    "mean_cosine": -0.0034929136538384004,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "timid",
+    "length_gap": 1,
+    "zipf_gap": 2.56,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.25,
+    "max_cosine": 0.1747735697253222,
+    "mean_cosine": 0.0401093221301588,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "uncut",
+    "length_gap": 1,
+    "zipf_gap": 2.56,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.25,
+    "max_cosine": 0.1907499879695521,
+    "mean_cosine": 0.011911603753990096,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "nigh",
+    "length_gap": 0,
+    "zipf_gap": 2.57,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.24,
+    "max_cosine": 0.035842889770006374,
+    "mean_cosine": -0.04496836103288511,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "forte",
+    "length_gap": 1,
+    "zipf_gap": 2.57,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.24,
+    "max_cosine": 0.08922647498292496,
+    "mean_cosine": -0.016163915328431158,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "moot",
+    "length_gap": 0,
+    "zipf_gap": 2.58,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.23,
+    "max_cosine": 0.05652788082221688,
+    "mean_cosine": 0.0016393272069621843,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "proto",
+    "length_gap": 1,
+    "zipf_gap": 2.58,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.23,
+    "max_cosine": 0.06853519180710488,
+    "mean_cosine": -0.04924707730340419,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "corny",
+    "length_gap": 1,
+    "zipf_gap": 2.58,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.23,
+    "max_cosine": 0.08933370957004605,
+    "mean_cosine": -0.02274371568067681,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "norse",
+    "length_gap": 1,
+    "zipf_gap": 2.58,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.23,
+    "max_cosine": 0.1177176526101881,
+    "mean_cosine": -0.017500980563047153,
+    "closest_reference": "island",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sissy",
+    "length_gap": 1,
+    "zipf_gap": 2.58,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.23,
+    "max_cosine": 0.1371143110790445,
+    "mean_cosine": -0.06582992204911553,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "giddy",
+    "length_gap": 1,
+    "zipf_gap": 2.59,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.22,
+    "max_cosine": 0.06620764950795051,
+    "mean_cosine": -0.005731438854046174,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "loco",
+    "length_gap": 0,
+    "zipf_gap": 2.6,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.21,
+    "max_cosine": 0.03846711461037414,
+    "mean_cosine": -0.03376306373980283,
+    "closest_reference": "line",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "nee",
+    "length_gap": 1,
+    "zipf_gap": 2.6,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.21,
+    "max_cosine": 0.036576455838497425,
+    "mean_cosine": -0.032799669624504715,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "aryan",
+    "length_gap": 1,
+    "zipf_gap": 2.6,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.21,
+    "max_cosine": 0.11010501215174145,
+    "mean_cosine": -0.037798839545601225,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "ionic",
+    "length_gap": 1,
+    "zipf_gap": 2.6,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.21,
+    "max_cosine": 0.1274501032587168,
+    "mean_cosine": -0.016729291218798348,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "rowdy",
+    "length_gap": 1,
+    "zipf_gap": 2.6,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.21,
+    "max_cosine": 0.14797094553669538,
+    "mean_cosine": 0.015928218070885774,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "sassy",
+    "length_gap": 1,
+    "zipf_gap": 2.6,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.21,
+    "max_cosine": 0.19124526459830582,
+    "mean_cosine": -0.012676296804877033,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "airy",
+    "length_gap": 0,
+    "zipf_gap": 2.61,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.2,
+    "max_cosine": 0.19466545792445542,
+    "mean_cosine": 0.027584095489432813,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lewd",
+    "length_gap": 0,
+    "zipf_gap": 2.62,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.19,
+    "max_cosine": 0.1315261638687299,
+    "mean_cosine": -0.04250097311131254,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fated",
+    "length_gap": 1,
+    "zipf_gap": 2.62,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.19,
+    "max_cosine": 0.10201536048927698,
+    "mean_cosine": 0.032184258559470075,
+    "closest_reference": "long",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "nutty",
+    "length_gap": 1,
+    "zipf_gap": 2.62,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.19,
+    "max_cosine": 0.1361334887866143,
+    "mean_cosine": -0.022095097467413265,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "foggy",
+    "length_gap": 1,
+    "zipf_gap": 2.62,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.19,
+    "max_cosine": 0.16496782346512717,
+    "mean_cosine": 0.012036561460351394,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "skim",
+    "length_gap": 0,
+    "zipf_gap": 2.64,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.17,
+    "max_cosine": 0.18620625686053696,
+    "mean_cosine": 0.006577939856658397,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "nifty",
+    "length_gap": 1,
+    "zipf_gap": 2.64,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.17,
+    "max_cosine": 0.1652400950530299,
+    "mean_cosine": 0.029534083475923373,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "curt",
+    "length_gap": 0,
+    "zipf_gap": 2.65,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.16,
+    "max_cosine": 0.15326210696971165,
+    "mean_cosine": -0.010052922914057998,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "gabby",
+    "length_gap": 1,
+    "zipf_gap": 2.65,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.16,
+    "max_cosine": 0.05615646697048574,
+    "mean_cosine": -0.07600377924512777,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "otc",
+    "length_gap": 1,
+    "zipf_gap": 2.65,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.16,
+    "max_cosine": 0.1782644477568504,
+    "mean_cosine": -0.020030321337934805,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tod",
+    "length_gap": 1,
+    "zipf_gap": 2.65,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.16,
+    "max_cosine": 0.18696613561336947,
+    "mean_cosine": -0.05950389499886953,
+    "closest_reference": "john",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "rife",
+    "length_gap": 0,
+    "zipf_gap": 2.66,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.15,
+    "max_cosine": 0.09759820331935931,
+    "mean_cosine": -0.016326500038493768,
+    "closest_reference": "low",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "ccc",
+    "length_gap": 1,
+    "zipf_gap": 2.66,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.15,
+    "max_cosine": 0.0522971051298709,
+    "mean_cosine": -0.05883342694768485,
+    "closest_reference": "road",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "halal",
+    "length_gap": 1,
+    "zipf_gap": 2.66,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.15,
+    "max_cosine": 0.09815720304097397,
+    "mean_cosine": -0.03901914319022769,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "axial",
+    "length_gap": 1,
+    "zipf_gap": 2.66,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.15,
+    "max_cosine": 0.14068313959319018,
+    "mean_cosine": -0.005278542438693157,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "snuff",
+    "length_gap": 1,
+    "zipf_gap": 2.66,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.15,
+    "max_cosine": 0.15293686134576073,
+    "mean_cosine": -0.021169081304505698,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "stoic",
+    "length_gap": 1,
+    "zipf_gap": 2.66,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.15,
+    "max_cosine": 0.1673620264709108,
+    "mean_cosine": 0.011649582889001336,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "het",
+    "length_gap": 1,
+    "zipf_gap": 2.67,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.14,
+    "max_cosine": 0.09108736238040036,
+    "mean_cosine": -0.05763090194747687,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "nosed",
+    "length_gap": 1,
+    "zipf_gap": 2.67,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.14,
+    "max_cosine": 0.12509863100931753,
+    "mean_cosine": 0.04221846288769957,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "avian",
+    "length_gap": 1,
+    "zipf_gap": 2.67,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.14,
+    "max_cosine": 0.14159581445020802,
+    "mean_cosine": -0.023200489062549682,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "inept",
+    "length_gap": 1,
+    "zipf_gap": 2.68,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.13,
+    "max_cosine": 0.05631472572259806,
+    "mean_cosine": -0.014851203233965951,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "rabid",
+    "length_gap": 1,
+    "zipf_gap": 2.68,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.13,
+    "max_cosine": 0.06651995002933844,
+    "mean_cosine": -0.03750549586892299,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "modal",
+    "length_gap": 1,
+    "zipf_gap": 2.68,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.13,
+    "max_cosine": 0.11364850412592885,
+    "mean_cosine": -0.017528056713576497,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "dazed",
+    "length_gap": 1,
+    "zipf_gap": 2.68,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.13,
+    "max_cosine": 0.1536800536831671,
+    "mean_cosine": 0.024044766800336636,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "lilac",
+    "length_gap": 1,
+    "zipf_gap": 2.7,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.11,
+    "max_cosine": 0.16518195089018936,
+    "mean_cosine": -0.005630278512112679,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "coy",
+    "length_gap": 1,
+    "zipf_gap": 2.71,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.1,
+    "max_cosine": 0.07660249402975165,
+    "mean_cosine": -0.024524349043261208,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "pesky",
+    "length_gap": 1,
+    "zipf_gap": 2.71,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.1,
+    "max_cosine": 0.08404164440157874,
+    "mean_cosine": -0.016895316203410227,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "jerky",
+    "length_gap": 1,
+    "zipf_gap": 2.71,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.1,
+    "max_cosine": 0.16272888869250537,
+    "mean_cosine": 0.010602347848593485,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "oiled",
+    "length_gap": 1,
+    "zipf_gap": 2.71,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.1,
+    "max_cosine": 0.19269569196162845,
+    "mean_cosine": -0.0031422845179239663,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "jain",
+    "length_gap": 0,
+    "zipf_gap": 2.72,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.09,
+    "max_cosine": -0.015698722973268832,
+    "mean_cosine": -0.04366455337626332,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "gilt",
+    "length_gap": 0,
+    "zipf_gap": 2.72,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.09,
+    "max_cosine": 0.19993542117725438,
+    "mean_cosine": 0.030489707133691188,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tonal",
+    "length_gap": 1,
+    "zipf_gap": 2.72,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.09,
+    "max_cosine": 0.08059135856185845,
+    "mean_cosine": -0.016669260780478645,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "slimy",
+    "length_gap": 1,
+    "zipf_gap": 2.73,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.08,
+    "max_cosine": 0.16453608025036948,
+    "mean_cosine": -0.04114370471310337,
+    "closest_reference": "thin",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "busty",
+    "length_gap": 1,
+    "zipf_gap": 2.74,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.07,
+    "max_cosine": 0.18518581174184423,
+    "mean_cosine": -0.06811726294867644,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "vedic",
+    "length_gap": 1,
+    "zipf_gap": 2.75,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.06,
+    "max_cosine": 0.05058025177008163,
+    "mean_cosine": -0.051816029485744014,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "quack",
+    "length_gap": 1,
+    "zipf_gap": 2.75,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.06,
+    "max_cosine": 0.0557142175443001,
+    "mean_cosine": -0.06411271040332109,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "leaky",
+    "length_gap": 1,
+    "zipf_gap": 2.75,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.06,
+    "max_cosine": 0.15775705327456616,
+    "mean_cosine": -0.0046704953007166376,
+    "closest_reference": "rope",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "teeny",
+    "length_gap": 1,
+    "zipf_gap": 2.76,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.05,
+    "max_cosine": 0.15747439891327603,
+    "mean_cosine": -0.046090109847107194,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fussy",
+    "length_gap": 1,
+    "zipf_gap": 2.77,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.04,
+    "max_cosine": 0.16863122237988465,
+    "mean_cosine": -0.0169093985320102,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "bantu",
+    "length_gap": 1,
+    "zipf_gap": 2.78,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.03,
+    "max_cosine": 0.007710103669397932,
+    "mean_cosine": -0.07723641768637192,
+    "closest_reference": "fellow",
+    "dictionary_POS": [
+      "noun",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "pied",
+    "length_gap": 0,
+    "zipf_gap": 2.79,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.02,
+    "max_cosine": 0.07743374150898777,
+    "mean_cosine": -0.04355742775681692,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "skew",
+    "length_gap": 0,
+    "zipf_gap": 2.8,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.01,
+    "max_cosine": 0.10696467546671531,
+    "mean_cosine": 0.0010179338160856734,
+    "closest_reference": "distance",
+    "dictionary_POS": [
+      "verb",
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tamed",
+    "length_gap": 1,
+    "zipf_gap": 2.8,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.01,
+    "max_cosine": 0.07663819583799394,
+    "mean_cosine": -0.04981688416496372,
+    "closest_reference": "far",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "fecal",
+    "length_gap": 1,
+    "zipf_gap": 2.8,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.01,
+    "max_cosine": 0.11669783931462895,
+    "mean_cosine": -0.03334884244669282,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "meaty",
+    "length_gap": 1,
+    "zipf_gap": 2.8,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.01,
+    "max_cosine": 0.13473314196598843,
+    "mean_cosine": -0.01842746892121936,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "foxy",
+    "length_gap": 0,
+    "zipf_gap": 2.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.0,
+    "max_cosine": 0.13778539187152083,
+    "mean_cosine": -0.062460506153167485,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "pushy",
+    "length_gap": 1,
+    "zipf_gap": 2.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.0,
+    "max_cosine": 0.03266658098180049,
+    "mean_cosine": -0.07246027794642554,
+    "closest_reference": "underwear",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "jazzy",
+    "length_gap": 1,
+    "zipf_gap": 2.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.0,
+    "max_cosine": 0.0835935147884913,
+    "mean_cosine": -0.031024577722705213,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  },
+  {
+    "candidate": "tiled",
+    "length_gap": 1,
+    "zipf_gap": 2.81,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 3.0,
+    "max_cosine": 0.16890034758744218,
+    "mean_cosine": -0.02568701313817498,
+    "closest_reference": "narrow",
+    "dictionary_POS": [
+      "adj"
+    ],
+    "within_current_frequency": false
+  }
+]

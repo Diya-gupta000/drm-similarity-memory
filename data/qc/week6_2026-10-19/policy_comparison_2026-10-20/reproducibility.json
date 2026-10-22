@@ -1,0 +1,42 @@
+{
+  "files": {
+    "numerical_candidates_100.json.gz": {
+      "before": "66a1aec8a526f7b1661e74aa5f009ed1411d3956619ac4b50a898fda6c65d2af",
+      "after": "66a1aec8a526f7b1661e74aa5f009ed1411d3956619ac4b50a898fda6c65d2af"
+    },
+    "comparison_data.json": {
+      "before": "b3311c2a9160f7fe44e11eeae4156a25c2e6b9e1c751ad86f612b6397b4fc6ee",
+      "after": "b3311c2a9160f7fe44e11eeae4156a25c2e6b9e1c751ad86f612b6397b4fc6ee"
+    },
+    "pair_reviews.json": {
+      "before": "d0b17378374a6a595b7a5c70a2742218aeae0f2acfe4d580e19f9b241388540f",
+      "after": "d0b17378374a6a595b7a5c70a2742218aeae0f2acfe4d580e19f9b241388540f"
+    },
+    "selected_scores.json": {
+      "before": "5a9813fa7997dd88782086d92782279509ee8d4e609130617cc5595888cff40c",
+      "after": "5a9813fa7997dd88782086d92782279509ee8d4e609130617cc5595888cff40c"
+    },
+    "matching_options.json": {
+      "before": "efa2b30e78eaafc4d1c90fd771714f2a236bec82a087ad8ba8b87fffc0bfbbaf",
+      "after": "efa2b30e78eaafc4d1c90fd771714f2a236bec82a087ad8ba8b87fffc0bfbbaf"
+    },
+    "click_scenario_assignment.json": {
+      "before": "9e3e5b399df1a38abf1799b7f4111c39b6b1922a7e8afd89b781a8f8d0d96026",
+      "after": "9e3e5b399df1a38abf1799b7f4111c39b6b1922a7e8afd89b781a8f8d0d96026"
+    },
+    "candidate_counts_all51.json": {
+      "before": "4a26e01a5c15505b0059bfc712013aa8803756d0dccc0d84cddbd68a412ce62c",
+      "after": "4a26e01a5c15505b0059bfc712013aa8803756d0dccc0d84cddbd68a412ce62c"
+    },
+    "vectors.npz": {
+      "before": "2e095c2325e8725b3a5e92caabf577358fe9b85b07d13e5fca74e459169212c1",
+      "after": "2e095c2325e8725b3a5e92caabf577358fe9b85b07d13e5fca74e459169212c1"
+    },
+    "summary.json": {
+      "before": "eceefc3e54f89d0c543eaa5ba282f67ea84a061934862fb2bb0877722fb87555",
+      "after": "eceefc3e54f89d0c543eaa5ba282f67ea84a061934862fb2bb0877722fb87555"
+    }
+  },
+  "all_equal": true,
+  "scope": "Fresh pinned GloVe read, full51 numerical policy search, fixed lexical decisions, deterministic matching and score reconstruction."
+}

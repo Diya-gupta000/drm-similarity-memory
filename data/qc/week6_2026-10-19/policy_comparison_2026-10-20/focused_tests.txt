@@ -1,0 +1,11 @@
+Command:
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m pytest tests/test_week6_policy_comparison.py tests/test_week6_final_resolution.py tests/test_week6_independent_review.py tests/test_week6_approval_worksheet.py tests/test_week6_final_review.py tests/test_week6_foil_investigation.py tests/test_proposed_foils.py tests/test_week6_continuation.py tests/test_repository_structure.py -q --disable-warnings
+
+Result: 33 passed in 3.82s. No failures.
+Six new tests cover full51 mappings, both exports and blank approvals, independent scores/exclusions/uniqueness, alternative judgments/matching, reproducibility/preservation, and current confirmed protocol arithmetic/documentation.
+
+Reproduction:
+OPENBLAS_NUM_THREADS=1 <bundled-python> -B -m tools.compare_week6_foil_policies --reproduce
+Result: nine scientific artifacts byte-identical, including fresh raw GloVe text read, full51 candidate search, matching and scores. See reproducibility.json.
+CSV and XLSX saved values independently compared to comparison_data.json; no XLSX binary reproducibility claim.
+Original ±0.80 manifest remains 49 filled proposals, two blank unresolved rows, with unchanged checksum. No policies adopted and no foils approved.

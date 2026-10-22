@@ -1,0 +1,261 @@
+{
+  "assigned": 51,
+  "counts": {
+    "Anger": {
+      "length_frequency_matches": 2398,
+      "vector_covered": 2397,
+      "eligible": 1096
+    },
+    "Beautiful": {
+      "length_frequency_matches": 288,
+      "vector_covered": 288,
+      "eligible": 8
+    },
+    "Bitter": {
+      "length_frequency_matches": 3702,
+      "vector_covered": 3698,
+      "eligible": 1899
+    },
+    "Black": {
+      "length_frequency_matches": 476,
+      "vector_covered": 476,
+      "eligible": 11
+    },
+    "Bread": {
+      "length_frequency_matches": 2140,
+      "vector_covered": 2139,
+      "eligible": 1266
+    },
+    "Butterfly": {
+      "length_frequency_matches": 4122,
+      "vector_covered": 4121,
+      "eligible": 2785
+    },
+    "Cabbage": {
+      "length_frequency_matches": 8715,
+      "vector_covered": 8698,
+      "eligible": 7027
+    },
+    "Car": {
+      "length_frequency_matches": 231,
+      "vector_covered": 231,
+      "eligible": 20
+    },
+    "Carpet": {
+      "length_frequency_matches": 3838,
+      "vector_covered": 3834,
+      "eligible": 1999
+    },
+    "Chair": {
+      "length_frequency_matches": 1697,
+      "vector_covered": 1696,
+      "eligible": 652
+    },
+    "Cold": {
+      "length_frequency_matches": 750,
+      "vector_covered": 750,
+      "eligible": 195
+    },
+    "Command": {
+      "length_frequency_matches": 1921,
+      "vector_covered": 1921,
+      "eligible": 179
+    },
+    "Cottage": {
+      "length_frequency_matches": 5125,
+      "vector_covered": 5120,
+      "eligible": 3064
+    },
+    "Cup": {
+      "length_frequency_matches": 336,
+      "vector_covered": 336,
+      "eligible": 83
+    },
+    "Doctor": {
+      "length_frequency_matches": 1457,
+      "vector_covered": 1457,
+      "eligible": 281
+    },
+    "Flag": {
+      "length_frequency_matches": 1335,
+      "vector_covered": 1332,
+      "eligible": 464
+    },
+    "Foot": {
+      "length_frequency_matches": 920,
+      "vector_covered": 920,
+      "eligible": 205
+    },
+    "Fruit": {
+      "length_frequency_matches": 1962,
+      "vector_covered": 1961,
+      "eligible": 1246
+    },
+    "Girl": {
+      "length_frequency_matches": 442,
+      "vector_covered": 442,
+      "eligible": 17
+    },
+    "Health": {
+      "length_frequency_matches": 459,
+      "vector_covered": 459,
+      "eligible": 2
+    },
+    "High": {
+      "length_frequency_matches": 236,
+      "vector_covered": 236,
+      "eligible": 4
+    },
+    "Justice": {
+      "length_frequency_matches": 1176,
+      "vector_covered": 1176,
+      "eligible": 68
+    },
+    "King": {
+      "length_frequency_matches": 614,
+      "vector_covered": 614,
+      "eligible": 104
+    },
+    "Lamp": {
+      "length_frequency_matches": 2603,
+      "vector_covered": 2597,
+      "eligible": 1502
+    },
+    "Lion": {
+      "length_frequency_matches": 2024,
+      "vector_covered": 2020,
+      "eligible": 1286
+    },
+    "Long": {
+      "length_frequency_matches": 209,
+      "vector_covered": 209,
+      "eligible": 2
+    },
+    "Man": {
+      "length_frequency_matches": 136,
+      "vector_covered": 136,
+      "eligible": 2
+    },
+    "Mountain": {
+      "length_frequency_matches": 1500,
+      "vector_covered": 1500,
+      "eligible": 407
+    },
+    "Music": {
+      "length_frequency_matches": 435,
+      "vector_covered": 435,
+      "eligible": 34
+    },
+    "Mutton": {
+      "length_frequency_matches": 5584,
+      "vector_covered": 5569,
+      "eligible": 4708
+    },
+    "Needle": {
+      "length_frequency_matches": 4975,
+      "vector_covered": 4968,
+      "eligible": 3378
+    },
+    "Pen": {
+      "length_frequency_matches": 852,
+      "vector_covered": 849,
+      "eligible": 467
+    },
+    "River": {
+      "length_frequency_matches": 1040,
+      "vector_covered": 1040,
+      "eligible": 200
+    },
+    "Rough": {
+      "length_frequency_matches": 2169,
+      "vector_covered": 2168,
+      "eligible": 868
+    },
+    "Shirt": {
+      "length_frequency_matches": 1819,
+      "vector_covered": 1818,
+      "eligible": 974
+    },
+    "Sleep": {
+      "length_frequency_matches": 1011,
+      "vector_covered": 1011,
+      "eligible": 113
+    },
+    "Slow": {
+      "length_frequency_matches": 944,
+      "vector_covered": 944,
+      "eligible": 266
+    },
+    "Smell": {
+      "length_frequency_matches": 2169,
+      "vector_covered": 2168,
+      "eligible": 967
+    },
+    "Smoke": {
+      "length_frequency_matches": 1735,
+      "vector_covered": 1734,
+      "eligible": 881
+    },
+    "Soft": {
+      "length_frequency_matches": 1187,
+      "vector_covered": 1185,
+      "eligible": 383
+    },
+    "Spider": {
+      "length_frequency_matches": 3522,
+      "vector_covered": 3518,
+      "eligible": 1659
+    },
+    "Stove": {
+      "length_frequency_matches": 5519,
+      "vector_covered": 5510,
+      "eligible": 4021
+    },
+    "Sweet": {
+      "length_frequency_matches": 1253,
+      "vector_covered": 1253,
+      "eligible": 213
+    },
+    "Swift": {
+      "length_frequency_matches": 3335,
+      "vector_covered": 3330,
+      "eligible": 1283
+    },
+    "Thief": {
+      "length_frequency_matches": 4580,
+      "vector_covered": 4573,
+      "eligible": 2924
+    },
+    "Trash": {
+      "length_frequency_matches": 2398,
+      "vector_covered": 2397,
+      "eligible": 1017
+    },
+    "Trouble": {
+      "length_frequency_matches": 1634,
+      "vector_covered": 1634,
+      "eligible": 109
+    },
+    "Whiskey": {
+      "length_frequency_matches": 6749,
+      "vector_covered": 6741,
+      "eligible": 4921
+    },
+    "Whistle": {
+      "length_frequency_matches": 5924,
+      "vector_covered": 5918,
+      "eligible": 3385
+    },
+    "Window": {
+      "length_frequency_matches": 1691,
+      "vector_covered": 1691,
+      "eligible": 306
+    },
+    "Wish": {
+      "length_frequency_matches": 604,
+      "vector_covered": 604,
+      "eligible": 13
+    }
+  },
+  "note": "Initial numerical pass before explicit lexical suitability exclusions; not approved"
+}

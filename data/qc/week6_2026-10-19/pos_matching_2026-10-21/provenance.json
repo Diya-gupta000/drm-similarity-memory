@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-21",
+  "seed": 20261019,
+  "introduced_before_outcomes": "POS matching proposed as a methodological refinement before Qwen outcomes were collected in this workflow; no response-generation call is made.",
+  "POS_policy": "PROPOSED strict common POS for a documented intended reading. Ambiguous source readings need human adjudication. No noun/other-POS fallback to fill a gap.",
+  "lexical_policy": "Existing hard exclusion files unchanged. Long-okay is a separately flagged conditional interpretation of the prior avoid-conversational-foils preference; absent from strict manifest until human decision.",
+  "selection": "Retain compatible existing proposals except flagged King-cool; inspect complete existing numerical pools for POS candidates, record qualitative tiers, then sort (tier, length_gap, Zipf_gap, max_cosine, sha256(seed|list|candidate), spelling). One tier-0 preferred candidate per changed list; check global uniqueness. This is reproducible curated selection, not random or statistically optimal selection.",
+  "resources": "Existing wordfreq 3.1.1 English large top-50000, Zipf>=3; GloVe 6B 300d normalized float64 cache; Princeton WordNet 3.0 via NLTK. No new resource downloads.",
+  "source_sha256": {
+    "data/embeddings/.cache/week6-wordnet/wordnet.zip": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+    "data/qc/week6_2026-10-19/foil_candidate_pool.json": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "data/qc/week6_2026-10-19/foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+    "data/qc/week6_2026-10-19/sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/numerical_candidates_100.json.gz": "66a1aec8a526f7b1661e74aa5f009ed1411d3956619ac4b50a898fda6c65d2af",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/vectors.npz": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab",
+    "data/qc/week6_2026-10-19/noun_only_2026-10-21/noun_manifest_data.json": "340e0c79666725ab6846b49acd6681293b264d4b82bf57da45f865c741ca0ca3",
+    "data/qc/week6_2026-10-19/noun_only_2026-10-21/reviewer_decisions.json": "a4fb59a8c81954e8fce9f44006c9381c5e2bd4c957472bfcf9119cd664da4d88"
+  },
+  "dictionary_caveats": "Dictionary POS membership does not establish contemporary predominance/commonness. Contextual intended labels and common-use judgments are desk inferences, not source-supplied annotations, modern corpus probabilities, or human approvals.",
+  "sources": [
+    "https://wordnet.princeton.edu/documentation/wn1wn",
+    "https://dictionary.cambridge.org/dictionary/english/ok",
+    "https://dictionary.cambridge.org/dictionary/english/swift?topic=other-wild-birds",
+    "https://artists.spotify.com/songwriter/1AHTiowIWg25JvwX4wr1MR"
+  ]
+}

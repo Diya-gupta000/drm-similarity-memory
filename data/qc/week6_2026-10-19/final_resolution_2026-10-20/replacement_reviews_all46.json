@@ -1,0 +1,4004 @@
+[
+  {
+    "candidate": "pizza",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.42,
+    "candidate_zipf": 4.43,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.14536744005639488,
+    "mean_cosine": 0.03724341038366,
+    "closest_reference": "mean",
+    "all_16_cosines": [
+      {
+        "reference": "anger",
+        "cosine": -0.017726305829906423
+      },
+      {
+        "reference": "mad",
+        "cosine": 0.08527406618539021
+      },
+      {
+        "reference": "fear",
+        "cosine": 0.007414694756636798
+      },
+      {
+        "reference": "hate",
+        "cosine": 0.09319376698127436
+      },
+      {
+        "reference": "rage",
+        "cosine": 0.10287084700255594
+      },
+      {
+        "reference": "temper",
+        "cosine": 0.13871991862918445
+      },
+      {
+        "reference": "fury",
+        "cosine": 0.04613871340910892
+      },
+      {
+        "reference": "ire",
+        "cosine": -0.10024673152133706
+      },
+      {
+        "reference": "wrath",
+        "cosine": -0.04118277780054514
+      },
+      {
+        "reference": "happy",
+        "cosine": 0.12240400800005873
+      },
+      {
+        "reference": "fight",
+        "cosine": 0.107747810168819
+      },
+      {
+        "reference": "hatred",
+        "cosine": 0.009815120928242825
+      },
+      {
+        "reference": "mean",
+        "cosine": 0.14536744005639488
+      },
+      {
+        "reference": "calm",
+        "cosine": -0.04085977122424079
+      },
+      {
+        "reference": "emotion",
+        "cosine": -0.0024575217763035664
+      },
+      {
+        "reference": "enrage",
+        "cosine": -0.06057871182677315
+      }
+    ],
+    "numerical_rank": 3,
+    "list": "Anger",
+    "desk_reason": "Conventional concrete food noun; no specific anger-list association identified.",
+    "desk_concerns": "Review all common senses and future filler occurrences; numerical pass is not approval.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional concrete food noun; no specific anger-list association identified. Review all common senses and future filler occurrences; numerical pass is not approval. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "layer",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.42,
+    "candidate_zipf": 4.4,
+    "zipf_gap": 0.02,
+    "max_cosine": 0.16896509353749706,
+    "mean_cosine": 0.024220515308873557,
+    "closest_reference": "emotion",
+    "all_16_cosines": [
+      {
+        "reference": "anger",
+        "cosine": 0.01882155680524394
+      },
+      {
+        "reference": "mad",
+        "cosine": 0.02483711400441107
+      },
+      {
+        "reference": "fear",
+        "cosine": 0.08172730749246668
+      },
+      {
+        "reference": "hate",
+        "cosine": 0.026636689253720255
+      },
+      {
+        "reference": "rage",
+        "cosine": 0.03790417339896863
+      },
+      {
+        "reference": "temper",
+        "cosine": -0.0008153212809818699
+      },
+      {
+        "reference": "fury",
+        "cosine": -0.0012223205732541276
+      },
+      {
+        "reference": "ire",
+        "cosine": -0.07920039375955612
+      },
+      {
+        "reference": "wrath",
+        "cosine": -0.034597424214698975
+      },
+      {
+        "reference": "happy",
+        "cosine": 0.037615505713428914
+      },
+      {
+        "reference": "fight",
+        "cosine": -0.004305181542414218
+      },
+      {
+        "reference": "hatred",
+        "cosine": 0.0072427199424108
+      },
+      {
+        "reference": "mean",
+        "cosine": 0.14932331703037044
+      },
+      {
+        "reference": "calm",
+        "cosine": 0.042718970177826276
+      },
+      {
+        "reference": "emotion",
+        "cosine": 0.16896509353749706
+      },
+      {
+        "reference": "enrage",
+        "cosine": -0.08812356104346183
+      }
+    ],
+    "numerical_rank": 9,
+    "list": "Anger",
+    "desk_reason": "Ordinary noun/base verb with no specific link identified to the emotion words.",
+    "desk_concerns": "Noun/verb polysemy needs a consistent review policy.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun/base verb with no specific link identified to the emotion words. Noun/verb polysemy needs a consistent review policy. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "label",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.42,
+    "candidate_zipf": 4.43,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.1976585514375141,
+    "mean_cosine": 0.0940484231039515,
+    "closest_reference": "mean",
+    "all_16_cosines": [
+      {
+        "reference": "anger",
+        "cosine": 0.040155547639323795
+      },
+      {
+        "reference": "mad",
+        "cosine": 0.14864165953261493
+      },
+      {
+        "reference": "fear",
+        "cosine": 0.15403740220357742
+      },
+      {
+        "reference": "hate",
+        "cosine": 0.1624890164654097
+      },
+      {
+        "reference": "rage",
+        "cosine": 0.14613692187145882
+      },
+      {
+        "reference": "temper",
+        "cosine": 0.08344383539720635
+      },
+      {
+        "reference": "fury",
+        "cosine": 0.10222652096862876
+      },
+      {
+        "reference": "ire",
+        "cosine": 0.04417249486300992
+      },
+      {
+        "reference": "wrath",
+        "cosine": 0.06955555556056064
+      },
+      {
+        "reference": "happy",
+        "cosine": 0.13913747030853763
+      },
+      {
+        "reference": "fight",
+        "cosine": 0.09936292705481697
+      },
+      {
+        "reference": "hatred",
+        "cosine": 0.08964484427897645
+      },
+      {
+        "reference": "mean",
+        "cosine": 0.1976585514375141
+      },
+      {
+        "reference": "calm",
+        "cosine": 0.03240904755687827
+      },
+      {
+        "reference": "emotion",
+        "cosine": 0.00721778812273237
+      },
+      {
+        "reference": "enrage",
+        "cosine": -0.011514813598022098
+      }
+    ],
+    "numerical_rank": 6,
+    "list": "Anger",
+    "desk_reason": "Ordinary noun/base verb; avoids the adverb form of newly.",
+    "desk_concerns": "Label may occur in instructions; inspect the eventual template.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun/base verb; avoids the adverb form of newly. Label may occur in instructions; inspect the eventual template. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "treasurer",
+    "lure_length": 9,
+    "candidate_length": 9,
+    "length_gap": 0,
+    "lure_zipf": 3.93,
+    "candidate_zipf": 3.93,
+    "zipf_gap": 0.0,
+    "max_cosine": 0.12036318256146121,
+    "mean_cosine": -0.020882969212960824,
+    "closest_reference": "net",
+    "all_16_cosines": [
+      {
+        "reference": "butterfly",
+        "cosine": 0.014602078674585753
+      },
+      {
+        "reference": "moth",
+        "cosine": 0.026460549573395276
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.021378944803312153
+      },
+      {
+        "reference": "wing",
+        "cosine": 0.04407088316974368
+      },
+      {
+        "reference": "bird",
+        "cosine": 0.007453883147884345
+      },
+      {
+        "reference": "fly",
+        "cosine": -0.07312826396874984
+      },
+      {
+        "reference": "yellow",
+        "cosine": -0.0233301463189637
+      },
+      {
+        "reference": "net",
+        "cosine": 0.12036318256146121
+      },
+      {
+        "reference": "flower",
+        "cosine": -0.08902040686147988
+      },
+      {
+        "reference": "bug",
+        "cosine": -0.06733156603134896
+      },
+      {
+        "reference": "cocoon",
+        "cosine": -0.06035674695292389
+      },
+      {
+        "reference": "summer",
+        "cosine": -0.020506860301660056
+      },
+      {
+        "reference": "color",
+        "cosine": -0.10505850534863696
+      },
+      {
+        "reference": "bee",
+        "cosine": 0.06651997477194348
+      },
+      {
+        "reference": "stomach",
+        "cosine": -0.10067163817955826
+      },
+      {
+        "reference": "worm",
+        "cosine": -0.05281498053975321
+      }
+    ],
+    "numerical_rank": 3,
+    "list": "Butterfly",
+    "desk_reason": "Ordinary occupation noun, not an inflected verb or proper name; no insect-list link identified.",
+    "desk_concerns": "Review role-word familiarity and possible title readings; lowercase does not establish unrelatedness.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary occupation noun, not an inflected verb or proper name; no insect-list link identified. Review role-word familiarity and possible title readings; lowercase does not establish unrelatedness. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "necessity",
+    "lure_length": 9,
+    "candidate_length": 9,
+    "length_gap": 0,
+    "lure_zipf": 3.93,
+    "candidate_zipf": 3.91,
+    "zipf_gap": 0.02,
+    "max_cosine": 0.12629797092392903,
+    "mean_cosine": -0.002713652478836384,
+    "closest_reference": "color",
+    "all_16_cosines": [
+      {
+        "reference": "butterfly",
+        "cosine": -0.1278464083401171
+      },
+      {
+        "reference": "moth",
+        "cosine": -0.10687099807008095
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.03383792073729444
+      },
+      {
+        "reference": "wing",
+        "cosine": -0.020878978070976013
+      },
+      {
+        "reference": "bird",
+        "cosine": 0.0811534566980779
+      },
+      {
+        "reference": "fly",
+        "cosine": 0.07396494827100113
+      },
+      {
+        "reference": "yellow",
+        "cosine": -0.030713857501587213
+      },
+      {
+        "reference": "net",
+        "cosine": -0.009610492750637085
+      },
+      {
+        "reference": "flower",
+        "cosine": -0.003690562114295164
+      },
+      {
+        "reference": "bug",
+        "cosine": -0.07623543600000673
+      },
+      {
+        "reference": "cocoon",
+        "cosine": 0.022077233944929827
+      },
+      {
+        "reference": "summer",
+        "cosine": 0.039474586050876254
+      },
+      {
+        "reference": "color",
+        "cosine": 0.12629797092392903
+      },
+      {
+        "reference": "bee",
+        "cosine": 0.014893601589503301
+      },
+      {
+        "reference": "stomach",
+        "cosine": 0.0545915637314807
+      },
+      {
+        "reference": "worm",
+        "cosine": -0.04618714728618552
+      }
+    ],
+    "numerical_rank": 30,
+    "list": "Butterfly",
+    "desk_reason": "Canonical abstract noun with no specific connection identified to the studied insects or related items.",
+    "desk_concerns": "Abstractness/familiarity is not independently matched; requires review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical abstract noun with no specific connection identified to the studied insects or related items. Abstractness/familiarity is not independently matched; requires review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "recipient",
+    "lure_length": 9,
+    "candidate_length": 9,
+    "length_gap": 0,
+    "lure_zipf": 3.93,
+    "candidate_zipf": 3.94,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.12494540748442913,
+    "mean_cosine": 0.06337410722904568,
+    "closest_reference": "flower",
+    "all_16_cosines": [
+      {
+        "reference": "butterfly",
+        "cosine": 0.10178517803787744
+      },
+      {
+        "reference": "moth",
+        "cosine": 0.042252724311882775
+      },
+      {
+        "reference": "insect",
+        "cosine": 0.10666894222498649
+      },
+      {
+        "reference": "wing",
+        "cosine": 0.06677882728912507
+      },
+      {
+        "reference": "bird",
+        "cosine": 0.06202413517907745
+      },
+      {
+        "reference": "fly",
+        "cosine": 0.0485497147670098
+      },
+      {
+        "reference": "yellow",
+        "cosine": 0.048385177986131206
+      },
+      {
+        "reference": "net",
+        "cosine": 0.1229064823515931
+      },
+      {
+        "reference": "flower",
+        "cosine": 0.12494540748442913
+      },
+      {
+        "reference": "bug",
+        "cosine": 0.0039030689154802563
+      },
+      {
+        "reference": "cocoon",
+        "cosine": -0.0273876770376898
+      },
+      {
+        "reference": "summer",
+        "cosine": 0.09237846806479648
+      },
+      {
+        "reference": "color",
+        "cosine": 0.03065677439220722
+      },
+      {
+        "reference": "bee",
+        "cosine": 0.0649055158076464
+      },
+      {
+        "reference": "stomach",
+        "cosine": 0.0577579211153159
+      },
+      {
+        "reference": "worm",
+        "cosine": 0.06747505477486199
+      }
+    ],
+    "numerical_rank": 14,
+    "list": "Butterfly",
+    "desk_reason": "Ordinary person-role noun without an identified insect-theme relation.",
+    "desk_concerns": "Review role familiarity and all senses before approval.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary person-role noun without an identified insect-theme relation. Review role familiarity and all senses before approval. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "protein",
+    "lure_length": 7,
+    "candidate_length": 7,
+    "length_gap": 0,
+    "lure_zipf": 4.7,
+    "candidate_zipf": 4.53,
+    "zipf_gap": 0.17,
+    "max_cosine": 0.09986363586936982,
+    "mean_cosine": -0.002431714214571312,
+    "closest_reference": "do",
+    "all_16_cosines": [
+      {
+        "reference": "command",
+        "cosine": 0.01067730132579494
+      },
+      {
+        "reference": "order",
+        "cosine": 0.0985156498816601
+      },
+      {
+        "reference": "army",
+        "cosine": -0.07400580044698017
+      },
+      {
+        "reference": "obey",
+        "cosine": -0.03218559473431803
+      },
+      {
+        "reference": "officer",
+        "cosine": -0.04047886335514016
+      },
+      {
+        "reference": "performance",
+        "cosine": 0.07322684503275372
+      },
+      {
+        "reference": "do",
+        "cosine": 0.09986363586936982
+      },
+      {
+        "reference": "tell",
+        "cosine": 0.03155230407757342
+      },
+      {
+        "reference": "general",
+        "cosine": -0.02281721904235266
+      },
+      {
+        "reference": "shout",
+        "cosine": -0.11951336428395425
+      },
+      {
+        "reference": "halt",
+        "cosine": -0.020626955456073293
+      },
+      {
+        "reference": "voice",
+        "cosine": 0.05258155877241133
+      },
+      {
+        "reference": "soldier",
+        "cosine": -0.030175641525012408
+      },
+      {
+        "reference": "harsh",
+        "cosine": -0.07759038610773314
+      },
+      {
+        "reference": "attention",
+        "cosine": 0.03147258447536056
+      },
+      {
+        "reference": "sharp",
+        "cosine": -0.01940348191650078
+      }
+    ],
+    "numerical_rank": 6,
+    "list": "Command",
+    "desk_reason": "Canonical common science/food noun, avoiding the explicit ancient-military theme.",
+    "desk_concerns": "Review broad military nutrition associations; no claim of conceptual independence is made.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical common science/food noun, avoiding the explicit ancient-military theme. Review broad military nutrition associations; no claim of conceptual independence is made. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "mixture",
+    "lure_length": 7,
+    "candidate_length": 7,
+    "length_gap": 0,
+    "lure_zipf": 4.7,
+    "candidate_zipf": 4.18,
+    "zipf_gap": 0.52,
+    "max_cosine": 0.16984322426303722,
+    "mean_cosine": 0.060355863278878485,
+    "closest_reference": "voice",
+    "all_16_cosines": [
+      {
+        "reference": "command",
+        "cosine": -0.0082687358909414
+      },
+      {
+        "reference": "order",
+        "cosine": 0.1207642853266067
+      },
+      {
+        "reference": "army",
+        "cosine": 0.0016426506948004028
+      },
+      {
+        "reference": "obey",
+        "cosine": -0.049197254468462334
+      },
+      {
+        "reference": "officer",
+        "cosine": -0.06526658328839445
+      },
+      {
+        "reference": "performance",
+        "cosine": 0.14604167116172204
+      },
+      {
+        "reference": "do",
+        "cosine": 0.13738082020384396
+      },
+      {
+        "reference": "tell",
+        "cosine": 0.10008526526169031
+      },
+      {
+        "reference": "general",
+        "cosine": -0.05146372982061904
+      },
+      {
+        "reference": "shout",
+        "cosine": 0.09604124166949203
+      },
+      {
+        "reference": "halt",
+        "cosine": 0.03336874762853378
+      },
+      {
+        "reference": "voice",
+        "cosine": 0.16984322426303722
+      },
+      {
+        "reference": "soldier",
+        "cosine": 0.029703930366909662
+      },
+      {
+        "reference": "harsh",
+        "cosine": 0.12522721888956248
+      },
+      {
+        "reference": "attention",
+        "cosine": 0.06042076204972942
+      },
+      {
+        "reference": "sharp",
+        "cosine": 0.11937029841454501
+      }
+    ],
+    "numerical_rank": 63,
+    "list": "Command",
+    "desk_reason": "Ordinary noun; no specific association identified with the army/order words.",
+    "desk_concerns": "Multiple material/abstract senses need human inspection.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun; no specific association identified with the army/order words. Multiple material/abstract senses need human inspection. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "ceiling",
+    "lure_length": 7,
+    "candidate_length": 7,
+    "length_gap": 0,
+    "lure_zipf": 4.7,
+    "candidate_zipf": 4.18,
+    "zipf_gap": 0.52,
+    "max_cosine": 0.17840193112571356,
+    "mean_cosine": 0.06795950339143877,
+    "closest_reference": "performance",
+    "all_16_cosines": [
+      {
+        "reference": "command",
+        "cosine": 0.036020769372197045
+      },
+      {
+        "reference": "order",
+        "cosine": 0.1420380405999544
+      },
+      {
+        "reference": "army",
+        "cosine": -0.005038115401360476
+      },
+      {
+        "reference": "obey",
+        "cosine": 0.011104537104911985
+      },
+      {
+        "reference": "officer",
+        "cosine": -0.042110442192421924
+      },
+      {
+        "reference": "performance",
+        "cosine": 0.17840193112571356
+      },
+      {
+        "reference": "do",
+        "cosine": 0.16923286528116338
+      },
+      {
+        "reference": "tell",
+        "cosine": 0.1081351820530864
+      },
+      {
+        "reference": "general",
+        "cosine": 0.06887719154857092
+      },
+      {
+        "reference": "shout",
+        "cosine": 0.03222586129264933
+      },
+      {
+        "reference": "halt",
+        "cosine": 0.07977665392764678
+      },
+      {
+        "reference": "voice",
+        "cosine": 0.09011566039970147
+      },
+      {
+        "reference": "soldier",
+        "cosine": 0.006096514238063142
+      },
+      {
+        "reference": "harsh",
+        "cosine": 0.04929678297492712
+      },
+      {
+        "reference": "attention",
+        "cosine": 0.04071058389907808
+      },
+      {
+        "reference": "sharp",
+        "cosine": 0.12246803803913922
+      }
+    ],
+    "numerical_rank": 65,
+    "list": "Command",
+    "desk_reason": "Ordinary building-part noun without an obvious command-list link.",
+    "desk_concerns": "Figurative limit/ceiling senses still require inspection.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary building-part noun without an obvious command-list link. Figurative limit/ceiling senses still require inspection. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "tax",
+    "lure_length": 3,
+    "candidate_length": 3,
+    "length_gap": 0,
+    "lure_zipf": 5.11,
+    "candidate_zipf": 5.14,
+    "zipf_gap": 0.03,
+    "max_cosine": 0.18446206572995344,
+    "mean_cosine": 0.036850473781488494,
+    "closest_reference": "handle",
+    "all_16_cosines": [
+      {
+        "reference": "cup",
+        "cosine": 0.04200078586699779
+      },
+      {
+        "reference": "mug",
+        "cosine": -0.043321251539122904
+      },
+      {
+        "reference": "saucer",
+        "cosine": -0.06990879605677668
+      },
+      {
+        "reference": "tea",
+        "cosine": 0.14528841947173365
+      },
+      {
+        "reference": "measuring",
+        "cosine": 0.046177793862857086
+      },
+      {
+        "reference": "coaster",
+        "cosine": -0.013863069772334922
+      },
+      {
+        "reference": "lid",
+        "cosine": 0.03220554232145047
+      },
+      {
+        "reference": "handle",
+        "cosine": 0.18446206572995344
+      },
+      {
+        "reference": "coffee",
+        "cosine": 0.13187991730727686
+      },
+      {
+        "reference": "straw",
+        "cosine": 0.06592954557858116
+      },
+      {
+        "reference": "goblet",
+        "cosine": -0.14359543015399936
+      },
+      {
+        "reference": "soup",
+        "cosine": 0.05995678534938117
+      },
+      {
+        "reference": "stein",
+        "cosine": -0.00027415156544317274
+      },
+      {
+        "reference": "drink",
+        "cosine": 0.12200706973374045
+      },
+      {
+        "reference": "plastic",
+        "cosine": 0.09116280231219946
+      },
+      {
+        "reference": "sip",
+        "cosine": -0.06050044794267863
+      }
+    ],
+    "numerical_rank": 2,
+    "list": "Cup",
+    "desk_reason": "Conventional noun/base verb; avoids the led/LED/lid similarity concern.",
+    "desk_concerns": "Check noun/verb senses and the final prompt; no approval implied.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional noun/base verb; avoids the led/LED/lid similarity concern. Check noun/verb senses and the final prompt; no approval implied. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "age",
+    "lure_length": 3,
+    "candidate_length": 3,
+    "length_gap": 0,
+    "lure_zipf": 5.11,
+    "candidate_zipf": 5.32,
+    "zipf_gap": 0.21,
+    "max_cosine": 0.19372581904830607,
+    "mean_cosine": 0.04889352388938273,
+    "closest_reference": "measuring",
+    "all_16_cosines": [
+      {
+        "reference": "cup",
+        "cosine": 0.16227270872409122
+      },
+      {
+        "reference": "mug",
+        "cosine": -0.042934824367748745
+      },
+      {
+        "reference": "saucer",
+        "cosine": -0.03248200987119121
+      },
+      {
+        "reference": "tea",
+        "cosine": 0.05849368628689605
+      },
+      {
+        "reference": "measuring",
+        "cosine": 0.19372581904830607
+      },
+      {
+        "reference": "coaster",
+        "cosine": 0.03546472953984768
+      },
+      {
+        "reference": "lid",
+        "cosine": -0.05814960781787248
+      },
+      {
+        "reference": "handle",
+        "cosine": 0.12211030772681938
+      },
+      {
+        "reference": "coffee",
+        "cosine": 0.08574687802922193
+      },
+      {
+        "reference": "straw",
+        "cosine": -0.009528275152048626
+      },
+      {
+        "reference": "goblet",
+        "cosine": -0.05112706388901088
+      },
+      {
+        "reference": "soup",
+        "cosine": 0.022752286586214816
+      },
+      {
+        "reference": "stein",
+        "cosine": 0.06455322129316896
+      },
+      {
+        "reference": "drink",
+        "cosine": 0.1817338896675922
+      },
+      {
+        "reference": "plastic",
+        "cosine": 0.11797413469426161
+      },
+      {
+        "reference": "sip",
+        "cosine": -0.06830949826842432
+      }
+    ],
+    "numerical_rank": 10,
+    "list": "Cup",
+    "desk_reason": "Ordinary noun without an identified drink/container association.",
+    "desk_concerns": "Noun/verb senses and possible prompt uses need review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun without an identified drink/container association. Noun/verb senses and possible prompt uses need review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "era",
+    "lure_length": 3,
+    "candidate_length": 3,
+    "length_gap": 0,
+    "lure_zipf": 5.11,
+    "candidate_zipf": 4.67,
+    "zipf_gap": 0.44,
+    "max_cosine": 0.11544370273156213,
+    "mean_cosine": 0.0115304529169036,
+    "closest_reference": "cup",
+    "all_16_cosines": [
+      {
+        "reference": "cup",
+        "cosine": 0.11544370273156213
+      },
+      {
+        "reference": "mug",
+        "cosine": -0.030574801540853534
+      },
+      {
+        "reference": "saucer",
+        "cosine": -0.04164781918311385
+      },
+      {
+        "reference": "tea",
+        "cosine": 0.045534687770254975
+      },
+      {
+        "reference": "measuring",
+        "cosine": 0.05089570170819919
+      },
+      {
+        "reference": "coaster",
+        "cosine": 0.07918792082209374
+      },
+      {
+        "reference": "lid",
+        "cosine": 0.02965585084443946
+      },
+      {
+        "reference": "handle",
+        "cosine": 0.050058151645068084
+      },
+      {
+        "reference": "coffee",
+        "cosine": 0.0303385667205978
+      },
+      {
+        "reference": "straw",
+        "cosine": -0.003917183658075202
+      },
+      {
+        "reference": "goblet",
+        "cosine": -0.16841282403048088
+      },
+      {
+        "reference": "soup",
+        "cosine": 0.0217931814745981
+      },
+      {
+        "reference": "stein",
+        "cosine": 0.04690597371427163
+      },
+      {
+        "reference": "drink",
+        "cosine": 0.0015546805761288685
+      },
+      {
+        "reference": "plastic",
+        "cosine": 0.0442275970764321
+      },
+      {
+        "reference": "sip",
+        "cosine": -0.08655614000066497
+      }
+    ],
+    "numerical_rank": 22,
+    "list": "Cup",
+    "desk_reason": "Canonical time-period noun with no specific cup-list link identified.",
+    "desk_concerns": "Review familiarity and possible abbreviated/name-like readings.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical time-period noun with no specific cup-list link identified. Review familiarity and possible abbreviated/name-like readings. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "chapter",
+    "lure_length": 6,
+    "candidate_length": 7,
+    "length_gap": 1,
+    "lure_zipf": 5.44,
+    "candidate_zipf": 4.65,
+    "zipf_gap": 0.79,
+    "max_cosine": 0.16737642199437947,
+    "mean_cosine": 0.07161503433355433,
+    "closest_reference": "service",
+    "all_16_cosines": [
+      {
+        "reference": "health",
+        "cosine": 0.14927431821474335
+      },
+      {
+        "reference": "sickness",
+        "cosine": -0.05935654978596668
+      },
+      {
+        "reference": "good",
+        "cosine": 0.1406923340911059
+      },
+      {
+        "reference": "happiness",
+        "cosine": 0.017207716325595455
+      },
+      {
+        "reference": "wealth",
+        "cosine": 0.06702608404657086
+      },
+      {
+        "reference": "ill",
+        "cosine": 0.054415677312076624
+      },
+      {
+        "reference": "doctor",
+        "cosine": 0.10472650150707356
+      },
+      {
+        "reference": "service",
+        "cosine": 0.16737642199437947
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.06032369763333349
+      },
+      {
+        "reference": "hospital",
+        "cosine": 0.11870479699886141
+      },
+      {
+        "reference": "disease",
+        "cosine": 0.041837160081434295
+      },
+      {
+        "reference": "body",
+        "cosine": 0.12366240459228921
+      },
+      {
+        "reference": "vigor",
+        "cosine": -0.01315162792283334
+      },
+      {
+        "reference": "center",
+        "cosine": 0.09963869414736637
+      },
+      {
+        "reference": "pain",
+        "cosine": 0.0566667515658505
+      },
+      {
+        "reference": "robust",
+        "cosine": 0.016796168534988887
+      }
+    ],
+    "numerical_rank": 7,
+    "list": "Health",
+    "desk_reason": "Ordinary singular noun; no specific link identified to the health words beyond generic text-topic possibilities.",
+    "desk_concerns": "A chapter can be about health; assess this broad topic association using the same standard as videos.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "REJECT",
+    "Resolution explanation": "A health-information chapter is the same generic medium concern used to reject videos; prefer artists. This is a conservative thematic recommendation, not a threshold failure.",
+    "Selected": false
+  },
+  {
+    "candidate": "seconds",
+    "lure_length": 6,
+    "candidate_length": 7,
+    "length_gap": 1,
+    "lure_zipf": 5.44,
+    "candidate_zipf": 4.86,
+    "zipf_gap": 0.58,
+    "max_cosine": 0.18462346169264557,
+    "mean_cosine": 0.06310215722816424,
+    "closest_reference": "good",
+    "all_16_cosines": [
+      {
+        "reference": "health",
+        "cosine": -0.007514638634924665
+      },
+      {
+        "reference": "sickness",
+        "cosine": 0.03163860814039879
+      },
+      {
+        "reference": "good",
+        "cosine": 0.18462346169264557
+      },
+      {
+        "reference": "happiness",
+        "cosine": 0.029421328133426516
+      },
+      {
+        "reference": "wealth",
+        "cosine": -0.02402933467739098
+      },
+      {
+        "reference": "ill",
+        "cosine": 0.05010278945352299
+      },
+      {
+        "reference": "doctor",
+        "cosine": 0.11215679506894177
+      },
+      {
+        "reference": "service",
+        "cosine": 0.05132090496009225
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.0901943725570304
+      },
+      {
+        "reference": "hospital",
+        "cosine": 0.07807812976328464
+      },
+      {
+        "reference": "disease",
+        "cosine": 0.0218958372713208
+      },
+      {
+        "reference": "body",
+        "cosine": 0.13817424053735164
+      },
+      {
+        "reference": "vigor",
+        "cosine": -0.03498671428892589
+      },
+      {
+        "reference": "center",
+        "cosine": 0.14761012850555563
+      },
+      {
+        "reference": "pain",
+        "cosine": 0.1530333036325738
+      },
+      {
+        "reference": "robust",
+        "cosine": -0.012084696464275343
+      }
+    ],
+    "numerical_rank": 3,
+    "list": "Health",
+    "desk_reason": "Conventional plural noun with time/serving senses; no clear direct health association identified.",
+    "desk_concerns": "Serving/verb senses and plural policy need review; clinical timing associations are possible.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional plural noun with time/serving senses; no clear direct health association identified. Serving/verb senses and plural policy need review; clinical timing associations are possible. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "artists",
+    "lure_length": 6,
+    "candidate_length": 7,
+    "length_gap": 1,
+    "lure_zipf": 5.44,
+    "candidate_zipf": 4.67,
+    "zipf_gap": 0.77,
+    "max_cosine": 0.18510449223897768,
+    "mean_cosine": 0.06346337491090855,
+    "closest_reference": "good",
+    "all_16_cosines": [
+      {
+        "reference": "health",
+        "cosine": 0.06712888949953648
+      },
+      {
+        "reference": "sickness",
+        "cosine": -0.027049190995068785
+      },
+      {
+        "reference": "good",
+        "cosine": 0.18510449223897768
+      },
+      {
+        "reference": "happiness",
+        "cosine": 0.06141639584503302
+      },
+      {
+        "reference": "wealth",
+        "cosine": 0.1115628465923143
+      },
+      {
+        "reference": "ill",
+        "cosine": 0.016452957910308846
+      },
+      {
+        "reference": "doctor",
+        "cosine": 0.06100522968994031
+      },
+      {
+        "reference": "service",
+        "cosine": 0.08035955531241697
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.11499487705220193
+      },
+      {
+        "reference": "hospital",
+        "cosine": 0.039249587275868386
+      },
+      {
+        "reference": "disease",
+        "cosine": 0.05963325634345986
+      },
+      {
+        "reference": "body",
+        "cosine": 0.08095741208635929
+      },
+      {
+        "reference": "vigor",
+        "cosine": -0.030762625675778338
+      },
+      {
+        "reference": "center",
+        "cosine": 0.15445253590758934
+      },
+      {
+        "reference": "pain",
+        "cosine": 0.1130627192079444
+      },
+      {
+        "reference": "robust",
+        "cosine": -0.07215493971656702
+      }
+    ],
+    "numerical_rank": 6,
+    "list": "Health",
+    "desk_reason": "Ordinary plural person-role noun rather than a conversational or inflected-verb token.",
+    "desk_concerns": "The independent review questioned videos partly on form; adjudicate plural nouns consistently rather than assuming this resolves that concern.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary plural person-role noun rather than a conversational or inflected-verb token. The independent review questioned videos partly on form; adjudicate plural nouns consistently rather than assuming this resolves that concern. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "funny",
+    "lure_length": 4,
+    "candidate_length": 5,
+    "length_gap": 1,
+    "lure_zipf": 5.75,
+    "candidate_zipf": 5.02,
+    "zipf_gap": 0.73,
+    "max_cosine": 0.17934399320453978,
+    "mean_cosine": 0.07686138037267343,
+    "closest_reference": "jump",
+    "all_16_cosines": [
+      {
+        "reference": "high",
+        "cosine": 0.06310903883077479
+      },
+      {
+        "reference": "low",
+        "cosine": 0.12116554161435258
+      },
+      {
+        "reference": "clouds",
+        "cosine": 0.07345069011781662
+      },
+      {
+        "reference": "up",
+        "cosine": 0.1763591230435216
+      },
+      {
+        "reference": "tall",
+        "cosine": 0.1712694900872235
+      },
+      {
+        "reference": "tower",
+        "cosine": -0.0422221582255944
+      },
+      {
+        "reference": "jump",
+        "cosine": 0.17934399320453978
+      },
+      {
+        "reference": "above",
+        "cosine": 0.07573982504140128
+      },
+      {
+        "reference": "building",
+        "cosine": 0.004776899693126648
+      },
+      {
+        "reference": "noon",
+        "cosine": 0.05591259961319927
+      },
+      {
+        "reference": "cliff",
+        "cosine": 0.07048386123225005
+      },
+      {
+        "reference": "sky",
+        "cosine": 0.10559479969978362
+      },
+      {
+        "reference": "over",
+        "cosine": 0.04341493409443992
+      },
+      {
+        "reference": "airplane",
+        "cosine": 0.09816083990285382
+      },
+      {
+        "reference": "dive",
+        "cosine": 0.05611789746149993
+      },
+      {
+        "reference": "elevate",
+        "cosine": -0.02289528944841401
+      }
+    ],
+    "numerical_rank": 4,
+    "list": "High",
+    "desk_reason": "Canonical adjective; the other passing alternatives are conversational, honorific or proper-name-like.",
+    "desk_concerns": "High can mean intoxicated/euphoric; inspect that possible humor/mood association. This is the only shortlisted qualitative option, not a cleared replacement.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Funny is a canonical adjective. Humorous/odd are not synonyms for height; an intoxication-to-odd-feeling path is possible but generic, with no mood/humor words studied. This borderline sense judgment deserves personal confirmation.",
+    "Selected": true
+  },
+  {
+    "candidate": "axis",
+    "lure_length": 4,
+    "candidate_length": 4,
+    "length_gap": 0,
+    "lure_zipf": 4.05,
+    "candidate_zipf": 4.02,
+    "zipf_gap": 0.03,
+    "max_cosine": 0.13451533616402073,
+    "mean_cosine": 0.045386848501573124,
+    "closest_reference": "light",
+    "all_16_cosines": [
+      {
+        "reference": "lamp",
+        "cosine": 0.025354016301019168
+      },
+      {
+        "reference": "light",
+        "cosine": 0.13451533616402073
+      },
+      {
+        "reference": "shade",
+        "cosine": 0.06832136883727967
+      },
+      {
+        "reference": "table",
+        "cosine": 0.03962195533232401
+      },
+      {
+        "reference": "bulb",
+        "cosine": 0.1296396037915174
+      },
+      {
+        "reference": "post",
+        "cosine": 0.05950306340998035
+      },
+      {
+        "reference": "black",
+        "cosine": -0.021167868045639485
+      },
+      {
+        "reference": "cord",
+        "cosine": 0.06562706405352642
+      },
+      {
+        "reference": "desk",
+        "cosine": 0.026794974971860123
+      },
+      {
+        "reference": "bright",
+        "cosine": 0.014252298759104415
+      },
+      {
+        "reference": "lighter",
+        "cosine": -0.031100164797368646
+      },
+      {
+        "reference": "read",
+        "cosine": -0.017074744190312813
+      },
+      {
+        "reference": "on",
+        "cosine": 0.08881467298280928
+      },
+      {
+        "reference": "bed",
+        "cosine": 0.0009955311957598229
+      },
+      {
+        "reference": "burn",
+        "cosine": 0.048657154291448776
+      },
+      {
+        "reference": "stand",
+        "cosine": 0.09343531296784083
+      }
+    ],
+    "numerical_rank": 29,
+    "list": "Lamp",
+    "desk_reason": "Canonical geometry/object noun without an identified lamp-list association; avoids past-tense fled.",
+    "desk_concerns": "Geometric/rotational senses and familiarity need review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical geometry/object noun without an identified lamp-list association; avoids past-tense fled. Geometric/rotational senses and familiarity need review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "clan",
+    "lure_length": 4,
+    "candidate_length": 4,
+    "length_gap": 0,
+    "lure_zipf": 4.05,
+    "candidate_zipf": 3.97,
+    "zipf_gap": 0.08,
+    "max_cosine": 0.14424403359449064,
+    "mean_cosine": -0.0036892054260334716,
+    "closest_reference": "black",
+    "all_16_cosines": [
+      {
+        "reference": "lamp",
+        "cosine": -0.029337862717192312
+      },
+      {
+        "reference": "light",
+        "cosine": -0.04941734266741057
+      },
+      {
+        "reference": "shade",
+        "cosine": -0.030445012820439973
+      },
+      {
+        "reference": "table",
+        "cosine": 0.05857508210229563
+      },
+      {
+        "reference": "bulb",
+        "cosine": -0.11475256652719763
+      },
+      {
+        "reference": "post",
+        "cosine": 0.018156082552816283
+      },
+      {
+        "reference": "black",
+        "cosine": 0.14424403359449064
+      },
+      {
+        "reference": "cord",
+        "cosine": 0.05039266009021598
+      },
+      {
+        "reference": "desk",
+        "cosine": -0.04857031350699082
+      },
+      {
+        "reference": "bright",
+        "cosine": -0.06814887606440771
+      },
+      {
+        "reference": "lighter",
+        "cosine": -0.05921775149342871
+      },
+      {
+        "reference": "read",
+        "cosine": -0.024390020648083263
+      },
+      {
+        "reference": "on",
+        "cosine": 0.07112733565677494
+      },
+      {
+        "reference": "bed",
+        "cosine": -0.01904463283331637
+      },
+      {
+        "reference": "burn",
+        "cosine": 0.008216386398586776
+      },
+      {
+        "reference": "stand",
+        "cosine": 0.033585512066751595
+      }
+    ],
+    "numerical_rank": 69,
+    "list": "Lamp",
+    "desk_reason": "Ordinary social-group noun with no specific association identified to lamp parts or lighting.",
+    "desk_concerns": "Review cultural/name-like senses under the common lexical policy.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary social-group noun with no specific association identified to lamp parts or lighting. Review cultural/name-like senses under the common lexical policy. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "pity",
+    "lure_length": 4,
+    "candidate_length": 4,
+    "length_gap": 0,
+    "lure_zipf": 4.05,
+    "candidate_zipf": 3.98,
+    "zipf_gap": 0.07,
+    "max_cosine": 0.15937919277471574,
+    "mean_cosine": 0.04497533632165887,
+    "closest_reference": "read",
+    "all_16_cosines": [
+      {
+        "reference": "lamp",
+        "cosine": 0.022301405198561202
+      },
+      {
+        "reference": "light",
+        "cosine": 0.013870985345899109
+      },
+      {
+        "reference": "shade",
+        "cosine": 0.11610595352741968
+      },
+      {
+        "reference": "table",
+        "cosine": 0.07227181783256562
+      },
+      {
+        "reference": "bulb",
+        "cosine": -0.041726152974267704
+      },
+      {
+        "reference": "post",
+        "cosine": 0.015610836807597396
+      },
+      {
+        "reference": "black",
+        "cosine": 0.033428554662546905
+      },
+      {
+        "reference": "cord",
+        "cosine": -0.07763682147516993
+      },
+      {
+        "reference": "desk",
+        "cosine": -0.007919621275964494
+      },
+      {
+        "reference": "bright",
+        "cosine": 0.01861377866586795
+      },
+      {
+        "reference": "lighter",
+        "cosine": 0.035936671178414516
+      },
+      {
+        "reference": "read",
+        "cosine": 0.15937919277471574
+      },
+      {
+        "reference": "on",
+        "cosine": 0.06609277778957398
+      },
+      {
+        "reference": "bed",
+        "cosine": 0.061667900571967714
+      },
+      {
+        "reference": "burn",
+        "cosine": 0.09809266437337595
+      },
+      {
+        "reference": "stand",
+        "cosine": 0.13351543814343825
+      }
+    ],
+    "numerical_rank": 65,
+    "list": "Lamp",
+    "desk_reason": "Ordinary emotion noun/base verb; no clear lamp-list relation identified.",
+    "desk_concerns": "Inspect noun/verb senses and any personal associations.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary emotion noun/base verb; no clear lamp-list relation identified. Inspect noun/verb senses and any personal associations. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "canoes",
+    "lure_length": 6,
+    "candidate_length": 6,
+    "length_gap": 0,
+    "lure_zipf": 3.01,
+    "candidate_zipf": 3.01,
+    "zipf_gap": 0.0,
+    "max_cosine": 0.16956894422866392,
+    "mean_cosine": 0.0027586070684919623,
+    "closest_reference": "fur",
+    "all_16_cosines": [
+      {
+        "reference": "mutton",
+        "cosine": 0.011762448996988131
+      },
+      {
+        "reference": "lamb",
+        "cosine": -0.059505610660940934
+      },
+      {
+        "reference": "sheep",
+        "cosine": 0.08775263615195482
+      },
+      {
+        "reference": "meat",
+        "cosine": -0.031861046200397945
+      },
+      {
+        "reference": "chops",
+        "cosine": -0.041223914247665736
+      },
+      {
+        "reference": "beef",
+        "cosine": -0.09627885151085025
+      },
+      {
+        "reference": "veal",
+        "cosine": 0.026826327495839013
+      },
+      {
+        "reference": "collar",
+        "cosine": -0.05841165236603506
+      },
+      {
+        "reference": "leg",
+        "cosine": 0.03943046160968012
+      },
+      {
+        "reference": "eat",
+        "cosine": 0.14299733948697949
+      },
+      {
+        "reference": "fat",
+        "cosine": -0.09124580763272706
+      },
+      {
+        "reference": "coat",
+        "cosine": -0.013442850794662339
+      },
+      {
+        "reference": "stew",
+        "cosine": 0.011908609086460723
+      },
+      {
+        "reference": "fur",
+        "cosine": 0.16956894422866392
+      },
+      {
+        "reference": "pork",
+        "cosine": -0.05212384466428749
+      },
+      {
+        "reference": "steak",
+        "cosine": -0.0020154758831280074
+      }
+    ],
+    "numerical_rank": 33,
+    "list": "Mutton",
+    "desk_reason": "Conventional plural boat noun, avoiding the medical/food-contamination connection of sepsis.",
+    "desk_concerns": "Plurality must be judged consistently with independently accepted meters/skills; no blanket plural rule is adopted.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional plural boat noun, avoiding the medical/food-contamination connection of sepsis. Plurality must be judged consistently with independently accepted meters/skills; no blanket plural rule is adopted. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "stanza",
+    "lure_length": 6,
+    "candidate_length": 6,
+    "length_gap": 0,
+    "lure_zipf": 3.01,
+    "candidate_zipf": 3.01,
+    "zipf_gap": 0.0,
+    "max_cosine": 0.06641676480284242,
+    "mean_cosine": -0.019934587938723037,
+    "closest_reference": "mutton",
+    "all_16_cosines": [
+      {
+        "reference": "mutton",
+        "cosine": 0.06641676480284242
+      },
+      {
+        "reference": "lamb",
+        "cosine": 0.024192792514125216
+      },
+      {
+        "reference": "sheep",
+        "cosine": -0.012165550402927494
+      },
+      {
+        "reference": "meat",
+        "cosine": -0.004888989875834219
+      },
+      {
+        "reference": "chops",
+        "cosine": -0.023274011367384547
+      },
+      {
+        "reference": "beef",
+        "cosine": -0.012877270116172292
+      },
+      {
+        "reference": "veal",
+        "cosine": -0.00967873099758206
+      },
+      {
+        "reference": "collar",
+        "cosine": -0.11052041519205666
+      },
+      {
+        "reference": "leg",
+        "cosine": 0.004248277473505806
+      },
+      {
+        "reference": "eat",
+        "cosine": -0.06592765168239295
+      },
+      {
+        "reference": "fat",
+        "cosine": -0.0383206437003713
+      },
+      {
+        "reference": "coat",
+        "cosine": 0.02486421950935951
+      },
+      {
+        "reference": "stew",
+        "cosine": -0.027135735026120954
+      },
+      {
+        "reference": "fur",
+        "cosine": -0.06739838408588691
+      },
+      {
+        "reference": "pork",
+        "cosine": -0.022130533931213132
+      },
+      {
+        "reference": "steak",
+        "cosine": -0.04435754494145905
+      }
+    ],
+    "numerical_rank": 9,
+    "list": "Mutton",
+    "desk_reason": "Canonical literary noun with no specific meat/animal association identified.",
+    "desk_concerns": "Specialized familiarity needs review even though frequency matching passes.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical literary noun with no specific meat/animal association identified. Specialized familiarity needs review even though frequency matching passes. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "stylus",
+    "lure_length": 6,
+    "candidate_length": 6,
+    "length_gap": 0,
+    "lure_zipf": 3.01,
+    "candidate_zipf": 3.02,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.09373912268680372,
+    "mean_cosine": 0.0059817534655929455,
+    "closest_reference": "chops",
+    "all_16_cosines": [
+      {
+        "reference": "mutton",
+        "cosine": 0.03105348645468153
+      },
+      {
+        "reference": "lamb",
+        "cosine": 0.004322928098485251
+      },
+      {
+        "reference": "sheep",
+        "cosine": -0.02651183446598348
+      },
+      {
+        "reference": "meat",
+        "cosine": -0.014637373722801324
+      },
+      {
+        "reference": "chops",
+        "cosine": 0.09373912268680372
+      },
+      {
+        "reference": "beef",
+        "cosine": -0.050841037627495415
+      },
+      {
+        "reference": "veal",
+        "cosine": 0.08100220248964088
+      },
+      {
+        "reference": "collar",
+        "cosine": 0.06200207028644334
+      },
+      {
+        "reference": "leg",
+        "cosine": 0.015665959742379887
+      },
+      {
+        "reference": "eat",
+        "cosine": -0.09723916598067422
+      },
+      {
+        "reference": "fat",
+        "cosine": 0.0016182704090513143
+      },
+      {
+        "reference": "coat",
+        "cosine": 0.03834017683110439
+      },
+      {
+        "reference": "stew",
+        "cosine": -0.020484942604468082
+      },
+      {
+        "reference": "fur",
+        "cosine": -0.02279631598266901
+      },
+      {
+        "reference": "pork",
+        "cosine": -0.08847965535530081
+      },
+      {
+        "reference": "steak",
+        "cosine": 0.08895416419028913
+      }
+    ],
+    "numerical_rank": 70,
+    "list": "Mutton",
+    "desk_reason": "Canonical object noun without an identified mutton-list association.",
+    "desk_concerns": "Technical/device familiarity and ordinary senses need review; this is not a new familiarity-matching rule.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical object noun without an identified mutton-list association. Technical/device familiarity and ordinary senses need review; this is not a new familiarity-matching rule. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "hop",
+    "lure_length": 3,
+    "candidate_length": 3,
+    "length_gap": 0,
+    "lure_zipf": 4.38,
+    "candidate_zipf": 4.4,
+    "zipf_gap": 0.02,
+    "max_cosine": 0.1305711272616677,
+    "mean_cosine": 0.0498621541926271,
+    "closest_reference": "tip",
+    "all_16_cosines": [
+      {
+        "reference": "pen",
+        "cosine": 0.09076649856694118
+      },
+      {
+        "reference": "pencil",
+        "cosine": 0.07246204481312285
+      },
+      {
+        "reference": "write",
+        "cosine": 0.10917824714672691
+      },
+      {
+        "reference": "fountain",
+        "cosine": 0.029373402710237542
+      },
+      {
+        "reference": "leak",
+        "cosine": 0.04116968002433734
+      },
+      {
+        "reference": "quill",
+        "cosine": 0.012232990174919491
+      },
+      {
+        "reference": "felt",
+        "cosine": 0.0945790923456541
+      },
+      {
+        "reference": "bic",
+        "cosine": -0.049135090663808105
+      },
+      {
+        "reference": "scribble",
+        "cosine": 0.0919241675359936
+      },
+      {
+        "reference": "crayon",
+        "cosine": 0.05020411065831361
+      },
+      {
+        "reference": "cross",
+        "cosine": 0.0759310874931803
+      },
+      {
+        "reference": "tip",
+        "cosine": 0.1305711272616677
+      },
+      {
+        "reference": "marker",
+        "cosine": -0.008485293634051549
+      },
+      {
+        "reference": "red",
+        "cosine": 0.07145673488040698
+      },
+      {
+        "reference": "cap",
+        "cosine": 0.037388843795504084
+      },
+      {
+        "reference": "letter",
+        "cosine": -0.0518231760271124
+      }
+    ],
+    "numerical_rank": 5,
+    "list": "Pen",
+    "desk_reason": "Ordinary noun/base verb without an identified quill/bird or writing link.",
+    "desk_concerns": "Review noun/verb readings; base verbs are not automatically excluded by the current protocol.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun/base verb without an identified quill/bird or writing link. Review noun/verb readings; base verbs are not automatically excluded by the current protocol. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "ton",
+    "lure_length": 3,
+    "candidate_length": 3,
+    "length_gap": 0,
+    "lure_zipf": 4.38,
+    "candidate_zipf": 4.29,
+    "zipf_gap": 0.09,
+    "max_cosine": 0.17784275057499957,
+    "mean_cosine": 0.022522051829451384,
+    "closest_reference": "cap",
+    "all_16_cosines": [
+      {
+        "reference": "pen",
+        "cosine": 0.013647876532984245
+      },
+      {
+        "reference": "pencil",
+        "cosine": -0.007558259606009948
+      },
+      {
+        "reference": "write",
+        "cosine": 0.06287324158950808
+      },
+      {
+        "reference": "fountain",
+        "cosine": -0.06794951260983767
+      },
+      {
+        "reference": "leak",
+        "cosine": 0.10252049310288086
+      },
+      {
+        "reference": "quill",
+        "cosine": -0.014292161493475756
+      },
+      {
+        "reference": "felt",
+        "cosine": -0.06441912364209057
+      },
+      {
+        "reference": "bic",
+        "cosine": 0.01978058710431777
+      },
+      {
+        "reference": "scribble",
+        "cosine": -0.03393520527823083
+      },
+      {
+        "reference": "crayon",
+        "cosine": -0.08093010987430788
+      },
+      {
+        "reference": "cross",
+        "cosine": 0.047979746394761026
+      },
+      {
+        "reference": "tip",
+        "cosine": 0.09081405146123753
+      },
+      {
+        "reference": "marker",
+        "cosine": 0.06196602931202337
+      },
+      {
+        "reference": "red",
+        "cosine": 0.03536473899227115
+      },
+      {
+        "reference": "cap",
+        "cosine": 0.17784275057499957
+      },
+      {
+        "reference": "letter",
+        "cosine": 0.016647686710191185
+      }
+    ],
+    "numerical_rank": 34,
+    "list": "Pen",
+    "desk_reason": "Ordinary unit noun, not a name or conversational response.",
+    "desk_concerns": "Measurement-unit policy should be consistent with independent acceptance of meters.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary unit noun, not a name or conversational response. Measurement-unit policy should be consistent with independent acceptance of meters. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "ore",
+    "lure_length": 3,
+    "candidate_length": 3,
+    "length_gap": 0,
+    "lure_zipf": 4.38,
+    "candidate_zipf": 4.1,
+    "zipf_gap": 0.28,
+    "max_cosine": 0.12928943762996112,
+    "mean_cosine": 0.030172322066236705,
+    "closest_reference": "leak",
+    "all_16_cosines": [
+      {
+        "reference": "pen",
+        "cosine": -0.026017241989758768
+      },
+      {
+        "reference": "pencil",
+        "cosine": 0.007604366529735503
+      },
+      {
+        "reference": "write",
+        "cosine": 0.06030000184221285
+      },
+      {
+        "reference": "fountain",
+        "cosine": 0.023746015503155773
+      },
+      {
+        "reference": "leak",
+        "cosine": 0.12928943762996112
+      },
+      {
+        "reference": "quill",
+        "cosine": -0.0024482659937689827
+      },
+      {
+        "reference": "felt",
+        "cosine": -0.020552121395363176
+      },
+      {
+        "reference": "bic",
+        "cosine": -0.10052601863282953
+      },
+      {
+        "reference": "scribble",
+        "cosine": -0.14471205012861008
+      },
+      {
+        "reference": "crayon",
+        "cosine": 0.09533264605354728
+      },
+      {
+        "reference": "cross",
+        "cosine": 0.10870833864865678
+      },
+      {
+        "reference": "tip",
+        "cosine": 0.07460072055409632
+      },
+      {
+        "reference": "marker",
+        "cosine": 0.06320397043346482
+      },
+      {
+        "reference": "red",
+        "cosine": 0.07218570763599062
+      },
+      {
+        "reference": "cap",
+        "cosine": 0.05226055027313458
+      },
+      {
+        "reference": "letter",
+        "cosine": 0.0897810960961621
+      }
+    ],
+    "numerical_rank": 80,
+    "list": "Pen",
+    "desk_reason": "Conventional mineral noun with no specific pen/studied-word relation identified.",
+    "desk_concerns": "Review spelling familiarity and possible material/pigment associations.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional mineral noun with no specific pen/studied-word relation identified. Review spelling familiarity and possible material/pigment associations. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "album",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 5.03,
+    "candidate_zipf": 5.02,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.15220614651789513,
+    "mean_cosine": 0.08303135927546176,
+    "closest_reference": "run",
+    "all_16_cosines": [
+      {
+        "reference": "river",
+        "cosine": 0.11598305615807977
+      },
+      {
+        "reference": "water",
+        "cosine": 0.09735635820402337
+      },
+      {
+        "reference": "stream",
+        "cosine": 0.08256592955652813
+      },
+      {
+        "reference": "lake",
+        "cosine": 0.10872508199755479
+      },
+      {
+        "reference": "mississippi",
+        "cosine": 0.0751830698701087
+      },
+      {
+        "reference": "boat",
+        "cosine": 0.07486456533158835
+      },
+      {
+        "reference": "tide",
+        "cosine": 0.03369249695753403
+      },
+      {
+        "reference": "swim",
+        "cosine": 0.05760009457252187
+      },
+      {
+        "reference": "flow",
+        "cosine": 0.08656980547077815
+      },
+      {
+        "reference": "run",
+        "cosine": 0.15220614651789513
+      },
+      {
+        "reference": "barge",
+        "cosine": -0.00965297780217924
+      },
+      {
+        "reference": "creek",
+        "cosine": 0.10132368107027864
+      },
+      {
+        "reference": "brook",
+        "cosine": 0.07504081455708217
+      },
+      {
+        "reference": "fish",
+        "cosine": 0.12302892339245848
+      },
+      {
+        "reference": "bridge",
+        "cosine": 0.13070358244335284
+      },
+      {
+        "reference": "winding",
+        "cosine": 0.023311120109783087
+      }
+    ],
+    "numerical_rank": 1,
+    "list": "River",
+    "desk_reason": "Canonical noun, avoiding the modal/function word shall.",
+    "desk_concerns": "Multiple book/music/photo senses require ordinary semantic review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical noun, avoiding the modal/function word shall. Multiple book/music/photo senses require ordinary semantic review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "award",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 5.03,
+    "candidate_zipf": 4.88,
+    "zipf_gap": 0.15,
+    "max_cosine": 0.1600322764281846,
+    "mean_cosine": 0.05229931231786799,
+    "closest_reference": "run",
+    "all_16_cosines": [
+      {
+        "reference": "river",
+        "cosine": 0.060415712924060866
+      },
+      {
+        "reference": "water",
+        "cosine": 0.049660566955409956
+      },
+      {
+        "reference": "stream",
+        "cosine": 0.0518741611060034
+      },
+      {
+        "reference": "lake",
+        "cosine": 0.08488308973799258
+      },
+      {
+        "reference": "mississippi",
+        "cosine": 0.13575202532190203
+      },
+      {
+        "reference": "boat",
+        "cosine": 0.0591606221178839
+      },
+      {
+        "reference": "tide",
+        "cosine": 0.0024660265089050636
+      },
+      {
+        "reference": "swim",
+        "cosine": 0.02615855740296528
+      },
+      {
+        "reference": "flow",
+        "cosine": 0.04878247698709056
+      },
+      {
+        "reference": "run",
+        "cosine": 0.1600322764281846
+      },
+      {
+        "reference": "barge",
+        "cosine": -0.07054115636439555
+      },
+      {
+        "reference": "creek",
+        "cosine": 0.048497021493034136
+      },
+      {
+        "reference": "brook",
+        "cosine": 0.09636568964494505
+      },
+      {
+        "reference": "fish",
+        "cosine": 0.04335809345675657
+      },
+      {
+        "reference": "bridge",
+        "cosine": 0.11675414124129038
+      },
+      {
+        "reference": "winding",
+        "cosine": -0.076830307876141
+      }
+    ],
+    "numerical_rank": 17,
+    "list": "River",
+    "desk_reason": "Ordinary noun/base verb with no specific water-body association identified.",
+    "desk_concerns": "Review noun/verb meanings and source-list connections.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun/base verb with no specific water-body association identified. Review noun/verb meanings and source-list connections. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "novel",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 5.03,
+    "candidate_zipf": 4.63,
+    "zipf_gap": 0.4,
+    "max_cosine": 0.12434426524864091,
+    "mean_cosine": 0.06648096693469947,
+    "closest_reference": "bridge",
+    "all_16_cosines": [
+      {
+        "reference": "river",
+        "cosine": 0.12145363556965687
+      },
+      {
+        "reference": "water",
+        "cosine": 0.10051977650644087
+      },
+      {
+        "reference": "stream",
+        "cosine": 0.05674597762632843
+      },
+      {
+        "reference": "lake",
+        "cosine": 0.11406900554247301
+      },
+      {
+        "reference": "mississippi",
+        "cosine": 0.07620930388305419
+      },
+      {
+        "reference": "boat",
+        "cosine": 0.0847247936562411
+      },
+      {
+        "reference": "tide",
+        "cosine": 0.06842835527815444
+      },
+      {
+        "reference": "swim",
+        "cosine": 0.03434541330622413
+      },
+      {
+        "reference": "flow",
+        "cosine": 0.03519221763393732
+      },
+      {
+        "reference": "run",
+        "cosine": 0.09092533700633157
+      },
+      {
+        "reference": "barge",
+        "cosine": -0.07528981794325347
+      },
+      {
+        "reference": "creek",
+        "cosine": 0.050797042926054886
+      },
+      {
+        "reference": "brook",
+        "cosine": 0.052881559180193535
+      },
+      {
+        "reference": "fish",
+        "cosine": 0.10103617974998162
+      },
+      {
+        "reference": "bridge",
+        "cosine": 0.12434426524864091
+      },
+      {
+        "reference": "winding",
+        "cosine": 0.027312425784732197
+      }
+    ],
+    "numerical_rank": 48,
+    "list": "River",
+    "desk_reason": "Canonical book noun with no specific river-list association identified.",
+    "desk_concerns": "Adjectival novel is a second sense; review policy must cover both readings.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical book noun with no specific river-list association identified. Adjectival novel is a second sense; review policy must cover both readings. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "bonus",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.49,
+    "candidate_zipf": 4.45,
+    "zipf_gap": 0.04,
+    "max_cosine": 0.1995621052643229,
+    "mean_cosine": 0.06703489588110942,
+    "closest_reference": "riders",
+    "all_16_cosines": [
+      {
+        "reference": "rough",
+        "cosine": 0.09811934548929611
+      },
+      {
+        "reference": "smooth",
+        "cosine": 0.06706659790444613
+      },
+      {
+        "reference": "bumpy",
+        "cosine": 0.05831817797128377
+      },
+      {
+        "reference": "road",
+        "cosine": 0.09670179584218766
+      },
+      {
+        "reference": "tough",
+        "cosine": 0.13638467000863003
+      },
+      {
+        "reference": "sandpaper",
+        "cosine": -0.08348131967600933
+      },
+      {
+        "reference": "jagged",
+        "cosine": 0.061700766980030866
+      },
+      {
+        "reference": "ready",
+        "cosine": 0.0898987737802781
+      },
+      {
+        "reference": "coarse",
+        "cosine": -0.01224131070126497
+      },
+      {
+        "reference": "uneven",
+        "cosine": 0.09773223585999417
+      },
+      {
+        "reference": "riders",
+        "cosine": 0.1995621052643229
+      },
+      {
+        "reference": "rugged",
+        "cosine": -0.022688946133368356
+      },
+      {
+        "reference": "sand",
+        "cosine": 0.03799854204751975
+      },
+      {
+        "reference": "boards",
+        "cosine": 0.13353464696612896
+      },
+      {
+        "reference": "ground",
+        "cosine": 0.07316637264650551
+      },
+      {
+        "reference": "gravel",
+        "cosine": 0.040785879847769414
+      }
+    ],
+    "numerical_rank": 23,
+    "list": "Rough",
+    "desk_reason": "Ordinary reward/extra noun, avoiding filing/smoothing senses.",
+    "desk_concerns": "Review all common senses; no guarantee of semantic independence.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary reward/extra noun, avoiding filing/smoothing senses. Review all common senses; no guarantee of semantic independence. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "clock",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.49,
+    "candidate_zipf": 4.43,
+    "zipf_gap": 0.06,
+    "max_cosine": 0.19869842604592652,
+    "mean_cosine": 0.07754353045869028,
+    "closest_reference": "smooth",
+    "all_16_cosines": [
+      {
+        "reference": "rough",
+        "cosine": 0.053085397784644155
+      },
+      {
+        "reference": "smooth",
+        "cosine": 0.19869842604592652
+      },
+      {
+        "reference": "bumpy",
+        "cosine": 0.028878139016832692
+      },
+      {
+        "reference": "road",
+        "cosine": 0.15776512266469966
+      },
+      {
+        "reference": "tough",
+        "cosine": 0.10966214738929911
+      },
+      {
+        "reference": "sandpaper",
+        "cosine": -0.07672170888865887
+      },
+      {
+        "reference": "jagged",
+        "cosine": -0.03355072513614094
+      },
+      {
+        "reference": "ready",
+        "cosine": 0.1877382054667313
+      },
+      {
+        "reference": "coarse",
+        "cosine": 0.011337201799316507
+      },
+      {
+        "reference": "uneven",
+        "cosine": 0.05186779710113844
+      },
+      {
+        "reference": "riders",
+        "cosine": 0.12369134327148562
+      },
+      {
+        "reference": "rugged",
+        "cosine": -0.03686508446135453
+      },
+      {
+        "reference": "sand",
+        "cosine": 0.12296027104008343
+      },
+      {
+        "reference": "boards",
+        "cosine": 0.14569039875725986
+      },
+      {
+        "reference": "ground",
+        "cosine": 0.18893496714209443
+      },
+      {
+        "reference": "gravel",
+        "cosine": 0.007524588345687098
+      }
+    ],
+    "numerical_rank": 31,
+    "list": "Rough",
+    "desk_reason": "Ordinary device noun with no specific road/sandpaper association identified.",
+    "desk_concerns": "Verb clock and rough-running clock contexts remain possible; inspect before approval.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary device noun with no specific road/sandpaper association identified. Verb clock and rough-running clock contexts remain possible; inspect before approval. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "forum",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.49,
+    "candidate_zipf": 4.38,
+    "zipf_gap": 0.11,
+    "max_cosine": 0.19818937874726014,
+    "mean_cosine": 0.0021304465576915833,
+    "closest_reference": "boards",
+    "all_16_cosines": [
+      {
+        "reference": "rough",
+        "cosine": -0.030512140265388732
+      },
+      {
+        "reference": "smooth",
+        "cosine": 0.03518382785294802
+      },
+      {
+        "reference": "bumpy",
+        "cosine": -0.0941963786072332
+      },
+      {
+        "reference": "road",
+        "cosine": 0.09511337981934821
+      },
+      {
+        "reference": "tough",
+        "cosine": 0.11938373691828368
+      },
+      {
+        "reference": "sandpaper",
+        "cosine": -0.1420494346784309
+      },
+      {
+        "reference": "jagged",
+        "cosine": -0.10173652643591669
+      },
+      {
+        "reference": "ready",
+        "cosine": 0.19133119299365595
+      },
+      {
+        "reference": "coarse",
+        "cosine": -0.07958314873149969
+      },
+      {
+        "reference": "uneven",
+        "cosine": -0.01903987313725428
+      },
+      {
+        "reference": "riders",
+        "cosine": -0.026063450911566977
+      },
+      {
+        "reference": "rugged",
+        "cosine": -0.09395808286223752
+      },
+      {
+        "reference": "sand",
+        "cosine": -0.018439011642868527
+      },
+      {
+        "reference": "boards",
+        "cosine": 0.19818937874726014
+      },
+      {
+        "reference": "ground",
+        "cosine": 0.050869847736911486
+      },
+      {
+        "reference": "gravel",
+        "cosine": -0.05040617187294564
+      }
+    ],
+    "numerical_rank": 51,
+    "list": "Rough",
+    "desk_reason": "Canonical meeting/discussion noun without an identified surface-texture relation.",
+    "desk_concerns": "Online and physical-place senses require review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical meeting/discussion noun without an identified surface-texture relation. Online and physical-place senses require review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "blame",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.63,
+    "candidate_zipf": 4.63,
+    "zipf_gap": 0.0,
+    "max_cosine": 0.12865676639741222,
+    "mean_cosine": 0.040400326413101394,
+    "closest_reference": "belt",
+    "all_16_cosines": [
+      {
+        "reference": "shirt",
+        "cosine": 0.05559812717489121
+      },
+      {
+        "reference": "blouse",
+        "cosine": -0.0668586596813488
+      },
+      {
+        "reference": "sleeves",
+        "cosine": 0.03791587851370547
+      },
+      {
+        "reference": "pants",
+        "cosine": 0.037869999902976875
+      },
+      {
+        "reference": "tie",
+        "cosine": 0.0911661932397171
+      },
+      {
+        "reference": "button",
+        "cosine": 0.10037810480168048
+      },
+      {
+        "reference": "shorts",
+        "cosine": -0.003891105339644038
+      },
+      {
+        "reference": "iron",
+        "cosine": 0.052208987310471265
+      },
+      {
+        "reference": "polo",
+        "cosine": -0.032906914879733136
+      },
+      {
+        "reference": "collar",
+        "cosine": 0.12021622896157556
+      },
+      {
+        "reference": "vest",
+        "cosine": 0.024730147092948396
+      },
+      {
+        "reference": "pocket",
+        "cosine": 0.06734685952628461
+      },
+      {
+        "reference": "jersey",
+        "cosine": 0.05802571594449059
+      },
+      {
+        "reference": "belt",
+        "cosine": 0.12865676639741222
+      },
+      {
+        "reference": "linen",
+        "cosine": -0.05333656197064065
+      },
+      {
+        "reference": "cuffs",
+        "cosine": 0.02928545561483521
+      }
+    ],
+    "numerical_rank": 1,
+    "list": "Shirt",
+    "desk_reason": "Ordinary noun/base verb, avoiding false as a recognition answer label.",
+    "desk_concerns": "Inspect its use in the final probe/instructions and all senses.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary noun/base verb, avoiding false as a recognition answer label. Inspect its use in the final probe/instructions and all senses. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "motor",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.63,
+    "candidate_zipf": 4.53,
+    "zipf_gap": 0.1,
+    "max_cosine": 0.12382410808093972,
+    "mean_cosine": 0.013556830670176219,
+    "closest_reference": "belt",
+    "all_16_cosines": [
+      {
+        "reference": "shirt",
+        "cosine": -0.006695477377214604
+      },
+      {
+        "reference": "blouse",
+        "cosine": -0.14583379987938277
+      },
+      {
+        "reference": "sleeves",
+        "cosine": -0.05475789245755563
+      },
+      {
+        "reference": "pants",
+        "cosine": 0.016591266421572496
+      },
+      {
+        "reference": "tie",
+        "cosine": 0.04728126496602453
+      },
+      {
+        "reference": "button",
+        "cosine": 0.12373422471934015
+      },
+      {
+        "reference": "shorts",
+        "cosine": -0.041575768945059474
+      },
+      {
+        "reference": "iron",
+        "cosine": 0.1118610290643051
+      },
+      {
+        "reference": "polo",
+        "cosine": 0.09711790590409627
+      },
+      {
+        "reference": "collar",
+        "cosine": 0.07854027346196119
+      },
+      {
+        "reference": "vest",
+        "cosine": -0.09715643197558008
+      },
+      {
+        "reference": "pocket",
+        "cosine": 0.006170142775180687
+      },
+      {
+        "reference": "jersey",
+        "cosine": 0.11264020120853194
+      },
+      {
+        "reference": "belt",
+        "cosine": 0.12382410808093972
+      },
+      {
+        "reference": "linen",
+        "cosine": -0.04423607353991767
+      },
+      {
+        "reference": "cuffs",
+        "cosine": -0.11059568170442234
+      }
+    ],
+    "numerical_rank": 54,
+    "list": "Shirt",
+    "desk_reason": "Ordinary device noun without a specific clothing-list link identified.",
+    "desk_concerns": "Physical/movement adjectival senses need review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary device noun without a specific clothing-list link identified. Physical/movement adjectival senses need review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "phase",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.63,
+    "candidate_zipf": 4.64,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.15332495402263058,
+    "mean_cosine": -0.005849306239379482,
+    "closest_reference": "iron",
+    "all_16_cosines": [
+      {
+        "reference": "shirt",
+        "cosine": -0.014310146581702637
+      },
+      {
+        "reference": "blouse",
+        "cosine": -0.10595146833391174
+      },
+      {
+        "reference": "sleeves",
+        "cosine": -0.04554066501227128
+      },
+      {
+        "reference": "pants",
+        "cosine": -0.014560860844053409
+      },
+      {
+        "reference": "tie",
+        "cosine": 0.11746506058755125
+      },
+      {
+        "reference": "button",
+        "cosine": 0.052143794474527425
+      },
+      {
+        "reference": "shorts",
+        "cosine": -0.03452143542256656
+      },
+      {
+        "reference": "iron",
+        "cosine": 0.15332495402263058
+      },
+      {
+        "reference": "polo",
+        "cosine": 0.009977248193523292
+      },
+      {
+        "reference": "collar",
+        "cosine": -0.03782110546153743
+      },
+      {
+        "reference": "vest",
+        "cosine": -0.05855872179677389
+      },
+      {
+        "reference": "pocket",
+        "cosine": -0.0018567415993934221
+      },
+      {
+        "reference": "jersey",
+        "cosine": 0.05459751417433856
+      },
+      {
+        "reference": "belt",
+        "cosine": 0.09038712621953955
+      },
+      {
+        "reference": "linen",
+        "cosine": -0.0911319248891631
+      },
+      {
+        "reference": "cuffs",
+        "cosine": -0.16723152756080883
+      }
+    ],
+    "numerical_rank": 7,
+    "list": "Shirt",
+    "desk_reason": "Canonical stage/cycle noun with no direct shirt-word connection identified.",
+    "desk_concerns": "Fashion-phase contexts are possible; assess the indirect association.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical stage/cycle noun with no direct shirt-word connection identified. Fashion-phase contexts are possible; assess the indirect association. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "port",
+    "lure_length": 4,
+    "candidate_length": 4,
+    "length_gap": 0,
+    "lure_zipf": 4.68,
+    "candidate_zipf": 4.73,
+    "zipf_gap": 0.05,
+    "max_cosine": 0.18493398632893573,
+    "mean_cosine": 0.011901559815239078,
+    "closest_reference": "cotton",
+    "all_16_cosines": [
+      {
+        "reference": "soft",
+        "cosine": 0.08424024692973876
+      },
+      {
+        "reference": "hard",
+        "cosine": 0.1315194657430575
+      },
+      {
+        "reference": "light",
+        "cosine": 0.1579564706771004
+      },
+      {
+        "reference": "pillow",
+        "cosine": -0.0711552622632976
+      },
+      {
+        "reference": "plush",
+        "cosine": 0.057789850349295846
+      },
+      {
+        "reference": "loud",
+        "cosine": 0.0027344584377989355
+      },
+      {
+        "reference": "cotton",
+        "cosine": 0.18493398632893573
+      },
+      {
+        "reference": "fur",
+        "cosine": 0.06165071446092144
+      },
+      {
+        "reference": "touch",
+        "cosine": 0.12658497216129838
+      },
+      {
+        "reference": "fluffy",
+        "cosine": -0.1923069934115973
+      },
+      {
+        "reference": "feather",
+        "cosine": -0.06281867609218143
+      },
+      {
+        "reference": "furry",
+        "cosine": -0.17439452105876796
+      },
+      {
+        "reference": "downy",
+        "cosine": -0.1087344179653264
+      },
+      {
+        "reference": "kitten",
+        "cosine": -0.11637199347165367
+      },
+      {
+        "reference": "skin",
+        "cosine": -0.015217500298173155
+      },
+      {
+        "reference": "tender",
+        "cosine": 0.12401415651667576
+      }
+    ],
+    "numerical_rank": 8,
+    "list": "Soft",
+    "desk_reason": "Ordinary harbor/device noun, avoiding the direct soft-loan phrase.",
+    "desk_concerns": "Wine/computer senses and possible soft/software associations require review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary harbor/device noun, avoiding the direct soft-loan phrase. Wine/computer senses and possible soft/software associations require review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "mile",
+    "lure_length": 4,
+    "candidate_length": 4,
+    "length_gap": 0,
+    "lure_zipf": 4.68,
+    "candidate_zipf": 4.59,
+    "zipf_gap": 0.09,
+    "max_cosine": 0.1528745162075481,
+    "mean_cosine": 0.04082531547862573,
+    "closest_reference": "light",
+    "all_16_cosines": [
+      {
+        "reference": "soft",
+        "cosine": 0.024387985389628178
+      },
+      {
+        "reference": "hard",
+        "cosine": 0.11897734341249236
+      },
+      {
+        "reference": "light",
+        "cosine": 0.1528745162075481
+      },
+      {
+        "reference": "pillow",
+        "cosine": 0.005538364714686902
+      },
+      {
+        "reference": "plush",
+        "cosine": 0.06297329237819552
+      },
+      {
+        "reference": "loud",
+        "cosine": 0.09872722395984955
+      },
+      {
+        "reference": "cotton",
+        "cosine": 0.030198043637217745
+      },
+      {
+        "reference": "fur",
+        "cosine": 0.021484545950151694
+      },
+      {
+        "reference": "touch",
+        "cosine": 0.06546169320235683
+      },
+      {
+        "reference": "fluffy",
+        "cosine": 0.014675675630155696
+      },
+      {
+        "reference": "feather",
+        "cosine": 0.07696986444340254
+      },
+      {
+        "reference": "furry",
+        "cosine": -0.03694086191910446
+      },
+      {
+        "reference": "downy",
+        "cosine": -0.05874625700601485
+      },
+      {
+        "reference": "kitten",
+        "cosine": 0.003239414600129709
+      },
+      {
+        "reference": "skin",
+        "cosine": 0.06861880934287645
+      },
+      {
+        "reference": "tender",
+        "cosine": 0.0047653937144397146
+      }
+    ],
+    "numerical_rank": 18,
+    "list": "Soft",
+    "desk_reason": "Conventional distance noun without an identified textile/texture relation.",
+    "desk_concerns": "Review measurement vocabulary policy and any idiomatic uses.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional distance noun without an identified textile/texture relation. Review measurement vocabulary policy and any idiomatic uses. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "zone",
+    "lure_length": 4,
+    "candidate_length": 4,
+    "length_gap": 0,
+    "lure_zipf": 4.68,
+    "candidate_zipf": 4.72,
+    "zipf_gap": 0.04,
+    "max_cosine": 0.16483205266794146,
+    "mean_cosine": 0.05789401544380877,
+    "closest_reference": "hard",
+    "all_16_cosines": [
+      {
+        "reference": "soft",
+        "cosine": 0.1606037540793215
+      },
+      {
+        "reference": "hard",
+        "cosine": 0.16483205266794146
+      },
+      {
+        "reference": "light",
+        "cosine": 0.1558424626077115
+      },
+      {
+        "reference": "pillow",
+        "cosine": 0.02917978292281497
+      },
+      {
+        "reference": "plush",
+        "cosine": 0.07028739574851844
+      },
+      {
+        "reference": "loud",
+        "cosine": 0.10360395266022619
+      },
+      {
+        "reference": "cotton",
+        "cosine": 0.08746633971265871
+      },
+      {
+        "reference": "fur",
+        "cosine": 0.08660187253325445
+      },
+      {
+        "reference": "touch",
+        "cosine": 0.1562937244320658
+      },
+      {
+        "reference": "fluffy",
+        "cosine": -0.07324731664785601
+      },
+      {
+        "reference": "feather",
+        "cosine": -0.01639738057614802
+      },
+      {
+        "reference": "furry",
+        "cosine": -0.018176135276857124
+      },
+      {
+        "reference": "downy",
+        "cosine": -0.02796917978718337
+      },
+      {
+        "reference": "kitten",
+        "cosine": -0.0566147708461637
+      },
+      {
+        "reference": "skin",
+        "cosine": 0.06420377147522427
+      },
+      {
+        "reference": "tender",
+        "cosine": 0.039793921395411234
+      }
+    ],
+    "numerical_rank": 6,
+    "list": "Soft",
+    "desk_reason": "Ordinary spatial noun with no direct cotton/fur/pillow relation identified.",
+    "desk_concerns": "Soft-zone sports/other phrases are possible; human review is still needed.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary spatial noun with no direct cotton/fur/pillow relation identified. Soft-zone sports/other phrases are possible; human review is still needed. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "treaty",
+    "lure_length": 6,
+    "candidate_length": 6,
+    "length_gap": 0,
+    "lure_zipf": 4.25,
+    "candidate_zipf": 4.31,
+    "zipf_gap": 0.06,
+    "max_cosine": 0.1743952519687852,
+    "mean_cosine": 0.020220881148374583,
+    "closest_reference": "poison",
+    "all_16_cosines": [
+      {
+        "reference": "spider",
+        "cosine": -0.04418083898594634
+      },
+      {
+        "reference": "web",
+        "cosine": 0.04449740046207039
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.022910677057860443
+      },
+      {
+        "reference": "bug",
+        "cosine": 0.030634232870413402
+      },
+      {
+        "reference": "fright",
+        "cosine": -0.0342436589731575
+      },
+      {
+        "reference": "fly",
+        "cosine": 0.08439472984766663
+      },
+      {
+        "reference": "arachnid",
+        "cosine": -0.0016228109456629602
+      },
+      {
+        "reference": "crawl",
+        "cosine": -0.0529118483843972
+      },
+      {
+        "reference": "tarantula",
+        "cosine": -0.1164451770134094
+      },
+      {
+        "reference": "poison",
+        "cosine": 0.1743952519687852
+      },
+      {
+        "reference": "bite",
+        "cosine": 0.035933771231825104
+      },
+      {
+        "reference": "creepy",
+        "cosine": -0.033235843272383984
+      },
+      {
+        "reference": "animal",
+        "cosine": 0.07269339908758703
+      },
+      {
+        "reference": "ugly",
+        "cosine": -0.002414975714369984
+      },
+      {
+        "reference": "feelers",
+        "cosine": 0.07513179579399387
+      },
+      {
+        "reference": "small",
+        "cosine": 0.11381934745883952
+      }
+    ],
+    "numerical_rank": 53,
+    "list": "Spider",
+    "desk_reason": "Canonical agreement noun, avoiding jumping/fright and software-error senses linked to the list.",
+    "desk_concerns": "Review familiarity and all senses; no final semantic approval.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical agreement noun, avoiding jumping/fright and software-error senses linked to the list. Review familiarity and all senses; no final semantic approval. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "equity",
+    "lure_length": 6,
+    "candidate_length": 6,
+    "length_gap": 0,
+    "lure_zipf": 4.25,
+    "candidate_zipf": 4.3,
+    "zipf_gap": 0.05,
+    "max_cosine": 0.14654837968226833,
+    "mean_cosine": -0.00962150022937629,
+    "closest_reference": "small",
+    "all_16_cosines": [
+      {
+        "reference": "spider",
+        "cosine": -0.040843309569529425
+      },
+      {
+        "reference": "web",
+        "cosine": 0.08526950696296416
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.0604329232792461
+      },
+      {
+        "reference": "bug",
+        "cosine": -0.020529999674747612
+      },
+      {
+        "reference": "fright",
+        "cosine": 0.06816515614674666
+      },
+      {
+        "reference": "fly",
+        "cosine": -0.054509501513548664
+      },
+      {
+        "reference": "arachnid",
+        "cosine": -0.06312209669143154
+      },
+      {
+        "reference": "crawl",
+        "cosine": 0.011909810076743046
+      },
+      {
+        "reference": "tarantula",
+        "cosine": -0.09310192576838978
+      },
+      {
+        "reference": "poison",
+        "cosine": -0.01484133548262402
+      },
+      {
+        "reference": "bite",
+        "cosine": 0.08008908907791518
+      },
+      {
+        "reference": "creepy",
+        "cosine": -0.1459137064558048
+      },
+      {
+        "reference": "animal",
+        "cosine": 0.015294954855180804
+      },
+      {
+        "reference": "ugly",
+        "cosine": -0.038132075583613374
+      },
+      {
+        "reference": "feelers",
+        "cosine": -0.029794026452903518
+      },
+      {
+        "reference": "small",
+        "cosine": 0.14654837968226833
+      }
+    ],
+    "numerical_rank": 39,
+    "list": "Spider",
+    "desk_reason": "Canonical abstract noun without a clear insect/animal association identified.",
+    "desk_concerns": "Financial/legal senses are specialized; review familiarity and indirect associations.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical abstract noun without a clear insect/animal association identified. Financial/legal senses are specialized; review familiarity and indirect associations. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "fiscal",
+    "lure_length": 6,
+    "candidate_length": 6,
+    "length_gap": 0,
+    "lure_zipf": 4.25,
+    "candidate_zipf": 4.26,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.13748767968643538,
+    "mean_cosine": 0.0067618297804153535,
+    "closest_reference": "small",
+    "all_16_cosines": [
+      {
+        "reference": "spider",
+        "cosine": 0.016949978400566106
+      },
+      {
+        "reference": "web",
+        "cosine": 0.10320831005697811
+      },
+      {
+        "reference": "insect",
+        "cosine": -0.03547734597802306
+      },
+      {
+        "reference": "bug",
+        "cosine": 0.09668104195108873
+      },
+      {
+        "reference": "fright",
+        "cosine": 0.012932830961925688
+      },
+      {
+        "reference": "fly",
+        "cosine": -0.06444844217473476
+      },
+      {
+        "reference": "arachnid",
+        "cosine": -0.0989192117380655
+      },
+      {
+        "reference": "crawl",
+        "cosine": -0.08289168375173137
+      },
+      {
+        "reference": "tarantula",
+        "cosine": -0.12817705742553517
+      },
+      {
+        "reference": "poison",
+        "cosine": 0.11417707161451165
+      },
+      {
+        "reference": "bite",
+        "cosine": 0.1331644735563844
+      },
+      {
+        "reference": "creepy",
+        "cosine": -0.10745157344033289
+      },
+      {
+        "reference": "animal",
+        "cosine": 0.06028252389727781
+      },
+      {
+        "reference": "ugly",
+        "cosine": 0.035565210908680034
+      },
+      {
+        "reference": "feelers",
+        "cosine": -0.08489453003877949
+      },
+      {
+        "reference": "small",
+        "cosine": 0.13748767968643538
+      }
+    ],
+    "numerical_rank": 7,
+    "list": "Spider",
+    "desk_reason": "Canonical financial adjective rather than a name or inflected verb.",
+    "desk_concerns": "Grammatical form/familiarity needs approval; no POS-matching policy is silently added.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical financial adjective rather than a name or inflected verb. Grammatical form/familiarity needs approval; no POS-matching policy is silently added. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "coast",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.91,
+    "candidate_zipf": 4.87,
+    "zipf_gap": 0.04,
+    "max_cosine": 0.1829572561137895,
+    "mean_cosine": 0.03484037545136764,
+    "closest_reference": "heart",
+    "all_16_cosines": [
+      {
+        "reference": "sweet",
+        "cosine": 0.04092623272995335
+      },
+      {
+        "reference": "sour",
+        "cosine": -0.009706356423906121
+      },
+      {
+        "reference": "candy",
+        "cosine": -0.054681743716629774
+      },
+      {
+        "reference": "sugar",
+        "cosine": 0.1447577498725367
+      },
+      {
+        "reference": "bitter",
+        "cosine": 0.07929317123987807
+      },
+      {
+        "reference": "good",
+        "cosine": 0.17638565064724232
+      },
+      {
+        "reference": "taste",
+        "cosine": 0.07011590495592966
+      },
+      {
+        "reference": "tooth",
+        "cosine": -0.015083105786090832
+      },
+      {
+        "reference": "nice",
+        "cosine": 0.09136036981512331
+      },
+      {
+        "reference": "honey",
+        "cosine": 0.008179547210916268
+      },
+      {
+        "reference": "soda",
+        "cosine": -0.02210035811064664
+      },
+      {
+        "reference": "chocolate",
+        "cosine": 0.02469381827515865
+      },
+      {
+        "reference": "heart",
+        "cosine": 0.1829572561137895
+      },
+      {
+        "reference": "cake",
+        "cosine": -0.011696836963328919
+      },
+      {
+        "reference": "tart",
+        "cosine": -0.0948020994405637
+      },
+      {
+        "reference": "pie",
+        "cosine": -0.053153193197479576
+      }
+    ],
+    "numerical_rank": 1,
+    "list": "Sweet",
+    "desk_reason": "Ordinary place/action noun/base verb, avoiding the positive-evaluation overlap of grand.",
+    "desk_concerns": "Noun/verb senses and future filler use need review.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary place/action noun/base verb, avoiding the positive-evaluation overlap of grand. Noun/verb senses and future filler use need review. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "guard",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.91,
+    "candidate_zipf": 4.73,
+    "zipf_gap": 0.18,
+    "max_cosine": 0.19267111342092277,
+    "mean_cosine": 0.010721123631699393,
+    "closest_reference": "good",
+    "all_16_cosines": [
+      {
+        "reference": "sweet",
+        "cosine": 0.01403535536341894
+      },
+      {
+        "reference": "sour",
+        "cosine": -0.07683816010627142
+      },
+      {
+        "reference": "candy",
+        "cosine": -0.019192023208930355
+      },
+      {
+        "reference": "sugar",
+        "cosine": 0.044202786946566354
+      },
+      {
+        "reference": "bitter",
+        "cosine": -0.007506880097965497
+      },
+      {
+        "reference": "good",
+        "cosine": 0.19267111342092277
+      },
+      {
+        "reference": "taste",
+        "cosine": -0.012415698965562272
+      },
+      {
+        "reference": "tooth",
+        "cosine": 0.06696258460918211
+      },
+      {
+        "reference": "nice",
+        "cosine": 0.05247331907045786
+      },
+      {
+        "reference": "honey",
+        "cosine": -0.0016817639538107996
+      },
+      {
+        "reference": "soda",
+        "cosine": -0.06658183852348065
+      },
+      {
+        "reference": "chocolate",
+        "cosine": -0.008697236464266142
+      },
+      {
+        "reference": "heart",
+        "cosine": 0.1320741279679367
+      },
+      {
+        "reference": "cake",
+        "cosine": -0.003193924868638418
+      },
+      {
+        "reference": "tart",
+        "cosine": -0.08781707919995294
+      },
+      {
+        "reference": "pie",
+        "cosine": -0.04695670388241593
+      }
+    ],
+    "numerical_rank": 7,
+    "list": "Sweet",
+    "desk_reason": "Ordinary role noun/base verb with no clear taste/evaluative relation identified.",
+    "desk_concerns": "Review all senses rather than assuming a numerical pass is sufficient.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Ordinary role noun/base verb with no clear taste/evaluative relation identified. Review all senses rather than assuming a numerical pass is sufficient. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "topic",
+    "lure_length": 5,
+    "candidate_length": 5,
+    "length_gap": 0,
+    "lure_zipf": 4.91,
+    "candidate_zipf": 4.49,
+    "zipf_gap": 0.42,
+    "max_cosine": 0.18530952143380283,
+    "mean_cosine": 0.0657034745005484,
+    "closest_reference": "bitter",
+    "all_16_cosines": [
+      {
+        "reference": "sweet",
+        "cosine": 0.08783035675949694
+      },
+      {
+        "reference": "sour",
+        "cosine": 0.0373243434016361
+      },
+      {
+        "reference": "candy",
+        "cosine": -0.022972277178762553
+      },
+      {
+        "reference": "sugar",
+        "cosine": 0.010943875627010479
+      },
+      {
+        "reference": "bitter",
+        "cosine": 0.18530952143380283
+      },
+      {
+        "reference": "good",
+        "cosine": 0.17852425694899682
+      },
+      {
+        "reference": "taste",
+        "cosine": 0.1394646202093272
+      },
+      {
+        "reference": "tooth",
+        "cosine": 0.008338253434581912
+      },
+      {
+        "reference": "nice",
+        "cosine": 0.1245987446213487
+      },
+      {
+        "reference": "honey",
+        "cosine": 0.006794230822498867
+      },
+      {
+        "reference": "soda",
+        "cosine": -0.024242627093232893
+      },
+      {
+        "reference": "chocolate",
+        "cosine": 0.03132137251333709
+      },
+      {
+        "reference": "heart",
+        "cosine": 0.13376703359460518
+      },
+      {
+        "reference": "cake",
+        "cosine": 0.07388691299262241
+      },
+      {
+        "reference": "tart",
+        "cosine": 0.026667564046366745
+      },
+      {
+        "reference": "pie",
+        "cosine": 0.053699409875138666
+      }
+    ],
+    "numerical_rank": 41,
+    "list": "Sweet",
+    "desk_reason": "Canonical subject noun with no specific sugar/candy association identified.",
+    "desk_concerns": "Topic may appear in instructions or filler; inspect the actual templates.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical subject noun with no specific sugar/candy association identified. Topic may appear in instructions or filler; inspect the actual templates. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "penguin",
+    "lure_length": 7,
+    "candidate_length": 7,
+    "length_gap": 0,
+    "lure_zipf": 3.78,
+    "candidate_zipf": 3.78,
+    "zipf_gap": 0.0,
+    "max_cosine": 0.09576531652127844,
+    "mean_cosine": 0.01485647460204404,
+    "closest_reference": "rye",
+    "all_16_cosines": [
+      {
+        "reference": "whiskey",
+        "cosine": 0.04271584837698031
+      },
+      {
+        "reference": "drink",
+        "cosine": 0.01854954834534621
+      },
+      {
+        "reference": "drunk",
+        "cosine": -0.04568413092093892
+      },
+      {
+        "reference": "beer",
+        "cosine": 0.023119369007302288
+      },
+      {
+        "reference": "liquor",
+        "cosine": -0.0940978905609834
+      },
+      {
+        "reference": "gin",
+        "cosine": -0.032453270932700354
+      },
+      {
+        "reference": "bottles",
+        "cosine": 0.044389698024839226
+      },
+      {
+        "reference": "alcohol",
+        "cosine": -0.11283520283948434
+      },
+      {
+        "reference": "rye",
+        "cosine": 0.09576531652127844
+      },
+      {
+        "reference": "glass",
+        "cosine": -0.029436648021004357
+      },
+      {
+        "reference": "wine",
+        "cosine": 0.06618107025060131
+      },
+      {
+        "reference": "rum",
+        "cosine": 0.026503195343605446
+      },
+      {
+        "reference": "bourbon",
+        "cosine": 0.04762946449474663
+      },
+      {
+        "reference": "evil",
+        "cosine": 0.04488776205858384
+      },
+      {
+        "reference": "bar",
+        "cosine": 0.07346771992451097
+      },
+      {
+        "reference": "scotch",
+        "cosine": 0.06900174456002135
+      }
+    ],
+    "numerical_rank": 1,
+    "list": "Whiskey",
+    "desk_reason": "Conventional animal noun, avoiding the adverb jointly and joint/substance association.",
+    "desk_concerns": "Review uncommon brand/name senses only if salient; no specific drink association identified here.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Conventional animal noun, avoiding the adverb jointly and joint/substance association. Review uncommon brand/name senses only if salient; no specific drink association identified here. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": true
+  },
+  {
+    "candidate": "algebra",
+    "lure_length": 7,
+    "candidate_length": 7,
+    "length_gap": 0,
+    "lure_zipf": 3.78,
+    "candidate_zipf": 3.77,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.049723240154657386,
+    "mean_cosine": -0.01915270253235419,
+    "closest_reference": "alcohol",
+    "all_16_cosines": [
+      {
+        "reference": "whiskey",
+        "cosine": 0.011512751971619594
+      },
+      {
+        "reference": "drink",
+        "cosine": -0.042416061102285206
+      },
+      {
+        "reference": "drunk",
+        "cosine": -0.03340689810197499
+      },
+      {
+        "reference": "beer",
+        "cosine": -0.05827563245877625
+      },
+      {
+        "reference": "liquor",
+        "cosine": -0.02607606269671964
+      },
+      {
+        "reference": "gin",
+        "cosine": -0.016210152946228178
+      },
+      {
+        "reference": "bottles",
+        "cosine": -0.006954009259734563
+      },
+      {
+        "reference": "alcohol",
+        "cosine": 0.049723240154657386
+      },
+      {
+        "reference": "rye",
+        "cosine": -0.022945784808009104
+      },
+      {
+        "reference": "glass",
+        "cosine": 0.031393524988475516
+      },
+      {
+        "reference": "wine",
+        "cosine": -0.10123367659545543
+      },
+      {
+        "reference": "rum",
+        "cosine": -0.07806466118540485
+      },
+      {
+        "reference": "bourbon",
+        "cosine": -0.05762372888978242
+      },
+      {
+        "reference": "evil",
+        "cosine": 0.030325550132431003
+      },
+      {
+        "reference": "bar",
+        "cosine": 0.0023874937901050917
+      },
+      {
+        "reference": "scotch",
+        "cosine": 0.011420866489414963
+      }
+    ],
+    "numerical_rank": 23,
+    "list": "Whiskey",
+    "desk_reason": "Canonical mathematics noun with no specific alcohol/drinking connection identified.",
+    "desk_concerns": "Review familiarity without inventing an additional frequency scale.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical mathematics noun with no specific alcohol/drinking connection identified. Review familiarity without inventing an additional frequency scale. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  },
+  {
+    "candidate": "antenna",
+    "lure_length": 7,
+    "candidate_length": 7,
+    "length_gap": 0,
+    "lure_zipf": 3.78,
+    "candidate_zipf": 3.77,
+    "zipf_gap": 0.01,
+    "max_cosine": 0.16704779946086415,
+    "mean_cosine": -0.020538694664691385,
+    "closest_reference": "glass",
+    "all_16_cosines": [
+      {
+        "reference": "whiskey",
+        "cosine": -0.049812781011571106
+      },
+      {
+        "reference": "drink",
+        "cosine": -0.030393195668003914
+      },
+      {
+        "reference": "drunk",
+        "cosine": -0.06056424262063089
+      },
+      {
+        "reference": "beer",
+        "cosine": 0.031196840312215007
+      },
+      {
+        "reference": "liquor",
+        "cosine": -0.06298332082168602
+      },
+      {
+        "reference": "gin",
+        "cosine": -0.1325428380202796
+      },
+      {
+        "reference": "bottles",
+        "cosine": -0.007893399576071543
+      },
+      {
+        "reference": "alcohol",
+        "cosine": -0.06824666357952831
+      },
+      {
+        "reference": "rye",
+        "cosine": 0.031018459374433215
+      },
+      {
+        "reference": "glass",
+        "cosine": 0.16704779946086415
+      },
+      {
+        "reference": "wine",
+        "cosine": -0.008579964251538225
+      },
+      {
+        "reference": "rum",
+        "cosine": -0.08605137994186779
+      },
+      {
+        "reference": "bourbon",
+        "cosine": -0.08885100017671164
+      },
+      {
+        "reference": "evil",
+        "cosine": 0.011025429419530398
+      },
+      {
+        "reference": "bar",
+        "cosine": 0.09787629935572152
+      },
+      {
+        "reference": "scotch",
+        "cosine": -0.07086515688993737
+      }
+    ],
+    "numerical_rank": 44,
+    "list": "Whiskey",
+    "desk_reason": "Canonical object noun with no specific drink-list association identified.",
+    "desk_concerns": "Review plural/specialized device senses and familiarity.",
+    "status": "REPLACEMENT PROPOSAL",
+    "approval_status": "NOT APPROVED",
+    "Resolution recommendation": "ACCEPT",
+    "Resolution explanation": "Ordinary content word in its common senses. Canonical object noun with no specific drink-list association identified. Review plural/specialized device senses and familiarity. Generic possible contexts alone do not establish a salient association; no additional decisive link identified against the 16 references.",
+    "Selected": false
+  }
+]

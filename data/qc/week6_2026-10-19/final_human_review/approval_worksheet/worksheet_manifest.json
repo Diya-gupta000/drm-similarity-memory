@@ -1,0 +1,242 @@
+{
+  "status": "PROPOSED",
+  "approval_status": "NOT APPROVED",
+  "targets": [
+    "Anger",
+    "Bitter",
+    "Butterfly",
+    "Cabbage",
+    "Car",
+    "Chair",
+    "Cold",
+    "Command",
+    "Cottage",
+    "Cup",
+    "Doctor",
+    "Foot",
+    "Health",
+    "High",
+    "Justice",
+    "Lamp",
+    "Lion",
+    "Long",
+    "Man",
+    "Mountain",
+    "Mutton",
+    "Pen",
+    "River",
+    "Rough",
+    "Shirt",
+    "Smell",
+    "Soft",
+    "Spider",
+    "Stove",
+    "Sweet",
+    "Swift",
+    "Whiskey",
+    "Wish"
+  ],
+  "counts": {
+    "Anger": {
+      "length_frequency_matches_excluding_current_51": 4107,
+      "vector_covered": 4102,
+      "eligible_alternatives": 2205
+    },
+    "Bitter": {
+      "length_frequency_matches_excluding_current_51": 6454,
+      "vector_covered": 6448,
+      "eligible_alternatives": 3722
+    },
+    "Butterfly": {
+      "length_frequency_matches_excluding_current_51": 7110,
+      "vector_covered": 7103,
+      "eligible_alternatives": 5036
+    },
+    "Cabbage": {
+      "length_frequency_matches_excluding_current_51": 10535,
+      "vector_covered": 10513,
+      "eligible_alternatives": 8304
+    },
+    "Car": {
+      "length_frequency_matches_excluding_current_51": 358,
+      "vector_covered": 358,
+      "eligible_alternatives": 28
+    },
+    "Chair": {
+      "length_frequency_matches_excluding_current_51": 2882,
+      "vector_covered": 2881,
+      "eligible_alternatives": 1293
+    },
+    "Cold": {
+      "length_frequency_matches_excluding_current_51": 1254,
+      "vector_covered": 1253,
+      "eligible_alternatives": 426
+    },
+    "Command": {
+      "length_frequency_matches_excluding_current_51": 3304,
+      "vector_covered": 3304,
+      "eligible_alternatives": 697
+    },
+    "Cottage": {
+      "length_frequency_matches_excluding_current_51": 8826,
+      "vector_covered": 8812,
+      "eligible_alternatives": 5661
+    },
+    "Cup": {
+      "length_frequency_matches_excluding_current_51": 553,
+      "vector_covered": 553,
+      "eligible_alternatives": 163
+    },
+    "Doctor": {
+      "length_frequency_matches_excluding_current_51": 2461,
+      "vector_covered": 2461,
+      "eligible_alternatives": 740
+    },
+    "Foot": {
+      "length_frequency_matches_excluding_current_51": 1554,
+      "vector_covered": 1551,
+      "eligible_alternatives": 464
+    },
+    "Health": {
+      "length_frequency_matches_excluding_current_51": 945,
+      "vector_covered": 945,
+      "eligible_alternatives": 8
+    },
+    "High": {
+      "length_frequency_matches_excluding_current_51": 444,
+      "vector_covered": 444,
+      "eligible_alternatives": 6
+    },
+    "Justice": {
+      "length_frequency_matches_excluding_current_51": 2136,
+      "vector_covered": 2136,
+      "eligible_alternatives": 280
+    },
+    "Lamp": {
+      "length_frequency_matches_excluding_current_51": 4438,
+      "vector_covered": 4432,
+      "eligible_alternatives": 2844
+    },
+    "Lion": {
+      "length_frequency_matches_excluding_current_51": 3477,
+      "vector_covered": 3472,
+      "eligible_alternatives": 2337
+    },
+    "Long": {
+      "length_frequency_matches_excluding_current_51": 408,
+      "vector_covered": 408,
+      "eligible_alternatives": 0
+    },
+    "Man": {
+      "length_frequency_matches_excluding_current_51": 240,
+      "vector_covered": 240,
+      "eligible_alternatives": 0
+    },
+    "Mountain": {
+      "length_frequency_matches_excluding_current_51": 2709,
+      "vector_covered": 2709,
+      "eligible_alternatives": 1031
+    },
+    "Mutton": {
+      "length_frequency_matches_excluding_current_51": 7648,
+      "vector_covered": 7629,
+      "eligible_alternatives": 6281
+    },
+    "Pen": {
+      "length_frequency_matches_excluding_current_51": 1492,
+      "vector_covered": 1488,
+      "eligible_alternatives": 908
+    },
+    "River": {
+      "length_frequency_matches_excluding_current_51": 1767,
+      "vector_covered": 1766,
+      "eligible_alternatives": 511
+    },
+    "Rough": {
+      "length_frequency_matches_excluding_current_51": 3748,
+      "vector_covered": 3743,
+      "eligible_alternatives": 1744
+    },
+    "Shirt": {
+      "length_frequency_matches_excluding_current_51": 3098,
+      "vector_covered": 3096,
+      "eligible_alternatives": 1821
+    },
+    "Smell": {
+      "length_frequency_matches_excluding_current_51": 3748,
+      "vector_covered": 3743,
+      "eligible_alternatives": 1887
+    },
+    "Soft": {
+      "length_frequency_matches_excluding_current_51": 2016,
+      "vector_covered": 2013,
+      "eligible_alternatives": 796
+    },
+    "Spider": {
+      "length_frequency_matches_excluding_current_51": 6126,
+      "vector_covered": 6120,
+      "eligible_alternatives": 3287
+    },
+    "Stove": {
+      "length_frequency_matches_excluding_current_51": 8294,
+      "vector_covered": 8273,
+      "eligible_alternatives": 6154
+    },
+    "Sweet": {
+      "length_frequency_matches_excluding_current_51": 2084,
+      "vector_covered": 2083,
+      "eligible_alternatives": 548
+    },
+    "Swift": {
+      "length_frequency_matches_excluding_current_51": 5685,
+      "vector_covered": 5679,
+      "eligible_alternatives": 2756
+    },
+    "Whiskey": {
+      "length_frequency_matches_excluding_current_51": 11112,
+      "vector_covered": 11090,
+      "eligible_alternatives": 8342
+    },
+    "Wish": {
+      "length_frequency_matches_excluding_current_51": 994,
+      "vector_covered": 994,
+      "eligible_alternatives": 24
+    }
+  },
+  "no_eligible_alternatives": [
+    "Long",
+    "Man"
+  ],
+  "shortlist_rows": 304,
+  "length_tolerance": 1,
+  "zipf_tolerance": 0.8,
+  "max_cosine_threshold": 0.2,
+  "mean_cosine_threshold": 0.1,
+  "seed": 20261019,
+  "inventory_sha256": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+  "scenario_source_sha256": "0839672372ca4d403c638ea98a30ffa3a9486c4692c9b713c839fc64305ea7e9",
+  "code_sha256": "c6f8b951bc422827f0122b3dea7098b20177368a9240fd2ad9da00b041245d1f",
+  "pool_sha256": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+  "lexical_policy_sha256": {
+    "foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+    "sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f"
+  },
+  "ranking": "length gap, Zipf gap, max cosine, SHA256(seed|list|candidate), spelling",
+  "collision_policy": "All 51 currently proposed foil words excluded from alternatives; alternative shortlists are not a joint matching and may overlap.",
+  "csv_records": {
+    "alternatives_zipf080.csv": 306,
+    "approval_51_zipf080.csv": 51,
+    "seven_rejection_flags.csv": 7
+  },
+  "output_sha256": {
+    "alternatives_zipf080.csv": "d1d45a903269f1255eb9747e87251b7535bc2d9c4b19bd01b879ade14b04bbca",
+    "approval_51_zipf080.csv": "bd6fc4ad6cd80dde6226945355fc06bce663966cae9407ee1cfa46bf9d8ab3af",
+    "seven_rejection_flags.csv": "be145841da7d779d7259c1d145d9e252c0598bc23153a1dab800d81091f8efdf"
+  },
+  "authoring_code_sha256": "dc9fa0bcbd1b4ef3079171fd233165094874b37e72b40024029c1601a2937e5e",
+  "lexical_notes_sha256": "12737dd6da2a597980c686062fb5c3e0bf1955cedd60c9262c6c24720669318b",
+  "authoring_runtime_bundle": "26.1015.12040",
+  "authoring_tool": "@oai/artifact-tool, CSV from typed authored cell values",
+  "focused_tests": "17 passed",
+  "document_absence_tested": false
+}

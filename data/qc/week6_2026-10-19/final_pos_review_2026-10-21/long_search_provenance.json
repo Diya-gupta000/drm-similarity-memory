@@ -1,0 +1,11 @@
+{
+  "canonical_glove_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+  "vocabulary": "Entire existing wordfreq 3.1.1 English-large top-50000 filtered pool; ASCII lowercase 3-5 letters, Zipf>=3, both documented exclusions/55-list variants",
+  "vocabulary_eligible_before_embedding": 6831,
+  "embedding_available": 6815,
+  "current_frequency_band_before_embedding": 566,
+  "current_frequency_band_with_embedding": 566,
+  "current_frequency_band_missing_embedding": [],
+  "semantic_survivors_any_frequency": 4176,
+  "status": "Current-rule search plus labeled frequency-only sensitivity; no expansion adopted"
+}

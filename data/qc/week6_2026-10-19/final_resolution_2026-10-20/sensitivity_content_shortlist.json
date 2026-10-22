@@ -1,0 +1,16 @@
+{
+  "Long": {
+    "click": "Ordinary noun/base verb; clicking with a mouse is not a Long-list theme. Check final interfaces/templates.",
+    "blog": "Ordinary noun but currently reserved for Wish; needs another reviewed assignment.",
+    "email": "Ordinary noun/base verb; inspect instructions."
+  },
+  "Man": {
+    "cent": "Ordinary unit noun; no man/person/sex association, but currently assigned to Slow.",
+    "shut": "Ordinary base verb but possible imperative; lower priority than cent.",
+    "fix": "Ordinary noun/base verb; generic repair/correction meanings.",
+    "bay": "Ordinary geographical noun; alternate animal/vocal sense needs review."
+  },
+  "Slow": {
+    "hall": "Ordinary building noun; no specific speed/delay relation; only used in sensitivity."
+  }
+}

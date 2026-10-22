@@ -1,0 +1,925 @@
+{
+  "pizza": {
+    "lookup_lemma": "pizza",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "Italian open pie made of thin bread dough spread with a spiced mixture of e.g. tomato sauce and cheese  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "insurance": {
+    "lookup_lemma": "insurance",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "promise of reimbursement in the case of loss; paid to people or companies so concerned about hazards that they have made prepayments to an insurance company  ",
+        "written contract or certificate of insurance; \"you should have read the small print on your policy\"  ",
+        "protection against future loss  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "meters": {
+    "lookup_lemma": "meter",
+    "exact_form_POS": [],
+    "lemma_senses": {
+      "noun": [
+        "the basic unit of length adopted under the Systeme International d'Unites (approximately 1.094 yards)  ",
+        "any of various measuring instruments for measuring a quantity  ",
+        "(prosody) the accent in a metrical foot of verse  ",
+        "rhythm as given by division into parts of equal duration  "
+      ],
+      "verb": [
+        "measure with a meter; \"meter the flow of water\"  ",
+        "stamp with a meter indicating the postage; \"meter the mail\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "trust": {
+    "lookup_lemma": "trust",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary); \"he is the beneficiary of a generous trust set up by his father\"  ",
+        "certainty based on past experience; \"he wrote the paper with considerable reliance on the work of other scientists\"; \"he put more trust in his own two legs than in the gun\"  ",
+        "the trait of believing in the honesty and reliability of others; \"the experience destroyed his trust and personal dignity\"  ",
+        "a consortium of independent organizations formed to limit competition by controlling the production and distribution of a product or service; \"they set up the trust in the hope of gaining a monopoly\"  ",
+        "complete confidence in a person or plan etc; \"he cherished the faith of a good woman\"; \"the doctor-patient relationship is based on trust\"  ",
+        "a trustful relationship; \"he took me into his confidence\"; \"he betrayed their trust\"  "
+      ],
+      "verb": [
+        "have confidence or faith in; \"We can trust in God\"; \"Rely on your friends\"; \"bank on your good education\"; \"I swear by my grandmother's recipes\"  ",
+        "allow without fear  ",
+        "be confident about something; \"I believe that he will come back from the war\"  ",
+        "expect and wish; \"I trust you will behave better from now on\"; \"I hope she understands that she cannot expect a raise\"  ",
+        "confer a trust upon; \"The messenger was entrusted with the general's secret\"; \"I commit my soul to God\"  ",
+        "extend credit to; \"don't trust my ex-wife; I won't pay her debts anymore\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "reply": {
+    "lookup_lemma": "reply",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation; \"I waited several days for his answer\"; \"he wrote replies to several of his critics\"  ",
+        "the speech act of continuing a conversational exchange; \"he growled his reply\"  "
+      ],
+      "verb": [
+        "react verbally; \"She didn't want to answer\"; \"answer the question\"; \"We answered that we would accept the invitation\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "treasurer": {
+    "lookup_lemma": "treasurer",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "an officer charged with receiving and disbursing funds  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "quartet": {
+    "lookup_lemma": "quartet",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the cardinal number that is the sum of three and one  ",
+        "four performers or singers who perform together  ",
+        "a set of four similar things considered as a unit  ",
+        "four people considered as a unit; \"he joined a barbershop quartet\"; \"the foursome teed off before 9 a.m.\"  ",
+        "a musical composition for four performers  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "era": {
+    "lookup_lemma": "era",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a period marked by distinctive character or reckoned from a fixed point or event  ",
+        "a major division of geological time; an era is usually divided into two or more periods  ",
+        "(baseball) a measure of a pitcher's effectiveness; calculated as the average number of earned runs allowed by the pitcher for every nine innings pitched  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "cancel": {
+    "lookup_lemma": "cancel",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a notation cancelling a previous sharp or flat  "
+      ],
+      "verb": [
+        "postpone indefinitely or annul something that was scheduled; \"Call off the engagement\"; \"cancel the dinner party\"; \"we had to scrub our vacation plans\"; \"scratch that meeting--the chair is ill\"  ",
+        "make up for; \"His skills offset his opponent's superior strength\"  ",
+        "declare null and void; make ineffective; \"Cancel the election results\"; \"strike down a law\"  ",
+        "remove or make invisible; \"Please delete my name from your list\"  ",
+        "make invalid for use; \"cancel cheques or tickets\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "ocean": {
+    "lookup_lemma": "ocean",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a large body of water constituting a principal part of the hydrosphere  ",
+        "anything apparently limitless in quantity or volume  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "text": {
+    "lookup_lemma": "text",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the words of something written; \"there were more than a thousand words of text\"; \"they handed out the printed text of the mayor's speech\"; \"he wants to reconstruct the original text\"  ",
+        "a passage from the Bible that is used as the subject of a sermon; \"the preacher chose a text from Psalms to introduce his sermon\"  ",
+        "a book prepared for use in schools or colleges; \"his economics textbook is in its tenth edition\"; \"the professor wrote the text that he assigned students to buy\"  ",
+        "the main body of a written work (as distinct from illustrations or footnotes etc.); \"pictures made the text easier to understand\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "protein": {
+    "lookup_lemma": "protein",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "any of a large group of nitrogenous organic compounds that are essential constituents of living cells; consist of polymers of amino acids; essential in the diet of animals for growth and for repair of tissues; can be obtained from meat and eggs and milk and legumes; \"a diet high in protein\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "betting": {
+    "lookup_lemma": "bet",
+    "exact_form_POS": [
+      "adj"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the money risked on a gamble  ",
+        "the act of gambling; \"he did it on a bet\"  "
+      ],
+      "verb": [
+        "maintain with or as if with a bet; \"I bet she will be there!\"  ",
+        "stake on the outcome of an issue; \"I bet $100 on that new horse\"; \"She played all her money on the dark horse\"  ",
+        "have faith or confidence in; \"you can count on me to help you any time\"; \"Look to your friends for support\"; \"You can bet on that!\"; \"Depend on your family in times of crisis\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "tax": {
+    "lookup_lemma": "tax",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "charge against a citizen's person or property or activity for the support of government  "
+      ],
+      "verb": [
+        "levy a tax on; \"The State taxes alcohol heavily\"; \"Clothing is not taxed in our state\"  ",
+        "set or determine the amount of (a payment such as a fine)  ",
+        "use to the limit; \"you are taxing my patience\"  ",
+        "make a charge against or accuse; \"They taxed him failure to appear in court\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "finish": {
+    "lookup_lemma": "finish",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a decorative texture or appearance of a surface (or the substance that gives it that appearance); \"the boat had a metallic finish\"; \"he applied a coat of a clear finish\"; \"when the finish is too thin it is difficult to apply evenly\"  ",
+        "the temporal end; the concluding time; \"the stopping point of each round was signaled by a bell\"; \"the market was up at the finish\"; \"they were playing better at the close of the season\"  ",
+        "a highly developed state of perfection; having a flawless or impeccable quality; \"they performed with great polish\"; \"I admired the exquisite refinement of his prose\"; \"almost an inspiration which gives to all work that finish which is almost art\"--Joseph Conrad  ",
+        "the place designated as the end (as of a race or journey); \"a crowd assembled at the finish\"; \"he was nearly exhausted as their destination came into view\"  ",
+        "designated event that concludes a contest (especially a race); \"excitement grew as the finish neared\"; \"my horse was several lengths behind at the finish\"; \"the winner is the team with the most points at the finish\"  ",
+        "the downfall of someone (as of persons on one side of a conflict); \"booze will be the finish of him\"; \"it was a fight to the finish\"  ",
+        "event whose occurrence ends something; \"his death marked the ending of an era\"; \"when these final episodes are broadcast it will be the finish of the show\"  ",
+        "(wine tasting) the taste of a wine on the back of the tongue (as it is swallowed); \"the wine has a nutty flavor and a pleasant finish\"  ",
+        "the act of finishing; \"his best finish in a major tournament was third\"; \"the speaker's finishing was greeted with applause\"  "
+      ],
+      "verb": [
+        "come or bring to a finish or an end; \"He finished the dishes\"; \"She completed the requirements for her Master's Degree\"; \"The fastest runner finished the race in just over 2 hours; others finished in over 4 hours\"  ",
+        "finally be or do something; \"He ended up marrying his high school sweetheart\"; \"he wound up being unemployed and living at home again\"  ",
+        "have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical; \"the bronchioles terminate in a capillary bed\"; \"Your rights stop where you infringe upon the rights of other\"; \"My property ends by the bushes\"; \"The symphony ends in a pianissimo\"  ",
+        "provide with a finish; \"The carpenter finished the table beautifully\"; \"this shirt is not finished properly\"  ",
+        "finish eating all the food on one's plate or on the table; \"She polished off the remaining potatoes\"  ",
+        "cause to finish a relationship with somebody; \"That finished me with Mary\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "rent": {
+    "lookup_lemma": "rent",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a payment or series of payments made by the lessee to an owner for use of some property, facility, equipment, or service  ",
+        "an opening made forcibly as by pulling apart; \"there was a rip in his pants\"; \"she had snags in her stockings\"  ",
+        "the return derived from cultivated land in excess of that derived from the poorest land cultivated under similar conditions  ",
+        "the act of rending or ripping or splitting something; \"he gave the envelope a vigorous rip\"  "
+      ],
+      "verb": [
+        "let for money; \"We rented our apartment to friends while we were abroad\"  ",
+        "grant use or occupation of under a term of contract; \"I am leasing my country estate to some foreigners\"  ",
+        "engage for service under a term of contract; \"We took an apartment on a quiet street\"; \"Let's rent a car\"; \"Shall we take a guide in Rome?\"  ",
+        "hold under a lease or rental agreement; of goods and services  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "drug": {
+    "lookup_lemma": "drug",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a substance that is used as a medicine or narcotic  "
+      ],
+      "verb": [
+        "administer a drug to; \"They drugged the kidnapped tourist\"  ",
+        "use recreational drugs  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "shift": {
+    "lookup_lemma": "shift",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "an event in which something is displaced without rotation  ",
+        "a qualitative change  ",
+        "the time period during which you are at work  ",
+        "the act of changing one thing or position for another; \"his switch on abortion cost him the election\"  ",
+        "the act of moving from one place to another; \"his constant shifting disrupted the class\"  ",
+        "(geology) a crack in the earth's crust resulting from the displacement of one side with respect to the other; \"they built it right over a geological fault\"; \"he studied the faulting of the earth's crust\"  ",
+        "a crew of workers who work for a specific period of time  ",
+        "the key on the typewriter keyboard that shifts from lower-case letters to upper-case letters  ",
+        "a woman's sleeveless undergarment  ",
+        "a loose-fitting dress hanging straight from the shoulders without a waist  "
+      ],
+      "verb": [
+        "make a shift in or exchange of; \"First Joe led; then we switched\"  ",
+        "change place or direction; \"Shift one's position\"  ",
+        "move around; \"transfer the packet from his trouser pockets to a pocket in his jacket\"  ",
+        "move very slightly; \"He shifted in his seat\"  ",
+        "move from one setting or context to another; \"shift the emphasis\"; \"shift one's attention\"  ",
+        "change in quality; \"His tone shifted\"  ",
+        "move and exchange for another; \"shift the date for our class reunion\"  ",
+        "move sideways or in an unsteady way; \"The ship careened out of control\"  ",
+        "move abruptly; \"The ship suddenly lurched to the left\"  ",
+        "use a shift key on a keyboard; \"She could not shift so all her letters are written in lower case\"  ",
+        "change phonetically as part of a systematic historical change; \"Grimm showed how the consonants shifted\"  ",
+        "change gears; \"you have to shift when you go down a steep hill\"   ",
+        "lay aside, abandon, or leave for another; \"switch to a different brand of beer\"; \"She switched psychiatrists\"; \"The car changed lanes\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "east": {
+    "lookup_lemma": "east",
+    "exact_form_POS": [
+      "noun",
+      "adj",
+      "adv"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the cardinal compass point that is at 90 degrees  ",
+        "the countries of Asia  ",
+        "the region of the United States lying to the north of the Ohio River and to the east of the Mississippi River  ",
+        "the direction corresponding to the eastward cardinal compass point  ",
+        "a location in the eastern part of a country, region, or city  "
+      ],
+      "verb": [],
+      "adj": [
+        "situated in or facing or moving toward the east  "
+      ],
+      "adv": [
+        "to, toward, or in the east; \"we travelled east for several miles\"; \"located east of Rome\"  "
+      ]
+    }
+  },
+  "artists": {
+    "lookup_lemma": "artist",
+    "exact_form_POS": [],
+    "lemma_senses": {
+      "noun": [
+        "a person whose creative work shows sensitivity and imagination  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "funny": {
+    "lookup_lemma": "funny",
+    "exact_form_POS": [
+      "noun",
+      "adj"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "an account of an amusing incident (usually with a punch line); \"she told a funny story\"; \"she made a funny\"  "
+      ],
+      "verb": [],
+      "adj": [
+        "arousing or provoking laughter; \"an amusing film with a steady stream of pranks and pratfalls\"; \"an amusing fellow\"; \"a comic hat\"; \"a comical look of surprise\"; \"funny stories that made everybody laugh\"; \"a very funny writer\"; \"it would have been laughable if it hadn't hurt so much\"; \"a mirthful experience\"; \"risible courtroom antics\"  ",
+        "beyond or deviating from the usual or expected; \"a curious hybrid accent\"; \"her speech has a funny twang\"; \"they have some funny ideas about war\"; \"had an odd name\"; \"the peculiar aromatic odor of cloves\"; \"something definitely queer about this town\"; \"what a rum fellow\"; \"singular behavior\"  ",
+        "not as expected; \"there was something fishy about the accident\"; \"up to some funny business\"; \"some definitely queer goings-on\"; \"a shady deal\"; \"her motives were suspect\"; \"suspicious behavior\"  ",
+        "experiencing odd bodily sensations; \"told the doctor about the funny sensations in her chest\"  "
+      ],
+      "adv": []
+    }
+  },
+  "species": {
+    "lookup_lemma": "species",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "(biology) taxonomic group whose members can interbreed  ",
+        "a specific kind of something; \"a species of molecule\"; \"a species of villainy\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "cool": {
+    "lookup_lemma": "cool",
+    "exact_form_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the quality of being at a refreshingly low temperature; \"the cool of early morning\"  ",
+        "great coolness and composure under strain; \"keep your cool\"  "
+      ],
+      "verb": [
+        "make cool or cooler; \"Chill the food\"  ",
+        "loose heat; \"The air cooled considerably after the thunderstorm\"  ",
+        "lose intensity; \"His enthusiasm cooled considerably\"  "
+      ],
+      "adj": [
+        "neither warm nor very cold; giving relief from heat; \"a cool autumn day\"; \"a cool room\"; \"cool summer dresses\"; \"cool drinks\"; \"a cool breeze\"  ",
+        "marked by calm self-control (especially in trying circumstances); unemotional; \"play it cool\"; \"keep cool\"; \"stayed coolheaded in the crisis\"; \"the most nerveless winner in the history of the tournament\"  ",
+        "(color) inducing the impression of coolness; used especially of greens and blues and violets; \"cool greens and blues and violets\"  ",
+        "psychologically cool and unenthusiastic; unfriendly or unresponsive or showing dislike; \"relations were cool and polite\"; \"a cool reception\"; \"cool to the idea of higher taxes\"  ",
+        "(used of a number or sum) without exaggeration or qualification; \"a cool million bucks\"  ",
+        "fashionable and attractive at the time; often skilled or socially adept; \"he's a cool dude\"; \"that's cool\"; \"Mary's dress is really cool\"; \"it's not cool to arrive at a party too early\"  "
+      ],
+      "adv": []
+    }
+  },
+  "axis": {
+    "lookup_lemma": "axis",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a straight line through a body or figure that satisfies certain conditions  ",
+        "the main stem or central part about which plant organs or plant parts such as branches are arranged  ",
+        "in World War II the alliance of Germany and Italy in 1936 which later included Japan and other nations; \"the Axis opposed the Allies in World War II\"  ",
+        "a group of countries in special alliance  ",
+        "the 2nd cervical vertebra; serves as a pivot for turning the head  ",
+        "the center around which something rotates  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "vary": {
+    "lookup_lemma": "vary",
+    "exact_form_POS": [
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [],
+      "verb": [
+        "become different in some particular way, without permanently losing one's or its former characteristics or essence; \"her mood changes in accordance with the weather\"; \"The supermarket's selection of vegetables varies according to the season\"  ",
+        "be at variance with; be out of line with  ",
+        "be subject to change in accordance with a variable; \"Prices vary\"; \"His moods vary depending on the weather\"  ",
+        "make something more diverse and varied; \"Vary the menu\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "app": {
+    "lookup_lemma": "app",
+    "exact_form_POS": [],
+    "lemma_senses": {
+      "noun": [],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "cent": {
+    "lookup_lemma": "cent",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a fractional monetary unit of several countries  ",
+        "a coin worth one-hundredth of the value of the basic unit  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "database": {
+    "lookup_lemma": "database",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "an organized body of related information  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "fuel": {
+    "lookup_lemma": "fuel",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a substance that can be consumed to produce energy; \"more fuel is needed during the winter months\"; \"they developed alternative fuels for aircraft\"  "
+      ],
+      "verb": [
+        "provide with a combustible substance that provides energy; \"fuel aircraft, ships, and cars\"  ",
+        "provide with fuel; \"Oil fires the furnace\"  ",
+        "take in fuel, as of a ship; \"The tanker fueled in Bahrain\"  ",
+        "stimulate; \"fuel the debate on creationism\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "stylus": {
+    "lookup_lemma": "stylus",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a sharp pointed device attached to the cartridge of a record player  ",
+        "a pointed tool for writing or drawing or engraving; \"he drew the design on the stencil with a steel stylus\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "sequel": {
+    "lookup_lemma": "sequel",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "something that follows something else  ",
+        "a part added to a book or play that continues and extends it  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "ton": {
+    "lookup_lemma": "ton",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a United States unit of weight equivalent to 2000 pounds  ",
+        "a British unit of weight equivalent to 2240 pounds  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "album": {
+    "lookup_lemma": "album",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "one or more recordings issued together; originally released on 12-inch phonograph records (usually with attractive record covers) and later on cassette audiotape and compact disc  ",
+        "a book of blank pages with pockets or envelopes; for organizing photographs or stamp collections etc  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "forum": {
+    "lookup_lemma": "forum",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a public meeting or assembly for open discussion  ",
+        "a public facility to meet for open discussion  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "motor": {
+    "lookup_lemma": "motor",
+    "exact_form_POS": [
+      "noun",
+      "verb",
+      "adj"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "machine that converts other forms of energy into mechanical energy and so imparts motion  ",
+        "a nonspecific agent that imparts motion; \"happiness is the aim of all men and the motor of all action\"  "
+      ],
+      "verb": [
+        "travel or be transported in a vehicle; \"We drove to the university every morning\"; \"They motored to London for the theater\"  "
+      ],
+      "adj": [
+        "conveying information to the muscles from the CNS; \"motor nerves\"  ",
+        "causing or able to cause motion; \"a motive force\"; \"motive power\"; \"motor energy\"  "
+      ],
+      "adv": []
+    }
+  },
+  "photo": {
+    "lookup_lemma": "photo",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a representation of a person or scene in the form of a print or transparent slide; recorded by a camera on light-sensitive material  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "hall": {
+    "lookup_lemma": "hall",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "an interior passage or corridor onto which rooms open; \"the elevators were at the end of the hall\"  ",
+        "a large entrance or reception room or area  ",
+        "a large room for gatherings or entertainment; \"lecture hall\"; \"pool hall\"  ",
+        "a college or university building containing living quarters for students  ",
+        "the large room of a manor or castle  ",
+        "English writer whose novel about a lesbian relationship was banned in Britain for many years (1883-1943)  ",
+        "United States child psychologist whose theories of child psychology strongly influenced educational psychology (1844-1924)  ",
+        "United States chemist who developed an economical method of producing aluminum from bauxite (1863-1914)  ",
+        "United States explorer who led three expeditions to the Arctic (1821-1871)  ",
+        "United States astronomer who discovered Phobos and Deimos (the two satellites of Mars) (1829-1907)  ",
+        "a large and imposing house  ",
+        "a large building used by a college or university for teaching or research; \"halls of learning\"  ",
+        "a large building for meetings or entertainment  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "logic": {
+    "lookup_lemma": "logic",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the branch of philosophy that analyzes inference  ",
+        "reasoned and reasonable judgment; \"it made a certain kind of logic\"  ",
+        "the principles that guide reasoning within a given field or situation; \"economic logic requires it\"; \"by the logic of war\"  ",
+        "the system of operations performed by a computer that underlies the machine's representation of logical operations  ",
+        "a system of reasoning  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "drama": {
+    "lookup_lemma": "drama",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a dramatic work intended for performance by actors on a stage; \"he wrote several plays but only one was produced on Broadway\"  ",
+        "an episode that is turbulent or highly emotional  ",
+        "the literary genre of works intended for the theater  ",
+        "the quality of being arresting or highly emotional  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "mile": {
+    "lookup_lemma": "mile",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a unit of length equal to 1,760 yards or 5,280 feet; exactly 1609.344 meters  ",
+        "a unit of length used in navigation; exactly 1,852 meters; historically based on the distance spanned by one minute of arc in latitude  ",
+        "a large distance; \"he missed by a mile\"  ",
+        "a former British unit of length once used in navigation; equivalent to 6,000 feet (1828.8 meters)  ",
+        "a former British unit of length equivalent to 6,080 feet (1,853.184 meters); 800 feet longer than a statute mile  ",
+        "an ancient Roman unit of length equivalent to 1620 yards  ",
+        "a Swedish unit of length equivalent to 10 km  ",
+        "a footrace extending one mile; \"he holds the record in the mile\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "treaty": {
+    "lookup_lemma": "treaty",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a written agreement between two states or sovereigns  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "ebook": {
+    "lookup_lemma": "ebook",
+    "exact_form_POS": [],
+    "lemma_senses": {
+      "noun": [],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "coast": {
+    "lookup_lemma": "coast",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the shore of a sea or ocean  ",
+        "a slope down which sleds may coast; \"when it snowed they made a coast on the golf course\"  ",
+        "the area within view; \"the coast is clear\"  ",
+        "the act of moving smoothly along a surface while remaining in contact with it; \"his slide didn't stop until the bottom of the hill\"; \"the children lined up for a coast down the snowy slope\"  "
+      ],
+      "verb": [
+        "move effortlessly; by force of gravity  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "clerk": {
+    "lookup_lemma": "clerk",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "an employee who performs clerical work (e.g., keeps records or accounts)  ",
+        "a salesperson in a store  "
+      ],
+      "verb": [
+        "work as a clerk, as in the legal business  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "choir": {
+    "lookup_lemma": "choir",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a chorus that sings as part of a religious ceremony  ",
+        "a family of similar musical instrument playing together  ",
+        "the area occupied by singers; the part of the chancel between sanctuary and nave  "
+      ],
+      "verb": [
+        "sing in a choir  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "comic": {
+    "lookup_lemma": "comic",
+    "exact_form_POS": [
+      "noun",
+      "adj"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a professional performer who tells jokes and performs comical acts  "
+      ],
+      "verb": [],
+      "adj": [
+        "arousing or provoking laughter; \"an amusing film with a steady stream of pranks and pratfalls\"; \"an amusing fellow\"; \"a comic hat\"; \"a comical look of surprise\"; \"funny stories that made everybody laugh\"; \"a very funny writer\"; \"it would have been laughable if it hadn't hurt so much\"; \"a mirthful experience\"; \"risible courtroom antics\"  ",
+        "of or relating to or characteristic of comedy; \"comic hero\"  "
+      ],
+      "adv": []
+    }
+  },
+  "edition": {
+    "lookup_lemma": "edition",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "the form in which a text (especially a printed book) is published  ",
+        "all of the identical copies of something offered to the public at the same time; \"the first edition appeared in 1920\"; \"it was too late for the morning edition\"; \"they issued a limited edition of Bach recordings\"  ",
+        "an issue of a newspaper; \"he read it in yesterday's edition of the Times\"  ",
+        "something a little different from others of the same type; \"an experimental version of the night fighter\"; \"a variant of the same word\"; \"an emery wheel is the modern variation of a grindstone\"; \"the boy is a younger edition of his father\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "penguin": {
+    "lookup_lemma": "penguin",
+    "exact_form_POS": [
+      "noun"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "short-legged flightless birds of cold southern especially Antarctic regions having webbed feet and wings modified as flippers  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "terrace": {
+    "lookup_lemma": "terrace",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "usually paved outdoor area adjoining a residence  ",
+        "a level shelf of land interrupting a declivity (with steep slopes above and below)  ",
+        "a row of houses built in a similar style and having common dividing walls (or the street on which they face); \"Grosvenor Terrace\"  "
+      ],
+      "verb": [
+        "provide (a house) with a terrace; \"We terrassed the country house\"  ",
+        "make into terraces as for cultivation; \"The Incas terraced their mountainous land\"  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "skills": {
+    "lookup_lemma": "skill",
+    "exact_form_POS": [],
+    "lemma_senses": {
+      "noun": [
+        "an ability that has been acquired by training  ",
+        "ability to produce solutions in some problem domain; \"the skill of a well-trained boxer\"; \"the sweet science of pugilism\"  "
+      ],
+      "verb": [],
+      "adj": [],
+      "adv": []
+    }
+  },
+  "blog": {
+    "lookup_lemma": "blog",
+    "exact_form_POS": [
+      "noun",
+      "verb"
+    ],
+    "lemma_senses": {
+      "noun": [
+        "a shared on-line journal where people can post diary entries about their personal experiences and hobbies; \"postings on a blog are usually in chronological order\"  "
+      ],
+      "verb": [
+        "read, write, or edit a shared on-line journal  "
+      ],
+      "adj": [],
+      "adv": []
+    }
+  }
+}

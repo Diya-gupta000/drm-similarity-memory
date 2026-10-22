@@ -1,0 +1,17 @@
+{
+  "two_runs_output_hashes_equal": true,
+  "first_run": {
+    "foil_candidate_pool.json": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "foil_screening.csv.gz": "e32d673aa305de3b00ec9dd336ea8c1829f737a93750c656a0541141a10b28d5",
+    "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+    "proposed_foil_vectors.npz": "ec21abf2b274cefc39790bb42150a1867c12d8bb5e06fac7eb14e7aa2d2f7ed9"
+  },
+  "second_run": {
+    "foil_candidate_pool.json": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "foil_screening.csv.gz": "e32d673aa305de3b00ec9dd336ea8c1829f737a93750c656a0541141a10b28d5",
+    "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+    "proposed_foil_vectors.npz": "ec21abf2b274cefc39790bb42150a1867c12d8bb5e06fac7eb14e7aa2d2f7ed9"
+  },
+  "seed": 20261019,
+  "code_sha256": "dde06d84ef0fb7a9736043bc4efb34576e33e81425d7ae385539a8d204a95b36"
+}

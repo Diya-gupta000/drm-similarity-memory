@@ -1,0 +1,32 @@
+[
+  {
+    "candidate": "skill",
+    "length_gap": 1,
+    "zipf_gap": 0.38,
+    "candidate_zipf": 4.42,
+    "max_cosine": 0.21535897828508566,
+    "mean_cosine": 0.030082642754813073,
+    "closest_reference": "screen",
+    "numerical_pass": false
+  },
+  {
+    "candidate": "skills",
+    "length_gap": 0,
+    "zipf_gap": 0.03,
+    "candidate_zipf": 4.77,
+    "max_cosine": 0.1795576383506699,
+    "mean_cosine": 0.024458918255559563,
+    "closest_reference": "screen",
+    "numerical_pass": true
+  },
+  {
+    "candidate": "salary",
+    "length_gap": 0,
+    "zipf_gap": 0.44,
+    "candidate_zipf": 4.36,
+    "max_cosine": 0.13819252771627147,
+    "mean_cosine": 0.025574769135446974,
+    "closest_reference": "view",
+    "numerical_pass": true
+  }
+]

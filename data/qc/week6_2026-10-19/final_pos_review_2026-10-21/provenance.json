@@ -1,0 +1,24 @@
+{
+  "seed": 20261019,
+  "wordfreq": "3.1.1 English large top-50000 filtered pool",
+  "glove": "Stanford GloVe 6B 300d normalized float64; fresh canonical scan for Long with SHA-256 check",
+  "wordnet": "Princeton WordNet 3.0 via pinned-checksum NLTK distribution",
+  "source_sha256": {
+    "data/qc/week6_2026-10-19/pos_matching_2026-10-21/proposed_pos_matched_data.json": "289ad2583354f7648ef9cac60fbf9691abdb18eca658134fa546f16f2d44064e",
+    "data/embeddings/.cache/week6-wordnet/wordnet.zip": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+    "data/qc/week6_2026-10-19/foil_candidate_pool.json": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/numerical_candidates_100.json.gz": "66a1aec8a526f7b1661e74aa5f009ed1411d3956619ac4b50a898fda6c65d2af",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/vectors.npz": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab"
+  },
+  "selection": "Retain previous proposals except explicitly withhold Long-okay and replace rejected Music-labor with manually desk-reviewed Music-trust. Full-precision guards. Long sensitivity sorts (Zipf gap, length gap, max cosine, sha256(seed|Long|candidate), spelling) to identify the minimum frequency expansion; no sensitivity candidate is adopted. Matching uses existing deterministic pool order and sorted list order. Curated judgments are recorded, not random draws or outcome optimization.",
+  "method_timing": "POS/lexical refinements during protocol development before Qwen outcomes in this workflow; no model call or human outcome reanalysis.",
+  "scientific_status": "No decision or assignment approved; sensitivity never adopted.",
+  "research_sources": [
+    "https://folkways.si.edu/classic-labor-songs-from-folkways/american-folk-struggle-protest/music/album/smithsonian",
+    "https://folkways.si.edu/work-songs-b/caribbean-world/music/track/smithsonian",
+    "https://dictionary.cambridge.org/dictionary/english/ok",
+    "https://www.oxfordlearnersdictionaries.com/definition/english/trust_1",
+    "https://dictionary.cambridge.org/dictionary/english/wish",
+    "https://dictionary.cambridge.org/dictionary/english/blog"
+  ]
+}

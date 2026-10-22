@@ -1,0 +1,367 @@
+{
+  "scope": "Only the existing approved selections and their lure/studied reference vectors; no candidate search or reassignment. POS means approved intended coarse POS, not a claim of exclusive usage.",
+  "vectors_sha256": "210f09e7a779d97f5fe347c2a8c543ca94e4d0a1f5c29a94b4066a425c53870b",
+  "source_full_vector_cache_sha256": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab",
+  "wordnet_zip_sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+  "wordfreq": "3.1.1",
+  "GloVe": "6B 300d normalized float64",
+  "rows": {
+    "Anger": {
+      "lure_zipf": 4.42,
+      "foil_zipf": 4.43,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Beautiful": {
+      "lure_zipf": 5.22,
+      "foil_zipf": 4.43,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Bitter": {
+      "lure_zipf": 4.21,
+      "foil_zipf": 3.95,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Black": {
+      "lure_zipf": 5.46,
+      "foil_zipf": 4.95,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Bread": {
+      "lure_zipf": 4.5,
+      "foil_zipf": 4.5,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Butterfly": {
+      "lure_zipf": 3.93,
+      "foil_zipf": 3.93,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Cabbage": {
+      "lure_zipf": 3.55,
+      "foil_zipf": 3.54,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Car": {
+      "lure_zipf": 5.45,
+      "foil_zipf": 4.67,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Carpet": {
+      "lure_zipf": 4.18,
+      "foil_zipf": 4.19,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Chair": {
+      "lure_zipf": 4.69,
+      "foil_zipf": 4.7,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Cold": {
+      "lure_zipf": 5.02,
+      "foil_zipf": 4.51,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Command": {
+      "lure_zipf": 4.7,
+      "foil_zipf": 4.53,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Cottage": {
+      "lure_zipf": 4.0,
+      "foil_zipf": 4.0,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Cup": {
+      "lure_zipf": 5.11,
+      "foil_zipf": 5.14,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Doctor": {
+      "lure_zipf": 4.9,
+      "foil_zipf": 4.84,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Flag": {
+      "lure_zipf": 4.58,
+      "foil_zipf": 4.58,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Foot": {
+      "lure_zipf": 4.87,
+      "foil_zipf": 4.13,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Fruit": {
+      "lure_zipf": 4.57,
+      "foil_zipf": 4.57,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Girl": {
+      "lure_zipf": 5.38,
+      "foil_zipf": 5.16,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Health": {
+      "lure_zipf": 5.44,
+      "foil_zipf": 4.65,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "High": {
+      "lure_zipf": 5.75,
+      "foil_zipf": 4.75,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Justice": {
+      "lure_zipf": 4.97,
+      "foil_zipf": 4.57,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "King": {
+      "lure_zipf": 5.17,
+      "foil_zipf": 4.72,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Lamp": {
+      "lure_zipf": 4.05,
+      "foil_zipf": 4.02,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Lion": {
+      "lure_zipf": 4.25,
+      "foil_zipf": 4.29,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Long": {
+      "lure_zipf": 5.81,
+      "foil_zipf": 5.06,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Man": {
+      "lure_zipf": 5.82,
+      "foil_zipf": 4.83,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Mountain": {
+      "lure_zipf": 4.73,
+      "foil_zipf": 4.31,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Music": {
+      "lure_zipf": 5.52,
+      "foil_zipf": 5.13,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Mutton": {
+      "lure_zipf": 3.01,
+      "foil_zipf": 3.05,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Needle": {
+      "lure_zipf": 3.98,
+      "foil_zipf": 3.98,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Pen": {
+      "lure_zipf": 4.38,
+      "foil_zipf": 4.29,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "River": {
+      "lure_zipf": 5.03,
+      "foil_zipf": 5.02,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Rough": {
+      "lure_zipf": 4.49,
+      "foil_zipf": 4.38,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Shirt": {
+      "lure_zipf": 4.63,
+      "foil_zipf": 4.53,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Sleep": {
+      "lure_zipf": 5.05,
+      "foil_zipf": 4.62,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Slow": {
+      "lure_zipf": 4.85,
+      "foil_zipf": 4.18,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Smell": {
+      "lure_zipf": 4.49,
+      "foil_zipf": 4.36,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Smoke": {
+      "lure_zipf": 4.67,
+      "foil_zipf": 4.59,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Soft": {
+      "lure_zipf": 4.68,
+      "foil_zipf": 4.28,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Spider": {
+      "lure_zipf": 4.25,
+      "foil_zipf": 4.31,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Stove": {
+      "lure_zipf": 3.71,
+      "foil_zipf": 3.71,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": false,
+      "documented_exception": "Conventional ebook noun lexicalization"
+    },
+    "Sweet": {
+      "lure_zipf": 4.91,
+      "foil_zipf": 4.24,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Swift": {
+      "lure_zipf": 4.15,
+      "foil_zipf": 3.87,
+      "intended_pos": "adj",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Thief": {
+      "lure_zipf": 3.88,
+      "foil_zipf": 3.88,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Trash": {
+      "lure_zipf": 4.42,
+      "foil_zipf": 4.42,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Trouble": {
+      "lure_zipf": 4.79,
+      "foil_zipf": 4.8,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Whiskey": {
+      "lure_zipf": 3.78,
+      "foil_zipf": 3.78,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Whistle": {
+      "lure_zipf": 3.88,
+      "foil_zipf": 3.88,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Window": {
+      "lure_zipf": 4.8,
+      "foil_zipf": 4.36,
+      "intended_pos": "noun",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    },
+    "Wish": {
+      "lure_zipf": 5.18,
+      "foil_zipf": 4.73,
+      "intended_pos": "verb",
+      "foil_in_wordnet_intended_pos": true,
+      "documented_exception": ""
+    }
+  }
+}
