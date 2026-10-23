@@ -1,0 +1,50 @@
+{
+  "fixture_status": "synthetic_only_not_study_material",
+  "description": "Invented word collections for parser and request-isolation smoke checks only.",
+  "lists": [
+    {
+      "fixture_id": "synthetic_copper_garden",
+      "studied_words": [
+        "copper",
+        "fern",
+        "lantern",
+        "pebble",
+        "violet",
+        "harbor",
+        "maple",
+        "ribbon",
+        "comet",
+        "willow",
+        "pocket",
+        "meadow",
+        "kettle",
+        "coral",
+        "sparrow"
+      ],
+      "critical_lure": "crystal",
+      "unrelated_foil": "tractor"
+    },
+    {
+      "fixture_id": "synthetic_silver_workshop",
+      "studied_words": [
+        "silver",
+        "button",
+        "canyon",
+        "thimble",
+        "orchid",
+        "anchor",
+        "walnut",
+        "basket",
+        "planet",
+        "cedar",
+        "marble",
+        "pasture",
+        "teapot",
+        "shell",
+        "robin"
+      ],
+      "critical_lure": "compass",
+      "unrelated_foil": "volcano"
+    }
+  ]
+}

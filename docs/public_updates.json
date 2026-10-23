@@ -16,5 +16,11 @@
     "project": "asi",
     "date": "2026-10-19",
     "text": "We completed the first protocol milestone for a planned Qwen behavioral comparison while preserving the completed human analyses. The plan now uses the verified 51-list sample, three document lengths, 10 reproducible filler versions, full-list and zero-word conditions, and 9,180 independent calls, with the 2,048-token full-list condition as primary. We traced the 2025 recognition criterion from the published source workbook through the validated tables and held-out model code, and checks confirmed complete unique values, the shared-list overlap, and the existing calibration rules. We also integrated the validated headline package from the current main branch with the complete reproduction workflow, retained its isolated regeneration path, and passed 329 tests plus the source, criterion, and final-output checks without changing scientific values. Prompt, foil, filler, placement, model-revision, decoding, and parsing choices remain open and must be frozen before any target outcomes are inspected."
+  },
+  {
+    "id": "asi-2026-10-23",
+    "project": "asi",
+    "date": "2026-10-23",
+    "text": "We built a synthetic-only Qwen preflight and completed all 36 planned technical generations on two invented 15-word fixtures without using the real DRM lists. Every fresh request at the 512-, 2,048-, and 4,096-token document budgets fit within the effective context limit with no input truncation, and all 30 recognition outputs were valid UNKNOWN labels. Recall formatting was inconsistent: only 2 of 6 outputs matched the provisional comma-only format and 3 reached the provisional output limit after adding extra material, so we preserved and flagged those responses without retries or prompt tuning. We repaired two runner compatibility problems, passed 15 focused tests after the fixes, and confirmed that the technical pipeline works. The smoke settings remain provisional, and we still need to freeze the prompts, revisions, filler rules, output policy, and scoring rules before collecting any study responses."
   }
 ]
