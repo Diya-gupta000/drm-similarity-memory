@@ -1,5 +1,15 @@
 # Research Log
 
+## 2026-10-28 — Final Research Scope Decision
+
+We decided to discontinue the proposed Qwen transformer retrieval experiment and focus our final ASI project on the completed human false-memory analysis.
+
+Our study compares five similarity representations—BAS, TASA LSA, GloVe, bare DistilBERT, and phonological similarity—using a fixed global-matching memory model across 51 DRM lists.
+
+Preliminary Qwen diagnostics revealed substantial sensitivity to prompt wording and difficulties with response formatting. Given these challenges and the scope of our project, we decided not to proceed with the full transformer experiment or the proposed Qwen-derived association analysis.
+
+We will retain our prior technical tests and documentation as exploratory work but will not include uncollected Qwen results in our final manuscript. Our next steps are to finalize the human-arm paper, figures, and presentation.
+
 ## 2026-10-15
 
 We completed and reviewed Task D while keeping across-list false-recall ranking separate from within-list critical-lure identification, and we verified the 55 published lists, their 15 studied words, and the five-space common sample of 51 lists. BAS had the strongest held-out list-ranking correlation, but phonology's nearly negative-one correlation was a training-mean fallback artifact because 50 of 51 calibration slopes were zero. In the closed set of 55 published critical lures, GloVe identified 45 of 51 lures, DistilBERT 42, LSA 37, and phonology 2, while BAS identification remained unavailable because its table only scores each known lure. We then validated the saved held-out predictions for 2001 false recall and 2025 recall-unconfounded false recognition and found repeated large errors for Window and Sleep in recall and Bitter and Swift in recognition. The verified 2025 mean gist-strength ratings were complete for all eligible lists; exploratory correlations suggested that higher gist sometimes accompanied underprediction, especially for recognition, but every interval for gist versus absolute error included zero and phonology remained dominated by fallback. We saved the full list-level audit, discussion examples, bootstrap intervals, and limitations, and we will treat these selected errors as illustrations rather than evidence for a new mechanism.
