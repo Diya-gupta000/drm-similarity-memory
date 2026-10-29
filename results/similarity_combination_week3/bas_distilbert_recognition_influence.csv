@@ -1,0 +1,3 @@
+component,component_label,net_squared_error_reduction,positive_squared_error_reduction,negative_squared_error_reduction,lists_helped_count,lists_hurt_count,largest_help_list,largest_help,largest_harm_list,largest_harm,top_1_share_of_positive_reduction,top_3_share_of_positive_reduction,top_5_share_of_positive_reduction,lists_for_50_percent_positive_reduction
+bas,BAS,0.066147002944151614,0.15056009368776671,-0.084413090743615096,28,23,Spider,0.023047975734867665,Chair,-0.019196464795833375,0.15308157142001272,0.39203000521998882,0.54579397800644192,5
+distilbert,DistilBERT,0.063729693694292613,0.14835003911002423,-0.084620345415731602,29,22,Chair,0.027285158980064665,Justice,-0.012090017964242963,0.18392417786845711,0.37432377134348604,0.50063083933319341,5

@@ -1,0 +1,48 @@
+{
+  "branch": "week3-similarity-combination-error-complementarity",
+  "code_commit": "335a2205635c1919ab6fa705b0cf2e37721de44c",
+  "code_hashes": {
+    "docs/similarity_combination_protocol.md": "ad4f6578a929fe819f6423724176250a6db892ba243cd3e366992dd7550bc544",
+    "experiments/similarity_combination_week2.py": "6013ef6f6e58b89e3313e7442742e7ab33eb69d7393139f6cd8c992ffb54add0",
+    "experiments/similarity_combination_week3.py": "bf864d59c96846e51cad4f7bfb8cae18c6d2b0ce13ea15e6133414e4ed5e2635"
+  },
+  "command": ".venv/bin/python -m experiments.similarity_combination_week3",
+  "covariance_denominator": "N (population covariance)",
+  "diagnostic_only": true,
+  "error_definition": "prediction_minus_observed",
+  "input_hashes": {
+    "results/similarity_combination_week1/analysis_input.csv": "cd8b905103fcb8401479d2666f640f3715ed033b2dbbd18c34a6bbcc76a2fc93",
+    "results/similarity_combination_week2/bootstrap_rmse_differences.csv": "f053a8593d354cc41500c07099ee95eace8da1c40ae628fa2d26b29ce1a46a1f",
+    "results/similarity_combination_week2/component_comparisons.csv": "4873a77081d0f570a0c22dc87ea6030c04f01c799aada4d5197af637aee7d1db",
+    "results/similarity_combination_week2/hybrid_predictions.csv": "fe73fc4cd43e05c04c72743a4979874744b978792df7f341dbf4479795905c8e",
+    "results/similarity_combination_week2/performance.csv": "b37fa04ac37e2cf811f545eaf8c2091d6f42e55c05f00c7b170d09bd4756a34e",
+    "results/similarity_combination_week2/provenance.json": "a08053a81c9824a25d303ffe04dc0e9e0b9891e1f61c91e94bc5616a4af1d020"
+  },
+  "list_exclusion": false,
+  "model_refit": false,
+  "output_hashes": {
+    "results/similarity_combination_week3/README.md": "635a6e7f0a9d20f28c5264855d4baba3424bbf84b4cde2e12b7b3666c612d368",
+    "results/similarity_combination_week3/bas_distilbert_recognition_influence.csv": "00ea95fcc8b94c9307f940dbb62093fbf61a0d95ddf967ea4b997151c2e6bb0a",
+    "results/similarity_combination_week3/bas_distilbert_recognition_lists.csv": "e376da8baca465b94ad3dcdba894d1b0bb1da1d99a2d13bd96203a6426cb4619",
+    "results/similarity_combination_week3/error_correlations.csv": "9f5d933816bd593cfdd33d556d9a4508e68c15a5bc24a22b3938a971ced928c3",
+    "results/similarity_combination_week3/list_level_errors.csv": "a022603ac516e35815fde1c8239f155a58d5d47e46c1fa06c24ff55c195b7496",
+    "results/similarity_combination_week3/pair_complementarity.csv": "c66cc413d1974f29127c37fb617381e8bf9b9e64b6740d7fecef85d996d2f8af",
+    "results/similarity_combination_week3/pair_relationship_by_outcome.csv": "287df384e0395e5cbcf4b5af3a7e1a3e576c44079d44a85cafd017ed21399e76",
+    "results/similarity_combination_week3/recall_individual_hybrid_rmse.png": "9a07455eafdca915f72249ea23c61bee3165a95d7a47e4e60d103f9725d134b5",
+    "results/similarity_combination_week3/recall_individual_hybrid_rmse.svg": "d456da2484add302322148f39bc0221e530eb1cb45b9b7e86b70bac38127a16e",
+    "results/similarity_combination_week3/recognition_bas_distilbert_signed_errors.png": "56dcb28c15f29188c9ed5c5b8f86d2cab5bd861d3f3f81327884c2a6d93d6526",
+    "results/similarity_combination_week3/recognition_bas_distilbert_signed_errors.svg": "e96e9db23b0592443e7a841c640f5b9a464ccda9bf367809856b82870b996d9b",
+    "results/similarity_combination_week3/recognition_bas_distilbert_squared_error_reduction.png": "3641a8b9fd9f8a43db070993e3664132967a515521ee468bf663ce5e13056630",
+    "results/similarity_combination_week3/recognition_bas_distilbert_squared_error_reduction.svg": "a9991683803648322d870e1c806e0bd6fdb818fc2884f55a6a982a06508f9194",
+    "results/similarity_combination_week3/recognition_individual_hybrid_rmse.png": "d970991206fdc0a1769549465f8ab327639fc0f2e1628c5d6eb05fb1eaaa25b1",
+    "results/similarity_combination_week3/recognition_individual_hybrid_rmse.svg": "8ef21ed5d17f930e7fc40dcaf875772d2ac8702061ca6538920ed9fcdb32919a",
+    "results/similarity_combination_week3/week2_bootstrap_rmse_differences.csv": "f053a8593d354cc41500c07099ee95eace8da1c40ae628fa2d26b29ce1a46a1f",
+    "results/similarity_combination_week3/week2_comparison_verification.csv": "dc0b05d6685960f816eeef2c7918c8dcb0e0510c35c2aaeb5c53e8de845f23cd",
+    "results/similarity_combination_week3/week2_metric_verification.csv": "e4b66cb12e82e392a5e96bc8dab355c2aafe49f70c3ea28fcb82a121636c8768"
+  },
+  "squared_error_reduction_definition": "component_squared_error_minus_hybrid_squared_error",
+  "week1_input_expected_sha256": "cd8b905103fcb8401479d2666f640f3715ed033b2dbbd18c34a6bbcc76a2fc93",
+  "week1_input_sha256": "cd8b905103fcb8401479d2666f640f3715ed033b2dbbd18c34a6bbcc76a2fc93",
+  "week2_generating_commit": "e267ece3444f9650b5746b3ed090a669972c160c",
+  "weight_tuning": false
+}

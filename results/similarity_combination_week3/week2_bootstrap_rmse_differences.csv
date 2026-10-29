@@ -1,0 +1,17 @@
+outcome,hybrid_id,hybrid_label,component_id,component_label,metric,difference_definition,estimate,ci_lower,ci_upper,confidence_level,bootstrap_n,seed,n_lists,negative_favors_hybrid
+false_recognition_2025,bas_distilbert,BAS + DistilBERT,bas,BAS,rmse,hybrid_rmse_minus_component_rmse,-0.0059802520405423387,-0.015172092434975153,0.0026263735792082686,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,bas_distilbert,BAS + DistilBERT,distilbert,DistilBERT,rmse,hybrid_rmse_minus_component_rmse,-0.0057673678082687391,-0.013632626141996092,0.0024750826432185591,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,bas_glove,BAS + GloVe,bas,BAS,rmse,hybrid_rmse_minus_component_rmse,-0.0010483802477678772,-0.00815882775619051,0.0056578843364309241,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,bas_glove,BAS + GloVe,glove,GloVe,rmse,hybrid_rmse_minus_component_rmse,-0.0067970753869934508,-0.013790827118849958,4.296033789993249e-05,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,distilbert_glove,DistilBERT + GloVe,distilbert,DistilBERT,rmse,hybrid_rmse_minus_component_rmse,0.00065278518347049175,-0.0048369626521809709,0.0065073539083583066,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,distilbert_glove,DistilBERT + GloVe,glove,GloVe,rmse,hybrid_rmse_minus_component_rmse,-0.0053087941880286815,-0.010945509655272127,0.00012869370382866509,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,bas_lsa,BAS + LSA,bas,BAS,rmse,hybrid_rmse_minus_component_rmse,0.001050438152895003,-0.0055976366177839243,0.0073008239596915195,0.94999999999999996,10000,20261029,51,True
+false_recognition_2025,bas_lsa,BAS + LSA,lsa,LSA,rmse,hybrid_rmse_minus_component_rmse,-0.0091023039092047869,-0.016121016847829843,-0.0022304858456099028,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,bas_distilbert,BAS + DistilBERT,bas,BAS,rmse,hybrid_rmse_minus_component_rmse,0.010110185554858986,-0.0048928839121567787,0.025145085648425602,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,bas_distilbert,BAS + DistilBERT,distilbert,DistilBERT,rmse,hybrid_rmse_minus_component_rmse,-0.030567134048142097,-0.045740414481622971,-0.014735942257773017,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,bas_glove,BAS + GloVe,bas,BAS,rmse,hybrid_rmse_minus_component_rmse,0.0099403704630386669,-0.0039661894783358763,0.023511458555335589,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,bas_glove,BAS + GloVe,glove,GloVe,rmse,hybrid_rmse_minus_component_rmse,-0.029288837965619541,-0.04495285716504447,-0.013980353671614612,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,distilbert_glove,DistilBERT + GloVe,distilbert,DistilBERT,rmse,hybrid_rmse_minus_component_rmse,-0.0014960949160781889,-0.00761072164038113,0.0040820714622334282,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,distilbert_glove,DistilBERT + GloVe,glove,GloVe,rmse,hybrid_rmse_minus_component_rmse,-4.7983741735313501e-05,-0.0052990887501988687,0.0058469982680780736,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,bas_lsa,BAS + LSA,bas,BAS,rmse,hybrid_rmse_minus_component_rmse,0.012672193288761124,-0.0039339892589427697,0.030267086636908466,0.94999999999999996,10000,20261029,51,True
+false_recall_2001,bas_lsa,BAS + LSA,lsa,LSA,rmse,hybrid_rmse_minus_component_rmse,-0.033425557587844129,-0.050801823011811319,-0.015704949701622322,0.94999999999999996,10000,20261029,51,True
