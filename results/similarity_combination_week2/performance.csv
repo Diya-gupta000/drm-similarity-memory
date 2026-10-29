@@ -1,0 +1,17 @@
+outcome,model_id,model_label,model_type,n_lists,rmse,mae
+false_recognition_2025,bas,BAS,individual,51,0.11143037644246261,0.093756211630624864
+false_recognition_2025,distilbert,DistilBERT,individual,51,0.11121749221018901,0.093373159713677364
+false_recognition_2025,glove,GloVe,individual,51,0.11717907158168818,0.095561613085374669
+false_recognition_2025,lsa,LSA,individual,51,0.1215831185045624,0.10398374231621545
+false_recognition_2025,bas_distilbert,BAS + DistilBERT,hybrid,51,0.10545012440192027,0.087514231610205384
+false_recognition_2025,bas_glove,BAS + GloVe,hybrid,51,0.11038199619469473,0.092287019288337824
+false_recognition_2025,distilbert_glove,DistilBERT + GloVe,hybrid,51,0.1118702773936595,0.092316078356483519
+false_recognition_2025,bas_lsa,BAS + LSA,hybrid,51,0.11248081459535761,0.094666097152064713
+false_recall_2001,bas,BAS,individual,51,0.15206835892830997,0.12924488896979563
+false_recall_2001,distilbert,DistilBERT,individual,51,0.19274567853131105,0.16147343140658518
+false_recall_2001,glove,GloVe,individual,51,0.19129756735696818,0.16248624540947723
+false_recall_2001,lsa,LSA,individual,51,0.19816610980491522,0.16590887279258903
+false_recall_2001,bas_distilbert,BAS + DistilBERT,hybrid,51,0.16217854448316896,0.13826715676219981
+false_recall_2001,bas_glove,BAS + GloVe,hybrid,51,0.16200872939134864,0.13807326706593975
+false_recall_2001,distilbert_glove,DistilBERT + GloVe,hybrid,51,0.19124958361523287,0.16148108301001168
+false_recall_2001,bas_lsa,BAS + LSA,hybrid,51,0.1647405522170711,0.13961091980214885

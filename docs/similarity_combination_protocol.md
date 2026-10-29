@@ -1,9 +1,8 @@
 # Similarity-combination analysis protocol
 
-Status: **Week 1 decision lock; not yet executable for Week 2.** The scientific
-choices below are fixed. The proposed bootstrap sample count and seed at the end
-require team approval before this document can be marked fully frozen and before
-any hybrid result is generated.
+Status: **Fully frozen for Week 2 on 2026-10-29.** The scientific choices below,
+including the bootstrap sample count and seed, were explicitly approved before
+any hybrid result was generated.
 
 ## Scope and predetermined comparisons
 
@@ -75,9 +74,8 @@ read Qwen/Ollama outputs, tune model prompts, change the foil manifest, alter
 the common-support exclusions, or substitute the older full-sample linear
 baseline.
 
-Proposed bootstrap settings: **10,000 resamples** and random seed
-**20261029**, using NumPy `default_rng` (PCG64). **Team approval is required.**
-Until approval is recorded here, do not run the hybrid bootstrap or mark this
-protocol fully frozen. After approval, record the approver/date and change only
-the status of these settings; any later scientific change must be documented as
-an explicit protocol amendment made before the affected analysis.
+Frozen bootstrap settings: **10,000 resamples** and random seed **20261029**,
+using NumPy `default_rng` (PCG64). The research team explicitly approved these
+settings on 2026-10-29 before Week 2 implementation and result generation. Any
+later scientific change must be documented as an explicit protocol amendment
+made before the affected analysis.
