@@ -1,0 +1,87 @@
+{
+  "bootstrap": {
+    "bootstrap_n": 10000,
+    "confidence_level": 0.95,
+    "generator": "numpy.default_rng (PCG64)",
+    "index_matrix_sha256": "a2fe66757cc65f696e35f55a24c49e5825ce7a3dda3ae1e59d168d61b78cbcc4",
+    "method": "paired nonparametric list bootstrap on fixed OOF predictions",
+    "quantile_method": "linear",
+    "refit_calibration": false,
+    "seed": 20261029,
+    "shared_indices_for_all_comparisons": true
+  },
+  "branch": "week2-similarity-combination-evaluation",
+  "code_commit": "e267ece3444f9650b5746b3ed090a669972c160c",
+  "code_hashes": {
+    "docs/similarity_combination_protocol.md": "ad4f6578a929fe819f6423724176250a6db892ba243cd3e366992dd7550bc544",
+    "experiments/similarity_combination_week2.py": "6013ef6f6e58b89e3313e7442742e7ab33eb69d7393139f6cd8c992ffb54add0"
+  },
+  "combinations": [
+    {
+      "component_a": "bas",
+      "component_b": "distilbert",
+      "hybrid_id": "bas_distilbert",
+      "label": "BAS + DistilBERT",
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "component_a": "bas",
+      "component_b": "glove",
+      "hybrid_id": "bas_glove",
+      "label": "BAS + GloVe",
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "component_a": "distilbert",
+      "component_b": "glove",
+      "hybrid_id": "distilbert_glove",
+      "label": "DistilBERT + GloVe",
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "component_a": "bas",
+      "component_b": "lsa",
+      "hybrid_id": "bas_lsa",
+      "label": "BAS + LSA",
+      "weights": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "command": ".venv/bin/python -m experiments.similarity_combination_week2",
+  "metric": {
+    "difference": "hybrid_rmse_minus_component_rmse",
+    "primary": "rmse",
+    "supplementary": "mae"
+  },
+  "outcomes": [
+    "false_recognition_2025",
+    "false_recall_2001"
+  ],
+  "output_hashes": {
+    "results/similarity_combination_week2/README.md": "69bbc54bf04c4c77fec735c5f3efeafb796fcc10a75c1b063eeabb84f5b3b963",
+    "results/similarity_combination_week2/bootstrap_rmse_differences.csv": "f053a8593d354cc41500c07099ee95eace8da1c40ae628fa2d26b29ce1a46a1f",
+    "results/similarity_combination_week2/component_comparisons.csv": "4873a77081d0f570a0c22dc87ea6030c04f01c799aada4d5197af637aee7d1db",
+    "results/similarity_combination_week2/hybrid_predictions.csv": "fe73fc4cd43e05c04c72743a4979874744b978792df7f341dbf4479795905c8e",
+    "results/similarity_combination_week2/performance.csv": "b37fa04ac37e2cf811f545eaf8c2091d6f42e55c05f00c7b170d09bd4756a34e"
+  },
+  "week1_hashes": {
+    "results/similarity_combination_week1/analysis_input.csv": "cd8b905103fcb8401479d2666f640f3715ed033b2dbbd18c34a6bbcc76a2fc93",
+    "results/similarity_combination_week1/baseline_verification.csv": "8a816501a50be581041590252935adf0396666f7864b7c98f0f404e1a0390252",
+    "results/similarity_combination_week1/provenance.json": "0b21e9680ab372a68f7fd58a12aaf90e0f74f41dff3056245eeefb40fb00abf6"
+  },
+  "week1_input": "results/similarity_combination_week1/analysis_input.csv",
+  "week1_input_expected_sha256": "cd8b905103fcb8401479d2666f640f3715ed033b2dbbd18c34a6bbcc76a2fc93",
+  "week1_input_sha256": "cd8b905103fcb8401479d2666f640f3715ed033b2dbbd18c34a6bbcc76a2fc93",
+  "week1_input_unchanged": true
+}
