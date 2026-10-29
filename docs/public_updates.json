@@ -22,5 +22,11 @@
     "project": "asi",
     "date": "2026-10-23",
     "text": "We built a synthetic-only Qwen preflight and completed all 36 planned technical generations on two invented 15-word fixtures without using the real DRM lists. Every fresh request at the 512-, 2,048-, and 4,096-token document budgets fit within the effective context limit with no input truncation, and all 30 recognition outputs were valid UNKNOWN labels. Recall formatting was inconsistent: only 2 of 6 outputs matched the provisional comma-only format and 3 reached the provisional output limit after adding extra material, so we preserved and flagged those responses without retries or prompt tuning. We repaired two runner compatibility problems, passed 15 focused tests after the fixes, and confirmed that the technical pipeline works. The smoke settings remain provisional, and we still need to freeze the prompts, revisions, filler rules, output policy, and scoring rules before collecting any study responses."
+  },
+  {
+    "id": "asi-2026-10-29",
+    "project": "asi",
+    "date": "2026-10-29",
+    "text": "We completed Week 1 of the similarity-combination analysis without calculating any combined-model result. We verified the 51-list common sample, the four excluded lists, both published outcomes, the fixed similarity inputs, and the training-only cubic-echo calibration procedure. Independent regeneration exactly matched the saved BAS, LSA, GloVe, and DistilBERT prediction tables and baseline error values, and the new aligned input passed 36 focused tests for completeness, list alignment, leakage, slope constraints, and reproducibility. We documented the fixed equal-weight plan and will wait for team approval of the proposed bootstrap count and seed before starting Week 2."
   }
 ]
