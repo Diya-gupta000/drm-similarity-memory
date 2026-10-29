@@ -1,0 +1,9 @@
+figure,title,role,file,format,source,calculation
+1,Primary false-recognition RMSE comparison,primary,figures/figure_1_primary_recognition_rmse.png,png,byte-identical reuse of Week 3,RMSE across 51 frozen out-of-fold list predictions; rate units
+1,Primary false-recognition RMSE comparison,primary,figures/figure_1_primary_recognition_rmse.svg,svg,byte-identical reuse of Week 3,RMSE across 51 frozen out-of-fold list predictions; rate units
+2,Secondary false-recall RMSE comparison,secondary,figures/figure_2_secondary_recall_rmse.png,png,byte-identical reuse of Week 3,RMSE across 51 frozen out-of-fold list predictions; rate units
+2,Secondary false-recall RMSE comparison,secondary,figures/figure_2_secondary_recall_rmse.svg,svg,byte-identical reuse of Week 3,RMSE across 51 frozen out-of-fold list predictions; rate units
+3,BAS versus DistilBERT recognition signed errors,primary diagnostic,figures/figure_3_recognition_error_relationship.png,png,byte-identical reuse of Week 3,signed error = prediction minus observed false-recognition rate
+3,BAS versus DistilBERT recognition signed errors,primary diagnostic,figures/figure_3_recognition_error_relationship.svg,svg,byte-identical reuse of Week 3,signed error = prediction minus observed false-recognition rate
+4,Whiskey-list averaging illustration,primary diagnostic illustration,figures/figure_4_whiskey_averaging_illustration.png,png,generated from frozen Week 3 list table,observed and predicted false-recognition rates; absolute errors shown
+4,Whiskey-list averaging illustration,primary diagnostic illustration,figures/figure_4_whiskey_averaging_illustration.svg,svg,generated from frozen Week 3 list table,observed and predicted false-recognition rates; absolute errors shown
