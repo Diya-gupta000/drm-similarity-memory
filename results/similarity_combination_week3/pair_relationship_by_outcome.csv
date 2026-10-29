@@ -1,0 +1,3 @@
+outcome,n_pairs,pearson_pair_error_correlation_vs_rmse_benefit,interpretation
+false_recognition_2025,4,-0.87268042249389799,positive means higher component-error correlation coincided with greater benefit versus the better component
+false_recall_2001,4,0.98041393432963786,positive means higher component-error correlation coincided with greater benefit versus the better component
