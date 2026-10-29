@@ -1,0 +1,19 @@
+test_actual_records_remain_completely_blank (test_week6_approval_handoff.ApprovalHandoffTests.test_actual_records_remain_completely_blank) ... ok
+test_ambiguous_accept_question_and_stale_policy_are_not_approvals (test_week6_approval_handoff.ApprovalHandoffTests.test_ambiguous_accept_question_and_stale_policy_are_not_approvals) ... ok
+test_blank_fields_never_count_as_approval (test_week6_approval_handoff.ApprovalHandoffTests.test_blank_fields_never_count_as_approval) ... ok
+test_blocked_gate_never_creates_an_export (test_week6_approval_handoff.ApprovalHandoffTests.test_blocked_gate_never_creates_an_export) ... ok
+test_duplicate_foils_and_scientific_screen_failure_block (test_week6_approval_handoff.ApprovalHandoffTests.test_duplicate_foils_and_scientific_screen_failure_block) ... ok
+test_joint_fixture_can_pass_without_emitting_any_manifest (test_week6_approval_handoff.ApprovalHandoffTests.test_joint_fixture_can_pass_without_emitting_any_manifest) ... ok
+test_meeting_checklist_has_51_rows_and_conditional_long (test_week6_approval_handoff.ApprovalHandoffTests.test_meeting_checklist_has_51_rows_and_conditional_long) ... ok
+test_modified_selection_needs_reason_and_reapproval (test_week6_approval_handoff.ApprovalHandoffTests.test_modified_selection_needs_reason_and_reapproval) ... ok
+test_one_reviewer_cannot_approve_for_the_other (test_week6_approval_handoff.ApprovalHandoffTests.test_one_reviewer_cannot_approve_for_the_other) ... ok
+test_reject_reason_required_and_deferral_blocks (test_week6_approval_handoff.ApprovalHandoffTests.test_reject_reason_required_and_deferral_blocks) ... ok
+test_saved_readiness_is_expected_block_and_no_approved_manifest (test_week6_approval_handoff.ApprovalHandoffTests.test_saved_readiness_is_expected_block_and_no_approved_manifest) ... ok
+test_schedule_requires_real_evidence_and_two_bound_attestations (test_week6_approval_handoff.ApprovalHandoffTests.test_schedule_requires_real_evidence_and_two_bound_attestations) ... ok
+test_unreviewed_candidate_and_source_recommendation_tampering_block (test_week6_approval_handoff.ApprovalHandoffTests.test_unreviewed_candidate_and_source_recommendation_tampering_block) ... ok
+test_week7_handoff_uses_verified_tokenizer_evidence (test_week6_approval_handoff.ApprovalHandoffTests.test_week7_handoff_uses_verified_tokenizer_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.016s
+
+OK

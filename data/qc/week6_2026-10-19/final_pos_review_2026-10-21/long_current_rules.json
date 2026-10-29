@@ -1,0 +1,87 @@
+[
+  {
+    "candidate": "hey",
+    "length_gap": 1,
+    "zipf_gap": 0.69,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 5.12,
+    "max_cosine": 0.17963838227708567,
+    "mean_cosine": 0.07753862959920949,
+    "closest_reference": "hair",
+    "dictionary_POS": [],
+    "within_current_frequency": true
+  },
+  {
+    "candidate": "okay",
+    "length_gap": 0,
+    "zipf_gap": 0.75,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 5.06,
+    "max_cosine": 0.16821382190969103,
+    "mean_cosine": 0.043020447449515706,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "noun",
+      "verb",
+      "adj",
+      "adv"
+    ],
+    "within_current_frequency": true
+  },
+  {
+    "candidate": "wow",
+    "length_gap": 1,
+    "zipf_gap": 0.85,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.96,
+    "max_cosine": 0.13185182475185345,
+    "mean_cosine": 0.0358117509045216,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun",
+      "verb"
+    ],
+    "within_current_frequency": true
+  },
+  {
+    "candidate": "app",
+    "length_gap": 1,
+    "zipf_gap": 0.95,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.86,
+    "max_cosine": 0.08377307016767065,
+    "mean_cosine": 0.0016188090449862202,
+    "closest_reference": "underwear",
+    "dictionary_POS": [],
+    "within_current_frequency": true
+  },
+  {
+    "candidate": "click",
+    "length_gap": 1,
+    "zipf_gap": 0.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.82,
+    "max_cosine": 0.14284464387592055,
+    "mean_cosine": 0.04793074406998549,
+    "closest_reference": "time",
+    "dictionary_POS": [
+      "noun",
+      "verb"
+    ],
+    "within_current_frequency": true
+  },
+  {
+    "candidate": "dude",
+    "length_gap": 0,
+    "zipf_gap": 1.0,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.81,
+    "max_cosine": 0.18938374994133497,
+    "mean_cosine": 0.026425803240623973,
+    "closest_reference": "hair",
+    "dictionary_POS": [
+      "noun"
+    ],
+    "within_current_frequency": true
+  }
+]

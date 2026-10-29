@@ -1,0 +1,6 @@
+# Tokenizer/document preparation only; isolated Python 3.12 cache environment.
+# No torch or model weights. Full resolved versions: dated tokenizer_dependencies.lock.txt.
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+Jinja2==3.1.6

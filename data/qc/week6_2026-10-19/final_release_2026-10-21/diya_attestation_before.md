@@ -1,0 +1,21 @@
+# Diya — schedule verification (UNSIGNED)
+
+Evidence prepared by the comparison; not an actual reviewer decision.
+
+- Schedule: `docs/schedules/Diya + Phoebe ASI Schedule — revised.pdf`
+- Displayed version: Working revision: October 2026
+- Schedule SHA-256: `8a7dc2b59d2e10914d73d6c7c0523913b5f57b5715c0f81d251319902cd63b63`
+- Research-plan SHA-256: `3ede7acd6398eee8978feb5958798acf7e59a7410f4be060447fa84088f72ac2`
+- Protocol SHA-256: `c5de6a4245f6c1825f917f89b99cd7c7eef74742174830b8a1f7d25910c7bc8c`
+- Comparison: `discrepancy_report.md` (all nine design requirements agree)
+
+Reviewer completes:
+
+- Why this is the authoritative revised schedule:
+- Review of discrepancies/ambiguities and any required resolution:
+- Decision (approve / reject / defer):
+- Written reason:
+- Confirmation/signature:
+- Date:
+
+Blank is not approval. Each person must explicitly supply their own decision. Record it through the existing approval tool against this package's `approval_records.json`; a Markdown signature alone does not update the machine gate.

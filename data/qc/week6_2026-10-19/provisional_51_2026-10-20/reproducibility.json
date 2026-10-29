@@ -1,0 +1,22 @@
+{
+  "all_equal": true,
+  "files": {
+    "manifest_data.json": {
+      "before": "53dc0a84fdd59b3579ae1cbab4cbcafd2470611a542e5ff276f37911abeec801",
+      "after": "53dc0a84fdd59b3579ae1cbab4cbcafd2470611a542e5ff276f37911abeec801"
+    },
+    "validation_summary.json": {
+      "before": "65ac48c6d4ff2c7cd41fe431d8aca143d92712de322e23bdd8e28fad22ea4f70",
+      "after": "65ac48c6d4ff2c7cd41fe431d8aca143d92712de322e23bdd8e28fad22ea4f70"
+    },
+    "foil_manifest_51.csv": {
+      "before": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e",
+      "after": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e"
+    },
+    "synthetic_contamination_checks.json": {
+      "before": "a1cc696820e5b81dc7a3ec06fc5eec808ed7d65ed8201892e209fb3f2f063b75",
+      "after": "a1cc696820e5b81dc7a3ec06fc5eec808ed7d65ed8201892e209fb3f2f063b75"
+    }
+  },
+  "scope": "New manifest typed data + authored CSV + summary + synthetic validator reports; previous all51 policy search reproduction retained separately."
+}

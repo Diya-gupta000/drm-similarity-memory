@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSED; NOT APPROVED",
+  "source_sha256": "25b3a4d0d23f7b8874e5e4e9ca46672d33b8f2b34bf224d93c400f641e0c4150",
+  "independent_counts": {
+    "REJECT": 18,
+    "ACCEPT": 21,
+    "NEEDS REVIEW": 12
+  },
+  "substantive_disagreements": 16,
+  "replacement_lists": 16,
+  "replacement_options": 46,
+  "proposed_next_unique": 49,
+  "unresolved": [
+    "Long",
+    "Man"
+  ],
+  "code_sha256": {
+    "tools/incorporate_week6_independent_review.py": "1f5686501d0a382a7cafa0b263d8ca12c0dce9069f474fdeb9de49e4a7ec25de",
+    "tools/build_week6_independent_review.mjs": "918acfe01113630527ff22885a6ad1460527d6831c62e318389122ddf5969b15"
+  },
+  "output_sha256": {
+    "updated_51_foil_review.xlsx": "0a6e1d1f17df1cae066661346183d21339b5849a00a32be72b72c7bae12a5f80",
+    "updated_51_foil_review.csv": "94a37a900d78026e678df11890d93f09e6ec3c21c34f7393f42a9db62454c562",
+    "review_payload.json": "4a43ab3565b47e033269315966d014655b2c40df1dccc3d76d54d8aff8e05dde",
+    "replacement_vectors.npz": "b34ec70e21de18d748e9b9ca872c018956eaaef0cfb117f3ca08e679872a0843",
+    "reproducibility.json": "7a9ace6dd751174b8d7278a112c543330ba2e8b1e5d0e896afbe31ce2c1cdbd0"
+  },
+  "focused_tests": "21 passed",
+  "source_original_sha256": "25b3a4d0d23f7b8874e5e4e9ca46672d33b8f2b34bf224d93c400f641e0c4150",
+  "no_source_discrepancies": true,
+  "source_and_policy_hashes": {
+    "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+    "alternative_search_all_lists.csv": "0839672372ca4d403c638ea98a30ffa3a9486c4692c9b713c839fc64305ea7e9",
+    "final_human_review/approval_worksheet/approval_51_zipf080.csv": "bd6fc4ad6cd80dde6226945355fc06bce663966cae9407ee1cfa46bf9d8ab3af",
+    "foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+    "sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f"
+  }
+}

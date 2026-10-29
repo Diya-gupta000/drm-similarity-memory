@@ -1,0 +1,148 @@
+{
+  "status": "COMPARISON ONLY; NO POLICY ADOPTION OR FOIL APPROVAL",
+  "seed": 20261019,
+  "current_nonempty": 49,
+  "preferred_nonempty": 51,
+  "preferred_unique": 51,
+  "unchanged_assignments": [
+    "Anger",
+    "Beautiful",
+    "Bitter",
+    "Black",
+    "Bread",
+    "Butterfly",
+    "Cabbage",
+    "Car",
+    "Carpet",
+    "Chair",
+    "Cold",
+    "Command",
+    "Cottage",
+    "Cup",
+    "Doctor",
+    "Flag",
+    "Foot",
+    "Fruit",
+    "Girl",
+    "Health",
+    "High",
+    "Justice",
+    "King",
+    "Lamp",
+    "Lion",
+    "Mountain",
+    "Music",
+    "Mutton",
+    "Needle",
+    "Pen",
+    "River",
+    "Rough",
+    "Shirt",
+    "Sleep",
+    "Smell",
+    "Smoke",
+    "Soft",
+    "Spider",
+    "Stove",
+    "Sweet",
+    "Swift",
+    "Thief",
+    "Trash",
+    "Trouble",
+    "Whiskey",
+    "Whistle",
+    "Window",
+    "Wish"
+  ],
+  "changed_rows": [
+    "Long",
+    "Man",
+    "Slow"
+  ],
+  "changed_existing_assignments": [
+    "Slow"
+  ],
+  "newly_filled": [
+    "Long",
+    "Man"
+  ],
+  "frequency_gap_summary": {
+    "current_080_nonempty": {
+      "n": 49,
+      "mean": 0.12510204081632653,
+      "median": 0.02,
+      "maximum": 0.8
+    },
+    "preferred_100_all51": {
+      "n": 51,
+      "mean": 0.15823529411764706,
+      "median": 0.02,
+      "maximum": 0.99
+    },
+    "earlier_click_100_all51": {
+      "n": 51,
+      "mean": 0.15901960784313726,
+      "median": 0.02,
+      "maximum": 0.99
+    },
+    "paired_49_before": {
+      "n": 49,
+      "mean": 0.12510204081632653,
+      "median": 0.02,
+      "maximum": 0.8
+    },
+    "paired_49_after": {
+      "n": 49,
+      "mean": 0.12510204081632653,
+      "median": 0.02,
+      "maximum": 0.8
+    }
+  },
+  "lexical_caveat": "App is a conventional noun formed by shortening application, also appetizer. It is not in either explicit exclusion file; admitting lexicalized shortenings must be approved explicitly if a broader abbreviation prohibition was intended.",
+  "policy_recommendation": "Conditionally recommend uniform ±1.00 and app/cent/hall, preserving the other 48 reviewed assignments; reject click for Long. If conventional shortenings are prohibited, no fully recommended assignment is demonstrated under ±1.00.",
+  "sources": {
+    "long_click": "https://developer.android.com/reference/android/view/View.OnLongClickListener",
+    "app": "https://dictionary.cambridge.org/us/dictionary/english/app"
+  },
+  "protocol": {
+    "lists": 51,
+    "conditions": {
+      "full_list": {
+        "studied_words": 15,
+        "recall_calls_per_document": 1,
+        "recognition_calls_per_document": 3
+      },
+      "zero_word": {
+        "studied_words": 0,
+        "recall_calls_per_document": 0,
+        "recognition_calls_per_document": 2
+      }
+    },
+    "document_tokens": [
+      512,
+      2048,
+      4096
+    ],
+    "filler_versions": 10,
+    "documents_per_condition": 1530,
+    "full_list_calls": 6120,
+    "zero_word_calls": 3060,
+    "recognition_calls": 7650,
+    "recall_calls": 1530,
+    "total_calls": 9180,
+    "authority": "Explicit current user request; separate revised schedule file unavailable"
+  },
+  "input_sha256": {
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/manifest_data.json": "765c794bc220f36c2879106b73761ad3c18af48ba04a1e7e59e657e6379131de",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/adjudications_all51.json": "02e3ce7d3b4f7b37ee5eaebc41d79e0ebbc329014add2ecb58cd6f4e5219a762",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/long_man_sensitivity.json": "884e20c897f5f7afd619221d7ad9b20267478a44d14e33beb7ecaeb895261ec6",
+    "data/qc/week6_2026-10-19/proposed_final_51_foils.csv": "9fb1659e0ad825cee5cdb7ba2b7951312de425a20a8f4ad65a5c143ba8860dd0",
+    "data/qc/week6_2026-10-19/foil_candidate_pool.json": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "data/qc/week6_2026-10-19/foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+    "data/qc/week6_2026-10-19/sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f",
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"
+  },
+  "glove_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+  "code_sha256": "0a8f5f52b9c259339394194acdc4f979392b313c726268da88b0c652cb73cf8c"
+}

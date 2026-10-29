@@ -1,0 +1,93 @@
+{
+  "status": "REPLACEMENT PROPOSALS; NOT APPROVED",
+  "basis": "User-directed qualitative desk screening of numerically passing candidates. Prefer ordinary content nouns, canonical adjectives or ordinary base forms, and avoid salient proper names, conversational expressions, awkward inflections and obvious list associations. This is a documented proposal review, not an edit to either existing lexical-exclusion file or a new frozen POS requirement.",
+  "ranking": "Alternatives are shown in the explicit desk-review preference order below; their original numerical ranks are preserved. Deterministic matching uses this documented order, without using Qwen or human-model outcomes.",
+  "alternatives": {
+    "Anger": [
+      {"candidate":"pizza","reason":"Conventional concrete food noun; no specific anger-list association identified.","concerns":"Review all common senses and future filler occurrences; numerical pass is not approval."},
+      {"candidate":"layer","reason":"Ordinary noun/base verb with no specific link identified to the emotion words.","concerns":"Noun/verb polysemy needs a consistent review policy."},
+      {"candidate":"label","reason":"Ordinary noun/base verb; avoids the adverb form of newly.","concerns":"Label may occur in instructions; inspect the eventual template."}
+    ],
+    "Butterfly": [
+      {"candidate":"treasurer","reason":"Ordinary occupation noun, not an inflected verb or proper name; no insect-list link identified.","concerns":"Review role-word familiarity and possible title readings; lowercase does not establish unrelatedness."},
+      {"candidate":"necessity","reason":"Canonical abstract noun with no specific connection identified to the studied insects or related items.","concerns":"Abstractness/familiarity is not independently matched; requires review."},
+      {"candidate":"recipient","reason":"Ordinary person-role noun without an identified insect-theme relation.","concerns":"Review role familiarity and all senses before approval."}
+    ],
+    "Command": [
+      {"candidate":"protein","reason":"Canonical common science/food noun, avoiding the explicit ancient-military theme.","concerns":"Review broad military nutrition associations; no claim of conceptual independence is made."},
+      {"candidate":"mixture","reason":"Ordinary noun; no specific association identified with the army/order words.","concerns":"Multiple material/abstract senses need human inspection."},
+      {"candidate":"ceiling","reason":"Ordinary building-part noun without an obvious command-list link.","concerns":"Figurative limit/ceiling senses still require inspection."}
+    ],
+    "Cup": [
+      {"candidate":"tax","reason":"Conventional noun/base verb; avoids the led/LED/lid similarity concern.","concerns":"Check noun/verb senses and the final prompt; no approval implied."},
+      {"candidate":"age","reason":"Ordinary noun without an identified drink/container association.","concerns":"Noun/verb senses and possible prompt uses need review."},
+      {"candidate":"era","reason":"Canonical time-period noun with no specific cup-list link identified.","concerns":"Review familiarity and possible abbreviated/name-like readings."}
+    ],
+    "Health": [
+      {"candidate":"chapter","reason":"Ordinary singular noun; no specific link identified to the health words beyond generic text-topic possibilities.","concerns":"A chapter can be about health; assess this broad topic association using the same standard as videos."},
+      {"candidate":"seconds","reason":"Conventional plural noun with time/serving senses; no clear direct health association identified.","concerns":"Serving/verb senses and plural policy need review; clinical timing associations are possible."},
+      {"candidate":"artists","reason":"Ordinary plural person-role noun rather than a conversational or inflected-verb token.","concerns":"The independent review questioned videos partly on form; adjudicate plural nouns consistently rather than assuming this resolves that concern."}
+    ],
+    "High": [
+      {"candidate":"funny","reason":"Canonical adjective; the other passing alternatives are conversational, honorific or proper-name-like.","concerns":"High can mean intoxicated/euphoric; inspect that possible humor/mood association. This is the only shortlisted qualitative option, not a cleared replacement."}
+    ],
+    "Lamp": [
+      {"candidate":"axis","reason":"Canonical geometry/object noun without an identified lamp-list association; avoids past-tense fled.","concerns":"Geometric/rotational senses and familiarity need review."},
+      {"candidate":"clan","reason":"Ordinary social-group noun with no specific association identified to lamp parts or lighting.","concerns":"Review cultural/name-like senses under the common lexical policy."},
+      {"candidate":"pity","reason":"Ordinary emotion noun/base verb; no clear lamp-list relation identified.","concerns":"Inspect noun/verb senses and any personal associations."}
+    ],
+    "Long": [],
+    "Man": [],
+    "Mutton": [
+      {"candidate":"canoes","reason":"Conventional plural boat noun, avoiding the medical/food-contamination connection of sepsis.","concerns":"Plurality must be judged consistently with independently accepted meters/skills; no blanket plural rule is adopted."},
+      {"candidate":"stanza","reason":"Canonical literary noun with no specific meat/animal association identified.","concerns":"Specialized familiarity needs review even though frequency matching passes."},
+      {"candidate":"stylus","reason":"Canonical object noun without an identified mutton-list association.","concerns":"Technical/device familiarity and ordinary senses need review; this is not a new familiarity-matching rule."}
+    ],
+    "Pen": [
+      {"candidate":"hop","reason":"Ordinary noun/base verb without an identified quill/bird or writing link.","concerns":"Review noun/verb readings; base verbs are not automatically excluded by the current protocol."},
+      {"candidate":"ton","reason":"Ordinary unit noun, not a name or conversational response.","concerns":"Measurement-unit policy should be consistent with independent acceptance of meters."},
+      {"candidate":"ore","reason":"Conventional mineral noun with no specific pen/studied-word relation identified.","concerns":"Review spelling familiarity and possible material/pigment associations."}
+    ],
+    "River": [
+      {"candidate":"album","reason":"Canonical noun, avoiding the modal/function word shall.","concerns":"Multiple book/music/photo senses require ordinary semantic review."},
+      {"candidate":"award","reason":"Ordinary noun/base verb with no specific water-body association identified.","concerns":"Review noun/verb meanings and source-list connections."},
+      {"candidate":"novel","reason":"Canonical book noun with no specific river-list association identified.","concerns":"Adjectival novel is a second sense; review policy must cover both readings."}
+    ],
+    "Rough": [
+      {"candidate":"bonus","reason":"Ordinary reward/extra noun, avoiding filing/smoothing senses.","concerns":"Review all common senses; no guarantee of semantic independence."},
+      {"candidate":"clock","reason":"Ordinary device noun with no specific road/sandpaper association identified.","concerns":"Verb clock and rough-running clock contexts remain possible; inspect before approval."},
+      {"candidate":"forum","reason":"Canonical meeting/discussion noun without an identified surface-texture relation.","concerns":"Online and physical-place senses require review."}
+    ],
+    "Shirt": [
+      {"candidate":"blame","reason":"Ordinary noun/base verb, avoiding false as a recognition answer label.","concerns":"Inspect its use in the final probe/instructions and all senses."},
+      {"candidate":"motor","reason":"Ordinary device noun without a specific clothing-list link identified.","concerns":"Physical/movement adjectival senses need review."},
+      {"candidate":"phase","reason":"Canonical stage/cycle noun with no direct shirt-word connection identified.","concerns":"Fashion-phase contexts are possible; assess the indirect association."}
+    ],
+    "Soft": [
+      {"candidate":"port","reason":"Ordinary harbor/device noun, avoiding the direct soft-loan phrase.","concerns":"Wine/computer senses and possible soft/software associations require review."},
+      {"candidate":"mile","reason":"Conventional distance noun without an identified textile/texture relation.","concerns":"Review measurement vocabulary policy and any idiomatic uses."},
+      {"candidate":"zone","reason":"Ordinary spatial noun with no direct cotton/fur/pillow relation identified.","concerns":"Soft-zone sports/other phrases are possible; human review is still needed."}
+    ],
+    "Spider": [
+      {"candidate":"treaty","reason":"Canonical agreement noun, avoiding jumping/fright and software-error senses linked to the list.","concerns":"Review familiarity and all senses; no final semantic approval."},
+      {"candidate":"equity","reason":"Canonical abstract noun without a clear insect/animal association identified.","concerns":"Financial/legal senses are specialized; review familiarity and indirect associations."},
+      {"candidate":"fiscal","reason":"Canonical financial adjective rather than a name or inflected verb.","concerns":"Grammatical form/familiarity needs approval; no POS-matching policy is silently added."}
+    ],
+    "Sweet": [
+      {"candidate":"coast","reason":"Ordinary place/action noun/base verb, avoiding the positive-evaluation overlap of grand.","concerns":"Noun/verb senses and future filler use need review."},
+      {"candidate":"guard","reason":"Ordinary role noun/base verb with no clear taste/evaluative relation identified.","concerns":"Review all senses rather than assuming a numerical pass is sufficient."},
+      {"candidate":"topic","reason":"Canonical subject noun with no specific sugar/candy association identified.","concerns":"Topic may appear in instructions or filler; inspect the actual templates."}
+    ],
+    "Whiskey": [
+      {"candidate":"penguin","reason":"Conventional animal noun, avoiding the adverb jointly and joint/substance association.","concerns":"Review uncommon brand/name senses only if salient; no specific drink association identified here."},
+      {"candidate":"algebra","reason":"Canonical mathematics noun with no specific alcohol/drinking connection identified.","concerns":"Review familiarity without inventing an additional frequency scale."},
+      {"candidate":"antenna","reason":"Canonical object noun with no specific drink-list association identified.","concerns":"Review plural/specialized device senses and familiarity."}
+    ]
+  },
+  "explicitly_avoided_examples": {
+    "proper names or name-like forms":"owen, leicester, sarah, santa, russia, jesus and similar tokens are not selected in these desk shortlists",
+    "conversational or awkward forms":"thank, sorry, sir, wow, bye, yep, nah, discusses, hired, remembers and similar tokens are not selected",
+    "meaningful associations":"Spider-errors via studied bug; Pen-pot via pen pot/writing objects; Rough-quote via rough quote; Wish-grey via excluded gray remain inappropriate examples",
+    "Long and Man":"No numerical replacement after the documented reservation and exclusions; no threshold relaxation is proposed here"
+  }
+}

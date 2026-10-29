@@ -1,0 +1,16 @@
+Command:
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m pytest tests/test_transformer_document_preparation.py tests/test_document_contamination.py tests/test_week6_provisional_manifest.py tests/test_week6_policy_comparison.py tests/test_week6_final_resolution.py tests/test_week6_independent_review.py tests/test_week6_approval_worksheet.py tests/test_week6_final_review.py tests/test_week6_foil_investigation.py tests/test_proposed_foils.py tests/test_week6_continuation.py tests/test_repository_structure.py -q --disable-warnings
+
+Final result: 94 passed in 4.75s. No remaining failures.
+62 preceding focused tests + 32 new integration/approval/evidence tests.
+Earlier integration run passed 93 tests before adding the final report-scope check.
+
+Reproduction command:
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -B -m tools.audit_week6_document_preparation --reproduce
+Result: approval sheet and two mock/resource reports byte-identical; all 18 mock prepared-document results also match exactly across identical seeds.
+
+Actual Qwen-tokenizer sample: BLOCKED / NOT RUN.
+No actual Qwen documents or responses generated. Mock character-tokenizer lengths/capacity counts are not Qwen counts.
+Project and bundled runtimes: transformers/tokenizers/torch unavailable.
+Repository/default HF cache: Qwen tokenizer assets unavailable; default hub absent, HF_HOME unset in inspected runtime.
+Reviewed natural filler/placement, final prompt/target-rotation, model context limit and per-call output reservations still missing.

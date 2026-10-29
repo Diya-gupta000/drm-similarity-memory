@@ -1,0 +1,24 @@
+E
+======================================================================
+ERROR: test_week6_final_pos_review (unittest.loader._FailedTest.test_week6_final_pos_review)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_week6_final_pos_review
+Traceback (most recent call last):
+  File "/Users/phoebesong/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/phoebesong/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/Users/phoebesong/Documents/GitHub/drm-similarity-memory/tests/test_week6_final_pos_review.py", line 11, in <module>
+    from finalize_week6_pos_review import DEST,SOURCE,AMBIGUOUS,REVIEWS
+  File "/Users/phoebesong/Documents/GitHub/drm-similarity-memory/tools/finalize_week6_pos_review.py", line 10, in <module>
+    from prepare_week6_noun_revision import ROOT,Q,WN,wordnet,protected_words,csv_rows,sha
+  File "/Users/phoebesong/Documents/GitHub/drm-similarity-memory/tools/prepare_week6_noun_revision.py", line 16, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

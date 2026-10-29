@@ -1,0 +1,21 @@
+{
+  "status": "PROPOSED SENSITIVITY ONLY",
+  "approval_status": "NOT APPROVED",
+  "excluded": {
+    "damn": "profanity",
+    "ass": "potential profanity/ambiguous animal sense",
+    "lol": "text abbreviation",
+    "etc": "abbreviation",
+    "inc": "company abbreviation",
+    "usa": "country initialism",
+    "dont": "missing-apostrophe spelling",
+    "gotta": "colloquial contraction",
+    "kinda": "colloquial contraction",
+    "trump": "ambiguous political proper name / verb",
+    "william": "proper name",
+    "louis": "proper name",
+    "daniel": "proper name",
+    "twitter": "platform brand / verb ambiguity",
+    "youtube": "platform brand"
+  }
+}

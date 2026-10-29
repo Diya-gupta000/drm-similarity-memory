@@ -1,0 +1,32 @@
+{
+  "status": "INVENTED-LIST ACTUAL TOKENIZER TECHNICAL VALIDATION ONLY; NO SCIENTIFIC APPROVAL",
+  "created_or_updated_files": {
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/README.md": "c3f0721dea4b31df18e21a89a27ecf1be4104efe84eb466df26b364582a52364",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/actual_tokenizer_validation.json": "8c03ad212937d3721f628febc9cee840c77d4528db2b415fb7c1fb05dd158e37",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/focused_tests.txt": "3ad6e1328d65bf69ab418373b1513cb53247146908b99c0d770fc96b6c286b92",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/invented_documents.jsonl": "c8bb3115a21d64671bd75d2a672d1fb4f26cba1f3da354b3f2bfa9bf5a1a0e05",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/official_model_metadata.json": "b421482ff8d5a18c0503bf2bb41226536cec1d45d001413171ff92bfaaed71f3",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/reproducibility.json": "c649bfe83d2adfcfd0bf977a5e4ec38b8e6b44344ff4b68c4335e09b34a648d5",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/scientific_handoff.md": "bbaccb4ef8c91703b8d91567257a487efef0eaa113c76466d5393538e0889000",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/tokenizer_dependencies.lock.txt": "9e7ec76c0d2368c4603bbecc23bdc76e94118556257f59ff6e599cb899908012",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/tokenizer_resources.json": "e548f874d61d313b648cd7d6fdbada18ed46bb53823f1af02120dea3d2884c77",
+    "requirements-qwen-tokenizer.txt": "c948cb7380f12fe3ccc6294026ee91b6665dfd75baa54f6d5bf446318a2d3b49",
+    "tools/acquire_qwen_tokenizer.py": "c43039d490ee5f9a2e0f7007a433e065fcfe16ca2ef36867c5ef8baf80fbf404",
+    "tools/alphanumeric_documents.py": "a17aec3c82738d926a665086044322e773d5970ae988c39a6f34c3bd037e75a0",
+    "tools/validate_qwen_technical_sample.py": "957a53db424aaac39c512527b5204a39a8038abe10999378bfa5436fd187264e",
+    "tests/test_qwen_technical_preparation.py": "4e9f2387b14207a924b5bbade2471c835a060a988e0359ad90623cf56268efe7",
+    "docs/project_plan.md": "878a2bee2f9fed7e9f9650db7a965ff87c34e97a99e0cef33ac99c8b87510846",
+    "docs/transformer_protocol_review.md": "d0d94848e728010342b342c0c56cbd66fd73bb8d274fe394e799be37e6628294",
+    "docs/research_log.md": "976b9c9dae5bc989da5be3bb4d24e5d58f198d89c07771ebb689e85eab6c084e",
+    "docs/public_updates.json": "a0cd343767daa160b211be9b2ad68a2bb1d97a1d4d5fa7432e2151f0eb9140ec",
+    "data/qc/week6_2026-10-19/report.md": "d00f68f42b53b4dcec1b41a6e005263d033fdc2696cffc6ccca0fa5b95446aa8"
+  },
+  "approval_sheet_preserved_sha256": "4119afb8b0991e5b17adb15750ff47d2f3ee71b0bd4977073ecb9840ad567cec",
+  "provisional_manifest_preserved_sha256": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e",
+  "python": "3.12.14",
+  "relevant_tests_passed": 67,
+  "invented_actual_tokenizer_documents": 24,
+  "prepared_prompts": 72,
+  "responses": 0,
+  "weights_downloaded_or_loaded": false
+}

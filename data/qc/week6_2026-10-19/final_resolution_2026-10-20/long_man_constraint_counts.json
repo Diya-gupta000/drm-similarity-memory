@@ -1,0 +1,38 @@
+{
+  "Long": {
+    "pool_after_explicit_exclusions": 25926,
+    "length_pass": 6831,
+    "length_and_frequency_pass": 419,
+    "vector_covered": 419,
+    "fails_max_only": 4,
+    "fails_mean_only": 0,
+    "fails_both": 413,
+    "numerical_pass": 2,
+    "numerical_pass_words": [
+      "okay",
+      "hey"
+    ],
+    "lexical_rejections": {
+      "okay": "Conversational interjection/affirmative response",
+      "hey": "Conversational interjection/affirmative response"
+    },
+    "acceptable_after_lexical_review": 0
+  },
+  "Man": {
+    "pool_after_explicit_exclusions": 25926,
+    "length_pass": 3654,
+    "length_and_frequency_pass": 247,
+    "vector_covered": 247,
+    "fails_max_only": 7,
+    "fails_mean_only": 1,
+    "fails_both": 238,
+    "numerical_pass": 1,
+    "numerical_pass_words": [
+      "okay"
+    ],
+    "lexical_rejections": {
+      "okay": "Conversational interjection/affirmative response"
+    },
+    "acceptable_after_lexical_review": 0
+  }
+}

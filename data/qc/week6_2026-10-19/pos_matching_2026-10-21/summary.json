@@ -1,0 +1,35 @@
+{
+  "contextual_categories": {
+    "NOUN": 34,
+    "ADJECTIVE": 10,
+    "VERB": 0,
+    "AMBIGUOUS": 7,
+    "OTHER": 0
+  },
+  "working_POS": {
+    "noun": 40,
+    "adj": 11
+  },
+  "previous_compatible": 40,
+  "previous_mismatch": 10,
+  "previous_unresolved": 1,
+  "working_POS_compatible": 51,
+  "remaining_working_POS_mismatches": 0,
+  "ambiguous_lure_rows": 7,
+  "unique_numerical_review_candidates": 51,
+  "strict_lexical_policy_proposals": 50,
+  "lexical_policy_unresolved": [
+    "Long"
+  ],
+  "changed_existing": 11,
+  "filled_conditionally": [
+    "Long"
+  ],
+  "recommendations": {
+    "ACCEPT RECOMMENDATION": 30,
+    "NEEDS HUMAN REVIEW": 20,
+    "UNRESOLVED": 1
+  },
+  "ready_to_freeze": false,
+  "ready_for_unqualified_joint_signoff": false
+}

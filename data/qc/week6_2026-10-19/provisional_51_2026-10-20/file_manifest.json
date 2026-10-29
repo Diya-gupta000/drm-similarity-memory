@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE PROPOSAL; NOT APPROVED; NOT FROZEN",
+  "created_or_updated_files": {
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/README.md": "61e42e937d57815bb95708d0777b2529ec4fae4c9b5c8a08b15cb51160a6de36",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/focused_tests.txt": "baa19629e651ee735c5fd5d4ee3cbb91de3e45dfc1f4d1ad841c365b7264841a",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/foil_manifest_51.csv": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/manifest_data.json": "53dc0a84fdd59b3579ae1cbab4cbcafd2470611a542e5ff276f37911abeec801",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/reproducibility.json": "7d502d5bb9bf6e902af968d5ddd5723dfcd6a30299aadec141f1a21e0a0e6343",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/synthetic_contamination_checks.json": "a1cc696820e5b81dc7a3ec06fc5eec808ed7d65ed8201892e209fb3f2f063b75",
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/validation_summary.json": "65ac48c6d4ff2c7cd41fe431d8aca143d92712de322e23bdd8e28fad22ea4f70",
+    "data/qc/week6_2026-10-19/report.md": "318b5c130197180b41c13e0e8fd2df9952635597427f63464a69c22ce6849060",
+    "docs/project_plan.md": "9b87ca979575514fb73d69ce914c5f9dba4294917b7912e5664e003abf15a8cf",
+    "docs/transformer_protocol_review.md": "e60a298ccd5a09ae73699562278013755e25fb2f43b5b1f9f9f25f10e2321acf",
+    "docs/research_log.md": "f63cd184eaf088c54c5b5755cfbc8c74bc255cda588bfa07b10bc9af1e02a08d",
+    "docs/public_updates.json": "1127301dd69e09dd9322c49e8317a4549ab245eb72840245fa09d61170c0d79c",
+    "tools/document_contamination.py": "83a566b835bad4bf3abc44af7a8bce22b92ad491ce69a5e6956d4ce649c375a5",
+    "tools/prepare_week6_provisional_manifest.py": "b1ef8100efe55eb650382a0d6abebbc82e520419364f387725bb571e5e8a34c7",
+    "tools/build_week6_provisional_manifest.mjs": "3f05992a05bcef4956d7a2f7565d2acf7f8aa87c39e859a5d0311a1f42a01d57",
+    "tools/check_week6_provisional_reproducibility.py": "b3cb692e8cee58a582e5a0d7b81c2d5a47bec4683b10e08d854613c3e50ba18b",
+    "tests/test_document_contamination.py": "03002c6a2453c4504a3bb8b3e8d026a3d497e3d8e77f0da0cc341dc70c6988cf",
+    "tests/test_week6_provisional_manifest.py": "6ebc9aa08e03dd9b5a4aa8d299762c7a54e3d31b43762150ad2eab721a780573"
+  },
+  "focused_tests_passed": 62,
+  "new_reproduced_artifacts": 4,
+  "actual_generated_documents_validated": 0,
+  "qwen_responses_collected": 0,
+  "foil_manifest_sha256": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e",
+  "prior_080_manifest_sha256": "9fb1659e0ad825cee5cdb7ba2b7951312de425a20a8f4ad65a5c143ba8860dd0"
+}

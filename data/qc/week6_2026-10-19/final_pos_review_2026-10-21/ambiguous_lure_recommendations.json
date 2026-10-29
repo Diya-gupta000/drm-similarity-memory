@@ -1,0 +1,44 @@
+{
+  "Command": {
+    "previous": "noun",
+    "recommended": "noun",
+    "confidence": "MODERATE",
+    "reason": "Order is the leading associate and an object that one obeys; army/officer/general/soldier support an issued order. Do/tell/shout/halt also support the verb, so the source does not uniquely determine syntax."
+  },
+  "Sleep": {
+    "previous": "noun",
+    "recommended": "noun",
+    "confidence": "MODERATE",
+    "reason": "Bed, rest, blanket, slumber, nap and peace support the state/activity noun. Wake, snore and doze also support the verb; many associates themselves have both POS. Retain the state noun as a working interpretation, not a uniquely established intention."
+  },
+  "Smell": {
+    "previous": "noun",
+    "recommended": "noun",
+    "confidence": "MODERATE",
+    "reason": "Aroma, whiff, scent, stench, fragrance and perfume support an odor/sensation noun. Sniff/breathe/hear/see also support sensory verbs; joint interpretation is still required."
+  },
+  "Smoke": {
+    "previous": "noun",
+    "recommended": "noun",
+    "confidence": "HIGH contextual preference; not exclusive",
+    "reason": "Cigarette, blaze, pollution, ashes, chimney, fire, tobacco, lungs and flames strongly support the airborne-substance noun. Puff/billows/stink/stain can also be verbs; that does not erase the concrete noun theme."
+  },
+  "Whistle": {
+    "previous": "noun",
+    "recommended": "noun",
+    "confidence": "MODERATE",
+    "reason": "Train, noise, tune, sound, song and call support a signal/sound/instrument noun, including train whistle and wolf whistle. Sing/blow/lips also support the action verb. The noun is defensible but not unambiguous."
+  },
+  "Wish": {
+    "previous": "noun",
+    "recommended": "verb",
+    "confidence": "MODERATE; EXPLICIT PROPOSED CHANGE",
+    "reason": "Want, dream, desire, hope, think, get and for support the desire action and wish-for construction. Well/star/bone/ring/true retain noun/compound readings, including wishing well/wishbone and a wish coming true. Recommend the verb as a proposed refinement, not a correction of known source annotations; blog has an established base-verb use."
+  },
+  "Swift": {
+    "previous": "adj",
+    "recommended": "adj",
+    "confidence": "LOW for a single exclusive POS; mixed senses explicit",
+    "reason": "Fast/slow/rapid/quick plus river/current/stream/water/run favor the speed adjective. Jonathan/Gulliver/author explicitly cue the proper noun Jonathan Swift. Vague matches the speed reading only; do not remove or reclassify the name cues to claim full disambiguation."
+  }
+}
