@@ -44,14 +44,22 @@ experiments/
     human_recognition.py  five-space 2025 CD_Raw recognition LOOCV runner
     residual_analysis.py  validated list-level residual and gist diagnostics
     lure_ranking.py        list susceptibility and closed-set lure identification
+    similarity_combination_week1.py  frozen combination input/audit builder
+    similarity_combination_week2.py  four fixed 50/50 prediction combinations
+    similarity_combination_week3.py  diagnostic error-complementarity analysis
+    similarity_combination_week4.py  reporting and presentation validation
     weighting_feasibility.py   exploratory, unimplemented
     transformer_comparison.py  exploratory, unimplemented
 
 tests/                    data and architecture tests
 tools/                    data acquisition, validation, and QC utilities
 docs/                     current plan and architecture documentation
-run_all.py                one-command final-results orchestration and validation
-results/INVENTORY.md      complete final table/figure and interpretation inventory
+run_all.py                original five-space release orchestration and validation
+results/INVENTORY.md      original release plus combination-package navigation
+results/similarity_combination_week1/  frozen inputs and baseline verification
+results/similarity_combination_week2/  fixed-pair metrics and bootstrap intervals
+results/similarity_combination_week3/  list-level error diagnostics and figures
+results/similarity_combination_week4/  final report, summary, figures, and provenance
 ```
 
 The common similarity contract, USF BAS, pretrained TASA LSA, GloVe 6B 300d,
@@ -68,13 +76,22 @@ List-level residual diagnostics reuse those saved, provenance-checked held-out
 predictions and write `results/item_level.csv` plus `notes/residuals.md`.
 The approved human arm contains exactly five representations; the orthographic
 placeholder is not a planned sixth representation or a missing milestone.
-Weighting and behavioral-LLM modules remain separately exploratory and
-unimplemented. Task D outputs are under `results/task_d/`; its closed-set
+Learned weighting and full behavioral-LLM collection remain separately
+exploratory and unimplemented. The preserved synthetic Qwen smoke runner is a
+technical preflight, not a completed DRM experiment. Task D outputs are under `results/task_d/`; its closed-set
 identification is not unrestricted intrusion prediction. The implemented transformer representation
 supplies similarity geometry; `experiments/transformer_comparison.py`
 separately reserves a future transformer/LLM behavioral experiment.
 Similarity implementations calculate only representation scores and coverage;
 they do not fit the memory model, generate predictions, or inspect outcomes.
+
+The completed similarity-combination package is distinct from the unimplemented
+learned-weight module. It averages four prespecified pairs of already calibrated
+held-out predictions at fixed 50/50 weights, preserves all 51 lists, and reports
+its final scientific documents under `results/similarity_combination_week4/`.
+It is reproduced and tested separately from the original `run_all.py` pipeline.
+The committed Qwen smoke material is historical technical evidence; it is not a
+completed Qwen3/Ollama DRM experiment.
 
 The former `classifier/` and generic `encoders/` skeleton is retired. The
 project predicts continuous rates, while its representations calculate

@@ -38,26 +38,39 @@ coverage, and provenance.
 This is a continuous prediction project, not a classification task. An MLP is
 not part of the confirmatory model.
 
-Similarity weighting and a transformer/LLM behavioral false-memory experiment
-are separate exploratory extensions. Neither changes the primary
-human-memory question, and neither is implemented here. The behavioral Qwen
-study is specified in the [transformer protocol](docs/transformer_protocol.md),
-and its connection to the completed human arm is traced in the
-[human-model audit](docs/human_model_audit.md). Future weighting analyses must
-preserve the MINERVA-2 mechanism in `models/SPEC.md`.
+The fixed 50/50 similarity-combination study is a completed exploratory
+extension using frozen calibrated held-out predictions; see its
+[protocol](docs/similarity_combination_protocol.md) and
+[final report](results/similarity_combination_week4/final_scientific_report.md).
+Learned or optimized weighting remains unimplemented and would require a
+separately approved design that preserves the MINERVA-2 mechanism in
+`models/SPEC.md`.
+
+The committed Qwen materials preserve a historical Qwen2.5 synthetic smoke test
+and approved foil-preparation history, not a completed DRM experiment. The
+current project direction is a Qwen3-4B-Instruct experiment through Ollama, but
+its exact protocol remains subject to validation and approval and no completed
+Qwen3 scientific result is present on this branch. The historical
+[transformer protocol](docs/transformer_protocol.md) and
+[human-model audit](docs/human_model_audit.md) remain provenance records and do
+not replace a future approved Qwen3/Ollama protocol.
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
 and the completed linear baseline specification, and [`docs/repository_structure.md`](docs/repository_structure.md)
 for module responsibilities and implementation status.
 
-## Regenerate all final results
+## Regenerate the original five-representation release
 
 After installing `requirements.txt` in the repository's virtual environment,
-run `python run_all.py`. The command validates all scientific dependencies,
-regenerates every finalized figure and table in dependency order, and confirms
-that `data/v1.0` remains unchanged. See the complete input, output, seed, and
-interpretation inventory in [`results/INVENTORY.md`](results/INVENTORY.md) and
-the generated Week 13 summary in [`results/README.md`](results/README.md).
+run `python run_all.py`. The command validates the original five-representation
+human-release dependencies, regenerates that release's figures and tables in
+dependency order, and confirms that `data/v1.0` remains unchanged. It does not
+rewrite or validate the later Week 1–4 similarity-combination package. See the
+original-release input, output, seed, and interpretation inventory in
+[`results/INVENTORY.md`](results/INVENTORY.md), the generated Week 13 summary in
+[`results/README.md`](results/README.md), and the separate combination
+reproduction instructions in
+[`results/similarity_combination_week4/README.md`](results/similarity_combination_week4/README.md).
 
 ## Data status
 
@@ -172,6 +185,23 @@ See the dated integrated-release addendum in
 [`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
 evidence for the verified combined state. Optional Stadler robustness and other
 exploratory extensions are not performed by these commands.
+
+## Completed similarity-combination study
+
+Weeks 1–4 evaluate four prespecified equal-weight averages of calibrated
+out-of-fold predictions on the same 51-list support. The study averages
+predictions—not raw similarities—and does not tune weights or refit models in
+the Week 2 bootstrap. The primary outcome is Chang et al. (2025) `CD_Raw` false
+recognition and the secondary outcome is Roediger et al. (2001) false recall.
+
+Start with the [frozen protocol](docs/similarity_combination_protocol.md), the
+[Week 1 audit](docs/similarity_combination_week1_audit.md), and the
+[Week 4 final report](results/similarity_combination_week4/final_scientific_report.md).
+The complete report package, figures, validation table, provenance, and
+targeted reproduction command are documented in
+[`results/similarity_combination_week4/README.md`](results/similarity_combination_week4/README.md).
+This package is intentionally separate from the original `run_all.py` release
+and from generative Qwen experiments.
 
 ## Week 6 approved foil release
 
