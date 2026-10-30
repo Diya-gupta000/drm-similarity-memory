@@ -1,4 +1,4 @@
-# Final results and one-command regeneration
+# Original five-representation results and combination-study navigation
 
 This directory contains the finalized analysis outputs for the five implemented
 similarity spaces. The primary behavioral results are the held-out false-recall
@@ -6,6 +6,12 @@ and 2025 false-recognition comparisons. Descriptive/in-sample baselines,
 representation QC, Task D, and exploratory residual diagnostics are retained
 with their narrower interpretations; they are not substitutes for the held-out
 comparisons.
+
+`run_all.py` regenerates and validates the original five-representation release
+described below. The later fixed 50/50 similarity-combination study is a
+separate, frozen Week 1–4 package and is not part of that runner. Its final
+report, figures, validation summary, and reproduction instructions are under
+[`results/similarity_combination_week4/`](similarity_combination_week4/).
 
 ## Environment and command
 
@@ -94,9 +100,27 @@ validated generators.
 | Residual diagnostics | Exploratory/post hoc; N=51 primary | Identifies large held-out list-level errors and explores verified gist ratings without causal claims. |
 | Recall/recognition synthesis | Presentation synthesis of finalized CV outputs; N=51 | Shows the two held-out RMSE profiles together; connecting lines are descriptive, not an interaction test. |
 
-The unimplemented weighting, orthographic, and behavioral-LLM modules are not
-run and produce no results. The optional Stadler 1999 robustness analysis is
-also not specified or run. Static audit prose such as each CV directory's
+## Separate completed similarity-combination package
+
+| Stage | Directory | Purpose |
+| --- | --- | --- |
+| Week 1 | [`similarity_combination_week1/`](similarity_combination_week1/) | Freezes the 51-list analysis input, calibrated out-of-fold predictions, baseline verification, and provenance. |
+| Week 2 | [`similarity_combination_week2/`](similarity_combination_week2/) | Evaluates the four prespecified 50/50 prediction averages and paired 10,000-resample RMSE differences using seed 20261029. |
+| Week 3 | [`similarity_combination_week3/`](similarity_combination_week3/) | Provides diagnostic list-level signed/squared errors, complementarity tables, and publication figures without changing models or weights. |
+| Week 4 | [`similarity_combination_week4/`](similarity_combination_week4/) | Provides the final scientific report, research summary, presentation figures, validation table, and cross-week provenance. |
+
+The primary combination outcome is Chang et al. (2025) recall-unconfounded
+`CD_Raw` false recognition; Roediger et al. (2001) false recall is secondary.
+BAS + DistilBERT has the lowest numerical recognition RMSE (0.105450), compared
+with BAS (0.111430) and DistilBERT (0.111217), but both paired intervals against
+its components include zero. BAS remains the strongest evaluated recall
+predictor (RMSE 0.152068). These are fixed-pair findings, not optimized weights
+or statistically established general superiority.
+
+The learned-weighting and orthographic placeholders produce no results. Full
+behavioral-LLM collection remains unimplemented and has no DRM result; the
+preserved synthetic Qwen smoke output is technical evidence only. The optional
+Stadler 1999 robustness analysis is also not specified or run. Static audit prose such as each CV directory's
 `reproducibility.md` and `notes/sanity_memo.md` documents earlier validation but
 is not a generated figure or table.
 
