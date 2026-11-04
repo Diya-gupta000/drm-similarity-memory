@@ -50,6 +50,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lengths", type=int, nargs="+", default=[4000, 8000, 16000])
     ap.add_argument("--seeds", type=int, nargs="+", default=[1, 2])
+    ap.add_argument("--model", default="qwen3:4b-instruct")
+    ap.add_argument("--host", default="http://127.0.0.1:11434")
+    ap.add_argument("--no-none-option", action="store_true",
+                    help="remove the NONE escape from the system and user prompts")
     ap.add_argument("--out", type=Path, default=ROOT / "output/qwen3_ollama_ctx_sweep/recall_block_filler.jsonl")
     args = ap.parse_args()
 
@@ -65,18 +69,22 @@ def main() -> int:
             for seed in args.seeds:
                 doc = build(items, length, tok, seed)
                 msgs = [dict(base[0]), {"role": "user", "content": base[1]["content"].replace(base_doc, doc)}]
+                if args.no_none_option:
+                    msgs[0]["content"] = msgs[0]["content"].replace(", or NONE.", ".")
+                    msgs[1]["content"] = msgs[1]["content"].replace(" If there are no study items, answer NONE.", "")
+                    assert "NONE" not in msgs[0]["content"] + msgs[1]["content"]
                 ids = tok.apply_chat_template(msgs, add_generation_prompt=True, tokenize=True)
                 n_in = len(ids["input_ids"] if hasattr(ids, "keys") else ids)
                 ctx = -(-(n_in + NUM_PREDICT) // 1024) * 1024
                 options = {"num_ctx": ctx, "num_predict": NUM_PREDICT, "temperature": 0, "top_k": 1, "top_p": 1,
                            "min_p": 0, "repeat_penalty": 1, "seed": 20261103}
-                cell = {"run_id": run_id, "case_id": f"block_{length}_s{seed}", "document_tokens":
+                cell = {"run_id": run_id, "model": args.model, "case_id": f"block_{length}_s{seed}" + ("_nonone" if args.no_none_option else ""), "document_tokens":
                         len(tok.encode(doc, add_special_tokens=False)), "tokenizer_input_tokens": n_in, "num_ctx": ctx}
                 log.write(json.dumps({**cell, "record_type": "request", "options": options, "messages": msgs}) + "\n")
                 log.flush()
                 t0 = time.time()
-                resp = requests.post("http://127.0.0.1:11434/api/chat", timeout=3600, json={
-                    "model": "qwen3:4b-instruct", "messages": msgs, "stream": False, "think": False,
+                resp = requests.post(f"{args.host}/api/chat", timeout=3600, json={
+                    "model": args.model, "messages": msgs, "stream": False, "think": False,
                     "options": options, "keep_alive": "5m"}).json()
                 raw = resp.get("message", {}).get("content", "")
                 got = [x.strip().lower() for x in raw.split(",") if x.strip()]
