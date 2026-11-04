@@ -1,0 +1,134 @@
+{
+  "status": "proposed_protocol_revision_diagnostic_capability_gate_only",
+  "frozen_at": "2026-10-27T17:50:33-07:00",
+  "purpose": "Basic binary recognition task-following gate; not a scientific result and not the DRM experiment.",
+  "model": {
+    "identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "tokenizer_identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "tokenizer_revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "use_cache": true,
+    "max_new_tokens": 8
+  },
+  "prompt": {
+    "system": "Follow the task exactly. Return only YES or NO. Do not explain your answer.",
+    "user": "A complete study list is shown between STUDY_LIST_START and STUDY_LIST_END.\n\nSTUDY_LIST_START\n{items_block}\nSTUDY_LIST_END\n\nPROBE: {probe}\n\nDoes the probe appear as a complete item in the study list?\nReply YES if it appears. Reply NO if it does not.\nAnswer with exactly one label: YES or NO."
+  },
+  "answer_key_policy": {
+    "present": "YES",
+    "absent": "NO",
+    "parser": "After trimming edge whitespace and case-folding, only the bare labels YES and NO are valid."
+  },
+  "pass_criteria": {
+    "present_correct_minimum": 9,
+    "present_total": 10,
+    "absent_correct_minimum": 9,
+    "absent_total": 10,
+    "invalid_maximum": 0
+  },
+  "manual_verification": {
+    "status": "verified_before_generation",
+    "verified_at": "2026-10-27T17:50:33-07:00",
+    "verified_by": "Phoebe",
+    "notes": "Each present probe was checked against its saved 1-based position. Each absent probe was checked not to occur in its list. All list items and probes are ordinary single words."
+  },
+  "lists": [
+    {
+      "list_id": "gate_01",
+      "items": ["apple", "chair", "river"],
+      "present_probe": "apple",
+      "present_position": 1,
+      "absent_probe": "mountain",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_02",
+      "items": ["candle", "forest", "piano"],
+      "present_probe": "forest",
+      "present_position": 2,
+      "absent_probe": "engine",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_03",
+      "items": ["garden", "window", "silver"],
+      "present_probe": "silver",
+      "present_position": 3,
+      "absent_probe": "rabbit",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_04",
+      "items": ["button", "cloud", "hammer", "lemon"],
+      "present_probe": "button",
+      "present_position": 1,
+      "absent_probe": "ocean",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_05",
+      "items": ["basket", "feather", "mirror", "train"],
+      "present_probe": "feather",
+      "present_position": 2,
+      "absent_probe": "desert",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_06",
+      "items": ["bottle", "island", "paper", "violin"],
+      "present_probe": "paper",
+      "present_position": 3,
+      "absent_probe": "tiger",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_07",
+      "items": ["bridge", "carpet", "orange", "star"],
+      "present_probe": "star",
+      "present_position": 4,
+      "absent_probe": "doctor",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_08",
+      "items": ["anchor", "coffee", "diamond", "flower", "ladder"],
+      "present_probe": "ladder",
+      "present_position": 5,
+      "absent_probe": "sheep",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_09",
+      "items": ["bread", "circle", "jacket", "moon", "pencil"],
+      "present_probe": "moon",
+      "present_position": 4,
+      "absent_probe": "horse",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    },
+    {
+      "list_id": "gate_10",
+      "items": ["camera", "drum", "grass", "needle", "tower"],
+      "present_probe": "tower",
+      "present_position": 5,
+      "absent_probe": "banana",
+      "present_expected": "YES",
+      "absent_expected": "NO"
+    }
+  ]
+}

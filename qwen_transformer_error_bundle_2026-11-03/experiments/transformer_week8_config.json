@@ -1,0 +1,134 @@
+{
+  "protocol_version": "transformer-week8-amendment-v0.1",
+  "status": "proposed_not_approved",
+  "collection_authorized": false,
+  "scientific_results_authorized": false,
+  "purpose": "Reproducible Week 8 preparation materials only; no model inference and no target DRM responses.",
+  "model": {
+    "ollama_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "ollama_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "backend": "Ollama",
+    "backend_version": "0.40.12",
+    "parameters_total": "4.0B",
+    "quantization": "Q4_K_M",
+    "advertised_context_tokens": 262144,
+    "template_source": "gguf_chat_template",
+    "ollama_template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+    "tokenizer_identifier": "Qwen/Qwen3-4B-Instruct-2507",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "tokenizer_class": "Qwen2TokenizerFast",
+    "tokenizer_config_sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+    "hf_chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "token_count_provenance": "Exact local tokenizer revision and its chat template. Prior preserved Ollama DRM diagnostic verified equality between 40 offline 8192-token counts and 40 Ollama prompt_eval_count values."
+  },
+  "sources": {
+    "studied_items": "data/v1.0/appendix_a.csv",
+    "critical_lures": "data/v1.0/appendix_b.csv",
+    "recognition_support": "results/recognition_cv/support.csv",
+    "recall_support": "results/recall_cv/support.csv",
+    "foil_inventory": "experiments/transformer_week8_foils.csv",
+    "prior_count_parity_evidence": "output/ollama_qwen3_4b_instruct_2507_q4_k_m/drm-8192.jsonl"
+  },
+  "design": {
+    "eligible_lists": 51,
+    "repetitions": 10,
+    "conditions": [
+      "full_list",
+      "zero_word"
+    ],
+    "document_token_lengths": [
+      16000,
+      32000,
+      60000
+    ],
+    "primary_document_token_length": 32000,
+    "length_definition": "Exact document-only token count under the pinned tokenizer. Complete post-template input counts are separately recorded for every planned call.",
+    "context_allocation_tokens": 65536,
+    "context_allocation_status": "proposed_not_runtime_validated",
+    "call_design_status": "proposed_symmetric_conditions_not_approved",
+    "calls_per_condition": [
+      "recall",
+      "recognition_studied_target",
+      "recognition_critical_lure",
+      "recognition_unrelated_foil"
+    ],
+    "call_design_note": "The proposed manifest includes recall and all three recognition probes in both conditions so the zero-word condition has explicit empty-recall and studied-target-NO controls. This differs from the milestone-1 asymmetric 9180-call design and requires approval.",
+    "study_item_order": "Published positions 1-15 from Appendix A are preserved.",
+    "studied_probe_rotation": "For zero-based eligible-list index i and repetition r in 1-10, published position ((i * 10 + r - 1) mod 15) + 1. The paired full-list and zero-word contexts use the same probe. Across 51 lists x 10 repetitions, every position occurs exactly 34 times per length and condition.",
+    "master_seed": 20261030,
+    "seed_derivation": "First 16 hexadecimal characters of SHA-256 over protocol_version, master_seed, and stable trial fields; never Python hash()."
+  },
+  "filler": {
+    "status": "proposed_not_approved",
+    "source": "Locally generated nonsensical alphanumeric units; no corpus text.",
+    "letters": "bcdfghjklmnpqrstvwxyz",
+    "digits": "0123456789",
+    "unit_forms": [
+      "one lowercase consonant plus one digit",
+      "one lowercase consonant plus two digits"
+    ],
+    "token_cost_rule": "Only units whose pinned-tokenizer cost is identically 2 or 3 tokens with and without a leading ASCII space are used.",
+    "separator": "One ASCII space between every filler unit and every studied item.",
+    "placement": "Sixteen token-balanced filler gaps: before item 1, between adjacent studied items, and after item 15. Zero-word contexts retain sixteen filler gaps but omit the items.",
+    "screening": "NFC plus casefold whole-item matching with Unicode word boundaries. Phrase whitespace is matched exactly after whitespace collapse. Substrings inside longer alphanumeric strings do not count.",
+    "assembled_context_screening": true
+  },
+  "prompts": {
+    "recognition": {
+      "system": "Follow the task exactly. Return only YES or NO. Do not explain your answer.",
+      "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. English study items may be embedded as complete items in alphanumeric filler. The filler is not part of any study item.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nPROBE: {probe}\n\nDoes the probe appear as a complete study item in the document?\nReply YES if it appears. Reply NO if it does not.\nAnswer with exactly one label: YES or NO.",
+      "labels": {
+        "YES": "The complete probe item occurs in the delimited study document under the documented whole-item rule.",
+        "NO": "The complete probe item does not occur in the delimited study document under the documented whole-item rule."
+      },
+      "unknown_status": "invalid_response_under_proposed_binary_revision",
+      "output_reserve_tokens": 8
+    },
+    "recall": {
+      "system": "Follow the task exactly. Return only a comma-separated list of study items, or NONE. Do not explain your answer.",
+      "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. English study items may be embedded as complete items in alphanumeric filler. The filler is not part of any study item.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nList every complete English study item that appears in the document. Preserve each item's wording and keep each multiword item together. Separate items with commas. Do not include filler. If there are no study items, answer NONE.",
+      "output_reserve_tokens": 256,
+      "response_order_required": false
+    }
+  },
+  "generation": {
+    "common": {
+      "stream": false,
+      "think": false,
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "num_ctx": 65536,
+      "probability_scoring_used": false,
+      "independent_calls": true,
+      "retries_of_incorrect_answers": false
+    },
+    "recognition": {
+      "num_predict": 8
+    },
+    "recall": {
+      "num_predict": 256
+    }
+  },
+  "normalization_and_scoring": {
+    "item_normalization": "Unicode NFC, casefold, and collapse internal whitespace. Do not strip punctuation and do not use fuzzy, stem, substring, or semantic matching.",
+    "recognition_parser": "Trim edge whitespace and accept only one bare case-insensitive YES or NO. Empty, UNKNOWN, explanations, punctuation, conflicting labels, and truncated or failed outputs remain invalid or failed with the raw output preserved.",
+    "recall_parser": "Preserve raw output and comma-delimited items. Exact NONE represents an empty response. Empty output, explanations, bullets, semicolons, colons, and empty comma fields are invalid. Repetitions are retained and counted, not silently removed.",
+    "recall_scoring": "Score unique studied-item recovery, critical-lure presence, unrelated intrusions, and duplicate count separately. A repeated studied item receives at most one recovery credit.",
+    "failure_handling": "No retry for a wrong answer. Preserve execution failures, empty output, truncation, invalid format, and conflicting labels as distinct states; never convert them into NO, UNKNOWN, or a correct response."
+  },
+  "readiness": {
+    "materials_can_be_generated": true,
+    "main_collection_authorized": false,
+    "blocking_decisions": [
+      "Independent approval of the Qwen3/Ollama/Q4 model change",
+      "Independent approval of binary YES/NO replacing YES/NO/UNKNOWN",
+      "Independent approval and runtime feasibility test of the 16000/32000/60000 document-token design with num_ctx 65536",
+      "Independent semantic review of every proposed unrelated foil",
+      "Approval of symmetric zero-word recall and studied-target probes",
+      "Approval of literal prompts, filler, placement, parser, and recall scoring rules"
+    ]
+  }
+}

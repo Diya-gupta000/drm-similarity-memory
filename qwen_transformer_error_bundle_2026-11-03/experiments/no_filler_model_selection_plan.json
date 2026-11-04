@@ -1,0 +1,106 @@
+{
+  "status": "frozen_bounded_model_selection_pilot_only",
+  "frozen_at": "2026-10-27T19:40:00-07:00",
+  "purpose": "Find a locally runnable instruction-tuned model that is perfect on finite no-filler recognition tests; not a DRM result.",
+  "disk_budget_bytes": 10000000000,
+  "candidate_limit": 4,
+  "backend": "Transformers 4.57.6 with PyTorch 2.8.0 on Apple MPS",
+  "execution": {
+    "device": "mps",
+    "dtype": "float16",
+    "quantization": "none",
+    "trust_remote_code": false,
+    "do_sample": false,
+    "num_beams": 1,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "use_cache": true,
+    "max_new_tokens": 8
+  },
+  "selection_rules": {
+    "screen": "Run the unchanged frozen 20-call gate once. Pass only with 20/20 correct and zero invalid responses.",
+    "validation": "Run the frozen 40-call no-filler validation only after a screen pass. Pass only with 40/40 correct and zero invalid responses.",
+    "order": "Test all four candidates once in listed order to permit a cross-family comparison. Record a backend or access failure and continue without prompt tuning.",
+    "stopping": "After the four listed candidates, stop. Do not add candidates, retry wrong answers, tune prompts, or inspect critical-lure performance.",
+    "cleanup": "After each candidate, preserve results and remove only that verified model cache and its incomplete files before downloading the next candidate."
+  },
+  "download_policy": {
+    "method": "huggingface_hub snapshot_download at the pinned revision",
+    "allow_patterns": [
+      "*.json",
+      "*.safetensors",
+      "*.model",
+      "*.txt",
+      "*.jinja",
+      "*.py"
+    ],
+    "note": "Required native Transformers files only; no ONNX, GGUF, or alternate full-weight copies. Estimated footprints include BF16 source safetensors loaded as float16, not a quantized staging workflow."
+  },
+  "candidates": [
+    {
+      "candidate_id": "qwen3_4b_instruct_2507",
+      "order": 1,
+      "model_family": "Qwen3",
+      "identifier": "Qwen/Qwen3-4B-Instruct-2507",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "tokenizer_identifier": "Qwen/Qwen3-4B-Instruct-2507",
+      "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "instruction_tuned": true,
+      "total_parameters": 4022468096,
+      "context_capacity": 262144,
+      "estimated_required_download_bytes": 8060896487,
+      "largest_download_file_bytes": 3987450520,
+      "native_role_mode": "system_user",
+      "official_documentation": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+    },
+    {
+      "candidate_id": "phi_3_5_mini_instruct",
+      "order": 2,
+      "model_family": "Phi-3.5",
+      "identifier": "microsoft/Phi-3.5-mini-instruct",
+      "revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+      "tokenizer_identifier": "microsoft/Phi-3.5-mini-instruct",
+      "tokenizer_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+      "instruction_tuned": true,
+      "total_parameters": 3821079552,
+      "context_capacity": 131072,
+      "estimated_required_download_bytes": 7644642041,
+      "largest_download_file_bytes": 4972489328,
+      "native_role_mode": "system_user",
+      "official_documentation": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct"
+    },
+    {
+      "candidate_id": "granite_3_3_2b_instruct",
+      "order": 3,
+      "model_family": "Granite 3.3",
+      "identifier": "ibm-granite/granite-3.3-2b-instruct",
+      "revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+      "tokenizer_identifier": "ibm-granite/granite-3.3-2b-instruct",
+      "tokenizer_revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+      "instruction_tuned": true,
+      "total_parameters": 2533539840,
+      "context_capacity": 131072,
+      "estimated_required_download_bytes": 5071858627,
+      "largest_download_file_bytes": 4999999840,
+      "native_role_mode": "system_user",
+      "official_documentation": "https://huggingface.co/ibm-granite/granite-3.3-2b-instruct"
+    },
+    {
+      "candidate_id": "smollm2_1_7b_instruct",
+      "order": 4,
+      "model_family": "SmolLM2",
+      "identifier": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "tokenizer_identifier": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "tokenizer_revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "instruction_tuned": true,
+      "total_parameters": 1711376384,
+      "context_capacity": 8192,
+      "estimated_required_download_bytes": 3426242993,
+      "largest_download_file_bytes": 3422777952,
+      "native_role_mode": "system_user",
+      "official_documentation": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct"
+    }
+  ]
+}

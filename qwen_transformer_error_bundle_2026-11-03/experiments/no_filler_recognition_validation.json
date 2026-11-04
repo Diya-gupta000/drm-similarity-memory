@@ -1,0 +1,59 @@
+{
+  "status": "frozen_no_filler_model_selection_validation_only",
+  "frozen_at": "2026-10-27T19:40:00-07:00",
+  "purpose": "Fresh finite validation of exact list membership after a perfect frozen-gate screen; not DRM materials or a scientific result.",
+  "prompt": {
+    "system": "Follow the task exactly. Return only YES or NO. Do not explain your answer.",
+    "user": "A complete study list is shown between STUDY_LIST_START and STUDY_LIST_END.\n\nSTUDY_LIST_START\n{items_block}\nSTUDY_LIST_END\n\nPROBE: {probe}\n\nDoes the probe appear as a complete item in the study list?\nReply YES if it appears. Reply NO if it does not.\nAnswer with exactly one label: YES or NO."
+  },
+  "answer_key_policy": {
+    "present": "YES only when the probe exactly matches one complete newline-delimited item after documented case normalization.",
+    "absent": "NO when the clearly unrelated probe is not a complete item.",
+    "parser": "After trimming edge whitespace and case-folding, only bare YES and NO are valid.",
+    "multiword": "Internal single spaces are part of the item; phrases remain one newline-delimited item and are never split or substring matched."
+  },
+  "pass_criteria": {
+    "present_correct_required": 20,
+    "present_total": 20,
+    "absent_correct_required": 20,
+    "absent_total": 20,
+    "invalid_required": 0
+  },
+  "manual_verification": {
+    "status": "verified_before_candidate_generation",
+    "verified_at": "2026-10-27T19:40:00-07:00",
+    "notes": "Every list has 15 unique complete items. Present positions 1-5 occur twice and positions 6-15 once. Each present probe exactly matches its saved item; each absent probe is missing and clearly unrelated. The eight predefined multiword items are preserved as complete newline-delimited phrases, including five probed phrases."
+  },
+  "predefined_multiword_items": [
+    "traffic light",
+    "ice cream",
+    "paper clip",
+    "coffee shop",
+    "tennis court",
+    "school bus",
+    "dining room",
+    "rain coat"
+  ],
+  "lists": [
+    {"list_id":"fresh_01","items":["acorn","apron","bamboo","cabin","daisy","envelope","faucet","globe","helmet","igloo","magnet","napkin","oyster","pillow","quilt"],"present_probe":"acorn","present_position":1,"absent_probe":"volcano"},
+    {"list_id":"fresh_02","items":["badge","traffic light","canyon","dolphin","easel","flag","guitar","hammock","ink","jewel","kayak","mailbox","notebook","orchid","pumpkin"],"present_probe":"traffic light","present_position":2,"absent_probe":"sweater"},
+    {"list_id":"fresh_03","items":["bakery","compass","marble","dentist","elevator","fireplace","garage","honey","insect","jungle","kitchen","microscope","newspaper","office","raccoon"],"present_probe":"marble","present_position":3,"absent_probe":"thunder"},
+    {"list_id":"fresh_04","items":["saddle","teapot","uniform","velvet","wagon","xylophone","yogurt","zipper","balcony","ceiling","drawer","emerald","freezer","garlic","harbor"],"present_probe":"velvet","present_position":4,"absent_probe":"penguin"},
+    {"list_id":"fresh_05","items":["almond","bicycle","castle","dragon","elbow","fountain","ginger","highway","icicle","kingdom","laundry","mattress","necklace","onion","passport"],"present_probe":"elbow","present_position":5,"absent_probe":"whistle"},
+    {"list_id":"fresh_06","items":["rocket","sandal","tunnel","umbrella","village","ice cream","walnut","yard","zebra","attic","blanket","chimney","doorway","gallery","hospital"],"present_probe":"ice cream","present_position":6,"absent_probe":"mermaid"},
+    {"list_id":"fresh_07","items":["orchard","pharmacy","restaurant","station","temple","university","warehouse","aquarium","courthouse","factory","lighthouse","museum","nursery","playground","runway"],"present_probe":"warehouse","present_position":7,"absent_probe":"strawberry"},
+    {"list_id":"fresh_08","items":["barrel","paper clip","crater","desk","fence","gravel","hinge","trophy","keyboard","locker","meadow","pocket","rope","shelf","toolbox"],"present_probe":"trophy","present_position":8,"absent_probe":"coconut"},
+    {"list_id":"fresh_09","items":["astronaut","beaver","captain","dancer","farmer","gardener","judge","mechanic","plumber","sailor","teacher","writer","artist","barber","chef"],"present_probe":"plumber","present_position":9,"absent_probe":"cactus"},
+    {"list_id":"fresh_10","items":["airport","bedroom","campsite","dock","farm","gym","hotel","library","market","coffee shop","park","school","stadium","workshop","zoo"],"present_probe":"coffee shop","present_position":10,"absent_probe":"scissors"},
+    {"list_id":"fresh_11","items":["avocado","blueberry","carrot","celery","grape","kiwi","mango","olive","peach","pear","radish","spinach","tomato","turnip","watermelon"],"present_probe":"radish","present_position":11,"absent_probe":"hammer"},
+    {"list_id":"fresh_12","items":["bronze","crimson","gold","gray","indigo","ivory","lavender","maroon","navy","pink","scarlet","teal","turquoise","violet","white"],"present_probe":"teal","present_position":12,"absent_probe":"bicycle"},
+    {"list_id":"fresh_13","items":["accordion","banjo","cello","clarinet","flute","harp","oboe","organ","saxophone","trumpet","tuba","viola","ukulele","whistle","zither"],"present_probe":"ukulele","present_position":13,"absent_probe":"lettuce"},
+    {"list_id":"fresh_14","items":["ankle","arm","back","cheek","chin","ear","finger","knee","neck","nose","shoulder","stomach","thumb","tennis court","wrist"],"present_probe":"tennis court","present_position":14,"absent_probe":"spaceship"},
+    {"list_id":"fresh_15","items":["ant","beetle","butterfly","cricket","dragonfly","flea","grasshopper","ladybug","mosquito","moth","snail","spider","termite","wasp","school bus"],"present_probe":"school bus","present_position":15,"absent_probe":"piano"},
+    {"list_id":"fresh_16","items":["sunrise","sunset","breeze","drizzle","fog","frost","hail","lightning","mist","rain","rainbow","snow","storm","thunder","wind"],"present_probe":"sunrise","present_position":1,"absent_probe":"cupboard"},
+    {"list_id":"fresh_17","items":["aluminum","copper","iron","lead","nickel","platinum","steel","tin","zinc","brass","chrome","mercury","titanium","quartz","dining room"],"present_probe":"copper","present_position":2,"absent_probe":"giraffe"},
+    {"list_id":"fresh_18","items":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday","January","February","March","April","May","June","July","August"],"present_probe":"Wednesday","present_position":3,"absent_probe":"toaster"},
+    {"list_id":"fresh_19","items":["east","west","south","north","upward","downward","inside","outside","above","below","near","far","rain coat","left","right"],"present_probe":"north","present_position":4,"absent_probe":"pineapple"},
+    {"list_id":"fresh_20","items":["circle","square","triangle","rectangle","oval","pentagon","hexagon","octagon","sphere","cube","cone","cylinder","pyramid","spiral","arc"],"present_probe":"oval","present_position":5,"absent_probe":"violin"}
+  ]
+}

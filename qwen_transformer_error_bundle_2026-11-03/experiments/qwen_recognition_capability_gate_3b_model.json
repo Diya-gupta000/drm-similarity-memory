@@ -1,0 +1,14 @@
+{
+  "status": "diagnostic_model_override_only",
+  "pinned_at": "2026-10-27",
+  "source_ref": "refs/heads/main",
+  "source_ref_resolved_by": "git ls-remote https://huggingface.co/Qwen/Qwen2.5-3B-Instruct refs/heads/main",
+  "base_gate_path": "experiments/qwen_recognition_capability_gate.json",
+  "base_gate_sha256": "584c1d2554e60e3691d44d05201c61c43ac0b66b351ebf2834fc45c389a4985b",
+  "model": {
+    "identifier": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "tokenizer_identifier": "Qwen/Qwen2.5-3B-Instruct",
+    "tokenizer_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1"
+  }
+}

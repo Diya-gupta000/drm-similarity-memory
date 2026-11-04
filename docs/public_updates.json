@@ -46,5 +46,11 @@
     "project": "asi",
     "date": "2026-10-29",
     "text": "We completed the final scientific report for the fixed equal-weight similarity-combination study on 51 DRM lists. BAS plus DistilBERT retained the lowest numerical error for 2025 false recognition, but both paired uncertainty intervals against its components include zero; BAS remained the strongest evaluated predictor for 2001 false recall. The report explains the error patterns without claiming a biological mechanism or general superiority and retains the small-sample, overlapping-fold, conditional-bootstrap, unadjusted-comparison, fixed-pair, and no-external-dataset limitations. The manuscript-ready report, 213-word abstract, judge-facing explanation, and four presentation figures reproduced all frozen numerical tables and passed 58 targeted tests without changing data, models, weights, or prior results. We then completed a repository-wide integrity audit: all 99 recorded Week 1–4 hashes and 446 default tests passed, no tracked scientific file qualified for deletion, documentation now separates the original human release from the combination study and historical Qwen work, and the uncommitted Qwen3/Ollama package and prompt-logging controls remain pending review before future model requests."
+  },
+  {
+    "id": "asi-2026-11-03",
+    "project": "asi",
+    "date": "2026-11-03",
+    "text": "We investigated why our language model listed meaningless filler codes instead of the hidden study words when asked to recall them from long documents, using only invented test words. We reproduced the failure on a second computer with identical output, which showed that the context-window setting and memory limits were not the cause, and the same model answered present-or-absent recognition questions correctly on roughly 32,000-token documents. The failing documents placed a space between every short filler code, so we switched to our intended design of unbroken filler blocks where spaces only mark the real words, and 7 of 8 recall runs from 4,000 to 32,000 tokens then found all 15 words, with one run copying filler and one misspelling a word. These are preliminary results from one or two runs per length, so next we plan more repetitions and a matching recognition check before changing our protocol."
   }
 ]

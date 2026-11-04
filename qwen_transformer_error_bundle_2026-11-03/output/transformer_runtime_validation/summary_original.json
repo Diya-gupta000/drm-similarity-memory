@@ -1,0 +1,68 @@
+{
+  "record_type": "transformer_non_target_runtime_validation_summary",
+  "run_id": "2026-10-30T17:44:04-07:00",
+  "diagnostic_only": true,
+  "scientific_data": false,
+  "runtime_feasibility_passed": false,
+  "recognition_behavior_passed": true,
+  "recall_behavior_passed": false,
+  "overall_bounded_validation_passed": false,
+  "calls_completed": 9,
+  "calls_planned": 9,
+  "recognition_correct": 6,
+  "recognition_total": 6,
+  "recall_full_recovery": 0,
+  "recall_total": 3,
+  "invalid_responses": 3,
+  "output_limit_terminations": 3,
+  "input_count_mismatches": 0,
+  "total_wall_seconds": 3888.562564957,
+  "peak_ollama_process_rss_bytes": 14801764352,
+  "minimum_system_memory_free_percent": 4,
+  "system_after": {
+    "captured_at": "2026-10-30T21:05:19.353649-07:00",
+    "physical_memory_bytes": 25769803776,
+    "system_memory_free_percent": 23,
+    "memory_pressure_raw": "The system has 25769803776 (1572864 pages with a page size of 16384).\nSystem-wide memory free percentage: 23%",
+    "ollama_processes": [
+      {
+        "pid": 60478,
+        "rss_bytes": 26853376,
+        "command": "/Applications/Ollama.app/Contents/MacOS/Ollama hidden"
+      },
+      {
+        "pid": 60497,
+        "rss_bytes": 32735232,
+        "command": "/Applications/Ollama.app/Contents/Resources/ollama serve"
+      },
+      {
+        "pid": 78329,
+        "rss_bytes": 12314476544,
+        "command": "/Applications/Ollama.app/Contents/Resources/llama-server --model /Users/diyagupta/.ollama/models/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9 --port 52115 --host 127.0.0.1 --no-webui --offline -c 65536 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+      }
+    ],
+    "ollama_process_rss_bytes": 12374065152,
+    "ollama_loaded_models": [
+      {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "size": 12555963596,
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-10-30T21:15:19.309143-07:00",
+        "size_vram": 12555963596,
+        "context_length": 65536,
+        "runner": "llamacpp"
+      }
+    ]
+  }
+}

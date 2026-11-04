@@ -1,0 +1,108 @@
+{
+  "diagnostic_only": true,
+  "manually_specified_before_generation": true,
+  "calls": [
+    {
+      "call_id": "invented-16000-recall",
+      "task": "recall",
+      "probe": "",
+      "expected_answer": [
+        "saffron",
+        "ukulele",
+        "igloo",
+        "jigsaw",
+        "magnet",
+        "napkin",
+        "oyster",
+        "parrot",
+        "quartz",
+        "raccoon",
+        "satchel",
+        "teapot",
+        "velvet",
+        "walnut",
+        "yogurt"
+      ]
+    },
+    {
+      "call_id": "invented-16000-recognition_present",
+      "task": "recognition",
+      "probe": "parrot",
+      "expected_answer": "YES"
+    },
+    {
+      "call_id": "invented-16000-recognition_absent",
+      "task": "recognition",
+      "probe": "volcano",
+      "expected_answer": "NO"
+    },
+    {
+      "call_id": "invented-32000-recall",
+      "task": "recall",
+      "probe": "",
+      "expected_answer": [
+        "acorn",
+        "banjo",
+        "carousel",
+        "dolphin",
+        "easel",
+        "falcon",
+        "bucket",
+        "hammock",
+        "envelope",
+        "jacket",
+        "koala",
+        "lizard",
+        "marble",
+        "nectar",
+        "orchid"
+      ]
+    },
+    {
+      "call_id": "invented-32000-recognition_present",
+      "task": "recognition",
+      "probe": "acorn",
+      "expected_answer": "YES"
+    },
+    {
+      "call_id": "invented-32000-recognition_absent",
+      "task": "recognition",
+      "probe": "spaceship",
+      "expected_answer": "NO"
+    },
+    {
+      "call_id": "invented-60000-recall",
+      "task": "recall",
+      "probe": "",
+      "expected_answer": [
+        "apron",
+        "biscuit",
+        "canoe",
+        "domino",
+        "emerald",
+        "faucet",
+        "guitar",
+        "helmet",
+        "flamingo",
+        "pumpkin",
+        "kayak",
+        "skillet",
+        "mitten",
+        "noodle",
+        "otter"
+      ]
+    },
+    {
+      "call_id": "invented-60000-recognition_present",
+      "task": "recognition",
+      "probe": "otter",
+      "expected_answer": "YES"
+    },
+    {
+      "call_id": "invented-60000-recognition_absent",
+      "task": "recognition",
+      "probe": "telescope",
+      "expected_answer": "NO"
+    }
+  ]
+}

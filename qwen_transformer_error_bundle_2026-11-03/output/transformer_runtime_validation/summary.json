@@ -1,0 +1,23 @@
+{
+  "record_type": "transformer_non_target_runtime_validation_summary",
+  "diagnostic_only": true,
+  "scientific_data": false,
+  "derived_from_preserved_raw_results": true,
+  "runtime_feasibility_passed": false,
+  "recognition_behavior_passed": true,
+  "recall_behavior_passed": false,
+  "overall_bounded_validation_passed": false,
+  "calls_completed": 9,
+  "calls_planned": 9,
+  "recognition_correct": 6,
+  "recognition_total": 6,
+  "recall_full_recovery": 0,
+  "recall_total": 3,
+  "invalid_responses": 3,
+  "output_limit_terminations": 3,
+  "input_count_mismatches": 0,
+  "generation_active_timer_seconds_sum": 3888.562564957,
+  "generation_wall_clock_seconds_sum": 12073.84469,
+  "peak_ollama_process_rss_bytes": 14801764352,
+  "minimum_system_memory_free_percent": 4
+}

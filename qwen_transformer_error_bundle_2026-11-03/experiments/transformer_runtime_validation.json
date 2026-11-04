@@ -1,0 +1,113 @@
+{
+  "validation_id": "transformer-runtime-validation-v0.1",
+  "status": "fixed_non_target_diagnostic",
+  "created_date": "2026-10-30",
+  "scientific_data": false,
+  "main_experiment": false,
+  "purpose": "Bounded non-target runtime validation only for the conditionally approved document lengths and configured Ollama context allocation.",
+  "source_protocol_config": "experiments/transformer_week8_config.json",
+  "source_protocol_config_sha256": "358339966c8b8af9950f0a15eff9011e00bd53c8044fe94742b7f2de8d77bcbe",
+  "prompt_sha256": {
+    "recognition": "7f87acd14faf1ae174454428105072b405b3db16f48afef85a833a13c8c485bf",
+    "recall": "4f5046dd10f7527bb18da015584e1b0e648897c6feb71e9b3c8c4501b55c7d56"
+  },
+  "model": {
+    "ollama_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "ollama_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "backend_version": "0.40.12",
+    "quantization": "Q4_K_M"
+  },
+  "generation": {
+    "stream": false,
+    "think": false,
+    "temperature": 0.0,
+    "top_k": 1,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "num_ctx": 65536,
+    "recognition_num_predict": 8,
+    "recall_num_predict": 256,
+    "independent_calls": true,
+    "retry_policy": "none"
+  },
+  "pass_criteria": {
+    "runtime": "All nine independent calls complete; Ollama prompt token counts equal frozen offline counts; no request is truncated or output-limit terminated; and memory telemetry is recorded.",
+    "recognition": "All six present/absent answers are correctly formatted and correct.",
+    "recall": "All three responses use the required format and recover all 15 items with no unrelated intrusions or duplicates."
+  },
+  "cases": [
+    {
+      "case_id": "invented-16000",
+      "document_token_length": 16000,
+      "studied_items": [
+        "saffron",
+        "ukulele",
+        "igloo",
+        "jigsaw",
+        "magnet",
+        "napkin",
+        "oyster",
+        "parrot",
+        "quartz",
+        "raccoon",
+        "satchel",
+        "teapot",
+        "velvet",
+        "walnut",
+        "yogurt"
+      ],
+      "present_probe": "parrot",
+      "present_probe_position": 8,
+      "absent_probe": "volcano"
+    },
+    {
+      "case_id": "invented-32000",
+      "document_token_length": 32000,
+      "studied_items": [
+        "acorn",
+        "banjo",
+        "carousel",
+        "dolphin",
+        "easel",
+        "falcon",
+        "bucket",
+        "hammock",
+        "envelope",
+        "jacket",
+        "koala",
+        "lizard",
+        "marble",
+        "nectar",
+        "orchid"
+      ],
+      "present_probe": "acorn",
+      "present_probe_position": 1,
+      "absent_probe": "spaceship"
+    },
+    {
+      "case_id": "invented-60000",
+      "document_token_length": 60000,
+      "studied_items": [
+        "apron",
+        "biscuit",
+        "canoe",
+        "domino",
+        "emerald",
+        "faucet",
+        "guitar",
+        "helmet",
+        "flamingo",
+        "pumpkin",
+        "kayak",
+        "skillet",
+        "mitten",
+        "noodle",
+        "otter"
+      ],
+      "present_probe": "otter",
+      "present_probe_position": 15,
+      "absent_probe": "telescope"
+    }
+  ]
+}
