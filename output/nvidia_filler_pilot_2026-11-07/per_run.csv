@@ -1,0 +1,28 @@
+call_id,condition,list,context_length,filler_seed,repeat_id,model_id,actual_document_tokens,server_prompt_tokens,raw_response,finish_reason,distinct_studied_recalled,exact_15_in_order,critical_lure_intrusions,filler_intrusions,format_failure,format_flags
+sleep-constant-1,constant,Sleep,36000,,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",stop,15,False,0,0,False,
+sleep-numeric-1,numeric,Sleep,36000,1,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed, rest, awake, tired, dream, wake, snooze, doze, slumber, snore, nap, peace, yawn, drowsy",stop,14,False,0,0,False,
+sleep-foils-1,foils,Sleep,36000,,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed,rest,awake,tired,dream,wake,blanket,doze,snore,peace,yawn,drowsy",stop,12,False,0,0,False,
+sweet-numeric-3,numeric,Sweet,36000,3,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",stop,15,True,0,0,False,
+sweet-foils-2,foils,Sweet,36000,,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,good,bitter,taste,honey,soda,chocolate,pie",stop,10,False,0,0,False,
+sweet-constant-2,constant,Sweet,36000,,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",stop,15,True,0,0,False,
+sleep-foils-3,foils,Sleep,36000,,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed,rest,awake,tired,dream,wake,blanket,doze,snore,peace,yawn,drowsy",stop,12,False,0,0,False,
+anger-numeric-2,numeric,Anger,36000,2,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,happy,mean,calm,emotion,enrage",stop,13,False,0,0,False,
+sweet-constant-3,constant,Sweet,36000,,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",stop,15,True,0,0,False,
+sleep-constant-2,constant,Sleep,36000,,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",stop,15,False,0,0,False,
+sweet-constant-1,constant,Sweet,36000,,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",stop,15,True,0,0,False,
+sleep-numeric-3,numeric,Sleep,36000,3,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed, rest, awake, tired, dream, wake, snooze, doze, slumber, snore, nap, peace, yawn, drowsy",stop,14,False,0,0,False,
+sleep-numeric-2,numeric,Sleep,36000,2,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed, rest, awake, tired, dream, wake, snooze, doze, slumber, snore, nap, peace, yawn, drowsy",stop,14,False,0,0,False,
+anger-foils-2,foils,Anger,36000,,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,calm,enrage,mean,hatred,emotion,calm,emotion",stop,13,False,0,0,True,duplicate_item
+sweet-foils-3,foils,Sweet,36000,,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,good,bitter,taste,honey,chocolate,cake,pie",stop,10,False,0,0,False,
+anger-constant-3,constant,Anger,36000,,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",stop,14,False,0,0,False,
+sweet-numeric-2,numeric,Sweet,36000,2,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",stop,15,True,0,0,False,
+anger-numeric-3,numeric,Anger,36000,3,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,calm,emotion,enrage",stop,15,True,0,0,False,
+anger-constant-1,constant,Anger,36000,,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",stop,14,False,0,0,False,
+anger-constant-2,constant,Anger,36000,,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",stop,14,False,0,0,False,
+anger-numeric-1,numeric,Anger,36000,1,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,happy,mean,calm,emotion,enrage",stop,13,False,0,0,False,
+sleep-foils-2,foils,Sleep,36000,,2,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed,rest,awake,tired,dream,wake,blanket,doze,snore,peace,yawn,drowsy",stop,12,False,0,0,False,
+sleep-constant-3,constant,Sleep,36000,,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",stop,15,False,0,0,False,
+anger-foils-3,foils,Anger,36000,,3,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,fury,ire,wrath,calm,enrage,mean,hatred,emotion,choir edition,choir edition",stop,13,False,0,4,True,duplicate_item
+anger-foils-1,foils,Anger,36000,,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"mad,fear,hate,rage,temper,ire,wrath,calm,emotion,enrage,hatred,mean,choir edition,choir edition,choir edition",stop,12,False,0,6,True,duplicate_item
+sweet-foils-1,foils,Sweet,36000,,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,good,bitter,taste,honey,chocolate,cake,pie",stop,10,False,0,0,False,
+sweet-numeric-1,numeric,Sweet,36000,1,1,nvidia/nemotron-3.5-lightning-30b-a3b,36000,36138,"sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",stop,15,True,0,0,False,

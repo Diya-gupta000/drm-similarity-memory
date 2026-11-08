@@ -1,0 +1,36 @@
+{
+  "completed_calls": 27,
+  "planned_calls": 27,
+  "request_attempts": 27,
+  "api_errors": 0,
+  "retries": 0,
+  "exclusions": 0,
+  "exact_document_tokens": 36000,
+  "instruction_and_boundary_tokens": 122,
+  "chat_template_overhead_tokens": 16,
+  "full_request_tokens": 36138,
+  "output_reserve_tokens": 256,
+  "full_request_plus_reserve": 36394,
+  "client_context_cap": 65536,
+  "server_local_count_parity_calls": 27,
+  "reasoning_tokens_zero_calls": 27,
+  "primary_recall_unchanged_after_intrusion_fix": true,
+  "credential_scan_passed": true,
+  "offline_tests": {
+    "command": ".venv/bin/python -m unittest tests.test_nvidia_filler_pilot -v",
+    "passed": 5
+  },
+  "scoring_correction": "Derived analysis v2 counts whole-word foil occurrences inside copied phrases; original events and primary recall scores unchanged.",
+  "code_sha256": {
+    "tools/run_nvidia_filler_pilot.py": "6eedbfd14109c8252a8036074592af0d8e84bb1533971e5ced845f2e9db8edda",
+    "tools/run_ollama_recall_block_filler.py": "94b29168776713c50741b8f4670a9dbc28ef6ec01d3b4c95f76f40ee77305355",
+    "tools/qwen_smoke_test.py": "04d218182fd1678f4ca440d8b5f8ef618e802903a5d669504b797a1b01be1dcd",
+    "tests/test_nvidia_filler_pilot.py": "0730f4b26a4b98d156f349be66149fa4a2b6d0b89b8e3696d7c5a7086ca92a43"
+  },
+  "source_sha256": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
+    "data/embeddings/required_vectors.npz": "9188e4f4063d2274c37cb834b4796ec4dec02113ca456e80afc80ee70da2022c",
+    "data/qc/week6_2026-10-19/proposed_foil_vectors.npz": "ec21abf2b274cefc39790bb42150a1867c12d8bb5e06fac7eb14e7aa2d2f7ed9"
+  }
+}

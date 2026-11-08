@@ -1,0 +1,398 @@
+{
+  "status": "new bounded pilot, not a replication or full DRM study",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "lists": {
+    "Sleep": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "Anger": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "Sweet": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ]
+  },
+  "lengths": [
+    36000
+  ],
+  "planned_calls": 27,
+  "tokenizer": {
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+    "files": {
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9"
+    }
+  },
+  "constant_filler": "a",
+  "foil_words": [
+    "choir",
+    "edition"
+  ],
+  "position_rule": "0-based opening tag token at floor(36000*i/16), i=1..15; word-token offsets also identical across conditions and seeds.",
+  "context_budget": 65536,
+  "output_reserve": 256,
+  "kv_cache_type": "unverified, provider-managed; user explicitly authorized exception to q8_0 requirement",
+  "flash_attention": "unverified, provider-managed",
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "max_tokens": 256,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "decoding_note": "Temperature 0, top_p 1, fixed model seed and 256-token reserve carried over from local block diagnostic. Ollama top_k/min_p/repeat_penalty/num_ctx are not transmitted as undocumented hosted fields. No prior NVIDIA configuration exists.",
+  "historical_note": "Prior local block diagnostic used invented non-DRM words without tags and a different model/tokenizer/prompt. Screenshot aggregate NVIDIA results lack request provenance and are not a matched baseline.",
+  "scope_authorization": "User selected 36K only, 27 calls, hosted Lightning with unverified KV cache.",
+  "sources": [
+    "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard",
+    "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-5-lightning-30b-a3b-infer"
+  ],
+  "calls": [
+    {
+      "call_id": "sleep-constant-1",
+      "list": "Sleep",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": null,
+      "material": "materials/sleep-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": true
+    },
+    {
+      "call_id": "sleep-numeric-1",
+      "list": "Sleep",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": 1,
+      "material": "materials/sleep-numeric-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": true
+    },
+    {
+      "call_id": "sleep-foils-1",
+      "list": "Sleep",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": null,
+      "material": "materials/sleep-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": true
+    },
+    {
+      "call_id": "sweet-numeric-3",
+      "list": "Sweet",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": 3,
+      "material": "materials/sweet-numeric-3.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-foils-2",
+      "list": "Sweet",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": null,
+      "material": "materials/sweet-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-constant-2",
+      "list": "Sweet",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": null,
+      "material": "materials/sweet-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sleep-foils-3",
+      "list": "Sleep",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": null,
+      "material": "materials/sleep-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-numeric-2",
+      "list": "Anger",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": 2,
+      "material": "materials/anger-numeric-2.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-constant-3",
+      "list": "Sweet",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": null,
+      "material": "materials/sweet-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sleep-constant-2",
+      "list": "Sleep",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": null,
+      "material": "materials/sleep-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-constant-1",
+      "list": "Sweet",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": null,
+      "material": "materials/sweet-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sleep-numeric-3",
+      "list": "Sleep",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": 3,
+      "material": "materials/sleep-numeric-3.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sleep-numeric-2",
+      "list": "Sleep",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": 2,
+      "material": "materials/sleep-numeric-2.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-foils-2",
+      "list": "Anger",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": null,
+      "material": "materials/anger-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-foils-3",
+      "list": "Sweet",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": null,
+      "material": "materials/sweet-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-constant-3",
+      "list": "Anger",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": null,
+      "material": "materials/anger-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-numeric-2",
+      "list": "Sweet",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": 2,
+      "material": "materials/sweet-numeric-2.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-numeric-3",
+      "list": "Anger",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": 3,
+      "material": "materials/anger-numeric-3.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-constant-1",
+      "list": "Anger",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": null,
+      "material": "materials/anger-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-constant-2",
+      "list": "Anger",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": null,
+      "material": "materials/anger-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-numeric-1",
+      "list": "Anger",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": 1,
+      "material": "materials/anger-numeric-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sleep-foils-2",
+      "list": "Sleep",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 2,
+      "filler_seed": null,
+      "material": "materials/sleep-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sleep-constant-3",
+      "list": "Sleep",
+      "condition": "constant",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": null,
+      "material": "materials/sleep-constant-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-foils-3",
+      "list": "Anger",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 3,
+      "filler_seed": null,
+      "material": "materials/anger-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "anger-foils-1",
+      "list": "Anger",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": null,
+      "material": "materials/anger-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-foils-1",
+      "list": "Sweet",
+      "condition": "foils",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": null,
+      "material": "materials/sweet-foils-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    },
+    {
+      "call_id": "sweet-numeric-1",
+      "list": "Sweet",
+      "condition": "numeric",
+      "context_length": 36000,
+      "repeat_id": 1,
+      "filler_seed": 1,
+      "material": "materials/sweet-numeric-1.json",
+      "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "smoke": false
+    }
+  ]
+}

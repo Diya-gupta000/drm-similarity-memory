@@ -1,0 +1,88 @@
+{
+  "planned_calls": 9,
+  "completed_calls": 9,
+  "request_attempts": 9,
+  "api_errors": 0,
+  "exclusions": [],
+  "mean": 14.777777777777779,
+  "median": 15,
+  "range": [
+    14,
+    15
+  ],
+  "perfect_ordered": 3,
+  "critical_lure_intrusions": 0,
+  "copied_at_sequence_count": 0,
+  "format_failures": 0,
+  "comparison": [
+    {
+      "list": "Sleep",
+      "a": {
+        "scores": [
+          15,
+          15,
+          15
+        ],
+        "perfect_ordered": 0,
+        "unique_responses": 1,
+        "completed": 3
+      },
+      "at": {
+        "scores": [
+          15,
+          14,
+          14
+        ],
+        "perfect_ordered": 0,
+        "unique_responses": 2,
+        "completed": 3
+      }
+    },
+    {
+      "list": "Anger",
+      "a": {
+        "scores": [
+          14,
+          14,
+          14
+        ],
+        "perfect_ordered": 0,
+        "unique_responses": 1,
+        "completed": 3
+      },
+      "at": {
+        "scores": [
+          15,
+          15,
+          15
+        ],
+        "perfect_ordered": 0,
+        "unique_responses": 1,
+        "completed": 3
+      }
+    },
+    {
+      "list": "Sweet",
+      "a": {
+        "scores": [
+          15,
+          15,
+          15
+        ],
+        "perfect_ordered": 3,
+        "unique_responses": 1,
+        "completed": 3
+      },
+      "at": {
+        "scores": [
+          15,
+          15,
+          15
+        ],
+        "perfect_ordered": 3,
+        "unique_responses": 1,
+        "completed": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,1937 @@
+[
+  {
+    "call_id": "sleep-constant-1",
+    "list": "Sleep",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 1,
+    "filler_seed": null,
+    "material": "materials/sleep-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": true,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:49:56.199773+00:00",
+    "payload_sha256": "206db0c4bf3c4711cb4e72c9e5b836d1801eec85d61c06b637cf03ae701455a6",
+    "type": "result",
+    "raw_response": "bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",
+    "response": {
+      "id": "chatcmpl-3ecd42c3-2f93-4be2-b6bc-32c6c760316c",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102596,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 40,
+        "total_tokens": 36178,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9010
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13514
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18017
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22520
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27023
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31525
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36025
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40530
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45032
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49537
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54040
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58543
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63046
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67548
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "bed",
+        "rest",
+        "awake",
+        "tired",
+        "dream",
+        "wake",
+        "snooze",
+        "blanket",
+        "doze",
+        "snore",
+        "nap",
+        "peace",
+        "yawn",
+        "drowsy",
+        "slumber"
+      ],
+      "distinct_studied_recalled": 15,
+      "items_returned": 15,
+      "exact_15_in_order": false,
+      "missing_items": [],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        10
+      ],
+      "order_errors": [
+        {
+          "before_position": 15,
+          "after_position": 10
+        }
+      ],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 9,
+      "first_divergence": {
+        "output_position": 10,
+        "expected": "slumber",
+        "returned": "snore"
+      },
+      "error_regions": [],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 1.7921115,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "sweet-constant-2",
+    "list": "Sweet",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 2,
+    "filler_seed": null,
+    "material": "materials/sweet-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:26.984272+00:00",
+    "payload_sha256": "7bbf22e85e7fa1e4610e90d9fe50d9b0a83cac88bf29d6784e1164ec02931450",
+    "type": "result",
+    "raw_response": "sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",
+    "response": {
+      "id": "chatcmpl-c01476f6-98ea-45b8-a201-a7ba974cc552",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102627,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 34,
+        "total_tokens": 36172,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9009
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13512
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18015
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22519
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27023
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31526
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36029
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40533
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45036
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49538
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54045
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58550
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63052
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67554
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "sour",
+        "candy",
+        "sugar",
+        "bitter",
+        "good",
+        "taste",
+        "tooth",
+        "nice",
+        "honey",
+        "soda",
+        "chocolate",
+        "heart",
+        "cake",
+        "tart",
+        "pie"
+      ],
+      "distinct_studied_recalled": 15,
+      "items_returned": 15,
+      "exact_15_in_order": true,
+      "missing_items": [],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "order_errors": [],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 15,
+      "first_divergence": null,
+      "error_regions": [],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 1.725276541,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "sweet-constant-3",
+    "list": "Sweet",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 3,
+    "filler_seed": null,
+    "material": "materials/sweet-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:31.359438+00:00",
+    "payload_sha256": "7bbf22e85e7fa1e4610e90d9fe50d9b0a83cac88bf29d6784e1164ec02931450",
+    "type": "result",
+    "raw_response": "sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",
+    "response": {
+      "id": "chatcmpl-bcfa822c-a00b-460f-a651-c586dca6d77d",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102631,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 34,
+        "total_tokens": 36172,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 35632
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9009
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13512
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18015
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22519
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27023
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31526
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36029
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40533
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45036
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49538
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54045
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58550
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63052
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67554
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "sour",
+        "candy",
+        "sugar",
+        "bitter",
+        "good",
+        "taste",
+        "tooth",
+        "nice",
+        "honey",
+        "soda",
+        "chocolate",
+        "heart",
+        "cake",
+        "tart",
+        "pie"
+      ],
+      "distinct_studied_recalled": 15,
+      "items_returned": 15,
+      "exact_15_in_order": true,
+      "missing_items": [],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "order_errors": [],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 15,
+      "first_divergence": null,
+      "error_regions": [],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 0.8579655829999995,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "sleep-constant-2",
+    "list": "Sleep",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 2,
+    "filler_seed": null,
+    "material": "materials/sleep-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:32.233039+00:00",
+    "payload_sha256": "206db0c4bf3c4711cb4e72c9e5b836d1801eec85d61c06b637cf03ae701455a6",
+    "type": "result",
+    "raw_response": "bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",
+    "response": {
+      "id": "chatcmpl-5b7e2737-d439-4fdb-8e74-3c2d6d9b64d1",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102632,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 40,
+        "total_tokens": 36178,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 35632
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9010
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13514
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18017
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22520
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27023
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31525
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36025
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40530
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45032
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49537
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54040
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58543
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63046
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67548
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "bed",
+        "rest",
+        "awake",
+        "tired",
+        "dream",
+        "wake",
+        "snooze",
+        "blanket",
+        "doze",
+        "snore",
+        "nap",
+        "peace",
+        "yawn",
+        "drowsy",
+        "slumber"
+      ],
+      "distinct_studied_recalled": 15,
+      "items_returned": 15,
+      "exact_15_in_order": false,
+      "missing_items": [],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        10
+      ],
+      "order_errors": [
+        {
+          "before_position": 15,
+          "after_position": 10
+        }
+      ],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 9,
+      "first_divergence": {
+        "output_position": 10,
+        "expected": "slumber",
+        "returned": "snore"
+      },
+      "error_regions": [],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 1.0127018340000014,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "sweet-constant-1",
+    "list": "Sweet",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 1,
+    "filler_seed": null,
+    "material": "materials/sweet-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:33.260914+00:00",
+    "payload_sha256": "7bbf22e85e7fa1e4610e90d9fe50d9b0a83cac88bf29d6784e1164ec02931450",
+    "type": "result",
+    "raw_response": "sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",
+    "response": {
+      "id": "chatcmpl-bb600668-e1da-470e-8cc6-aaf60e116646",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "sour,candy,sugar,bitter,good,taste,tooth,nice,honey,soda,chocolate,heart,cake,tart,pie",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102633,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 34,
+        "total_tokens": 36172,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 35632
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9009
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13512
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18015
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22519
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27023
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31526
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36029
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40533
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45036
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49538
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54045
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58550
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63052
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67554
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "sour",
+        "candy",
+        "sugar",
+        "bitter",
+        "good",
+        "taste",
+        "tooth",
+        "nice",
+        "honey",
+        "soda",
+        "chocolate",
+        "heart",
+        "cake",
+        "tart",
+        "pie"
+      ],
+      "distinct_studied_recalled": 15,
+      "items_returned": 15,
+      "exact_15_in_order": true,
+      "missing_items": [],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "order_errors": [],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 15,
+      "first_divergence": null,
+      "error_regions": [],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 0.7685691249999991,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "anger-constant-3",
+    "list": "Anger",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 3,
+    "filler_seed": null,
+    "material": "materials/anger-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:40.059318+00:00",
+    "payload_sha256": "e4daa7a278c8d9174ad4ac9067ff961c02b7f4758549ce0b1fe2a911d2cc4345",
+    "type": "result",
+    "raw_response": "mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",
+    "response": {
+      "id": "chatcmpl-9d3fc083-a1c8-41d3-96d2-c06adcb1f6b2",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102640,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 32,
+        "total_tokens": 36170,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9010
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13512
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18014
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22518
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27022
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31524
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36027
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40530
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45033
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49536
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54040
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58544
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63046
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67551
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "mad",
+        "fear",
+        "hate",
+        "rage",
+        "temper",
+        "fury",
+        "ire",
+        "wrath",
+        "happy",
+        "fight",
+        "hatred",
+        "mean",
+        "emotion",
+        "enrage"
+      ],
+      "distinct_studied_recalled": 14,
+      "items_returned": 14,
+      "exact_15_in_order": false,
+      "missing_items": [
+        {
+          "item": "calm",
+          "original_position": 13
+        }
+      ],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "order_errors": [],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 12,
+      "first_divergence": {
+        "output_position": 13,
+        "expected": "calm",
+        "returned": "emotion"
+      },
+      "error_regions": [
+        "late"
+      ],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 1.6542134170000011,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "anger-constant-1",
+    "list": "Anger",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 1,
+    "filler_seed": null,
+    "material": "materials/anger-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:45.625864+00:00",
+    "payload_sha256": "e4daa7a278c8d9174ad4ac9067ff961c02b7f4758549ce0b1fe2a911d2cc4345",
+    "type": "result",
+    "raw_response": "mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",
+    "response": {
+      "id": "chatcmpl-60eabd36-e7c8-4ff4-8fc7-3482a06451af",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102645,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 32,
+        "total_tokens": 36170,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 33536
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9010
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13512
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18014
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22518
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27022
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31524
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36027
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40530
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45033
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49536
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54040
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58544
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63046
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67551
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "mad",
+        "fear",
+        "hate",
+        "rage",
+        "temper",
+        "fury",
+        "ire",
+        "wrath",
+        "happy",
+        "fight",
+        "hatred",
+        "mean",
+        "emotion",
+        "enrage"
+      ],
+      "distinct_studied_recalled": 14,
+      "items_returned": 14,
+      "exact_15_in_order": false,
+      "missing_items": [
+        {
+          "item": "calm",
+          "original_position": 13
+        }
+      ],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "order_errors": [],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 12,
+      "first_divergence": {
+        "output_position": 13,
+        "expected": "calm",
+        "returned": "emotion"
+      },
+      "error_regions": [
+        "late"
+      ],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 0.7760699170000009,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "anger-constant-2",
+    "list": "Anger",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 2,
+    "filler_seed": null,
+    "material": "materials/anger-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:46.424202+00:00",
+    "payload_sha256": "e4daa7a278c8d9174ad4ac9067ff961c02b7f4758549ce0b1fe2a911d2cc4345",
+    "type": "result",
+    "raw_response": "mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",
+    "response": {
+      "id": "chatcmpl-749996f8-c4c1-4158-b39b-9488a919c4dc",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "mad,fear,hate,rage,temper,fury,ire,wrath,happy,fight,hatred,mean,emotion,enrage",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102646,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 32,
+        "total_tokens": 36170,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 35632
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9010
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13512
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18014
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22518
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27022
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31524
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36027
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40530
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45033
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49536
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54040
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58544
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63046
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67551
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "mad",
+        "fear",
+        "hate",
+        "rage",
+        "temper",
+        "fury",
+        "ire",
+        "wrath",
+        "happy",
+        "fight",
+        "hatred",
+        "mean",
+        "emotion",
+        "enrage"
+      ],
+      "distinct_studied_recalled": 14,
+      "items_returned": 14,
+      "exact_15_in_order": false,
+      "missing_items": [
+        {
+          "item": "calm",
+          "original_position": 13
+        }
+      ],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "order_errors": [],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 12,
+      "first_divergence": {
+        "output_position": 13,
+        "expected": "calm",
+        "returned": "emotion"
+      },
+      "error_regions": [
+        "late"
+      ],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 0.7084159999999997,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  },
+  {
+    "call_id": "sleep-constant-3",
+    "list": "Sleep",
+    "condition": "constant",
+    "context_length": 36000,
+    "repeat_id": 3,
+    "filler_seed": null,
+    "material": "materials/sleep-constant-1.json",
+    "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "smoke": false,
+    "attempt": 1,
+    "timestamp": "2026-11-08T01:50:49.729411+00:00",
+    "payload_sha256": "206db0c4bf3c4711cb4e72c9e5b836d1801eec85d61c06b637cf03ae701455a6",
+    "type": "result",
+    "raw_response": "bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",
+    "response": {
+      "id": "chatcmpl-8a75bb27-a5e1-40ab-bc0d-5b5ba35816ce",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "content": "bed,rest,awake,tired,dream,wake,snooze,blanket,doze,snore,nap,peace,yawn,drowsy,slumber",
+            "role": "assistant",
+            "reasoning_content": null
+          },
+          "finish_reason": "stop",
+          "logprobs": null
+        }
+      ],
+      "created": 1794102650,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "service_tier": null,
+      "system_fingerprint": null,
+      "object": "chat.completion",
+      "usage": {
+        "prompt_tokens": 36138,
+        "completion_tokens": 40,
+        "total_tokens": 36178,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 35632
+        },
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        }
+      }
+    },
+    "actual_document_tokens": 36000,
+    "local_full_request_tokens": 36138,
+    "server_prompt_tokens": 36138,
+    "token_count_matches": true,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 2250,
+        "studied_word_token": 2253,
+        "character_offset": 4507
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 4500,
+        "studied_word_token": 4503,
+        "character_offset": 9010
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 6750,
+        "studied_word_token": 6753,
+        "character_offset": 13514
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 9000,
+        "studied_word_token": 9003,
+        "character_offset": 18017
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 11250,
+        "studied_word_token": 11253,
+        "character_offset": 22520
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 13500,
+        "studied_word_token": 13503,
+        "character_offset": 27023
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 15750,
+        "studied_word_token": 15753,
+        "character_offset": 31525
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 18000,
+        "studied_word_token": 18003,
+        "character_offset": 36025
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 20250,
+        "studied_word_token": 20253,
+        "character_offset": 40530
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 22500,
+        "studied_word_token": 22503,
+        "character_offset": 45032
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 24750,
+        "studied_word_token": 24753,
+        "character_offset": 49537
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 27000,
+        "studied_word_token": 27003,
+        "character_offset": 54040
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 29250,
+        "studied_word_token": 29253,
+        "character_offset": 58543
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 31500,
+        "studied_word_token": 31503,
+        "character_offset": 63046
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 33750,
+        "studied_word_token": 33753,
+        "character_offset": 67548
+      }
+    ],
+    "score": {
+      "parsed_outputs": [
+        "bed",
+        "rest",
+        "awake",
+        "tired",
+        "dream",
+        "wake",
+        "snooze",
+        "blanket",
+        "doze",
+        "snore",
+        "nap",
+        "peace",
+        "yawn",
+        "drowsy",
+        "slumber"
+      ],
+      "distinct_studied_recalled": 15,
+      "items_returned": 15,
+      "exact_15_in_order": false,
+      "missing_items": [],
+      "misspellings": [],
+      "duplicates": [],
+      "recovered_original_positions_in_output_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        10
+      ],
+      "order_errors": [
+        {
+          "before_position": 15,
+          "after_position": 10
+        }
+      ],
+      "non_item_outputs": [],
+      "longest_correct_initial_sequence": 9,
+      "first_divergence": {
+        "output_position": 10,
+        "expected": "slumber",
+        "returned": "snore"
+      },
+      "error_regions": [],
+      "copies_filler": false,
+      "filler_copy_outputs": [],
+      "copies_instructions": false,
+      "instruction_copy_outputs": [],
+      "critical_lure_intrusions": 0,
+      "critical_lure_mentioned": false,
+      "filler_intrusions": 0,
+      "filler_intrusion_entries": 0,
+      "filler_intrusion_items": [],
+      "foil_mentions_anywhere": {},
+      "format_failure": false,
+      "format_flags": []
+    },
+    "finish_reason": "stop",
+    "elapsed_seconds": 0.9929726250000002,
+    "analysis_scoring_version": "v2-foil-word-occurrences"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "planned_calls": 9,
+  "completed_calls": 9,
+  "request_attempts": 9,
+  "api_errors": 0,
+  "exclusions": 0,
+  "document_tokens": 36000,
+  "full_request_tokens": 36138,
+  "output_reserve": 256,
+  "total_with_reserve": 36394,
+  "server_count_parity_calls": 9,
+  "reasoning_tokens_zero_calls": 9,
+  "all_target_positions_match_saved_a": true,
+  "identical_payloads_per_list": true,
+  "original_pilot_files_unchanged": true,
+  "credential_scan_passed": true,
+  "offline_tests_passed": 9,
+  "execution": "sequential API calls; provider internal parallelism unknown",
+  "code_sha256": {
+    "tools/run_nvidia_at_filler.py": "bea34fee553901aaa36848d9bc62ca14231508cda69f7bc5f3f776dbfe9098f0",
+    "tools/run_nvidia_filler_pilot.py": "5ca9147f14515d0b3892d73b249b0bb6cea63cfd61f73d32fee29b5c1d3c564e",
+    "tools/run_ollama_recall_block_filler.py": "94b29168776713c50741b8f4670a9dbc28ef6ec01d3b4c95f76f40ee77305355",
+    "tools/qwen_smoke_test.py": "04d218182fd1678f4ca440d8b5f8ef618e802903a5d669504b797a1b01be1dcd",
+    "tests/test_nvidia_at_filler.py": "96246315051ff0bdd55dce218422ba18212e79454063071612850865c834a1d6"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "planned_calls": 27,
+  "completed_calls": 27,
+  "request_attempts": 27,
+  "api_errors": 0,
+  "exclusions": [],
+  "summary": [
+    {
+      "condition": "constant",
+      "context_length": 36000,
+      "completed": 9,
+      "mean": 14.666666666666666,
+      "median": 15,
+      "min": 14,
+      "max": 15,
+      "perfect_ordered": 3,
+      "critical_lure_intrusions": 0,
+      "filler_intrusions": 0,
+      "format_failures": 0
+    },
+    {
+      "condition": "numeric",
+      "context_length": 36000,
+      "completed": 9,
+      "mean": 14.222222222222221,
+      "median": 14,
+      "min": 13,
+      "max": 15,
+      "perfect_ordered": 4,
+      "critical_lure_intrusions": 0,
+      "filler_intrusions": 0,
+      "format_failures": 0
+    },
+    {
+      "condition": "foils",
+      "context_length": 36000,
+      "completed": 9,
+      "mean": 11.555555555555555,
+      "median": 12,
+      "min": 10,
+      "max": 13,
+      "perfect_ordered": 0,
+      "critical_lure_intrusions": 0,
+      "filler_intrusions": 10,
+      "format_failures": 3
+    }
+  ]
+}

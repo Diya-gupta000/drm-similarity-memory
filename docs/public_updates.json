@@ -52,5 +52,29 @@
     "project": "asi",
     "date": "2026-11-03",
     "text": "We investigated why our language model listed meaningless filler codes instead of hidden study words when recalling from long documents, using only invented test words, and we reproduced the failure exactly on a second computer, which ruled out the context-window setting and memory limits as causes. The failing documents put a space between every short filler code, and after switching to our intended design of unbroken filler blocks where spaces only mark real words, 7 of 8 recall runs from 4,000 to 32,000 tokens found all 15 words, while present-or-absent recognition questions were answered correctly on roughly 32,000-token documents. At about 64,000 tokens, however, both recall runs failed by copying filler or the prompt text, even though a 32,000-token check under the same memory-saving settings still worked, which suggests a length limit rather than a settings problem. A smaller 1.7-billion-parameter version made more human-like slips on very short documents but answered \"none\" or copied filler on every document of 4,000 tokens or more, and we found no verified free hosted service for testing longer documents. These are preliminary results from one or two runs per condition, so next we plan more repetitions and a discussion of model size and document length before changing our protocol."
+  },
+  {
+    "id": "asi-2026-11-04",
+    "project": "asi",
+    "date": "2026-11-04",
+    "text": "We completed a bounded recall-length diagnostic with invented words, continuous filler blocks, and verified memory-saving runtime settings. Exact recall was mixed but successful on 2 of 3 runs near 32,000 document tokens, while all three runs failed at 36,000, 40,000, and 48,000 tokens, placing the operational transition between about 32,000 and 36,000 tokens. Some failures were near misses, while others answered none or copied filler, and the amount recalled did not change smoothly across lengths; high swap use also made runtimes variable. These twelve runs are a technical diagnostic rather than a precise threshold, and we did not launch the main false-memory experiment or change its approved protocol."
+  },
+  {
+    "id": "asi-2026-11-06",
+    "project": "asi",
+    "date": "2026-11-06",
+    "text": "We completed a focused recall diagnostic at exactly 36,000 document tokens using 10 continuous-filler versions and verified memory-saving runtime settings. None of the 10 versions returned all 15 words in order: the median score was 4 of 15, the range was 0–14, five responses copied filler, and five showed partial recall. Every full request fit without truncation, and a result-file persistence problem was repaired before same-seed technical retries reproduced the scores and saved every raw response. These results show strong filler-version sensitivity at 36,000 tokens, but they remain a technical diagnostic, and we stopped without continuing the length search or launching the full false-memory experiment."
+  },
+  {
+    "id": "asi-2026-11-07",
+    "project": "asi",
+    "date": "2026-11-07",
+    "text": "We completed a 27-call hosted NVIDIA recall pilot using three word lists at exactly 36,000 document tokens, with study words tagged and placed at matching token positions across three filler types. Mean recall was 14.67 of 15 with repeated letters, 14.22 with random digits and 11.56 with repeated unrelated words, and all requests passed the input-length checks without API errors. We found some variation across digit seeds, but identical prompts with unrelated-word filler also varied, so changing filler seeds is not the only source of variation. We preserved every response and corrected a supplementary counter for copied multiword filler; no critical lures appeared, although omissions, reordering, repetition and filler copying occurred. These are preliminary results with provider-managed cache settings that we could not verify, and a matched alphanumeric control would be needed before comparing them directly with our older local-model tests."
+  },
+  {
+    "id": "asi-2026-11-08",
+    "project": "asi",
+    "date": "2026-11-08",
+    "text": "We first completed nine continuous-@ filler calls at 36,000 document tokens, matching the earlier inputs and settings; mean recovery was 14.78 of 15 versus 14.67 with repeated letters, improving Anger, reducing Sleep and leaving Sweet unchanged. We found three perfect ordered responses and no critical-lure intrusions, filler copying, format failures or API errors in that extension, although identical prompts produced two different Sleep responses. We then completed 144 sequential calls across four filler types at 16,000, 32,000, 48,000 and 60,000 document tokens, reused 36 matching saved responses, verified all token counts and positions, and successfully retried three rate-limit responses without losing any trials. We found the clearest length effect with unrelated-word filler, whose mean fell from 13.67 at 16K to 11.44 at 32K and stayed lower at longer tested lengths; digits showed a smaller decline, while repeated letters retained high word counts but had no perfectly ordered responses at 60K. We observed no critical-lure intrusions across the 180 included responses, but filler copying, reordering and variation on identical prompts show why this tagged retrieval pilot cannot by itself establish DRM false-memory mechanisms, and the hosted runtime settings remain unverified."
   }
 ]

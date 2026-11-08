@@ -12,6 +12,7 @@ from collections import Counter
 from difflib import SequenceMatcher
 import hashlib
 import json
+import os
 import random
 import re
 import string
@@ -279,6 +280,14 @@ def completed_cases(path: Path) -> set[str]:
     return cases
 
 
+def append_jsonl(path: Path, record: dict) -> None:
+    """Append durably while tolerating an external replacement of the path."""
+    with path.open("a", encoding="utf-8") as output:
+        output.write(json.dumps(record) + "\n")
+        output.flush()
+        os.fsync(output.fileno())
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--lengths", type=int, nargs="+", default=[4000, 8000, 16000])
@@ -374,13 +383,12 @@ def main() -> int:
                         f"tools/run_ollama_recall_block_filler.py:{case_id}:attempt{attempt}", msgs
                     )
                     swap_before = read_swapusage()
-                    log.write(json.dumps({
+                    append_jsonl(args.out, {
                         **cell, "record_type": "request", "attempt": attempt,
                         "options": options, "messages": msgs,
                         "prompt_log_payload_sha256": prompt_sha256,
                         "swapusage_before_request": swap_before,
-                    }) + "\n")
-                    log.flush()
+                    })
                     t0 = time.time()
                     try:
                         response = requests.post(f"{args.host}/api/chat", timeout=3600, json={
@@ -397,8 +405,7 @@ def main() -> int:
                             "elapsed_seconds": round(time.time() - t0, 1),
                             "swapusage_after_request": read_swapusage(),
                         }
-                        log.write(json.dumps(rec) + "\n")
-                        log.flush()
+                        append_jsonl(args.out, rec)
                         print(f"{case_id}: request error on attempt {attempt}: {error}", flush=True)
                 if resp is None:
                     continue
@@ -414,8 +421,7 @@ def main() -> int:
                     "complete_input_verified_no_truncation": resp.get("prompt_eval_count") == n_in,
                     "swapusage_after_request": read_swapusage(),
                 }
-                log.write(json.dumps(rec) + "\n")
-                log.flush()
+                append_jsonl(args.out, rec)
                 print(f"{cell['case_id']:<16} doc={cell['document_tokens']} prompt={rec['prompt_eval_count']}/{n_in} "
                       f"recalled={rec['studied_recalled']:>2}/15 in_order={rec['exact_15_in_order']} "
                       f"junk={len(rec['non_item_outputs'])} out={rec['eval_count']} {rec['done_reason']} | {raw[:120]!r}",
