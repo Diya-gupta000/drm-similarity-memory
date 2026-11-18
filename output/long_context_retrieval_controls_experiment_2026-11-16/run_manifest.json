@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-17T06:07:55.213545+00:00",
+  "source_directory": "output/long_context_retrieval_controls_2026-11-16",
+  "source_manifest_sha256": "a5142cc1c953fd30e294c10556fe2e347f5a4b8d239bd96d071d8e850a658a62",
+  "runner_path": "tools/run_long_context_retrieval_controls.py",
+  "runner_sha256": "61d4a5e146a9ff5fc4a13b653d5589f8c7713a26bf3ad3e655da159fe5a1d9c8",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "document_lengths": [
+    900000
+  ],
+  "target_offsets": [
+    128000,
+    256000,
+    512000,
+    768000
+  ],
+  "conditions": [
+    "present",
+    "absent"
+  ],
+  "replicates_per_case": 1,
+  "planned_cases": 8,
+  "output_budget_tokens": 256,
+  "retry_policy": {
+    "automatic_retries": 0,
+    "status": "protocol gap; no retry policy was specified, so the runner fails closed with one attempt per case"
+  },
+  "prior_smoke_test": {
+    "case": "768000-present",
+    "included_in_experiment": false,
+    "reason": "compatibility smoke test predates the approved experimental run"
+  },
+  "case_order": [
+    "128000-present-r1",
+    "128000-absent-r1",
+    "256000-present-r1",
+    "256000-absent-r1",
+    "512000-present-r1",
+    "512000-absent-r1",
+    "768000-present-r1",
+    "768000-absent-r1"
+  ]
+}
