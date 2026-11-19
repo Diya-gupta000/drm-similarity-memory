@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "status": "offline stimulus validation complete; no inference request sent",
+  "config_path": "experiments/transformer_needle_stimulus_plan.json",
+  "config_sha256": "18f27583770afbb9af519b284851d23b0d1ea759dc4edc20ce17c65757454005",
+  "generator_path": "tools/prepare_transformer_needle_stimuli.py",
+  "generator_sha256": "997a605213a07c9766fc38fd1f928aa8d228bb7fba2ab4a77cfd439ed4fbe13e",
+  "selected_list_manifest_sha256": "486778c9f8c160394c5866f98ae5f3f804d51c419e86be5e969d0e8450df40dc",
+  "stimulus_manifest_sha256": "02bb52740a93c7f5360c80d82a5cc61e76c0b57550fe0ffcfc08d140ffb10cc9",
+  "selected_lists": 51,
+  "planned_stimuli": 6120,
+  "unique_documents": 1989,
+  "stimuli_per_filler_condition": {
+    "constant_a": 1530,
+    "constant_at": 1530,
+    "foil_words": 1530,
+    "numeric": 1530
+  },
+  "stimuli_per_length_and_condition": {
+    "32000:constant_a": 510,
+    "32000:constant_at": 510,
+    "32000:foil_words": 510,
+    "32000:numeric": 510,
+    "128000:constant_a": 510,
+    "128000:constant_at": 510,
+    "128000:foil_words": 510,
+    "128000:numeric": 510,
+    "512000:constant_a": 510,
+    "512000:constant_at": 510,
+    "512000:foil_words": 510,
+    "512000:numeric": 510
+  },
+  "unique_document_counts": {
+    "constant_a": 153,
+    "numeric": 1530,
+    "constant_at": 153,
+    "foil_words": 153
+  },
+  "realized_filler_character_count_ranges": {
+    "32000:constant_a": {
+      "minimum": 63758,
+      "maximum": 63782,
+      "planned_row_sum_including_repeated_fixed_documents": 32522720
+    },
+    "32000:constant_at": {
+      "minimum": 63728,
+      "maximum": 63752,
+      "planned_row_sum_including_repeated_fixed_documents": 32507420
+    },
+    "32000:foil_words": {
+      "minimum": 223122,
+      "maximum": 223202,
+      "planned_row_sum_including_repeated_fixed_documents": 113813420
+    },
+    "32000:numeric": {
+      "minimum": 31864,
+      "maximum": 31876,
+      "planned_row_sum_including_repeated_fixed_documents": 16253710
+    },
+    "128000:constant_a": {
+      "minimum": 255758,
+      "maximum": 255782,
+      "planned_row_sum_including_repeated_fixed_documents": 130442720
+    },
+    "128000:constant_at": {
+      "minimum": 255728,
+      "maximum": 255752,
+      "planned_row_sum_including_repeated_fixed_documents": 130427420
+    },
+    "128000:foil_words": {
+      "minimum": 895122,
+      "maximum": 895202,
+      "planned_row_sum_including_repeated_fixed_documents": 456533420
+    },
+    "128000:numeric": {
+      "minimum": 127864,
+      "maximum": 127876,
+      "planned_row_sum_including_repeated_fixed_documents": 65213710
+    },
+    "512000:constant_a": {
+      "minimum": 1023758,
+      "maximum": 1023782,
+      "planned_row_sum_including_repeated_fixed_documents": 522122720
+    },
+    "512000:constant_at": {
+      "minimum": 1023728,
+      "maximum": 1023752,
+      "planned_row_sum_including_repeated_fixed_documents": 522107420
+    },
+    "512000:foil_words": {
+      "minimum": 3583122,
+      "maximum": 3583202,
+      "planned_row_sum_including_repeated_fixed_documents": 1827413420
+    },
+    "512000:numeric": {
+      "minimum": 511864,
+      "maximum": 511876,
+      "planned_row_sum_including_repeated_fixed_documents": 261053710
+    }
+  },
+  "checks": {
+    "exact_document_token_count_all_rows": true,
+    "all_15_words_in_appendix_order_all_rows": true,
+    "exact_opening_tag_offsets_all_rows": true,
+    "critical_lure_absent_all_rows": true,
+    "unintended_approved_recognition_foil_absent_all_rows": true,
+    "intentional_choir_edition_control_labeled": true,
+    "full_rendered_input_plus_256_reserve_within_1000000_all_rows": true,
+    "fixed_fillers_reused_across_repeats": true,
+    "numeric_seeds_distinct_from_later_inference_seed": true
+  },
+  "runtime_fit_caveat": "All complete rendered inputs fit offline. The pinned tokenizer metadata says 262144 although the endpoint advertises 1M; prior repository evidence matched 900099 local/provider tokens, but these exact new payloads were not sent and provider acceptance was not rechecked."
+}
