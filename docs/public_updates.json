@@ -10,5 +10,11 @@
     "project": "asi",
     "date": "2026-10-16",
     "text": "We independently reproduced the five-representation human-memory analyses, passed the original 301 tests, and corrected outdated scope and implementation documentation. We retained the documented cross-study stimulus differences, BAS source distinction, closed-set identification limits, and phonological fallback as reporting caveats rather than changing the scientific results. We preserved the audit separately and integrated the existing headline comparison and regeneration pipeline on a dedicated review branch, resolving the release-packaging blocker. All 322 combined tests and source checks passed, 30 artifact comparisons matched exactly with only three provenance-only differences, and protected scientific files remained unchanged. The complete human arm is ready for review and freezing; optional robustness work remains separate, and the validated integration has not been pushed or merged into main."
+  },
+  {
+    "id": "asi-2026-11-19",
+    "project": "asi",
+    "date": "2026-11-19",
+    "text": "We checked the published study words and false-memory rates for 51 lists and verified their frozen unrelated probes. We identified three previously tested lists and selected 12 additional lists spanning all nine combinations of associative strength and false recognition, while holding out two affected by a documented problem in the human study. We froze a 288-trial design at two document lengths, checked for accidental answer cues, and reproduced the trial and scoring checks offline. We recorded a conditional scientific recommendation for NVIDIA as the primary model, with Qwen3 deferred as a possible separate comparison. We still need joint adoption and final technical checks before collecting responses."
   }
 ]
