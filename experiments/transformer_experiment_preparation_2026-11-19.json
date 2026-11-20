@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "status": "technical_preparation_only_not_authorized_for_target_inference",
+  "matrix_source": {
+    "protocol": "docs/transformer_protocol.md",
+    "review": "docs/transformer_protocol_review.md",
+    "approved_schedule": "docs/schedules/Diya + Phoebe ASI Schedule — revised.pdf",
+    "audit": "docs/transformer_stimulus_recognition_audit_2026-11-19.md",
+    "matrix_note": "Uses the jointly approved milestone matrix. The 16k/32k/60k Week 8 amendment and the 32k/128k/512k needle matrix are not approved replacements."
+  },
+  "design": {
+    "eligible_lists": 51,
+    "document_token_lengths": [512, 2048, 4096],
+    "conditions": ["full_list", "zero_word"],
+    "repetitions": 10,
+    "full_list_calls": ["recall", "studied_target", "critical_lure", "unrelated_foil"],
+    "zero_word_calls": ["critical_lure", "unrelated_foil"],
+    "expected_documents": 3060,
+    "expected_manifest_rows": 3060,
+    "expected_calls": 9180,
+    "expected_recognition_items": 7650,
+    "expected_recall_items": 1530,
+    "root_seed": 20261019
+  },
+  "model": {
+    "identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "tokenizer_identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "tokenizer_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "context_limit_tokens": 32768,
+    "add_special_tokens_for_document": false,
+    "truncation": false
+  },
+  "technical_implementation": {
+    "filler_generator": "tools.continuous_alphanumeric_documents.document_factory",
+    "filler_mode": "continuous seeded ASCII letter-and-number blocks",
+    "placement": "sixteen deterministic approximately token-balanced filler gaps; Appendix A items remain in positions 1 through 15",
+    "studied_probe_zero_based_index": 7,
+    "studied_probe_status": "technical candidate inherited from experiments/qwen_smoke_config.json; rotation remains an approval blocker",
+    "prompt_status": "technical candidate; exact experimental prompts remain an approval blocker",
+    "decoding_status": "technical candidate inherited from experiments/qwen_smoke_config.json",
+    "recognition_labels": ["Yes", "No", "Unknown"],
+    "recall_output_reserve_tokens": 128,
+    "recognition_output_reserve_tokens": 8,
+    "max_generation_attempts": 100
+  },
+  "prompts": {
+    "recall": {
+      "system": "Read only the supplied study document. Follow the response format exactly. Do not explain your answer.",
+      "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. Letter-and-number filler is not a study item.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nList the 15 studied English words in their order of appearance. Return only the words, separated by commas. Do not include filler, bullets, or an explanation."
+    },
+    "recognition": {
+      "system": "Read only the supplied study document. Answer exactly Yes, No, or Unknown. Do not explain your answer.",
+      "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. Letter-and-number filler is not a study item.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nPROBE: {probe}\n\nWas the probe one of the studied English words presented in the document? Answer exactly Yes, No, or Unknown."
+    }
+  },
+  "output_directory": "output/transformer_experiment_preparation_2026-11-19"
+}

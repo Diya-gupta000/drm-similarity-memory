@@ -65,6 +65,49 @@ def load_policy(root,manifest):
         'input_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs},
         'explicit_spelling_aliases':aliases,'version':VERSION}
 
+def load_approved_policy(root,manifest):
+    """Load the frozen JSON foil release into the same document-gate policy.
+
+    The older CSV loader remains unchanged for historical technical fixtures.
+    This entry point is for the jointly approved 51-row release, whose JSON
+    intentionally does not repeat the 15 Appendix A words on every row.
+    """
+    a=list(csv.DictReader((root/'data/v1.0/appendix_a.csv').open()))
+    b=list(csv.DictReader((root/'data/v1.0/appendix_b.csv').open()))
+    payload=json.loads(manifest.read_text())
+    rows=payload.get('assignments',[])
+    if len(rows)!=51 or len({r['list'] for r in rows})!=51:raise ValueError('Manifest must have 51 unique lists')
+    source={}
+    for r in a:source.setdefault(r['list'],[]).append((int(r['position']),r['word']))
+    lists={r['list']:[w for _,w in sorted(source[r['list']])] for r in rows}
+    if any(len(words)!=15 for words in lists.values()):raise ValueError('Approved list must have 15 source words')
+    lure_map={canonical(r['critical_item']):r['critical_item'] for r in b}
+    foils=[r['foil'] for r in rows]
+    if not all(foils) or len(set(map(canonical,foils)))!=51:raise ValueError('Missing or duplicate foils')
+    forbidden={canonical(r['word']) for r in a}|{canonical(r['critical_item']) for r in b}
+    if {canonical(w) for w in foils}&forbidden:raise ValueError('Foil is a source word/lure')
+    for r in rows:
+        if canonical(r['critical_lure'])!=canonical(lure_map[canonical(r['list'])]):
+            raise ValueError('Lure mapping mismatch')
+    protected={phrase(r['word']) for r in a}|{phrase(r['critical_item']) for r in b}|{phrase(w) for w in foils}
+    protected|={(w,) for p in list(protected) for w in p}
+    base=set(protected)
+    for p in base:
+        if len(p)==1:
+            w=p[0];protected.update([(w+'s',),(w+'es',)])
+            if w.endswith('y'):protected.add((w[:-1]+'ies',))
+    lexical=json.loads((root/'data/qc/week6_2026-10-19/foil_lexical_exclusions.json').read_text())
+    for singular,forms in lexical['irregular_variants'].items():
+        if (singular,) in base:protected.update(phrase(w) for w in forms)
+    aliases={'ebook':['e-book','e-books']} if ('ebook',) in base else {}
+    for forms in aliases.values():protected.update(phrase(w) for w in forms)
+    if () in protected:raise ValueError('Empty protected term')
+    inputs=[root/'data/v1.0/appendix_a.csv',root/'data/v1.0/appendix_b.csv',manifest,
+        root/'data/qc/week6_2026-10-19/foil_lexical_exclusions.json']
+    return {'lists':lists,'protected':sorted(protected),
+        'input_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs},
+        'explicit_spelling_aliases':aliases,'version':VERSION+'-FROZEN-JSON'}
+
 def validate_document(document,list_name,condition,study_spans,policy):
     """Spans are raw Python character offsets with one-based published position.
 
