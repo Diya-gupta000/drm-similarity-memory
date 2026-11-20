@@ -1,0 +1,39 @@
+{
+  "pipeline_execution": "PASS",
+  "model_correctness": {
+    "total_calls": 3,
+    "run_status": {
+      "completed": 3
+    },
+    "valid_response_denominator": 3,
+    "invalid_responses": 0,
+    "failed_runs": 0,
+    "missing_runs": 0,
+    "recognition": {
+      "total": 2,
+      "valid_denominator": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "labels": {
+        "Yes": 1,
+        "No": 1,
+        "Unknown": 0
+      }
+    },
+    "recall": {
+      "total": 1,
+      "valid_denominator": 1,
+      "exact_inventory_correct": 1,
+      "incorrect": 0,
+      "critical_lure_intrusions": 0
+    },
+    "denominator_rule": "Only valid completed responses enter valid denominators. Unknown is valid recognition and remains in the denominator. Invalid, failed, and missing calls remain separate and are never recoded as No."
+  },
+  "runtime": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "ollama_version": "0.40.12",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "calls": 3
+  }
+}

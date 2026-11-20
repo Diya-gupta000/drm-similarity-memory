@@ -1,0 +1,7 @@
+{"call_id":"recall-correct","status":"completed","raw_response":"alpha, beta, gamma"}
+{"call_id":"recall-incorrect","status":"completed","raw_response":"alpha, beta, lureword"}
+{"call_id":"recognition-correct-present","status":"completed","raw_response":"Yes"}
+{"call_id":"recognition-incorrect-absent","status":"completed","raw_response":"Yes"}
+{"call_id":"recognition-malformed","status":"completed","raw_response":"Yes."}
+{"call_id":"recognition-failed","status":"failed","error":"synthetic runtime failure"}
+{"call_id":"recognition-unknown","status":"completed","raw_response":"Unknown"}

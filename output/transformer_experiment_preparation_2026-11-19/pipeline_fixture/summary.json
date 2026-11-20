@@ -1,0 +1,31 @@
+{
+  "total_calls": 8,
+  "run_status": {
+    "completed": 6,
+    "failed": 1,
+    "missing": 1
+  },
+  "valid_response_denominator": 5,
+  "invalid_responses": 1,
+  "failed_runs": 1,
+  "missing_runs": 1,
+  "recognition": {
+    "total": 6,
+    "valid_denominator": 3,
+    "correct": 1,
+    "incorrect": 2,
+    "labels": {
+      "Yes": 2,
+      "No": 0,
+      "Unknown": 1
+    }
+  },
+  "recall": {
+    "total": 2,
+    "valid_denominator": 2,
+    "exact_inventory_correct": 1,
+    "incorrect": 1,
+    "critical_lure_intrusions": 1
+  },
+  "denominator_rule": "Only valid completed responses enter valid denominators. Unknown is valid recognition and remains in the denominator. Invalid, failed, and missing calls remain separate and are never recoded as No."
+}
