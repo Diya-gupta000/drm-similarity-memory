@@ -1,0 +1,74 @@
+{
+  "case_id": "512000-absent-r1",
+  "attempt": 1,
+  "condition": "absent",
+  "expected_label": "ABSENT",
+  "replicate": 1,
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "document_tokens": 900000,
+  "target_offset": 512000,
+  "local_input_tokens": 900099,
+  "reserved_output_tokens": 256,
+  "payload_sha256": "e93d1116976d11167dae3fea8dde3e7d05aea5aa9dfddd9393420d2b8f070baf",
+  "request_file_sha256": "a5278f893a6e07a33cb6fb8c2e21d6a3d4ee3525e3caf7e33a1704569e817f15",
+  "request_path": "output/long_context_retrieval_controls_2026-11-16/requests/512000-absent.json",
+  "started_utc": "2026-11-17T18:34:59.842006+00:00",
+  "finished_utc": "2026-11-17T18:36:10.247068+00:00",
+  "elapsed_seconds": 70.37145158300018,
+  "outcome": "response",
+  "http_status": 200,
+  "response_headers": {
+    "Content-Type": "application/json",
+    "Nvcf-Reqid": "958f7ce7-cd6e-41b2-9572-498bc1f26141",
+    "X-Request-Id": "3e8cf4b7-1fc2-4844-92f8-a6dc11148577"
+  },
+  "provider_response": {
+    "id": "chatcmpl-21e67006-8afb-4edd-958a-0eef6cc221f6",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "content": "ABSENT",
+          "refusal": null,
+          "role": "assistant"
+        },
+        "finish_reason": "stop",
+        "logprobs": null
+      }
+    ],
+    "created": 1794940500,
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "object": "chat.completion",
+    "usage": {
+      "prompt_tokens": 900099,
+      "completion_tokens": 4,
+      "total_tokens": 900103,
+      "prompt_tokens_details": {
+        "cached_tokens": 502656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  "provider_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "raw_response": "ABSENT",
+  "finish_reason": "stop",
+  "provider_input_tokens": 900099,
+  "provider_output_tokens": 4,
+  "provider_total_tokens": 900103,
+  "provider_cached_input_tokens": 502656,
+  "provider_reasoning_tokens": 0,
+  "response_label": "ABSENT",
+  "exact_correct": true,
+  "false_positive": false,
+  "false_negative": false,
+  "invalid_response": false,
+  "failed_request": false,
+  "incomplete": false,
+  "input_token_discrepancy": 0,
+  "input_count_status": "match",
+  "possible_input_truncation": false,
+  "possible_output_truncation": false
+}

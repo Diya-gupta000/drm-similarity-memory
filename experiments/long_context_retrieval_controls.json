@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "status": "synthetic_local_control_design_no_inference",
+  "selection_basis": "The authoritative Qwen protocol has no long-context control or API endpoint. The NVIDIA Lightning target is an explicit assumption derived from the repository's implemented tagged-retrieval controls and must not be treated as a frozen protocol amendment.",
+  "protocol_target_audit": {
+    "model_identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "model_revision": null,
+    "api_endpoint": null,
+    "tokenizer_identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "experimental_tokenizer_revision": null,
+    "technical_smoke_tokenizer_revision_only": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "official_context_window_tokens": 32768,
+    "official_maximum_output_tokens": 8192,
+    "official_model_card": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+    "long_context_compatibility": "incompatible at every requested position; even the first 128000-token target exceeds the 32768-token full context"
+  },
+  "model": {
+    "identifier": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+    "context_window_tokens": 1000000,
+    "advertised_context": "1M tokens",
+    "maximum_output_tokens": 32768,
+    "output_reserve_tokens": 256,
+    "reasoning_enabled": false
+  },
+  "tokenizer": {
+    "identifier": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+    "directory": "output/nvidia_filler_pilot_2026-11-07/tokenizer",
+    "files": {
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc"
+    },
+    "local_model_max_length_metadata": 262144
+  },
+  "documents": {
+    "position_unit": "decimal tokens",
+    "position_origin": "zero-based document-relative",
+    "target_definition": "index of the first complete-document token overlapping the first character of the target literal",
+    "target_positions": [128000, 256000, 512000, 768000],
+    "total_document_tokens": 900000,
+    "minimum_tokens_after_target_span": 100000,
+    "seed": 20261116,
+    "filler_generator": "python_random_mt19937_digit_stream_v1",
+    "filler_alphabet": "0123456789",
+    "present_literal": "ZXQMARKER314159ZXQ",
+    "absent_literal": "ZXQABSENT314159ZXQ"
+  },
+  "request": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "stream": false,
+    "system_message": "Read only the supplied synthetic control document. Answer exactly PRESENT or ABSENT. Do not explain your answer.",
+    "user_prefix": "A synthetic control document appears between DOCUMENT_START and DOCUMENT_END.\n\nDOCUMENT_START\n",
+    "user_suffix": "\nDOCUMENT_END\n\nDoes the exact marker ZXQMARKER314159ZXQ appear in the document? Answer exactly PRESENT or ABSENT."
+  },
+  "compatibility_evidence": {
+    "checked_date": "2026-11-16",
+    "model_page": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b",
+    "model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard",
+    "api_reference": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-5-lightning-30b-a3b-infer",
+    "pricing_faq": "https://docs.api.nvidia.com/nim/docs/product",
+    "trial_terms": "https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf",
+    "protocol_qwen_model_card": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+    "documented_request_body_byte_limit": null,
+    "live_request_required_for_provider_count_and_payload_acceptance": true
+  },
+  "pricing": {
+    "checked_date": "2026-11-16",
+    "hosted_prototype_endpoint": "free subject to NVIDIA Developer Program and trial limits",
+    "uncached_input_usd_per_million_tokens": 0.0,
+    "uncached_output_usd_per_million_tokens": 0.0,
+    "prompt_cache_supported_and_priced": false,
+    "production_pricing": "not token-priced; NVIDIA documents GPU-based NVIDIA AI Enterprise licensing, so per-request production cost is pending deployment details"
+  }
+}

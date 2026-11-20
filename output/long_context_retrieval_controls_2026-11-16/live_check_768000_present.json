@@ -1,0 +1,52 @@
+{
+  "checked_date": "2026-11-16",
+  "timezone": "America/Los_Angeles",
+  "request_attempts": 1,
+  "request_started_utc": "2026-11-17T04:28:53.735375+00:00",
+  "request_finished_utc": "2026-11-17T04:30:37.210327+00:00",
+  "elapsed_seconds": 103.47422675,
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "model_requested": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "model_reported": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "request_file": "requests/768000-present.json",
+  "request_file_sha256": "185ca20fcf2bb66b1187bb6a1a3f97b51986b814ff9b6fb67d0f14fa9aef72c0",
+  "target_offset": 768000,
+  "condition": "present",
+  "reserved_output_tokens": 256,
+  "request_count": 1,
+  "free_prototype_access": {
+    "available": true,
+    "evidence": "The NVIDIA prototype endpoint accepted the authenticated request with HTTP 200; the API response contained no billing field or token charge."
+  },
+  "api_acceptance": {
+    "accepted": true,
+    "http_status": 200,
+    "finish_reason": "stop",
+    "provider_completion_id": "chatcmpl-d268448b-8867-4e75-9592-51930ba0c571",
+    "nvcf_request_id": "e4d212ed-3cf8-4a98-9e78-273e17995334",
+    "x_request_id": "2afbb5c0-f5e3-4be8-9f1f-ce9ebea2397c"
+  },
+  "retrieval": {
+    "expected_answer": "PRESENT",
+    "raw_answer": "PRESENT",
+    "returned_expected_answer_exactly": true,
+    "returned_marker_literal": false,
+    "accurate": true,
+    "note": "The saved payload requires exactly PRESENT or ABSENT, so retrieval accuracy is exact equality with PRESENT; it does not ask the model to echo the marker literal."
+  },
+  "token_counts": {
+    "local_estimated_input_tokens": 900099,
+    "provider_reported_input_tokens": 900099,
+    "input_token_discrepancy": 0,
+    "provider_reported_output_tokens": 4,
+    "provider_reported_total_tokens": 900103,
+    "provider_reported_cached_input_tokens": 0,
+    "provider_reported_reasoning_tokens": 0,
+    "possible_truncation_flag": false
+  },
+  "original_artifacts": {
+    "modified": false,
+    "report_sha256": "93c0055de08d3cc6e47578fbd740ca57497f9b28aafd94347ab573efd51f509b",
+    "manifest_sha256": "a5142cc1c953fd30e294c10556fe2e347f5a4b8d239bd96d071d8e850a658a62"
+  }
+}

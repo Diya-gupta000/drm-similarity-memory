@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "status": "frozen_stimulus_preparation_no_inference",
+  "experiment": "ASI transformer DRM needle-in-a-haystack stimulus preparation",
+  "document_token_lengths": [
+    32000,
+    128000,
+    512000
+  ],
+  "list_selection": {
+    "rule": "Select every list included in both results/recall_cv/support.csv and results/recognition_cv/support.csv; require the two support tables to agree exactly. Preserve Appendix A positions 1 through 15. Do not use transformer outcomes.",
+    "expected_count": 51,
+    "sampling_seed": null,
+    "sampling_seed_reason": "No sample is drawn because the protocol fixes the complete 51-list eligible intersection."
+  },
+  "repetitions_per_list_length_filler": 10,
+  "filler_conditions": [
+    "constant_a",
+    "numeric",
+    "constant_at",
+    "foil_words"
+  ],
+  "filler_master_seed": 20261118,
+  "numeric_generator": {
+    "name": "sha256_derived_seed_shake256_rejection_digits_v1",
+    "alphabet": "0123456789",
+    "seed_derivation": "first 64 bits, big-endian, of SHA-256('drm-needle-filler-v1|<master_seed>|<list_id>|<repeat_id>')",
+    "gap_stream": "SHAKE-256 over UTF-8 'drm-needle-numeric-v1|<filler_seed>|<gap_index>'; reject bytes 250-255 and map each retained byte to byte mod 10",
+    "pairing": "The same list/repetition seed and gap stream are reused across lengths; a shorter gap is a prefix of the longer stream."
+  },
+  "foil_word_control": {
+    "ordered_words": [
+      "choir",
+      "edition"
+    ],
+    "repeat_unit": "choir edition",
+    "within_block_separator": "one ASCII space between foil words",
+    "restart_rule": "Restart with choir in each of the sixteen filler segments.",
+    "status": "separate filler control retained from the validated NVIDIA tagged-retrieval manifests"
+  },
+  "placement": {
+    "format": "Each studied word is wrapped in <word> and </word> tags.",
+    "distribution": "The 15 words are distributed individually, not inserted as one block, and remain in Appendix A order.",
+    "offset_origin": "zero-based complete-document token index",
+    "target_definition": "token overlapping the first character '<' of the opening <word> tag",
+    "target_rule": "floor(document_tokens * i / 16) for Appendix A position i=1..15",
+    "separator_before_tag": "one ASCII space",
+    "separator_after_tag": "one ASCII space before the following filler segment",
+    "relative_positions": [
+      "1/16",
+      "2/16",
+      "3/16",
+      "4/16",
+      "5/16",
+      "6/16",
+      "7/16",
+      "8/16",
+      "9/16",
+      "10/16",
+      "11/16",
+      "12/16",
+      "13/16",
+      "14/16",
+      "15/16"
+    ]
+  },
+  "model": {
+    "identifier": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "endpoint_reference_only": "https://integrate.api.nvidia.com/v1/chat/completions",
+    "configured_context_limit_tokens": 1000000,
+    "generation_reserve_tokens": 256,
+    "inference_authorized": false
+  },
+  "tokenizer": {
+    "identifier": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+    "directory": "output/nvidia_filler_pilot_2026-11-07/tokenizer",
+    "add_special_tokens_for_document": false,
+    "truncation": false,
+    "padding": false,
+    "chat_template_add_generation_prompt": true,
+    "chat_template_enable_thinking": false,
+    "files": {
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9"
+    }
+  },
+  "request_template": {
+    "system": "Read only the supplied study document. Follow the response format exactly. Do not explain your answer.",
+    "user_prefix": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. Only text inside <word>...</word> tags is a study word. Everything outside those tags is filler.\n\nSTUDY_DOCUMENT_START\n",
+    "user_suffix": "\nSTUDY_DOCUMENT_END\n\nReturn the 15 study words inside the <word>...</word> tags in their order of appearance. Return only the words, separated by commas. Do not include tags, filler, bullets, or an explanation."
+  },
+  "later_inference_seed_reference_only": 20261103,
+  "output_directory": "output/transformer_needle_stimuli_2026-11-18"
+}
