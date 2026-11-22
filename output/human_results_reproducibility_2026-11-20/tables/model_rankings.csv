@@ -1,0 +1,11 @@
+behavior,rank,space,label,rmse
+recall,1,bas,BAS,0.15206835892830997
+recall,2,phonological,Phonological,0.19127031020544544
+recall,3,glove,GloVe,0.19129756735696818
+recall,4,transformer,Bare DistilBERT,0.19274567853131105
+recall,5,lsa,TASA LSA,0.19816610980491522
+recognition,1,transformer,Bare DistilBERT,0.11121749221018901
+recognition,2,bas,BAS,0.11143037644246261
+recognition,3,glove,GloVe,0.11717907158168818
+recognition,4,lsa,TASA LSA,0.1215831185045624
+recognition,5,phonological,Phonological,0.12174296443179204

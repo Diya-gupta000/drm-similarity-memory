@@ -1,0 +1,59 @@
+{
+  "all_fold_reconstructions_within_tolerance": true,
+  "analysis": "primary human-memory five-representation LOOCV reproducibility",
+  "bootstrap": {
+    "conditions_on_completed_predictions": true,
+    "confidence_level": 0.95,
+    "recall_seed": 11001,
+    "recognition_seed": 12001,
+    "refits_calibration": false,
+    "resamples": 10000
+  },
+  "byte_identical_reference_artifacts": 14,
+  "designs": [
+    "docs/recall_cv_design.md",
+    "docs/recognition_cv_design.md"
+  ],
+  "entry_points": [
+    "experiments.human_recall",
+    "experiments.human_recognition",
+    "tools.reproduce_human_results"
+  ],
+  "excluded_lists": [
+    "Army",
+    "Citizen",
+    "City",
+    "Rubber"
+  ],
+  "fold_rows_audited": 510,
+  "folds_per_behavior": 51,
+  "numeric_tolerance": {
+    "atol": 1e-15,
+    "rtol": 0
+  },
+  "outputs": {
+    "figures/human_primary_loocv_with_benchmark.png": "7d1d62ddc1de12ef566e192c995d56283b9afccb1439093f60bce706d64de0ae",
+    "figures/human_primary_loocv_with_benchmark.svg": "935b5befd39cb37eabc5d61d0ae577df08a0dfebfbac254dbd496c040dbf7f4a",
+    "tables/fold_audit.csv": "75ce3ec23ca4d11095d0148a7124974d4e5c4c3642d28041730108428d518d07",
+    "tables/headline_comparison_with_benchmark.csv": "9cef2c886e78d69d4e633a33eed0832bc5df4e02ab03675acd67dc5318ef745b",
+    "tables/model_rankings.csv": "8a5f7ef28906fe9e37daa6584df97c6fc78d7ba0f01da2c0836a5d62515b6488",
+    "tables/model_vs_training_mean.csv": "742bc604fba864588b3985119cf9a1749933791a6870295bacab39025505934a",
+    "tables/reference_comparison.csv": "851b7891dc3aaabb78a703a7f3aa73ef7cb61a9b8c44ef1acaf2a6b309d7f18f"
+  },
+  "reference_artifacts_checked": 14,
+  "reference_results": [
+    "results/recall_cv",
+    "results/recognition_cv"
+  ],
+  "representations": [
+    "bas",
+    "lsa",
+    "glove",
+    "transformer",
+    "phonological"
+  ],
+  "research_plan": "docs/project_plan.md",
+  "specification": "models/SPEC.md",
+  "supported_lists": 51,
+  "training_lists_per_fold": 50
+}
