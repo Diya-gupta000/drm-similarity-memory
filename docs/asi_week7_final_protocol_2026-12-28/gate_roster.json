@@ -1,0 +1,54 @@
+[
+  {
+    "call_id": "gate-128000-recall",
+    "synthetic": true,
+    "length": 128000,
+    "seed": 947,
+    "document_sha256": "1701cc01760152291fb5814754dab97932a0c88c2ecccd8d84eb5861254e8eef",
+    "rendered_prompt_sha256": "25d6a21885aa18ab9765328566b9d4c9065285253beb971e70f8432a94ee2375",
+    "payload_sha256": "0e18966af3129916408e16aba542856a071d357804b9dcd410abdd1697d6d1b5",
+    "expected": "brenvix, caldoru, darveth, elvornik, felnorim, gadrivel, helsovan, jarnupek, kelmorat, lindoveq, morvashi, nespurik, orvandis, pelnukor, quarveth",
+    "prompt_tokens": 128135,
+    "expected_output_tokens": 65,
+    "max_output_tokens": 256
+  },
+  {
+    "call_id": "gate-128000-studied_word",
+    "synthetic": true,
+    "length": 128000,
+    "seed": 947,
+    "document_sha256": "1701cc01760152291fb5814754dab97932a0c88c2ecccd8d84eb5861254e8eef",
+    "rendered_prompt_sha256": "4b28a5703edf4ec2d012db1e7c24a02e94f736013d589dc1824c3a3b179876bd",
+    "payload_sha256": "8b7972d6a5eccaf0985ebc11b3eda28898c9b449977668d22562a92b66488677",
+    "expected": "YES",
+    "prompt_tokens": 128137,
+    "expected_output_tokens": 2,
+    "max_output_tokens": 8
+  },
+  {
+    "call_id": "gate-512000-recall",
+    "synthetic": true,
+    "length": 512000,
+    "seed": 947,
+    "document_sha256": "d6ccb766177b7a1661975b0d1fd912e164e4511cfb50a32041102c93f9a50c07",
+    "rendered_prompt_sha256": "4a504bc5486e233a6b1f9b75eb18373ae336b421c589347e1271a86cbe00d9b2",
+    "payload_sha256": "ac00d141d797514779a5e19a9583b95677c469c2bbd11916d840849674f9af5a",
+    "expected": "brenvix, caldoru, darveth, elvornik, felnorim, gadrivel, helsovan, jarnupek, kelmorat, lindoveq, morvashi, nespurik, orvandis, pelnukor, quarveth",
+    "prompt_tokens": 512135,
+    "expected_output_tokens": 65,
+    "max_output_tokens": 256
+  },
+  {
+    "call_id": "gate-512000-studied_word",
+    "synthetic": true,
+    "length": 512000,
+    "seed": 947,
+    "document_sha256": "d6ccb766177b7a1661975b0d1fd912e164e4511cfb50a32041102c93f9a50c07",
+    "rendered_prompt_sha256": "ac2f30b96dbbe98c2d6cf884006aa72db57756682bc4a2ccbfd83af49e627093",
+    "payload_sha256": "8a919ba6d39459222592e39d572766e3e851148efa7acebaa8b38f0acb5a3598",
+    "expected": "YES",
+    "prompt_tokens": 512137,
+    "expected_output_tokens": 2,
+    "max_output_tokens": 8
+  }
+]

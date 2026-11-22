@@ -16,5 +16,11 @@
     "project": "asi",
     "date": "2026-11-19",
     "text": "We checked the published words and false-memory rates for 51 lists, verified their frozen unrelated probes and selected 12 additional lists spanning all nine combinations of associative strength and false recognition, with two lists held out because of a documented problem in the human study. We froze a 288-trial design at two lengths, removed accidental answer cues, reproduced the document and scoring checks, and recorded a conditional recommendation for NVIDIA as primary while deferring Qwen3. We also rescored 315 archived recall replies and 810 recognition replies and found early order errors even in some complete replies, followed by much lower identity recall with most retained pairs still in order. Recall varied across fillers at the same length, and recognition false alarms were mostly to related probes, with unrelated false alarms appearing with digits at the longest length. We proposed a 36-call structured-filler pilot, collected no new replies, and still need joint adoption and technical checks for the frozen extension."
+  },
+  {
+    "id": "asi-2026-11-22",
+    "project": "asi",
+    "date": "2026-11-22",
+    "text": "We reproduced the human-memory results and prepared updated protocols and abstracts for internal review. We found that backward associative strength led false-recall prediction and was close to DistilBERT on recognition. We checked the planned NVIDIA trials and tested the scoring and analysis with invented replies. We still need to confirm account capacity, complete collection checks and obtain approval before collecting new results."
   }
 ]
