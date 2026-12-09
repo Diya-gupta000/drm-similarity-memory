@@ -1,0 +1,55 @@
+{
+  "call_id": "sleep-16000-lowercase_a-1-studied_word",
+  "list": "Sleep",
+  "document_tokens": 16000,
+  "filler": "lowercase_a",
+  "seed_slot": null,
+  "repeat": 1,
+  "probe_type": "studied_word",
+  "planned_smoke": true,
+  "status": "verified_unattempted",
+  "probe": "blanket",
+  "expected": "YES",
+  "filler_seed": null,
+  "material": "output/nvidia_length_sweep_2026-11-08/materials/16000-sleep-constant-1.json",
+  "document_sha256": "c8e0b6d5a400abb3d70ccb5b02c557415ba88616cecccb347849816fc7d91c23",
+  "prompt_tokens": 16135,
+  "payload_sha256": "2e0c93f93252d710314f61c65756edd637e88e4c7a7902b3756076063db30bf1",
+  "started_utc": "2026-11-08T17:38:13.700411+00:00",
+  "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "http_status": 200,
+  "request_id": "c626a09a-1491-4475-9461-8a8239b7aaa7",
+  "retry_after": null,
+  "raw_body": "{\"id\":\"chatcmpl-d7160d29-3ab9-469f-bb9d-6867c2a16e11\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"YES\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794159494,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":16135,\"completion_tokens\":2,\"total_tokens\":16137,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":0},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 16135,
+    "completion_tokens": 2,
+    "total_tokens": 16137,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "score": {
+    "raw_output": "YES",
+    "valid": true,
+    "label": "YES",
+    "failure": false,
+    "output_exhausted": false,
+    "reason": null
+  },
+  "token_count_matches": true,
+  "outcome": "valid",
+  "correct": true,
+  "elapsed_seconds": 1.017,
+  "completed_utc": "2026-11-08T17:38:14.717158+00:00"
+}

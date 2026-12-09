@@ -1,0 +1,63 @@
+{
+  "study": "Exploratory NVIDIA Nemotron recognition on tagged recall pilot documents",
+  "not_main_experiment": "Separate from the main Qwen3 false-memory experiment",
+  "manifest_sha256": "a204f441a4f610c21508e9aef9a735c581acac6862d0b04a179ea4da63d8525c",
+  "smoke_sha256": {
+    "anger-16000-random_digits-1-critical_lure": "2310a6a4f76723f7efc6ccd1fe156d411cc7cf0aed8748ff80dc3dc70c1e6361",
+    "anger-16000-random_digits-1-studied_word": "7582ca12c713b6f62d0ccfb95cacb2d77f7230da162af3e44ceb63c8b439437d",
+    "anger-16000-random_digits-1-unrelated_foil": "88092cf0efa3fee2242a9a39f17b145b92e9e76e2172d3d6f869b3f4cc4b9fa4",
+    "sleep-16000-lowercase_a-1-critical_lure": "cad232064dd68fc69e70060ba33f12727a40bb112ebe35484ea4bfbabe41c5e4",
+    "sleep-16000-lowercase_a-1-studied_word": "6df9d898b47f8a4cc0685eb6015bd2951e70954d6738662ded31039a9f2628c4",
+    "sleep-16000-lowercase_a-1-unrelated_foil": "b05871c73630c3aa66b15739f8960e057ab12dbcc47dac7504a011231debcd97",
+    "sweet-16000-at_sign-1-critical_lure": "83b790f5c2d62b1e3812d6ca999fb091e42633d1c38886b61f33aad56eeac2c4",
+    "sweet-16000-at_sign-1-studied_word": "d0d183db4ff9fd8d7082c6910cf1d190f67c9db2c3e42ea8ba23f1a8e37d402e",
+    "sweet-16000-at_sign-1-unrelated_foil": "01e13f4540c90825e930f2909f694f0528e8644e3b1512b48107c90f557c1a6e"
+  },
+  "document_checks_sha256": "7322131862f6a58e3b08b24860e92f35efc8d53ba4a5394df5d75488153b96cc",
+  "saved_recall_commit": "044ef889586cafca1e090e1c9dbf3180972ced27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "max_tokens": 8,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "tokenizer": {
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+    "files": {
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9"
+    }
+  },
+  "planned_trials": 405,
+  "expected_labels": {
+    "YES": 135,
+    "NO": 270
+  },
+  "planned_prompt_tokens": 15606720,
+  "pending_prompt_tokens": 15461504,
+  "planned_output_reserve_tokens": 3240,
+  "pending_output_reserve_tokens": 3168,
+  "client_context_cap": 65536,
+  "maximum_prompt_plus_reserve": 60144,
+  "gate_call_id": "sleep-60000-lowercase_a-1-studied_word",
+  "max_in_flight": 3,
+  "minimum_seconds_between_starts": 2.05,
+  "retryable_http": [
+    408,
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "max_attempts_per_trial": 3
+}

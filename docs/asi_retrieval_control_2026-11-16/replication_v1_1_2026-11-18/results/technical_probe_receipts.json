@@ -1,0 +1,24 @@
+[
+  {
+    "trial_id": "tech-128000-p50-s901",
+    "passed": true,
+    "outcome": "CORRECT",
+    "server_input_tokens": 128101,
+    "completion_tokens": 7,
+    "reasoning_tokens": 0,
+    "finish_reason": "stop",
+    "visible_output": "T2H0G2",
+    "exact_visible_label_plus_code": false
+  },
+  {
+    "trial_id": "tech-512000-p50-s901",
+    "passed": true,
+    "outcome": "CORRECT",
+    "server_input_tokens": 512101,
+    "completion_tokens": 7,
+    "reasoning_tokens": 0,
+    "finish_reason": "stop",
+    "visible_output": "T2H0G2",
+    "exact_visible_label_plus_code": false
+  }
+]

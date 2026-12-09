@@ -1,0 +1,34 @@
+{
+  "status": "smoke_passed",
+  "configuration_sha256": "07ee2f8e8c8d391133d77493f06275ee7e1fdc08afde45c8af5019c84e8b8690",
+  "stimuli_sha256": "4b0454a0a1558d6eb6c79b7e036f793b5a9ac33626d45d40b226a680d6046af5",
+  "manifest_sha256": "11e4bacc79daebd24dfec5347f2b7dc7f20862e3d773435a3b698e87b151760b",
+  "reproduced_documents": 27,
+  "unique_document_hashes": 15,
+  "verified_calls": 108,
+  "unique_payload_hashes": 60,
+  "prompt_tokens_by_task": {
+    "recall": [
+      128138
+    ],
+    "recognition": [
+      128135,
+      128136
+    ]
+  },
+  "maximum_prompt_plus_output": 128394,
+  "smoke_receipts": {
+    "sleep-128000-lowercase_a-1-recall": {
+      "path": "attempts/sleep-128000-lowercase_a-1-recall/0001.json",
+      "sha256": "a90a6b88850c49a0d9c1d967a92c158f342d483063c4d5bac20801ccfa7a4820"
+    },
+    "sweet-128000-at_sign-1-studied_word": {
+      "path": "attempts/sweet-128000-at_sign-1-studied_word/0001.json",
+      "sha256": "62945596571e92b3c933b18d4dd25999c4b3026ca01de119d83a862d39eb0250"
+    },
+    "sleep-128000-random_digits-1-studied_word": {
+      "path": "attempts/sleep-128000-random_digits-1-studied_word/0001.json",
+      "sha256": "273a5113995b6b5aacd1229c4dbddc2ee6f444daddfe04f5f5d8204f0ebd0c17"
+    }
+  }
+}

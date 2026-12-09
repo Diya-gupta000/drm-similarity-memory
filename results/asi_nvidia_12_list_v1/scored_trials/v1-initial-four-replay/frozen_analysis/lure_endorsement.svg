@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="310">
+<rect width="450" height="310" fill="white"/>
+<g font-family="sans-serif" font-size="13">
+<text x="55" y="19">Critical-lure endorsement by list</text>
+<path d="M55 45V245H395" fill="none" stroke="black"/>
+<text x="35" y="50">1</text><text x="35" y="245">0</text>
+<text x="55" y="263">0</text><text x="390" y="263">1</text>
+<text x="82" y="283">Published human false recognition</text>
+<text transform="translate(20 225) rotate(-90)">Model lure YES proportion</text>
+<text x="285" y="35" fill="#275b9c">128K</text><text x="345" y="35" fill="#a34732">512K</text>
+<circle cx="167.2" cy="245" r="5" fill="#275b9c" opacity=".7"><title>Lion, 128000</title></circle>
+</g></svg>

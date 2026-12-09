@@ -1,0 +1,64 @@
+{
+  "stimulus_entries": 867,
+  "instruction_comparisons": 3468,
+  "exact_and_casefold_matches": 0,
+  "confirmed_morphological_matches": 0,
+  "manual_false_positive_candidates": [
+    [
+      "Lamp",
+      "studied_13",
+      "bed",
+      "recall",
+      "user",
+      "is",
+      "inflection_candidate"
+    ],
+    [
+      "Lamp",
+      "studied_13",
+      "bed",
+      "recognition",
+      "user",
+      "be",
+      "inflection_candidate"
+    ],
+    [
+      "Lamp",
+      "studied_13",
+      "bed",
+      "recognition",
+      "user",
+      "is",
+      "inflection_candidate"
+    ],
+    [
+      "Sleep",
+      "studied_01",
+      "bed",
+      "recall",
+      "user",
+      "is",
+      "inflection_candidate"
+    ],
+    [
+      "Sleep",
+      "studied_01",
+      "bed",
+      "recognition",
+      "user",
+      "be",
+      "inflection_candidate"
+    ],
+    [
+      "Sleep",
+      "studied_01",
+      "bed",
+      "recognition",
+      "user",
+      "is",
+      "inflection_candidate"
+    ]
+  ],
+  "wordnet_sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+  "status": "pass"
+}

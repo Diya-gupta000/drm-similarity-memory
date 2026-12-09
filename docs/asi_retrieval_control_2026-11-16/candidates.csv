@@ -1,0 +1,13 @@
+candidate_id,label,code,role,seed_block,exact_casefold_hits,exact_nfkc_hits,whole_word_hits,substring_hits,duplicate_hits
+RC-01,M6H2P1,E6F6P4,present,1,0,0,0,0,0
+RC-02,N2U1H7,G2M9F8,absent,1,0,0,0,0,0
+RC-03,Y9O6S9,P2J2I9,present,2,0,0,0,0,0
+RC-04,A0Z6D6,U5N1A8,absent,2,0,0,0,0,0
+RC-05,M5T3O7,K8O7G7,present,3,0,0,0,0,0
+RC-06,R8S1E4,W2T9A4,absent,3,0,0,0,0,0
+RC-07,V6K7D8,T2H0G2,reserve,,0,0,0,0,0
+RC-08,O9W3M2,E4Q6E8,reserve,,0,0,0,0,0
+RC-09,B0N7N7,Y3I2X7,reserve,,0,0,0,0,0
+RC-10,O4N2E0,B8I5K1,reserve,,0,0,0,0,0
+RC-11,M5V9Z0,Z6Q1R5,reserve,,0,0,0,0,0
+RC-12,A9B4G9,C5C5F8,reserve,,0,0,0,0,0

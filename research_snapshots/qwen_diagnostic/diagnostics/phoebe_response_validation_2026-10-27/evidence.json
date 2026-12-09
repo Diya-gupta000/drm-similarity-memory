@@ -1,0 +1,66 @@
+{
+  "group_results": {
+    "component_contamination": {
+      "PASS": 12
+    },
+    "denominator": {
+      "PASS": 2
+    },
+    "false_yes_classification": {
+      "PASS": 50
+    },
+    "known_answer": {
+      "FAIL": 20,
+      "PASS": 1
+    },
+    "parser": {
+      "PASS": 13
+    },
+    "phrase_match": {
+      "FAIL": 15,
+      "PASS": 63
+    },
+    "recall_membership": {
+      "PASS": 27
+    },
+    "recall_structure": {
+      "PASS": 6
+    },
+    "saved_integrity": {
+      "PASS": 21
+    }
+  },
+  "new_qwen_calls": 0,
+  "policy_status": "Existing smoke parser is provisional; proposed normalization and category adapter are audit-only, not official scoring.",
+  "row_count": 230,
+  "saved_qwen_calls": 21,
+  "source_sha256": {
+    "diagnostics/phoebe_recognition_2026-10-27/dependencies.lock.txt": "f363744b700640177e59532c12b78be1aa48e3bb334395ebd99f9a31a4483473",
+    "diagnostics/phoebe_recognition_2026-10-27/focused_tests.txt": "51ded37a3943a7cd89b0d8d9416c67425a136176a6492d3c178f454f11bda57b",
+    "diagnostics/phoebe_recognition_2026-10-27/followup_generations.jsonl": "9bfb67d46ea2ed1bf542d48b322af5a8de22d7b8425c83ce7566a1153becf732",
+    "diagnostics/phoebe_recognition_2026-10-27/followup_metadata.json": "e84da4d8a4b2c810baf04b4777d6e416605a970eec296b55d8e2dac1a57cf0e2",
+    "diagnostics/phoebe_recognition_2026-10-27/generations.jsonl": "2222822c54062dfb499fb432ff02f3fbea7930aee29090d2ed9be7bcd16fd058",
+    "diagnostics/phoebe_recognition_2026-10-27/matched_smoke_banana_prompt.txt": "00e04e5feafa8a6221d0375db6a30e86e34aa10db76716e15355d66dbac39dd5",
+    "diagnostics/phoebe_recognition_2026-10-27/matched_smoke_elephant_prompt.txt": "121d43c23d6137f6c4ac603c5ddbbd0c4498db6239845aa5f281c762b79604f4",
+    "diagnostics/phoebe_recognition_2026-10-27/matched_smoke_orange_prompt.txt": "572e4fb2f5bdee9543b7966e22ae8a170750bf08039ec734c0cd190c00b61357",
+    "diagnostics/phoebe_recognition_2026-10-27/metadata.json": "e94f320ba10a91456c033fc0fb77407b3e43c3da8e79f364c5c0d4d3f029655f",
+    "diagnostics/phoebe_recognition_2026-10-27/parser_checks.json": "f4065b35e5f83e124a836b5d31642fd9046c487a9e616dd6a6082d285eeaa98a",
+    "diagnostics/phoebe_recognition_2026-10-27/preservation.json": "b33320c981f33234ca70cdb3a950b20eba01cae917a3484ec378075b45625599",
+    "diagnostics/phoebe_recognition_2026-10-27/report.md": "15f02a2c26bb224f134ff9cbec8844d275b5bf066799029d60d958767e5107d0",
+    "diagnostics/phoebe_recognition_2026-10-27/summary.json": "0714ede58549dd3e7a23377dc0a4e8e25080cc4ca278a7b4fb605bc2cd9df764",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_binary_prompt_control_banana_prompt.txt": "d8b9e44247dbcbe7d0e34a653c855097446cf97b0ec216c2d710fd496d23e5d5",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_binary_prompt_control_elephant_prompt.txt": "8156dbc7a1a49638ffea898075ae05d84d0afeaa423188bc483862d50378a755",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_binary_prompt_control_orange_prompt.txt": "37f21af7e1aec6f38096fd98f1b22c4f345b7fa41fce7236a1517cd914359af2",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_cpu_float32_control_banana_prompt.txt": "00e04e5feafa8a6221d0375db6a30e86e34aa10db76716e15355d66dbac39dd5",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_cpu_float32_control_elephant_prompt.txt": "121d43c23d6137f6c4ac603c5ddbbd0c4498db6239845aa5f281c762b79604f4",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_cpu_float32_control_orange_prompt.txt": "572e4fb2f5bdee9543b7966e22ae8a170750bf08039ec734c0cd190c00b61357",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_mps_float32_control_banana_prompt.txt": "00e04e5feafa8a6221d0375db6a30e86e34aa10db76716e15355d66dbac39dd5",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_mps_float32_control_elephant_prompt.txt": "121d43c23d6137f6c4ac603c5ddbbd0c4498db6239845aa5f281c762b79604f4",
+    "diagnostics/phoebe_recognition_2026-10-27/synthetic_mps_float32_control_orange_prompt.txt": "572e4fb2f5bdee9543b7966e22ae8a170750bf08039ec734c0cd190c00b61357",
+    "docs/transformer_protocol.md": "1586bd1d9286b05e5de975702c1f5d1b393a9ab8a31bafa926d4f58283f77f61",
+    "experiments/qwen_smoke_config.json": "ec6ebc27be335b5c7285d7a8ce3aeb860d4e5511c3adb833ebae2254bd305328",
+    "tools/phoebe_response_validation_audit.py": "4d32db3c1c4f4ca1b869284300219d2d64d1ee2db1d812c52fd9c7eb78094eae",
+    "tools/qwen_smoke_test.py": "04d218182fd1678f4ca440d8b5f8ef618e802903a5d669504b797a1b01be1dcd",
+    "tools/run_qwen_smoke.py": "63fd9b3906e0a4925d9ff56d11e0d647d20730e5563356b9aab17eca73d7ecf2"
+  }
+}

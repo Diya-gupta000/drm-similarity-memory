@@ -1,0 +1,23 @@
+{
+  "version": "v1.1",
+  "probes": 2,
+  "experimental_payloads": 60,
+  "payload_hashes_matched": 62,
+  "original_document_hashes_verified": 30,
+  "only_request_change": {
+    "max_tokens": [
+      8,
+      16
+    ]
+  },
+  "largest_request_bytes": 512614,
+  "largest_prompt_plus_output": 512117,
+  "input_tokens_first_attempts": 19846262,
+  "local_target_tokens": {
+    "E6F6P4": 6,
+    "P2J2I9": 6,
+    "K8O7G7": 6,
+    "NOT FOUND": 3
+  },
+  "output_reserve_first_attempts": 992
+}

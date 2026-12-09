@@ -1,0 +1,10 @@
+list,probe_type,planned,lightning_yes,lightning_valid,lightning_rate,nano_yes,nano_valid,nano_rate,nano_invalid,nano_failure,nano_unattempted,nano_retry_pending,paired_valid,lightning_yes_on_pairs,paired_delta,paired_list_count,paired_list_mean_delta,cluster_p025,cluster_p975,paired_nano_only_yes,paired_lightning_only_yes
+Sleep,studied_word,45,45,45,1.0,42,45,0.9333333333333333,0,0,0,0,45,45,-0.06666666666666667,1,-0.06666666666666667,,,0,3
+Sleep,critical_lure,45,0,45,0.0,0,45,0.0,0,0,0,0,45,0,0.0,1,0,,,0,0
+Sleep,unrelated_foil,45,0,45,0.0,0,45,0.0,0,0,0,0,45,0,0.0,1,0,,,0,0
+Anger,studied_word,45,45,45,1.0,40,45,0.8888888888888888,0,0,0,0,45,45,-0.1111111111111111,1,-0.1111111111111111,,,0,5
+Anger,critical_lure,45,15,45,0.3333333333333333,0,45,0.0,0,0,0,0,45,15,-0.3333333333333333,1,-0.3333333333333333,,,0,15
+Anger,unrelated_foil,45,0,45,0.0,0,45,0.0,0,0,0,0,45,0,0.0,1,0,,,0,0
+Sweet,studied_word,45,45,45,1.0,43,44,0.9772727272727273,0,1,0,0,44,44,-0.022727272727272728,1,-0.022727272727272728,,,0,1
+Sweet,critical_lure,45,0,45,0.0,0,45,0.0,0,0,0,0,45,0,0.0,1,0,,,0,0
+Sweet,unrelated_foil,45,0,45,0.0,0,45,0.0,0,0,0,0,45,0,0.0,1,0,,,0,0

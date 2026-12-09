@@ -1,0 +1,43 @@
+{
+  "verified_historical_recall": 135,
+  "verified_historical_recognition": 405,
+  "reference_hashes": {
+    "recall_archive_results": "710da373bf6567e385ba57b558c8c1e649245aa2cd0a786b988657862264b327",
+    "recognition_manifest": "a204f441a4f610c21508e9aef9a735c581acac6862d0b04a179ea4da63d8525c",
+    "recognition_scores": "cd942fb5e61c841d7ded67bd6bbdeebbbb12824170c1d879b9970c73ace8a72b"
+  },
+  "new_outcomes": {
+    "recall": {
+      "scored": 27
+    },
+    "recognition": {
+      "valid": 81
+    }
+  },
+  "attempt_outcomes": {
+    "verified_response": 108
+  },
+  "verified_server_models": [
+    "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "server_fingerprints": [
+    null
+  ],
+  "server_tokenizer_revisions": [
+    null
+  ],
+  "server_token_usage": {
+    "recall": {
+      "prompt_tokens": 3459726,
+      "completion_tokens": 853,
+      "total_tokens": 3460579
+    },
+    "recognition": {
+      "prompt_tokens": 10378944,
+      "completion_tokens": 162,
+      "total_tokens": 10379106
+    }
+  },
+  "interpretation": "Descriptive results clustered by three fixed DRM lists. Constant filler repeats reuse one document per cell.",
+  "comparison_scope": "Only the three shared Lightning fillers. Excludes repeated foil-word recall filler and Nano Omni."
+}

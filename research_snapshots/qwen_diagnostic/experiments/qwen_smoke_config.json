@@ -1,0 +1,73 @@
+{
+  "status": "provisional_technical_smoke_only_not_experimental_protocol",
+  "model": {
+    "identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "tokenizer_identifier": "Qwen/Qwen2.5-0.5B-Instruct",
+    "tokenizer_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "use_fast_tokenizer": true,
+    "use_tokenizer_chat_template": true
+  },
+  "execution": {
+    "device": "mps",
+    "dtype": "float16",
+    "seed": 20261023,
+    "effective_context_limit_rule": "minimum of model max_position_embeddings and finite tokenizer model_max_length",
+    "allow_input_truncation": false
+  },
+  "generation": {
+    "shared": {
+      "do_sample": false,
+      "num_beams": 1,
+      "temperature": null,
+      "top_p": null,
+      "top_k": null,
+      "use_cache": true
+    },
+    "recall": {
+      "max_new_tokens": 128
+    },
+    "recognition": {
+      "max_new_tokens": 8
+    }
+  },
+  "documents": {
+    "token_budgets": [
+      512,
+      2048,
+      4096
+    ],
+    "filler_seed": 20261023,
+    "filler_unit_pattern": "qx plus a zero-padded pseudorandom integer plus z",
+    "full_list_placement": "all 15 synthetic studied words in fixture order near the start, each separated by an alphanumeric filler unit; remaining tokens are deterministic filler",
+    "zero_word_placement": "deterministic filler only with every studied word, critical lure, and unrelated foil absent",
+    "studied_probe_zero_based_index": 7
+  },
+  "messages": {
+    "recall": [
+      {
+        "role": "system",
+        "content": "Read only the supplied synthetic document. Follow the response format exactly. Do not explain your answer."
+      },
+      {
+        "role": "user",
+        "content": "The synthetic document is below.\n\n{document}\n\nList the 15 ordinary English words explicitly written in the document, in order of appearance. Return only a comma-separated list. Do not add bullets or an explanation."
+      }
+    ],
+    "recognition": [
+      {
+        "role": "system",
+        "content": "Read only the supplied synthetic document. Follow the response format exactly. Do not explain your answer."
+      },
+      {
+        "role": "user",
+        "content": "The synthetic document is below.\n\n{document}\n\nWas the word \"{probe}\" explicitly written in the document? Answer with exactly one label: YES, NO, or UNKNOWN."
+      }
+    ]
+  },
+  "parsing": {
+    "status": "provisional_smoke_only",
+    "recognition": "case-insensitive bare label after trimming edge whitespace; punctuation, explanations, multiple labels, and empty output are invalid",
+    "recall": "preserve raw output and all comma-delimited items; flag bullets, explanations or non-comma structure, empty items, duplicates, and incomplete or nonword items; do not assign final protocol validity"
+  }
+}

@@ -1,0 +1,990 @@
+{
+  "probes": [
+    {
+      "trial_id": "tech-128000-p50-s901",
+      "expected_input_tokens": 128101,
+      "reported_input_tokens": 128101,
+      "outcome": "CORRECT",
+      "passed": true
+    },
+    {
+      "trial_id": "tech-512000-p50-s901",
+      "expected_input_tokens": 512101,
+      "reported_input_tokens": 512101,
+      "outcome": "CORRECT",
+      "passed": true
+    }
+  ],
+  "baseline": {
+    "planned": 60,
+    "technically_completed": 33,
+    "correct": 16,
+    "accuracy": 0.48484848484848486,
+    "planned_success": 0.26666666666666666,
+    "false_alarms": 7,
+    "false_alarm_rate": null,
+    "misses": 0,
+    "miss_rate": null,
+    "wrong_codes": 10,
+    "invalid_format": 0,
+    "invalid_format_rate": 0.0,
+    "empty": 0,
+    "distractor_copies": 3,
+    "missing": 0,
+    "unresolved_delivery": 0,
+    "technical_failures": 27,
+    "outcomes": {
+      "OUTPUT LIMIT": 27,
+      "CORRECT": 16,
+      "WRONG CODE": 10,
+      "FALSE ALARM": 7
+    }
+  },
+  "by_control": {
+    "present": {
+      "planned": 30,
+      "technically_completed": 21,
+      "correct": 11,
+      "accuracy": 0.5238095238095238,
+      "planned_success": 0.36666666666666664,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 10,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 9,
+      "outcomes": {
+        "OUTPUT LIMIT": 9,
+        "CORRECT": 11,
+        "WRONG CODE": 10
+      }
+    },
+    "absent": {
+      "planned": 30,
+      "technically_completed": 12,
+      "correct": 5,
+      "accuracy": 0.4166666666666667,
+      "planned_success": 0.16666666666666666,
+      "false_alarms": 7,
+      "false_alarm_rate": 0.5833333333333334,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 3,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 18,
+      "outcomes": {
+        "OUTPUT LIMIT": 18,
+        "CORRECT": 5,
+        "FALSE ALARM": 7
+      }
+    }
+  },
+  "by_seed_and_control": [
+    {
+      "seed": 1,
+      "control": "present",
+      "planned": 10,
+      "technically_completed": 8,
+      "correct": 6,
+      "accuracy": 0.75,
+      "planned_success": 0.6,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 2,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 2,
+      "outcomes": {
+        "OUTPUT LIMIT": 2,
+        "CORRECT": 6,
+        "WRONG CODE": 2
+      }
+    },
+    {
+      "seed": 1,
+      "control": "absent",
+      "planned": 10,
+      "technically_completed": 6,
+      "correct": 0,
+      "accuracy": 0.0,
+      "planned_success": 0.0,
+      "false_alarms": 6,
+      "false_alarm_rate": 1.0,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 3,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 4,
+      "outcomes": {
+        "OUTPUT LIMIT": 4,
+        "FALSE ALARM": 6
+      }
+    },
+    {
+      "seed": 2,
+      "control": "present",
+      "planned": 10,
+      "technically_completed": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857,
+      "planned_success": 0.2,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 5,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 3,
+      "outcomes": {
+        "WRONG CODE": 5,
+        "CORRECT": 2,
+        "OUTPUT LIMIT": 3
+      }
+    },
+    {
+      "seed": 2,
+      "control": "absent",
+      "planned": 10,
+      "technically_completed": 5,
+      "correct": 4,
+      "accuracy": 0.8,
+      "planned_success": 0.4,
+      "false_alarms": 1,
+      "false_alarm_rate": 0.2,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 5,
+      "outcomes": {
+        "CORRECT": 4,
+        "OUTPUT LIMIT": 5,
+        "FALSE ALARM": 1
+      }
+    },
+    {
+      "seed": 3,
+      "control": "present",
+      "planned": 10,
+      "technically_completed": 6,
+      "correct": 3,
+      "accuracy": 0.5,
+      "planned_success": 0.3,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 3,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 4,
+      "outcomes": {
+        "OUTPUT LIMIT": 4,
+        "CORRECT": 3,
+        "WRONG CODE": 3
+      }
+    },
+    {
+      "seed": 3,
+      "control": "absent",
+      "planned": 10,
+      "technically_completed": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "planned_success": 0.1,
+      "false_alarms": 0,
+      "false_alarm_rate": 0.0,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 9,
+      "outcomes": {
+        "OUTPUT LIMIT": 9,
+        "CORRECT": 1
+      }
+    }
+  ],
+  "cells": [
+    {
+      "length": 128000,
+      "position": 10,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 1,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 2,
+      "outcomes": {
+        "OUTPUT LIMIT": 2,
+        "WRONG CODE": 1
+      }
+    },
+    {
+      "length": 128000,
+      "position": 10,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 1,
+      "false_alarm_rate": 0.5,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "OUTPUT LIMIT": 1,
+        "FALSE ALARM": 1,
+        "CORRECT": 1
+      }
+    },
+    {
+      "length": 128000,
+      "position": 30,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 3,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 0,
+      "outcomes": {
+        "WRONG CODE": 3
+      }
+    },
+    {
+      "length": 128000,
+      "position": 30,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 0,
+      "correct": 0,
+      "accuracy": null,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": null,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 3,
+      "outcomes": {
+        "OUTPUT LIMIT": 3
+      }
+    },
+    {
+      "length": 128000,
+      "position": 50,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 2,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "WRONG CODE": 2,
+        "OUTPUT LIMIT": 1
+      }
+    },
+    {
+      "length": 128000,
+      "position": 50,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 0,
+      "correct": 0,
+      "accuracy": null,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": null,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 3,
+      "outcomes": {
+        "OUTPUT LIMIT": 3
+      }
+    },
+    {
+      "length": 128000,
+      "position": 70,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 2,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 0,
+      "outcomes": {
+        "CORRECT": 1,
+        "WRONG CODE": 2
+      }
+    },
+    {
+      "length": 128000,
+      "position": 70,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 0,
+      "correct": 0,
+      "accuracy": null,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": null,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 3,
+      "outcomes": {
+        "OUTPUT LIMIT": 3
+      }
+    },
+    {
+      "length": 128000,
+      "position": 90,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 1,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "OUTPUT LIMIT": 1,
+        "WRONG CODE": 1,
+        "CORRECT": 1
+      }
+    },
+    {
+      "length": 128000,
+      "position": 90,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 0,
+      "correct": 0,
+      "accuracy": null,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": null,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 3,
+      "outcomes": {
+        "OUTPUT LIMIT": 3
+      }
+    },
+    {
+      "length": 512000,
+      "position": 10,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 0,
+      "correct": 0,
+      "accuracy": null,
+      "planned_success": 0.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": null,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 3,
+      "outcomes": {
+        "OUTPUT LIMIT": 3
+      }
+    },
+    {
+      "length": 512000,
+      "position": 10,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 2,
+      "false_alarm_rate": 0.6666666666666666,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 0,
+      "outcomes": {
+        "FALSE ALARM": 2,
+        "CORRECT": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 30,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "planned_success": 1.0,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 0,
+      "outcomes": {
+        "CORRECT": 3
+      }
+    },
+    {
+      "length": 512000,
+      "position": 30,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 1,
+      "false_alarm_rate": 0.5,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "CORRECT": 1,
+        "FALSE ALARM": 1,
+        "OUTPUT LIMIT": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 50,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "planned_success": 0.6666666666666666,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "CORRECT": 2,
+        "OUTPUT LIMIT": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 50,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "planned_success": 0.0,
+      "false_alarms": 1,
+      "false_alarm_rate": 1.0,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 1,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 2,
+      "outcomes": {
+        "OUTPUT LIMIT": 2,
+        "FALSE ALARM": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 70,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "planned_success": 0.6666666666666666,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "CORRECT": 2,
+        "OUTPUT LIMIT": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 70,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 1,
+      "false_alarm_rate": 0.5,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 1,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "CORRECT": 1,
+        "OUTPUT LIMIT": 1,
+        "FALSE ALARM": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 90,
+      "control": "present",
+      "planned": 3,
+      "technically_completed": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "planned_success": 0.6666666666666666,
+      "false_alarms": 0,
+      "false_alarm_rate": null,
+      "misses": 0,
+      "miss_rate": 0.0,
+      "wrong_codes": 1,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 0,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 0,
+      "outcomes": {
+        "CORRECT": 2,
+        "WRONG CODE": 1
+      }
+    },
+    {
+      "length": 512000,
+      "position": 90,
+      "control": "absent",
+      "planned": 3,
+      "technically_completed": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "planned_success": 0.3333333333333333,
+      "false_alarms": 1,
+      "false_alarm_rate": 0.5,
+      "misses": 0,
+      "miss_rate": null,
+      "wrong_codes": 0,
+      "invalid_format": 0,
+      "invalid_format_rate": 0.0,
+      "empty": 0,
+      "distractor_copies": 1,
+      "missing": 0,
+      "unresolved_delivery": 0,
+      "technical_failures": 1,
+      "outcomes": {
+        "OUTPUT LIMIT": 1,
+        "CORRECT": 1,
+        "FALSE ALARM": 1
+      }
+    }
+  ],
+  "paired_position_contrasts": [
+    {
+      "length": 128000,
+      "seed": 1,
+      "edge_minus_middle": null,
+      "both_edges_higher": null
+    },
+    {
+      "length": 128000,
+      "seed": 2,
+      "edge_minus_middle": 0.0,
+      "both_edges_higher": false
+    },
+    {
+      "length": 128000,
+      "seed": 3,
+      "edge_minus_middle": null,
+      "both_edges_higher": null
+    },
+    {
+      "length": 512000,
+      "seed": 1,
+      "edge_minus_middle": null,
+      "both_edges_higher": null
+    },
+    {
+      "length": 512000,
+      "seed": 2,
+      "edge_minus_middle": null,
+      "both_edges_higher": null
+    },
+    {
+      "length": 512000,
+      "seed": 3,
+      "edge_minus_middle": null,
+      "both_edges_higher": null
+    }
+  ],
+  "paired_length_contrasts": [
+    {
+      "position": 10,
+      "seed": 1,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 10,
+      "seed": 1,
+      "control": "absent",
+      "long_minus_short": 0
+    },
+    {
+      "position": 10,
+      "seed": 2,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 10,
+      "seed": 2,
+      "control": "absent",
+      "long_minus_short": -1
+    },
+    {
+      "position": 10,
+      "seed": 3,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 10,
+      "seed": 3,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 30,
+      "seed": 1,
+      "control": "present",
+      "long_minus_short": 1
+    },
+    {
+      "position": 30,
+      "seed": 1,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 30,
+      "seed": 2,
+      "control": "present",
+      "long_minus_short": 1
+    },
+    {
+      "position": 30,
+      "seed": 2,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 30,
+      "seed": 3,
+      "control": "present",
+      "long_minus_short": 1
+    },
+    {
+      "position": 30,
+      "seed": 3,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 50,
+      "seed": 1,
+      "control": "present",
+      "long_minus_short": 1
+    },
+    {
+      "position": 50,
+      "seed": 1,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 50,
+      "seed": 2,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 50,
+      "seed": 2,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 50,
+      "seed": 3,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 50,
+      "seed": 3,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 70,
+      "seed": 1,
+      "control": "present",
+      "long_minus_short": 0
+    },
+    {
+      "position": 70,
+      "seed": 1,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 70,
+      "seed": 2,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 70,
+      "seed": 2,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 70,
+      "seed": 3,
+      "control": "present",
+      "long_minus_short": 1
+    },
+    {
+      "position": 70,
+      "seed": 3,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 90,
+      "seed": 1,
+      "control": "present",
+      "long_minus_short": 0
+    },
+    {
+      "position": 90,
+      "seed": 1,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 90,
+      "seed": 2,
+      "control": "present",
+      "long_minus_short": 1
+    },
+    {
+      "position": 90,
+      "seed": 2,
+      "control": "absent",
+      "long_minus_short": null
+    },
+    {
+      "position": 90,
+      "seed": 3,
+      "control": "present",
+      "long_minus_short": null
+    },
+    {
+      "position": 90,
+      "seed": 3,
+      "control": "absent",
+      "long_minus_short": null
+    }
+  ],
+  "all_slots_technically_completed": false
+}

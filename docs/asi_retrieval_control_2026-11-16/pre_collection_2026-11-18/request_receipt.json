@@ -1,0 +1,32 @@
+{
+  "baseline_payloads_verified": 60,
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "frozen_settings": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "max_tokens": 8,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "probes_verified": [
+    {
+      "probe_id": "tech-128000-p50-s901",
+      "document_sha256": "a226f6dfbe5fc13527d9277ec2224e841654d13f632988a6fc366c3713863b5c",
+      "payload_sha256": "83434d44b5c9f9a9906ea3a56b05c034008ea779bb781cd8d8e71e27f2bb3ba9",
+      "rendered_sha256": "3b8a322c631d472933117b0d5ce709d187f41f9d4a631c596fa2abdfa53eaf31",
+      "prompt_tokens": 128101
+    },
+    {
+      "probe_id": "tech-512000-p50-s901",
+      "document_sha256": "83083254d6bd5aa715ddf676b6b66e1278ef459a76c75a2fe00470e0e92c5363",
+      "payload_sha256": "44bdf033cdbe1b14ff5cb86e33ac97e04466f61055230b77fb84a920afa0eff0",
+      "rendered_sha256": "10833333fed0300a4f1f9a219e1c13397f6fd0108ff93764a22ff7784ccd48f1",
+      "prompt_tokens": 512101
+    }
+  ],
+  "network_calls": 0
+}

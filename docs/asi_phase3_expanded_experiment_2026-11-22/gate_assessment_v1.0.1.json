@@ -1,0 +1,44 @@
+{
+  "amendment_sha256": "49d8e00cb4deb507e1f4a98807628291e934967009cf54c05d4001112b0bf70b",
+  "parent": "asi-nvidia-drm-v1.0.0",
+  "historical_gate": "gate-128000-recall",
+  "historical_verdict": "FAILED",
+  "amended_historical_technical_assessment": "PASS",
+  "diagnostics": {
+    "status": "valid",
+    "correct": 11,
+    "lure_trial": false,
+    "lure_mentions": 0,
+    "foil_mentions": 0,
+    "duplicates": 0,
+    "other_wordlike": [
+      "kemorat"
+    ],
+    "exact_in_order": false
+  },
+  "original_journal_sha256": "bd32d22f0bd4f9b317aa6385e7d52278041b827d4b0ca268cb42e58e80d37259",
+  "original_receipt_sha256": "943f4a9843bddd9f03f52b914a2dc3b633263c6455add84d8dfac06d5db4e1e9",
+  "request_sha256": "0e18966af3129916408e16aba542856a071d357804b9dcd410abdd1697d6d1b5",
+  "response_sha256": "de81eada927c076179724c5dca040d58365e3976be7887da1e9c16da9f1fe155",
+  "remaining_slots": [
+    {
+      "call_id": "gate-128000-studied_word",
+      "payload_sha256": "8b7972d6a5eccaf0985ebc11b3eda28898c9b449977668d22562a92b66488677",
+      "prompt_tokens": 128137,
+      "max_output_tokens": 8
+    },
+    {
+      "call_id": "gate-512000-recall",
+      "payload_sha256": "ac00d141d797514779a5e19a9583b95677c469c2bbd11916d840849674f9af5a",
+      "prompt_tokens": 512135,
+      "max_output_tokens": 256
+    },
+    {
+      "call_id": "gate-512000-studied_word",
+      "payload_sha256": "8a919ba6d39459222592e39d572766e3e851148efa7acebaa8b38f0acb5a3598",
+      "prompt_tokens": 512137,
+      "max_output_tokens": 8
+    }
+  ],
+  "live_requests": 0
+}

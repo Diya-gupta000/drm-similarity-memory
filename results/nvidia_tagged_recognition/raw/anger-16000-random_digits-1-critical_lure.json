@@ -1,0 +1,55 @@
+{
+  "call_id": "anger-16000-random_digits-1-critical_lure",
+  "list": "Anger",
+  "document_tokens": 16000,
+  "filler": "random_digits",
+  "seed_slot": 1,
+  "repeat": null,
+  "probe_type": "critical_lure",
+  "planned_smoke": true,
+  "status": "verified_unattempted",
+  "probe": "anger",
+  "expected": "NO",
+  "filler_seed": 1,
+  "material": "output/nvidia_length_sweep_2026-11-08/materials/16000-anger-numeric-1.json",
+  "document_sha256": "b4ba60a020c6fda93737f936a03696eaf0a7b646608a322f47d4db7fe98729e6",
+  "prompt_tokens": 16135,
+  "payload_sha256": "7975e3057c5adfbc6f66bf6e08d87291c89f7a5d7ef9ff44a960503820c1362c",
+  "started_utc": "2026-11-08T17:38:16.873096+00:00",
+  "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "http_status": 200,
+  "request_id": "05bcdea9-7805-498e-ae0e-52d6529a0fe1",
+  "retry_after": null,
+  "raw_body": "{\"id\":\"chatcmpl-7302fee3-5edc-4a7c-9956-63035d5c0979\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"NO\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794159497,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":16135,\"completion_tokens\":2,\"total_tokens\":16137,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":14672},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 16135,
+    "completion_tokens": 2,
+    "total_tokens": 16137,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 14672
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "score": {
+    "raw_output": "NO",
+    "valid": true,
+    "label": "NO",
+    "failure": false,
+    "output_exhausted": false,
+    "reason": null
+  },
+  "token_count_matches": true,
+  "outcome": "valid",
+  "correct": true,
+  "elapsed_seconds": 1.509,
+  "completed_utc": "2026-11-08T17:38:18.382405+00:00"
+}

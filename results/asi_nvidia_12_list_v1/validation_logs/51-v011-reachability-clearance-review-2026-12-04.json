@@ -1,0 +1,16 @@
+{
+  "status": "review_only_not_dispatch_authorization",
+  "stop_status_sha256": "c64b1756fd14807046ae92c09dd6f6ed498060c06ff91fb9969a4dffba8c3cfa",
+  "last_probe_sequence": 11,
+  "probe_sha256": {
+    "network-probe-000006.json": "2f7c879f167e5c22d1ba0e6b1e27e0dff065e2972663a8f15c191159b472450b",
+    "network-probe-000007.json": "badf5c190fb506b11bf08a90a5570dc0a561e8f176b94c5cbf7698c6ffa594bf",
+    "network-probe-000008.json": "51b5b47462bd5f42ea27f2ba9cc2e4d1e966afc81be56b3b1fd3fe341f212e99",
+    "network-probe-000009.json": "7f5968e2864440b5c4061f2851688748dd3dcc729990d14e04fe1a0c0f041fd4",
+    "network-probe-000010.json": "d9061e8425452102da994d63b0a8138c52636d622bf69f4e70c566baa70a0003",
+    "network-probe-000011.json": "0fbc776cc582d3312b19bf132c4be48c2b19be449d248dd16aa82b8d462b0f02"
+  },
+  "unauthenticated_origin_head_http_status": 404,
+  "historical_stop_preserved": true,
+  "reason_pending": "The collector requires separate owner approval for bounded HTTP 429 cooldown to apply reachability_resume. That approval is absent from the current binding."
+}

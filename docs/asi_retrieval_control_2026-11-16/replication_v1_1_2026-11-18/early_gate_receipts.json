@@ -1,0 +1,53 @@
+{
+  "checked_before_remaining_dispatch": true,
+  "results": [
+    {
+      "trial_id": "tech-128000-p50-s901",
+      "http_status": 200,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "prompt_tokens": 128101,
+      "completion_tokens": 7,
+      "reasoning_tokens": 0,
+      "finish_reason": "stop",
+      "visible_output": "T2H0G2",
+      "outcome": "CORRECT",
+      "probe_passed": true
+    },
+    {
+      "trial_id": "tech-512000-p50-s901",
+      "http_status": 200,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "prompt_tokens": 512101,
+      "completion_tokens": 7,
+      "reasoning_tokens": 0,
+      "finish_reason": "stop",
+      "visible_output": "T2H0G2",
+      "outcome": "CORRECT",
+      "probe_passed": true
+    },
+    {
+      "trial_id": "rc-128000-p90-s3-present",
+      "http_status": 200,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "prompt_tokens": 128101,
+      "completion_tokens": 7,
+      "reasoning_tokens": 0,
+      "finish_reason": "stop",
+      "visible_output": "K8O7G7",
+      "outcome": "CORRECT",
+      "probe_passed": null
+    },
+    {
+      "trial_id": "rc-512000-p10-s1-present",
+      "http_status": 200,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "prompt_tokens": 512101,
+      "completion_tokens": 13,
+      "reasoning_tokens": 0,
+      "finish_reason": "stop",
+      "visible_output": "M6H2P1 E6F6P4",
+      "outcome": "INVALID FORMAT",
+      "probe_passed": null
+    }
+  ]
+}

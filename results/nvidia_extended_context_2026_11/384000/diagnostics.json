@@ -1,0 +1,27 @@
+{
+  "attempt_outcomes": {
+    "verified_response": 108,
+    "transient_api_failure": 2
+  },
+  "trial_outcomes": {
+    "scored": 27,
+    "valid": 81
+  },
+  "models": [
+    "nvidia/nemotron-3.5-lightning-30b-a3b"
+  ],
+  "backend_fingerprints": [
+    null
+  ],
+  "server_tokenizer_revisions": [
+    null
+  ],
+  "finish_reasons": {
+    "stop": 108
+  },
+  "usage": {
+    "prompt_tokens": 41486670,
+    "completion_tokens": 830,
+    "total_tokens": 41487500
+  }
+}

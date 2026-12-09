@@ -1,0 +1,45 @@
+{
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "max_tokens": 8,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "local_reference_tokenizer": {
+    "repo": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4",
+    "revision": "16993199e436da4ba75ddc410855f87e0d996ee6",
+    "files": {
+      "tokenizer.json": "e5e7dc84d72e8f248321611c3d6dce23407b135f55f8caf5b26119798d12f85f",
+      "tokenizer_config.json": "37399ab8300757f9f31cd529b30ed9b584ec45b1935fcbbcc4d65b779c30f5b5",
+      "special_tokens_map.json": "e3a4f63da745f02317a45e00e6476c17fc66ac41faf14bb1b0be1f3211b0ca53",
+      "chat_template.jinja": "41428e0c65e312c359df2495ef5284769a9520b15a693deda4c34a1538208faa",
+      "config.json": "59d8f791406c35ca36f44b4558ad2cb8ce8d737470fb2b05ab9d3d26b0f7c311"
+    }
+  },
+  "client_context_cap": 262144,
+  "hosted_catalog_context": "262K",
+  "hosted_model_revision": "Unspecified by NVIDIA catalog. Inspect response metadata.",
+  "planned_calls": 405,
+  "max_in_flight": 3,
+  "minimum_seconds_between_starts": 2.05,
+  "retryable_http": [
+    408,
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "max_attempts_per_trial": 3,
+  "gate_call_id": "sleep-60000-lowercase_a-1-studied_word",
+  "planned_nano_prompt_tokens": 15606720,
+  "max_nano_prompt_with_reserve": 60144,
+  "catalog": "https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "reasoning_docs": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning"
+}

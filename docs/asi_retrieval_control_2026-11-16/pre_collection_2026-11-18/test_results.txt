@@ -1,0 +1,23 @@
+test_abnormal_stop_reasons (test_collector.CollectorTests.test_abnormal_stop_reasons) ... ok
+test_absent_false_alarms (test_collector.CollectorTests.test_absent_false_alarms) ... ok
+test_changed_payload_and_out_of_order_attempt_stop (test_collector.CollectorTests.test_changed_payload_and_out_of_order_attempt_stop) ... ok
+test_empty (test_collector.CollectorTests.test_empty) ... ok
+test_frozen_grid_and_budget (test_collector.CollectorTests.test_frozen_grid_and_budget) ... ok
+test_identical_retry_and_wait_hook (test_collector.CollectorTests.test_identical_retry_and_wait_hook) ... ok
+test_integrity_issues_precede_scoring (test_collector.CollectorTests.test_integrity_issues_precede_scoring) ... ok
+test_late_response_and_duplicate_are_quarantined (test_collector.CollectorTests.test_late_response_and_duplicate_are_quarantined) ... ok
+test_malformed (test_collector.CollectorTests.test_malformed) ... ok
+test_missing_and_denominators (test_collector.CollectorTests.test_missing_and_denominators) ... ok
+test_multiple_successes_keep_first (test_collector.CollectorTests.test_multiple_successes_keep_first) ... ok
+test_not_found_both_conditions (test_collector.CollectorTests.test_not_found_both_conditions) ... ok
+test_output_limit_takes_precedence_over_a_correct_string (test_collector.CollectorTests.test_output_limit_takes_precedence_over_a_correct_string) ... ok
+test_present_code_and_wrong_code (test_collector.CollectorTests.test_present_code_and_wrong_code) ... ok
+test_probe_format_not_accuracy_gate (test_collector.CollectorTests.test_probe_format_not_accuracy_gate) ... ok
+test_response_error_and_auth_failure_do_not_retry (test_collector.CollectorTests.test_response_error_and_auth_failure_do_not_retry) ... ok
+test_schema_and_reasoning_failures (test_collector.CollectorTests.test_schema_and_reasoning_failures) ... ok
+test_transient_attempts_exhaust_one_retry (test_collector.CollectorTests.test_transient_attempts_exhaust_one_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.001s
+
+OK

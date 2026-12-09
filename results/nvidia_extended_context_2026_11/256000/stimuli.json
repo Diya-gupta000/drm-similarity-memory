@@ -1,0 +1,3782 @@
+[
+  {
+    "document_id": "sleep-256000-lowercase_a-1",
+    "document_path": "documents/sleep-256000-lowercase_a-1.txt",
+    "document_sha256": "54fec698454ac51520536ad03ef2debb00ea7e5040e85c9cc9cb7f3c7ab98876",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 1,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64046
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96050
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128053
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160056
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192059
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224061
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256061
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288066
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320068
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352073
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384076
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416079
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448082
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480084
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31985,
+      31985,
+      31983,
+      31983,
+      31983,
+      31983,
+      31979,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31945
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-lowercase_a-2",
+    "document_path": "documents/sleep-256000-lowercase_a-2.txt",
+    "document_sha256": "54fec698454ac51520536ad03ef2debb00ea7e5040e85c9cc9cb7f3c7ab98876",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 2,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64046
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96050
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128053
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160056
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192059
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224061
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256061
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288066
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320068
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352073
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384076
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416079
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448082
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480084
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31985,
+      31985,
+      31983,
+      31983,
+      31983,
+      31983,
+      31979,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31945
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-lowercase_a-3",
+    "document_path": "documents/sleep-256000-lowercase_a-3.txt",
+    "document_sha256": "54fec698454ac51520536ad03ef2debb00ea7e5040e85c9cc9cb7f3c7ab98876",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 3,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64046
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96050
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128053
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160056
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192059
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224061
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256061
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288066
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320068
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352073
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384076
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416079
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448082
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480084
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31985,
+      31985,
+      31983,
+      31983,
+      31983,
+      31983,
+      31979,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31945
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-random_digits-1",
+    "document_path": "documents/sleep-256000-random_digits-1.txt",
+    "document_sha256": "f3e1e98a2634626019f1166bc9a9779f8001a177e909c4b60ff0d328d5159810",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 1,
+    "filler_seed": 1,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48046
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64057
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80068
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96079
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112089
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128099
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144112
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160122
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176135
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192146
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208156
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224167
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240177
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15992,
+      15992,
+      15991,
+      15991,
+      15991,
+      15991,
+      15989,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15972
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-random_digits-2",
+    "document_path": "documents/sleep-256000-random_digits-2.txt",
+    "document_sha256": "529f5ada9170c92042b9df3b56da0343fd06c4dee1c7f9642b509ed8c1375341",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 2,
+    "filler_seed": 2,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48046
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64057
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80068
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96079
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112089
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128099
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144112
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160122
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176135
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192146
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208156
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224167
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240177
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15992,
+      15992,
+      15991,
+      15991,
+      15991,
+      15991,
+      15989,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15972
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-random_digits-3",
+    "document_path": "documents/sleep-256000-random_digits-3.txt",
+    "document_sha256": "f3bc80c494b6a9b37161347c0266e2f53f830c97f8df13b0e6dc2a45d6d37eda",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 3,
+    "filler_seed": 3,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48046
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64057
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80068
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96079
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112089
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128099
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144112
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160122
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176135
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192146
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208156
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224167
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240177
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15992,
+      15992,
+      15991,
+      15991,
+      15991,
+      15991,
+      15989,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15972
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-at_sign-1",
+    "document_path": "documents/sleep-256000-at_sign-1.txt",
+    "document_sha256": "73750017940b3e0bb3d7f20988a011cc4510a58ef483deaf6c292c2acc4a96f8",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 1,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64044
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96047
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128049
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160051
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192053
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224054
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256053
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288057
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320058
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352062
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384064
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416066
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448068
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480069
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31984,
+      31984,
+      31982,
+      31982,
+      31982,
+      31982,
+      31978,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31944
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-at_sign-2",
+    "document_path": "documents/sleep-256000-at_sign-2.txt",
+    "document_sha256": "73750017940b3e0bb3d7f20988a011cc4510a58ef483deaf6c292c2acc4a96f8",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 2,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64044
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96047
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128049
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160051
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192053
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224054
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256053
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288057
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320058
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352062
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384064
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416066
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448068
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480069
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31984,
+      31984,
+      31982,
+      31982,
+      31982,
+      31982,
+      31978,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31944
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "sleep-256000-at_sign-3",
+    "document_path": "documents/sleep-256000-at_sign-3.txt",
+    "document_sha256": "73750017940b3e0bb3d7f20988a011cc4510a58ef483deaf6c292c2acc4a96f8",
+    "document_tokens": 256000,
+    "list": "Sleep",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 3,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "bed",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "rest",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64044
+      },
+      {
+        "word": "awake",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96047
+      },
+      {
+        "word": "tired",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128049
+      },
+      {
+        "word": "dream",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160051
+      },
+      {
+        "word": "wake",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192053
+      },
+      {
+        "word": "snooze",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224054
+      },
+      {
+        "word": "blanket",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256053
+      },
+      {
+        "word": "doze",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288057
+      },
+      {
+        "word": "slumber",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320058
+      },
+      {
+        "word": "snore",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352062
+      },
+      {
+        "word": "nap",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384064
+      },
+      {
+        "word": "peace",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416066
+      },
+      {
+        "word": "yawn",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448068
+      },
+      {
+        "word": "drowsy",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480069
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31984,
+      31984,
+      31982,
+      31982,
+      31982,
+      31982,
+      31978,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31944
+    ],
+    "items": [
+      "bed",
+      "rest",
+      "awake",
+      "tired",
+      "dream",
+      "wake",
+      "snooze",
+      "blanket",
+      "doze",
+      "slumber",
+      "snore",
+      "nap",
+      "peace",
+      "yawn",
+      "drowsy"
+    ],
+    "critical_lure": "sleep",
+    "unrelated_foil": "mayor"
+  },
+  {
+    "document_id": "anger-256000-lowercase_a-1",
+    "document_path": "documents/anger-256000-lowercase_a-1.txt",
+    "document_sha256": "009374d0aa942ecf869a2ff33536c4554a46c6354da7e2aa6ac8a18c04497441",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 1,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64046
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96048
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128050
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160054
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192058
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224060
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256063
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288066
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320069
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352072
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384076
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416080
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448082
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480087
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31947
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-lowercase_a-2",
+    "document_path": "documents/anger-256000-lowercase_a-2.txt",
+    "document_sha256": "009374d0aa942ecf869a2ff33536c4554a46c6354da7e2aa6ac8a18c04497441",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 2,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64046
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96048
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128050
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160054
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192058
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224060
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256063
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288066
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320069
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352072
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384076
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416080
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448082
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480087
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31947
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-lowercase_a-3",
+    "document_path": "documents/anger-256000-lowercase_a-3.txt",
+    "document_sha256": "009374d0aa942ecf869a2ff33536c4554a46c6354da7e2aa6ac8a18c04497441",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 3,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64046
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96048
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128050
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160054
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192058
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224060
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256063
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288066
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320069
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352072
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384076
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416080
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448082
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480087
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31947
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-random_digits-1",
+    "document_path": "documents/anger-256000-random_digits-1.txt",
+    "document_sha256": "f4f2cce9884cf79bb4cd9b8e30fb676938d577a6669dd68ab98d98d9e4fe2866",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 1,
+    "filler_seed": 1,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48045
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64055
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80066
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96078
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112088
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128098
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144109
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160120
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176131
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192143
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208154
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224164
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240177
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15973
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-random_digits-2",
+    "document_path": "documents/anger-256000-random_digits-2.txt",
+    "document_sha256": "64dfc0e30a8f61157301873c7a000005b40c3f3d6372011120d4b0b12dcc12ab",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 2,
+    "filler_seed": 2,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48045
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64055
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80066
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96078
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112088
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128098
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144109
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160120
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176131
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192143
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208154
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224164
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240177
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15973
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-random_digits-3",
+    "document_path": "documents/anger-256000-random_digits-3.txt",
+    "document_sha256": "ea41827ab8ed7a0ce56fe2b8bb99088812fe2ae56de1153ef3372cd1aa8565fc",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 3,
+    "filler_seed": 3,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48045
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64055
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80066
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96078
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112088
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128098
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144109
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160120
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176131
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192143
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208154
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224164
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240177
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15973
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-at_sign-1",
+    "document_path": "documents/anger-256000-at_sign-1.txt",
+    "document_sha256": "a221ca08f2e8d2f2ccd96a026b6cdc071e1d55b5911b5cdef6fc2951919c4c8b",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 1,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64044
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96045
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128046
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160049
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192052
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224053
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256055
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288057
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320059
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352061
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384064
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416067
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448068
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480072
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31946
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-at_sign-2",
+    "document_path": "documents/anger-256000-at_sign-2.txt",
+    "document_sha256": "a221ca08f2e8d2f2ccd96a026b6cdc071e1d55b5911b5cdef6fc2951919c4c8b",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 2,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64044
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96045
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128046
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160049
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192052
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224053
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256055
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288057
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320059
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352061
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384064
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416067
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448068
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480072
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31946
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "anger-256000-at_sign-3",
+    "document_path": "documents/anger-256000-at_sign-3.txt",
+    "document_sha256": "a221ca08f2e8d2f2ccd96a026b6cdc071e1d55b5911b5cdef6fc2951919c4c8b",
+    "document_tokens": 256000,
+    "list": "Anger",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 3,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "mad",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "fear",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64044
+      },
+      {
+        "word": "hate",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96045
+      },
+      {
+        "word": "rage",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128046
+      },
+      {
+        "word": "temper",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160049
+      },
+      {
+        "word": "fury",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192052
+      },
+      {
+        "word": "ire",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224053
+      },
+      {
+        "word": "wrath",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256055
+      },
+      {
+        "word": "happy",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288057
+      },
+      {
+        "word": "fight",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320059
+      },
+      {
+        "word": "hatred",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352061
+      },
+      {
+        "word": "mean",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384064
+      },
+      {
+        "word": "calm",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416067
+      },
+      {
+        "word": "emotion",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448068
+      },
+      {
+        "word": "enrage",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480072
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31946
+    ],
+    "items": [
+      "mad",
+      "fear",
+      "hate",
+      "rage",
+      "temper",
+      "fury",
+      "ire",
+      "wrath",
+      "happy",
+      "fight",
+      "hatred",
+      "mean",
+      "calm",
+      "emotion",
+      "enrage"
+    ],
+    "critical_lure": "anger",
+    "unrelated_foil": "pizza"
+  },
+  {
+    "document_id": "sweet-256000-lowercase_a-1",
+    "document_path": "documents/sweet-256000-lowercase_a-1.txt",
+    "document_sha256": "6e97a259a32765412450499bb7cdf62e3ce6d706375ed066e0df75bc7d1451a6",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 1,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64045
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96048
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128051
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160055
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192059
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224062
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256065
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288069
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320072
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352074
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384081
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416086
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448088
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480090
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31949
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-lowercase_a-2",
+    "document_path": "documents/sweet-256000-lowercase_a-2.txt",
+    "document_sha256": "6e97a259a32765412450499bb7cdf62e3ce6d706375ed066e0df75bc7d1451a6",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 2,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64045
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96048
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128051
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160055
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192059
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224062
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256065
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288069
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320072
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352074
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384081
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416086
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448088
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480090
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31949
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-lowercase_a-3",
+    "document_path": "documents/sweet-256000-lowercase_a-3.txt",
+    "document_sha256": "6e97a259a32765412450499bb7cdf62e3ce6d706375ed066e0df75bc7d1451a6",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "lowercase_a",
+    "condition": "constant",
+    "repeat": 3,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32043
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64045
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96048
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128051
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160055
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192059
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224062
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256065
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288069
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320072
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352074
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384081
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416086
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448088
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480090
+      }
+    ],
+    "gap_character_lengths": [
+      32036,
+      31983,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31983,
+      31985,
+      31983,
+      31983,
+      31949
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-random_digits-1",
+    "document_path": "documents/sweet-256000-random_digits-1.txt",
+    "document_sha256": "265c5615f0dfbef5b0bc1da01ce3bcac254b1fa06207ec4036a3cc9e70d0c793",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 1,
+    "filler_seed": 1,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48046
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64057
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80069
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96080
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112091
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128102
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144113
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160124
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176134
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192149
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208161
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224171
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240181
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15974
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-random_digits-2",
+    "document_path": "documents/sweet-256000-random_digits-2.txt",
+    "document_sha256": "1e346b1f43c59d530b693a63f4957265a02128842dcbc15c4a1fc3314066ad1b",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 2,
+    "filler_seed": 2,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48046
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64057
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80069
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96080
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112091
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128102
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144113
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160124
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176134
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192149
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208161
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224171
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240181
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15974
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-random_digits-3",
+    "document_path": "documents/sweet-256000-random_digits-3.txt",
+    "document_sha256": "4eb57892dd9e6c9a34355de493ad1eeb38601e897e73376565c5110b3f587c32",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "random_digits",
+    "condition": "numeric",
+    "repeat": 3,
+    "filler_seed": 3,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 16025
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 32035
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 48046
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 64057
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 80069
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 96080
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 112091
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 128102
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 144113
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 160124
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 176134
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 192149
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 208161
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 224171
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 240181
+      }
+    ],
+    "gap_character_lengths": [
+      16018,
+      15991,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15991,
+      15992,
+      15991,
+      15991,
+      15974
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-at_sign-1",
+    "document_path": "documents/sweet-256000-at_sign-1.txt",
+    "document_sha256": "c8659052797830005b60420c47234b6e845fb594b0d4f6c47a75fdbc8ea67f7c",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 1,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64043
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96045
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128047
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160050
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192053
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224055
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256057
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288060
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320062
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352063
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384069
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416073
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448074
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480075
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31948
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-at_sign-2",
+    "document_path": "documents/sweet-256000-at_sign-2.txt",
+    "document_sha256": "c8659052797830005b60420c47234b6e845fb594b0d4f6c47a75fdbc8ea67f7c",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 2,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64043
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96045
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128047
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160050
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192053
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224055
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256057
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288060
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320062
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352063
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384069
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416073
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448074
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480075
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31948
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  },
+  {
+    "document_id": "sweet-256000-at_sign-3",
+    "document_path": "documents/sweet-256000-at_sign-3.txt",
+    "document_sha256": "c8659052797830005b60420c47234b6e845fb594b0d4f6c47a75fdbc8ea67f7c",
+    "document_tokens": 256000,
+    "list": "Sweet",
+    "filler": "at_sign",
+    "condition": "at",
+    "repeat": 3,
+    "filler_seed": null,
+    "positions": [
+      {
+        "word": "sour",
+        "opening_tag_token": 16018,
+        "studied_word_token": 16021,
+        "character_offset": 32042
+      },
+      {
+        "word": "candy",
+        "opening_tag_token": 32018,
+        "studied_word_token": 32021,
+        "character_offset": 64043
+      },
+      {
+        "word": "sugar",
+        "opening_tag_token": 48018,
+        "studied_word_token": 48021,
+        "character_offset": 96045
+      },
+      {
+        "word": "bitter",
+        "opening_tag_token": 64018,
+        "studied_word_token": 64021,
+        "character_offset": 128047
+      },
+      {
+        "word": "good",
+        "opening_tag_token": 80018,
+        "studied_word_token": 80021,
+        "character_offset": 160050
+      },
+      {
+        "word": "taste",
+        "opening_tag_token": 96018,
+        "studied_word_token": 96021,
+        "character_offset": 192053
+      },
+      {
+        "word": "tooth",
+        "opening_tag_token": 112018,
+        "studied_word_token": 112021,
+        "character_offset": 224055
+      },
+      {
+        "word": "nice",
+        "opening_tag_token": 128018,
+        "studied_word_token": 128021,
+        "character_offset": 256057
+      },
+      {
+        "word": "honey",
+        "opening_tag_token": 144018,
+        "studied_word_token": 144021,
+        "character_offset": 288060
+      },
+      {
+        "word": "soda",
+        "opening_tag_token": 160018,
+        "studied_word_token": 160021,
+        "character_offset": 320062
+      },
+      {
+        "word": "chocolate",
+        "opening_tag_token": 176018,
+        "studied_word_token": 176021,
+        "character_offset": 352063
+      },
+      {
+        "word": "heart",
+        "opening_tag_token": 192018,
+        "studied_word_token": 192021,
+        "character_offset": 384069
+      },
+      {
+        "word": "cake",
+        "opening_tag_token": 208018,
+        "studied_word_token": 208021,
+        "character_offset": 416073
+      },
+      {
+        "word": "tart",
+        "opening_tag_token": 224018,
+        "studied_word_token": 224021,
+        "character_offset": 448074
+      },
+      {
+        "word": "pie",
+        "opening_tag_token": 240018,
+        "studied_word_token": 240021,
+        "character_offset": 480075
+      }
+    ],
+    "gap_character_lengths": [
+      32035,
+      31982,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31982,
+      31984,
+      31982,
+      31982,
+      31948
+    ],
+    "items": [
+      "sour",
+      "candy",
+      "sugar",
+      "bitter",
+      "good",
+      "taste",
+      "tooth",
+      "nice",
+      "honey",
+      "soda",
+      "chocolate",
+      "heart",
+      "cake",
+      "tart",
+      "pie"
+    ],
+    "critical_lure": "sweet",
+    "unrelated_foil": "naval"
+  }
+]

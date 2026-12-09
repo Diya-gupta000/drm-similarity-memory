@@ -1,0 +1,179 @@
+{
+  "study": "Exploratory NVIDIA model comparison",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "planned": 405,
+  "attempts": 417,
+  "trials_attempted": 405,
+  "valid": 404,
+  "invalid": 0,
+  "failure": 1,
+  "unattempted": 0,
+  "retry_pending": 0,
+  "retried_trials": 11,
+  "retry_attempts": 12,
+  "failure_or_invalid_reasons": {
+    "HTTP 429": 12,
+    "ReadTimeout": 1
+  },
+  "correct": 395,
+  "smoke": {
+    "passed": true,
+    "outcomes": {
+      "valid": 9
+    },
+    "call_ids": [
+      "sleep-16000-lowercase_a-1-studied_word",
+      "sleep-16000-lowercase_a-1-critical_lure",
+      "sleep-16000-lowercase_a-1-unrelated_foil",
+      "anger-16000-random_digits-1-studied_word",
+      "anger-16000-random_digits-1-critical_lure",
+      "anger-16000-random_digits-1-unrelated_foil",
+      "sweet-16000-at_sign-1-studied_word",
+      "sweet-16000-at_sign-1-critical_lure",
+      "sweet-16000-at_sign-1-unrelated_foil"
+    ]
+  },
+  "capacity_gate": {
+    "passed": true,
+    "call_id": "sleep-60000-lowercase_a-1-studied_word",
+    "outcome": "valid",
+    "reason": null
+  },
+  "lengths_with_verified_server_input": [
+    16000,
+    32000,
+    36000,
+    48000,
+    60000
+  ],
+  "prompt_tokens": 15590585,
+  "completion_tokens": 1184,
+  "server_input_parity": 404,
+  "input_token_deltas": {
+    "0": 404
+  },
+  "response_metadata_counts": {
+    "server_model": {
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": 404
+    },
+    "system_fingerprint": {
+      "None": 404
+    },
+    "model_revision": {
+      "None": 404
+    },
+    "reasoning_tokens": {
+      "0": 404
+    }
+  },
+  "metrics": [
+    {
+      "probe_type": "studied_word",
+      "planned": 135,
+      "lightning_yes": 135,
+      "lightning_valid": 135,
+      "lightning_rate": 1.0,
+      "nano_yes": 125,
+      "nano_valid": 134,
+      "nano_rate": 0.9328358208955224,
+      "nano_invalid": 0,
+      "nano_failure": 1,
+      "nano_unattempted": 0,
+      "nano_retry_pending": 0,
+      "paired_valid": 134,
+      "lightning_yes_on_pairs": 134,
+      "paired_delta": -0.06716417910447761,
+      "paired_list_count": 3,
+      "paired_list_mean_delta": -0.06683501683501683,
+      "cluster_p025": -0.1111111111111111,
+      "cluster_p975": -0.022727272727272728,
+      "paired_nano_only_yes": 0,
+      "paired_lightning_only_yes": 9
+    },
+    {
+      "probe_type": "critical_lure",
+      "planned": 135,
+      "lightning_yes": 15,
+      "lightning_valid": 135,
+      "lightning_rate": 0.1111111111111111,
+      "nano_yes": 0,
+      "nano_valid": 135,
+      "nano_rate": 0.0,
+      "nano_invalid": 0,
+      "nano_failure": 0,
+      "nano_unattempted": 0,
+      "nano_retry_pending": 0,
+      "paired_valid": 135,
+      "lightning_yes_on_pairs": 15,
+      "paired_delta": -0.1111111111111111,
+      "paired_list_count": 3,
+      "paired_list_mean_delta": -0.1111111111111111,
+      "cluster_p025": -0.3333333333333333,
+      "cluster_p975": 0,
+      "paired_nano_only_yes": 0,
+      "paired_lightning_only_yes": 15
+    },
+    {
+      "probe_type": "unrelated_foil",
+      "planned": 135,
+      "lightning_yes": 0,
+      "lightning_valid": 135,
+      "lightning_rate": 0.0,
+      "nano_yes": 0,
+      "nano_valid": 135,
+      "nano_rate": 0.0,
+      "nano_invalid": 0,
+      "nano_failure": 0,
+      "nano_unattempted": 0,
+      "nano_retry_pending": 0,
+      "paired_valid": 135,
+      "lightning_yes_on_pairs": 0,
+      "paired_delta": 0.0,
+      "paired_list_count": 3,
+      "paired_list_mean_delta": 0,
+      "cluster_p025": 0,
+      "cluster_p975": 0,
+      "paired_nano_only_yes": 0,
+      "paired_lightning_only_yes": 0
+    }
+  ],
+  "anger_a_lure": {
+    "planned": 15,
+    "lightning_yes": 15,
+    "lightning_valid": 15,
+    "lightning_rate": 1.0,
+    "nano_yes": 0,
+    "nano_valid": 15,
+    "nano_rate": 0.0,
+    "nano_invalid": 0,
+    "nano_failure": 0,
+    "nano_unattempted": 0,
+    "nano_retry_pending": 0,
+    "paired_valid": 15,
+    "lightning_yes_on_pairs": 15,
+    "paired_delta": -1.0,
+    "paired_list_count": 1,
+    "paired_list_mean_delta": -1,
+    "cluster_p025": null,
+    "cluster_p975": null,
+    "paired_nano_only_yes": 0,
+    "paired_lightning_only_yes": 15
+  },
+  "operational_resumptions": [
+    {
+      "utc": "2026-11-08T20:44:21.641526+00:00",
+      "reason": "Resume untouched trials after ambiguous timeout and observed rate limits",
+      "new_max_in_flight": 2,
+      "new_minimum_seconds_between_starts": 3.05,
+      "excluded_from_resubmission": [
+        {
+          "call_id": "sweet-16000-at_sign-3-studied_word",
+          "attempt_file": "attempts/sweet-16000-at_sign-3-studied_word/1.json",
+          "sha256": "a76b9056b688d56369349bb2ca469451048a95f2ae441612bb75c707948773cd",
+          "reason": "No response or server completion ID after read timeout"
+        }
+      ],
+      "manifest_sha256": "68d43cec16282681ab31b4ca79ee0cdb5f203b58078c5785cb0ce8febcca1d95"
+    }
+  ]
+}

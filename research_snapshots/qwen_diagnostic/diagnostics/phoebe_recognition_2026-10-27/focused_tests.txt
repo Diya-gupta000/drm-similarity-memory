@@ -1,0 +1,20 @@
+test_audit_is_fail_closed_and_never_claims_generation_or_capacity (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_audit_is_fail_closed_and_never_claims_generation_or_capacity) ... ok
+test_every_jsonl_record_has_required_machine_readable_fields (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_every_jsonl_record_has_required_machine_readable_fields) ... ok
+test_fresh_request_constructor_has_no_history_argument_or_shared_objects (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_fresh_request_constructor_has_no_history_argument_or_shared_objects) ... ok
+test_recall_flags_bullets_explanations_and_empty_output (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_recall_flags_bullets_explanations_and_empty_output) ... ok
+test_recall_preserves_all_items_including_duplicates_and_empty_items (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_recall_preserves_all_items_including_duplicates_and_empty_items) ... ok
+test_recognition_accepts_only_one_bare_case_insensitive_label (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_recognition_accepts_only_one_bare_case_insensitive_label) ... ok
+test_recognition_keeps_unknown_distinct_from_invalid_and_empty (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_recognition_keeps_unknown_distinct_from_invalid_and_empty) ... ok
+test_recognition_rejects_punctuation_explanation_and_multiple_answers (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_recognition_rejects_punctuation_explanation_and_multiple_answers) ... ok
+test_synthetic_fixtures_have_15_words_and_no_lure_or_foil_leakage (tests.test_qwen_smoke_test.QwenSmokeTestTests.test_synthetic_fixtures_have_15_words_and_no_lure_or_foil_leakage) ... ok
+test_call_plan_has_four_full_and_two_zero_word_fresh_calls (tests.test_run_qwen_smoke.RunQwenSmokeTests.test_call_plan_has_four_full_and_two_zero_word_fresh_calls) ... ok
+test_config_has_exact_saved_prompts_and_separate_output_limits (tests.test_run_qwen_smoke.RunQwenSmokeTests.test_config_has_exact_saved_prompts_and_separate_output_limits) ... ok
+test_config_is_pinned_and_explicitly_provisional (tests.test_run_qwen_smoke.RunQwenSmokeTests.test_config_is_pinned_and_explicitly_provisional) ... ok
+test_finish_information_distinguishes_eos_limit_and_unknown_stop (tests.test_run_qwen_smoke.RunQwenSmokeTests.test_finish_information_distinguishes_eos_limit_and_unknown_stop) ... ok
+test_generation_summary_separates_labels_format_and_limit_hits (tests.test_run_qwen_smoke.RunQwenSmokeTests.test_generation_summary_separates_labels_format_and_limit_hits) ... ok
+test_provenance_path_accepts_relative_cli_paths (tests.test_run_qwen_smoke.RunQwenSmokeTests.test_provenance_path_accepts_relative_cli_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.036s
+
+OK

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-22",
+  "release": "asi-nvidia-drm-v1.0.0",
+  "status": "stopped_first_gate_failed",
+  "input_tokens": 128135,
+  "output_tokens": 50,
+  "target_attempts": 0,
+  "account_terms_verified": false,
+  "gates": [
+    {
+      "call_id": "gate-128000-recall",
+      "status": "failed_exact_recall",
+      "correct": 11,
+      "expected": 15,
+      "request_sha256": "0e18966af3129916408e16aba542856a071d357804b9dcd410abdd1697d6d1b5",
+      "response_sha256": "de81eada927c076179724c5dca040d58365e3976be7887da1e9c16da9f1fe155"
+    },
+    {
+      "call_id": "gate-128000-studied_word",
+      "status": "not_dispatched"
+    },
+    {
+      "call_id": "gate-512000-recall",
+      "status": "not_dispatched"
+    },
+    {
+      "call_id": "gate-512000-studied_word",
+      "status": "not_dispatched"
+    }
+  ]
+}

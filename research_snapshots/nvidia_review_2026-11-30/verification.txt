@@ -1,0 +1,21 @@
+phase3-lightning call_ids 288 hashes 0 documents 72
+nano-lightning call_ids 0 hashes 0 documents 18
+nano-phase3 call_ids 0 hashes 0 documents 0
+Phase 3 shared IDs among completed Lightning 38
+Phase 3 lists ['Car', 'Cold', 'Command', 'Cup', 'Fruit', 'Justice', 'Lion', 'Long', 'Mutton', 'Needle', 'Pen', 'Window']
+Lightning slot 587 flag-16000-s2-critical_lure
+Lightning by length Counter({'64000': 91, '128000': 88, '16000': 87, '32000': 86, '256000': 81, '768000': 77, '512000': 76})
+Lightning by task Counter({'recognition': 438, 'recall': 148})
+Pilot lists shared by Lightning ['Anger', 'Sleep', 'Sweet']
+Pilot lists shared by Phase 3 []
+Nano valid, attempts, failed ID 404 417 {'sweet-16000-at_sign-3-studied_word'}
+Pilot prompts Follow the task exactly. Return only YES or NO. Do not explain your answer. A study document appears between  
+
+PROBE: naval
+
+Does the probe appear as a complete study item in the document?
+Reply YES if it appears. Reply NO if it does not.
+Answer with exactly one label: YES or NO.
+Historical independent scores match
+All 586 Lightning and 404 Nano scores match the independent replay.
+Superseded v0.1.0 shares exactly 1,071 recall payloads with v0.1.1, of which 148 are completed in v0.1.1.

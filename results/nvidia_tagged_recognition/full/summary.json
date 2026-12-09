@@ -1,0 +1,23 @@
+{
+  "planned": 405,
+  "outcomes": {
+    "valid": 405,
+    "invalid": 0,
+    "failure": 0,
+    "unattempted": 0,
+    "retry_pending": 0
+  },
+  "correct_responses": 390,
+  "attempts": 405,
+  "retried_trial_ids": 0,
+  "peak_in_flight": 3,
+  "retry_attempts": 0,
+  "failure_attempt_reasons": {},
+  "invalid_reasons": {},
+  "prompt_tokens": 15606720,
+  "completion_tokens": 810,
+  "gate_prompt_tokens": 60135,
+  "server_token_parity": 405,
+  "varying_cells": {},
+  "complete": true
+}

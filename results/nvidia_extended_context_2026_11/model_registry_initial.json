@@ -1,0 +1,11 @@
+{
+  "endpoint": "https://integrate.api.nvidia.com/v1/models",
+  "status": 200,
+  "model_entry": {
+    "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "object": "model",
+    "created": 735790403,
+    "owned_by": "nvidia"
+  },
+  "quota_headers": {}
+}

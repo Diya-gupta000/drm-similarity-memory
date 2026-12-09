@@ -1,0 +1,20 @@
+{
+  "status": "dispatched_response_unverified",
+  "recovery_policy_status": "proposed_pending_approval",
+  "trial_id": "black-256000-s2-recall",
+  "original_attempt_id": "black-256000-s2-recall.1",
+  "dispatch_index": 36,
+  "dispatch_timestamp_unix": 1795463709.676181,
+  "request_sha256": "1bde5c96d93acd50927391d558ade6bc7fe0d494946fff4476fbbd558fd5b28a",
+  "journal_sha256": "60a0adeaa08949875ba38b021a0353b7c2c5bc6e62725374cbb4f767d3abc0a7",
+  "provider_request_id": null,
+  "original_usage": null,
+  "original_failure": "recall_metadata_missing_before_response_archival",
+  "provider_processing_and_charges": "possible_unverified",
+  "proposed_replacement_attempt_id": "black-256000-s2-recall.2",
+  "replacement_dispatches": 0,
+  "proposed_replacement_max_attempts": 1,
+  "proposed_retry_allowance_consumed": 1,
+  "verified_trials": 35,
+  "undispatched_trials": 4248
+}

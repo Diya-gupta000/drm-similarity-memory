@@ -1,0 +1,7 @@
+model,probe_type,expected,yes,no,n
+lightning,studied_word,YES,134,0,134
+lightning,critical_lure,NO,15,120,135
+lightning,unrelated_foil,NO,0,135,135
+nano,studied_word,YES,125,9,134
+nano,critical_lure,NO,0,135,135
+nano,unrelated_foil,NO,0,135,135

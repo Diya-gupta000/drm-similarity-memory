@@ -1,0 +1,27 @@
+{
+  "status": "approval_required",
+  "original_attempt": "river-256000-s3-studied_word.1",
+  "original_provider_outcome": "unknown",
+  "replacement_attempt": "river-256000-s3-studied_word.2",
+  "payload_sha256": "82ede173db378976947481a8c33f85e13b662217dd353a99e1136590260d1c00",
+  "original_artifact_sha256": {
+    "request": "82ede173db378976947481a8c33f85e13b662217dd353a99e1136590260d1c00",
+    "start.json": "5f30809cebd85f52b7908d739b493f34c18e715e3e5dd8122d0b84ed3c3f208b",
+    "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transport.json": "158515e086753742c53d21ef00f2ea692a98827ad5e205ac0292ef2c8d3e7c70",
+    "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+  },
+  "slot_903_reservation": {
+    "attempts": 1,
+    "input": 256137,
+    "output": 8
+  },
+  "automatic_proposal": {
+    "attempts": 2,
+    "input": 1537000,
+    "output": 512,
+    "failure_limit": 3,
+    "max_backoff_seconds": 120
+  },
+  "authorization_statement": "I authorize one byte-identical replacement for slot 903 and accept that NVIDIA may have processed and may bill the original. Separately, I authorize up to two future automatic replacements, at most one per slot, with aggregate reservations capped at 1,537,000 input and 512 output tokens, within the unchanged shared account ceilings. I accept potential duplicate provider processing and billing for ambiguous connections or eligible HTTP 5xx errors. Stop after three recoverable-class failures in the overnight extension or a 120-second backoff requirement is exceeded."
+}

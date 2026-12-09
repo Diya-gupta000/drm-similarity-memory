@@ -1,0 +1,11 @@
+{
+  "repo": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-NVFP4",
+  "revision": "16993199e436da4ba75ddc410855f87e0d996ee6",
+  "files": {
+    "tokenizer.json": "e5e7dc84d72e8f248321611c3d6dce23407b135f55f8caf5b26119798d12f85f",
+    "tokenizer_config.json": "37399ab8300757f9f31cd529b30ed9b584ec45b1935fcbbcc4d65b779c30f5b5",
+    "special_tokens_map.json": "e3a4f63da745f02317a45e00e6476c17fc66ac41faf14bb1b0be1f3211b0ca53",
+    "chat_template.jinja": "41428e0c65e312c359df2495ef5284769a9520b15a693deda4c34a1538208faa",
+    "config.json": "59d8f791406c35ca36f44b4558ad2cb8ce8d737470fb2b05ab9d3d26b0f7c311"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-08T20:44:21.641526+00:00",
+  "reason": "Resume untouched trials after ambiguous timeout and observed rate limits",
+  "new_max_in_flight": 2,
+  "new_minimum_seconds_between_starts": 3.05,
+  "excluded_from_resubmission": [
+    {
+      "call_id": "sweet-16000-at_sign-3-studied_word",
+      "attempt_file": "attempts/sweet-16000-at_sign-3-studied_word/1.json",
+      "sha256": "a76b9056b688d56369349bb2ca469451048a95f2ae441612bb75c707948773cd",
+      "reason": "No response or server completion ID after read timeout"
+    }
+  ],
+  "manifest_sha256": "68d43cec16282681ab31b4ca79ee0cdb5f203b58078c5785cb0ce8febcca1d95"
+}

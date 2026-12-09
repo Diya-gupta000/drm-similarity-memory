@@ -1,0 +1,62 @@
+{
+  "reference_commit": "044ef889586cafca1e090e1c9dbf3180972ced27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "tokenizer": {
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+    "files": {
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9"
+    }
+  },
+  "recall_decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "max_tokens": 256,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "recognition_decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 20261103,
+    "max_tokens": 8,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "recognition_prompt": {
+    "protocol": "docs/qwen3_candidate_2026-11-07/protocol.md",
+    "scorer": "data/qc/week8_qwen3_preparation_2026-10-31/scoring.py",
+    "labels": [
+      "YES",
+      "NO"
+    ],
+    "output_reserve_tokens": 8,
+    "system": "Follow the task exactly. Return only YES or NO. Do not explain your answer.",
+    "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. English study items may be embedded as complete items in alphanumeric filler. The filler is not part of any study item.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nPROBE: {probe}\n\nDoes the probe appear as a complete study item in the document?\nReply YES if it appears. Reply NO if it does not.\nAnswer with exactly one label: YES or NO.",
+    "protocol_sha256": "7c10823711f2f81231b1a4cfe224eb127c2fc6f59ac2c0ccdcdd55faaf9626ff",
+    "scorer_sha256": "1e5b427480852e471cd54c2350aa1ab7899345de5df08b107bfcc1e351ebcc7a"
+  },
+  "historical_client_cap": 262144,
+  "candidate_local_cap": 1000000,
+  "hosted_capacity": "Pending registry and smoke",
+  "published_model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard",
+  "position_rule": "Scale each saved studied_word_token by new_length/36000 and floor to integer. Opening tag = scaled word position minus its original within-tag offset. All filler variants share those absolute targets. Rounding error is less than one model token.",
+  "numeric_seed_rule": "Python random.Random(seed), seeds 1/2/3. For each of 16 gaps, draw exactly 72,000 choices from '0123456789' in gap order, even if only a prefix is used. Fixed draw stride matches original 36K algorithm; each seed/gap stream is identical across lengths and lists, with only prefix length changed. Model decoding seed stays 20261103.",
+  "repeats": "Three call slots per cell. Constant fillers reuse identical bytes across repeats.",
+  "document_only_tokens": 512000,
+  "technical_smoke_ids": [
+    "sleep-512000-lowercase_a-1-recall",
+    "sweet-512000-at_sign-1-studied_word",
+    "sleep-512000-random_digits-1-studied_word"
+  ],
+  "technical_smoke_rule": "Validate server model, full input-token parity and API response schema without using lure outcomes."
+}

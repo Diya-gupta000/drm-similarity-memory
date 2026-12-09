@@ -1,0 +1,49 @@
+{
+  "document_id": "anger-128000-lowercase_a-3",
+  "document_path": "documents/anger-128000-lowercase_a-3.txt",
+  "document_sha256": "5fcd0450bca6023d1044604323bd7e3a6d2f5e18302313c82f9eb6c73d21a466",
+  "document_tokens": 128000,
+  "list": "Anger",
+  "filler": "lowercase_a",
+  "condition": "constant",
+  "repeat": 3,
+  "filler_seed": null,
+  "call_id": "anger-128000-lowercase_a-3-recall",
+  "task": "recall",
+  "probe_type": null,
+  "probe": null,
+  "expected": null,
+  "prompt_tokens": 128138,
+  "output_reserve": 256,
+  "payload_sha256": "3eb0c19be8ed98aaccfdf4ceed8755a406e443748bceacebfdd6bfe6ef3ba2f6",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "attempt": 1,
+  "started_utc": "2026-11-10T02:03:30.630649+00:00",
+  "http_status": 200,
+  "raw_body": "{\"id\":\"chatcmpl-154b6793-2d1d-4ca4-865c-f4f65599cf1f\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"mad,fear,hate,rage,temper,fury,wrath,happy,mean,emotion,enrage,calm\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794276211,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":128138,\"completion_tokens\":28,\"total_tokens\":128166,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":127856},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "request_id": "83f5aef8-33c6-4835-9c1f-a4db3b751e2f",
+  "retry_after": null,
+  "outcome": "verified_response",
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 128138,
+    "completion_tokens": 28,
+    "total_tokens": 128166,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 127856
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "system_fingerprint": null,
+  "server_tokenizer_revision": null,
+  "reasoning_returned": false,
+  "elapsed_seconds": 1.06
+}

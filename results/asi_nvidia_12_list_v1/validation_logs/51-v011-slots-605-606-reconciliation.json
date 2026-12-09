@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "valid_trials": 604,
+  "remaining_trials": 3680,
+  "collector_unresolved": 2,
+  "attempts": [
+    {
+      "slot": 605,
+      "attempt": "whistle-512000-s1-studied_word.1",
+      "started_unix": 1796244274.195471,
+      "ended_unix": 1796247004.937748,
+      "transport_error": "connection",
+      "transmission_stage": "unknown",
+      "provider_outcome": "unknown",
+      "provider_request_id": null,
+      "verified_response_recovered": false,
+      "scientific_observation": false,
+      "archived_file_sha256": {
+        "request": "09fdf78b342dbacc4ab4a85c4effcd2b3682927c62c8033ce30f4b9b867978be",
+        "start.json": "6f28a47971ce05d2b92dedee12f6b8bcf781ed3213c50f60f43f7d95703c3f8b",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "617911572461d6e643e65fffddbe3a96827356789fde7a2a6fe0a3e5cce8cb33",
+        "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+      },
+      "proposed_replacement": "whistle-512000-s1-studied_word.2",
+      "replacement_payload_sha256": "09fdf78b342dbacc4ab4a85c4effcd2b3682927c62c8033ce30f4b9b867978be",
+      "reservation": {
+        "attempts": 1,
+        "input": 512137,
+        "output": 8
+      }
+    },
+    {
+      "slot": 606,
+      "attempt": "lamp-512000-s3-studied_word.1",
+      "started_unix": 1796244597.792444,
+      "ended_unix": 1796248936.296542,
+      "transport_error": "connection",
+      "transmission_stage": "unknown",
+      "provider_outcome": "unknown",
+      "provider_request_id": null,
+      "verified_response_recovered": false,
+      "scientific_observation": false,
+      "archived_file_sha256": {
+        "request": "ddccfd00aeb8a987ce5f359c092549dd5c18f3a8aae31d939d91935e051cd49e",
+        "start.json": "e941910af4dad6d98290766296c86151c5ec1f5207cd010481511617e5d6108e",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "d0b020a1d3a08f996ce143333d2c34e3b7bc1d1e83f046dddf2eb49f256a0aa6",
+        "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+      },
+      "proposed_replacement": "lamp-512000-s3-studied_word.2",
+      "replacement_payload_sha256": "ddccfd00aeb8a987ce5f359c092549dd5c18f3a8aae31d939d91935e051cd49e",
+      "reservation": {
+        "attempts": 1,
+        "input": 512137,
+        "output": 8
+      }
+    }
+  ],
+  "finding": "macOS recorded clamshell sleep and later maintenance sleep and dark wakes during the dispatch windows. Sleep-related interruption is plausible, but the archived generic connection errors cannot locate the transmission stage or establish provider processing.",
+  "retrieval": "The Lightning API reference documents polling for a pending 202 with a requestId. Neither archive contains an HTTP status, body, or provider ID. No supported lookup without a request ID was found and no live retrieval was attempted.",
+  "replacement_authorized": false,
+  "recovery": "Preserve the existing archive and both authorization bindings. If NVIDIA supplies a response attributable to a specific original request, archive it alongside the originals with provenance and verify it using the frozen scorer before accepting it. Otherwise obtain explicit approval for exactly one new attempt per still-unresolved slot, including possible duplicate usage and billing. Bind an additive recovery authorization to the existing binding and original receipt digests, consume the existing retry allowance, and validate each replacement before advancing past these slots. Extend and test archive replay for this distinct case before any dispatch. Never overwrite the original records or label the original provider outcomes as known.",
+  "remaining_operational_ceiling": {
+    "attempts": 3688,
+    "input": 950072703,
+    "output": 259896
+  },
+  "remaining_after_proposed_reservations": {
+    "attempts": 3686,
+    "input": 949048429,
+    "output": 259880
+  }
+}

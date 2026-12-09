@@ -1,0 +1,10 @@
+{
+  "version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "date": "2026-11-22",
+  "status": "OFFLINE_FROZEN_PENDING_LIVE_QUALIFICATION",
+  "supersedes": "asi-nvidia-drm-51-seven-lengths-v0.1.0",
+  "superseded_ledger_sha256": "0933b4615846fd16f4afb7ffb51aa35bfc46aaf0ee0fc4f4af78180188b441bd",
+  "inherited_scoring_sha256": "b7240dbaaeb99e1cba4b7b903b6a57f80636c3750f3e0225c2c0d3ac79d25192",
+  "historical_phase3_exact_reuse": 0,
+  "live_requests": 0
+}

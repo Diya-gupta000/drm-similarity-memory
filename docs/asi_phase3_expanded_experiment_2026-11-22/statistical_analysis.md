@@ -1,0 +1,5 @@
+# Statistical analysis
+
+The frozen primary estimand uses Pearson correlation between the published 2001 human lure recognition rates and NVIDIA lure YES rates at 512K. Average valid replies within list and require at least two of three valid seeds per list and eight eligible lists overall. The list bootstrap uses 10,000 draws, seed 20261119 and percentile interpolation. Report the interval only with at least 9,500 finite draws. A constant vector leaves the observed correlation undefined.
+
+The planned secondary work covers marginal BAS and human-rate associations, recall outcomes, seed-matched length differences, studied hits, foil false alarms, lure-minus-foil differences, and validity bounds. Compare the selected lists with Sleep, Anger and Sweet descriptively as a separate exploratory analysis. The frozen primary analysis and every AI association are unestimable at present because zero target responses are available. [Frozen plan](../asi_nvidia_12_list_protocol_v1_2026-11-19/analysis_plan.md)
