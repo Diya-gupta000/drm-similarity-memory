@@ -1,0 +1,17 @@
+{
+  "status": "EVIDENCE TEMPLATE ONLY — DO NOT TREAT AS VERIFIED",
+  "model_family": "Qwen3",
+  "model_name": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_digest": null,
+  "quantization": "Q4_K_M",
+  "ollama_manifest_path": null,
+  "gguf_path": null,
+  "gguf_sha256": null,
+  "candidate_identity_verified": false,
+  "quantization_verified": false,
+  "model_context_limit": null,
+  "configured_num_ctx": null,
+  "raw_prompt_accounting_parity_verified": false,
+  "prompt_add_bos": null,
+  "evidence_paths": []
+}

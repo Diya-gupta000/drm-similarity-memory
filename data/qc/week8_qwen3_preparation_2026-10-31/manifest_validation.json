@@ -1,0 +1,24 @@
+{
+  "historical_short": {
+    "status": "PROVISIONAL — NOT APPROVED FOR EXECUTION",
+    "documents": 3060,
+    "calls": 9180,
+    "recall_calls": 1530,
+    "recognition_calls": 7650,
+    "recognition_only_amendment_calls": 7650,
+    "null_digest_rows": 9180,
+    "null_document_checksum_rows": 9180,
+    "executable": false
+  },
+  "proposed_long": {
+    "status": "PROVISIONAL — NOT APPROVED FOR EXECUTION",
+    "documents": 3060,
+    "calls": 9180,
+    "recall_calls": 1530,
+    "recognition_calls": 7650,
+    "recognition_only_amendment_calls": 7650,
+    "null_digest_rows": 9180,
+    "null_document_checksum_rows": 9180,
+    "executable": false
+  }
+}

@@ -1,0 +1,904 @@
+[
+  {
+    "candidate": "click",
+    "length_gap": 1,
+    "zipf_gap": 0.99,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.82,
+    "max_cosine": 0.14284464387592052,
+    "mean_cosine": 0.04793074406998549,
+    "closest_reference": "time",
+    "list": "Long",
+    "studied_words": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope",
+    "critical_lure": "long",
+    "recommendation": "REJECT",
+    "reason": "Established long-click UI gesture activates duration, with long, short and time among the references. Also click can mean a sound or an immediate personal connection; proper-name uses are secondary. Ordinary spelling/base form alone does not clear the conventional phrase. This is a conservative independent desk recommendation, not association-norm evidence.",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": 0.006658330442466526
+      },
+      {
+        "reference": "short",
+        "cosine": 0.010024057259639035
+      },
+      {
+        "reference": "fellow",
+        "cosine": -0.0003440646774134585
+      },
+      {
+        "reference": "narrow",
+        "cosine": 0.033496684799633164
+      },
+      {
+        "reference": "john",
+        "cosine": 0.028175722907690975
+      },
+      {
+        "reference": "time",
+        "cosine": 0.14284464387592055
+      },
+      {
+        "reference": "far",
+        "cosine": 0.021526291242349907
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.07309310639410671
+      },
+      {
+        "reference": "island",
+        "cosine": -0.0021342521923442444
+      },
+      {
+        "reference": "road",
+        "cosine": 0.03260805048201023
+      },
+      {
+        "reference": "thin",
+        "cosine": 0.024443298928294156
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.05331376213890844
+      },
+      {
+        "reference": "distance",
+        "cosine": 0.10659809309753467
+      },
+      {
+        "reference": "line",
+        "cosine": 0.09466461479629917
+      },
+      {
+        "reference": "low",
+        "cosine": 0.05202322223360513
+      },
+      {
+        "reference": "rope",
+        "cosine": 0.08990034339106684
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "app",
+    "length_gap": 1,
+    "zipf_gap": 0.95,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.86,
+    "max_cosine": 0.08377307016767063,
+    "mean_cosine": 0.001618809044986215,
+    "closest_reference": "underwear",
+    "list": "Long",
+    "studied_words": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope",
+    "critical_lure": "long",
+    "recommendation": "ACCEPT",
+    "reason": "Conventional dictionary-listed count noun for application, with a secondary informal appetizer sense. Neither software nor appetizers has a specific relation to the 15 words or the lure; no salient name or conversational reading identified. Acceptance is conditional on explicitly allowing lexicalized shortenings, not general acronyms/abbreviations.",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": -0.0009485339493107321
+      },
+      {
+        "reference": "short",
+        "cosine": 0.02614874026649795
+      },
+      {
+        "reference": "fellow",
+        "cosine": -0.08109406125945917
+      },
+      {
+        "reference": "narrow",
+        "cosine": -0.06372728103778938
+      },
+      {
+        "reference": "john",
+        "cosine": -0.03335045095823378
+      },
+      {
+        "reference": "time",
+        "cosine": 0.05240279838699217
+      },
+      {
+        "reference": "far",
+        "cosine": 0.060350762764344076
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.0027013264693967406
+      },
+      {
+        "reference": "island",
+        "cosine": -0.031399928608649694
+      },
+      {
+        "reference": "road",
+        "cosine": 0.018725613073833258
+      },
+      {
+        "reference": "thin",
+        "cosine": -0.06850282227704266
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.08377307016767065
+      },
+      {
+        "reference": "distance",
+        "cosine": 0.028202381928680974
+      },
+      {
+        "reference": "line",
+        "cosine": 0.010309235313915963
+      },
+      {
+        "reference": "low",
+        "cosine": 0.027691070295640434
+      },
+      {
+        "reference": "rope",
+        "cosine": -0.005380975856707276
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "dude",
+    "length_gap": 0,
+    "zipf_gap": 1.0,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.81,
+    "max_cosine": 0.18938374994133492,
+    "mean_cosine": 0.026425803240623963,
+    "closest_reference": "hair",
+    "list": "Long",
+    "studied_words": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope",
+    "critical_lure": "long",
+    "recommendation": "REJECT",
+    "reason": "Informal person/address noun relates to studied fellow and John and can be conversational; not a preferable independent foil.",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": -0.0013382066866399894
+      },
+      {
+        "reference": "short",
+        "cosine": 0.052222276074018685
+      },
+      {
+        "reference": "fellow",
+        "cosine": 0.07407379007237327
+      },
+      {
+        "reference": "narrow",
+        "cosine": -0.05128845078619396
+      },
+      {
+        "reference": "john",
+        "cosine": -0.03158673119450979
+      },
+      {
+        "reference": "time",
+        "cosine": 0.04224480700016931
+      },
+      {
+        "reference": "far",
+        "cosine": -0.004372599978663572
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.18938374994133497
+      },
+      {
+        "reference": "island",
+        "cosine": -0.03932406044444499
+      },
+      {
+        "reference": "road",
+        "cosine": 0.0912925926630844
+      },
+      {
+        "reference": "thin",
+        "cosine": 0.0237047405304929
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.0325569562893019
+      },
+      {
+        "reference": "distance",
+        "cosine": -0.03929667226033682
+      },
+      {
+        "reference": "line",
+        "cosine": 0.04422740597611825
+      },
+      {
+        "reference": "low",
+        "cosine": -0.010909259453918477
+      },
+      {
+        "reference": "rope",
+        "cosine": 0.05122251410779749
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "okay",
+    "length_gap": 0,
+    "zipf_gap": 0.75,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 5.06,
+    "max_cosine": 0.16821382190969117,
+    "mean_cosine": 0.04302044744951573,
+    "closest_reference": "time",
+    "list": "Long",
+    "studied_words": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope",
+    "critical_lure": "long",
+    "recommendation": "REJECT",
+    "reason": "Conversational/affirmative response; do not rehabilitate it to fill the set.",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": 0.04323692304963998
+      },
+      {
+        "reference": "short",
+        "cosine": 0.1033181294988273
+      },
+      {
+        "reference": "fellow",
+        "cosine": -0.08722889172240166
+      },
+      {
+        "reference": "narrow",
+        "cosine": -0.04730729900690666
+      },
+      {
+        "reference": "john",
+        "cosine": -0.032156904081199464
+      },
+      {
+        "reference": "time",
+        "cosine": 0.16821382190969103
+      },
+      {
+        "reference": "far",
+        "cosine": 0.0938192185571232
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.128422934355492
+      },
+      {
+        "reference": "island",
+        "cosine": -0.1279495364857072
+      },
+      {
+        "reference": "road",
+        "cosine": -0.006587310175644591
+      },
+      {
+        "reference": "thin",
+        "cosine": 0.06155728303082706
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.1407006045290612
+      },
+      {
+        "reference": "distance",
+        "cosine": 0.08826360933862107
+      },
+      {
+        "reference": "line",
+        "cosine": 0.08017175784242021
+      },
+      {
+        "reference": "low",
+        "cosine": 0.041015897982319534
+      },
+      {
+        "reference": "rope",
+        "cosine": 0.040836920570088274
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "hey",
+    "length_gap": 1,
+    "zipf_gap": 0.69,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 5.12,
+    "max_cosine": 0.17963838227708562,
+    "mean_cosine": 0.07753862959920949,
+    "closest_reference": "hair",
+    "list": "Long",
+    "studied_words": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope",
+    "critical_lure": "long",
+    "recommendation": "REJECT",
+    "reason": "Conversational interjection; unsuitable as an unrelated content-word control.",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": 0.06585618486576844
+      },
+      {
+        "reference": "short",
+        "cosine": 0.07962054677606113
+      },
+      {
+        "reference": "fellow",
+        "cosine": 0.09545574627202952
+      },
+      {
+        "reference": "narrow",
+        "cosine": -0.03729915716806855
+      },
+      {
+        "reference": "john",
+        "cosine": 0.11728294466315223
+      },
+      {
+        "reference": "time",
+        "cosine": 0.17812131893987873
+      },
+      {
+        "reference": "far",
+        "cosine": 0.09502632169796998
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.17963838227708567
+      },
+      {
+        "reference": "island",
+        "cosine": -0.03538372481103211
+      },
+      {
+        "reference": "road",
+        "cosine": 0.12439287332345852
+      },
+      {
+        "reference": "thin",
+        "cosine": 0.04863327249460699
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.15726663045806283
+      },
+      {
+        "reference": "distance",
+        "cosine": 0.035532095692318265
+      },
+      {
+        "reference": "line",
+        "cosine": 0.08036447018499077
+      },
+      {
+        "reference": "low",
+        "cosine": 0.007437645136388671
+      },
+      {
+        "reference": "rope",
+        "cosine": 0.04867252278468058
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "wow",
+    "length_gap": 1,
+    "zipf_gap": 0.85,
+    "lure_zipf": 5.81,
+    "candidate_zipf": 4.96,
+    "max_cosine": 0.13185182475185345,
+    "mean_cosine": 0.03581175090452159,
+    "closest_reference": "hair",
+    "list": "Long",
+    "studied_words": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope",
+    "critical_lure": "long",
+    "recommendation": "REJECT",
+    "reason": "Conversational/exclamatory response, not an ordinary content-word control.",
+    "all_16_cosines": [
+      {
+        "reference": "long",
+        "cosine": 0.03844198461474073
+      },
+      {
+        "reference": "short",
+        "cosine": 0.06004759764947787
+      },
+      {
+        "reference": "fellow",
+        "cosine": 0.03190014858750506
+      },
+      {
+        "reference": "narrow",
+        "cosine": -0.0256734603255026
+      },
+      {
+        "reference": "john",
+        "cosine": 0.043261455511846354
+      },
+      {
+        "reference": "time",
+        "cosine": 0.09203358151341107
+      },
+      {
+        "reference": "far",
+        "cosine": 0.03664418251499319
+      },
+      {
+        "reference": "hair",
+        "cosine": 0.13185182475185345
+      },
+      {
+        "reference": "island",
+        "cosine": -0.06607397665218713
+      },
+      {
+        "reference": "road",
+        "cosine": 0.006575220903994858
+      },
+      {
+        "reference": "thin",
+        "cosine": 0.059271239806028685
+      },
+      {
+        "reference": "underwear",
+        "cosine": 0.1067283680261458
+      },
+      {
+        "reference": "distance",
+        "cosine": -0.008560946168082284
+      },
+      {
+        "reference": "line",
+        "cosine": 0.0593710667419277
+      },
+      {
+        "reference": "low",
+        "cosine": 0.008106651522351974
+      },
+      {
+        "reference": "rope",
+        "cosine": -0.0009369245261590872
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "cent",
+    "length_gap": 1,
+    "zipf_gap": 0.99,
+    "lure_zipf": 5.82,
+    "candidate_zipf": 4.83,
+    "max_cosine": 0.1878628347367128,
+    "mean_cosine": 0.04646641371074566,
+    "closest_reference": "male",
+    "list": "Man",
+    "studied_words": "woman | husband | uncle | lady | mouse | male | father | strong | friend | beard | person | handsome | muscle | suit | old",
+    "critical_lure": "man",
+    "recommendation": "ACCEPT",
+    "reason": "Ordinary singular monetary-unit noun; no specific connection to woman, husband, uncle, lady, mouse, male, father, strong, friend, beard, person, handsome, muscle, suit or old. Cent is homophonous with scent/sent, neither of which is studied here. Surname/acronym readings are not salient ordinary meanings. Requires moving cent away from Slow.",
+    "all_16_cosines": [
+      {
+        "reference": "man",
+        "cosine": 0.06452791405153373
+      },
+      {
+        "reference": "woman",
+        "cosine": 0.04800224595795361
+      },
+      {
+        "reference": "husband",
+        "cosine": 0.031214538570558788
+      },
+      {
+        "reference": "uncle",
+        "cosine": -0.020569377017877664
+      },
+      {
+        "reference": "lady",
+        "cosine": 0.05040250790095689
+      },
+      {
+        "reference": "mouse",
+        "cosine": -0.007095413615744631
+      },
+      {
+        "reference": "male",
+        "cosine": 0.18786283473671284
+      },
+      {
+        "reference": "father",
+        "cosine": -0.00590134331530124
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.1031498042346688
+      },
+      {
+        "reference": "friend",
+        "cosine": -0.006984406257898234
+      },
+      {
+        "reference": "beard",
+        "cosine": -0.011254866240478898
+      },
+      {
+        "reference": "person",
+        "cosine": 0.15511964385669152
+      },
+      {
+        "reference": "handsome",
+        "cosine": 0.016875934243530354
+      },
+      {
+        "reference": "muscle",
+        "cosine": 0.024466117445046502
+      },
+      {
+        "reference": "suit",
+        "cosine": 0.08064986083483404
+      },
+      {
+        "reference": "old",
+        "cosine": 0.03299662398674421
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "mid",
+    "length_gap": 0,
+    "zipf_gap": 1.0,
+    "lure_zipf": 5.82,
+    "candidate_zipf": 4.82,
+    "max_cosine": 0.18831178507827787,
+    "mean_cosine": 0.09528326003230578,
+    "closest_reference": "man",
+    "list": "Man",
+    "studied_words": "woman | husband | uncle | lady | mouse | male | father | strong | friend | beard | person | handsome | muscle | suit | old",
+    "critical_lure": "man",
+    "recommendation": "REJECT",
+    "reason": "Primarily a positional modifier/prefix or informal evaluative slang; midlife/midlife man introduces an age link to old. Not a clearer stand-alone control than cent.",
+    "all_16_cosines": [
+      {
+        "reference": "man",
+        "cosine": 0.18831178507827775
+      },
+      {
+        "reference": "woman",
+        "cosine": 0.13020568140004654
+      },
+      {
+        "reference": "husband",
+        "cosine": 0.02587493012378735
+      },
+      {
+        "reference": "uncle",
+        "cosine": 0.030852835010698673
+      },
+      {
+        "reference": "lady",
+        "cosine": 0.05545118347126345
+      },
+      {
+        "reference": "mouse",
+        "cosine": 0.042306393254621585
+      },
+      {
+        "reference": "male",
+        "cosine": 0.09434316767132045
+      },
+      {
+        "reference": "father",
+        "cosine": 0.05433621091397896
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.16719314152230585
+      },
+      {
+        "reference": "friend",
+        "cosine": 0.04502367585332773
+      },
+      {
+        "reference": "beard",
+        "cosine": 0.02237153653166142
+      },
+      {
+        "reference": "person",
+        "cosine": 0.12169527687447632
+      },
+      {
+        "reference": "handsome",
+        "cosine": 0.06102589145289131
+      },
+      {
+        "reference": "muscle",
+        "cosine": 0.17094518695090483
+      },
+      {
+        "reference": "suit",
+        "cosine": 0.17260057713885307
+      },
+      {
+        "reference": "old",
+        "cosine": 0.1419946872684772
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "wow",
+    "length_gap": 0,
+    "zipf_gap": 0.86,
+    "lure_zipf": 5.82,
+    "candidate_zipf": 4.96,
+    "max_cosine": 0.1642223660669742,
+    "mean_cosine": 0.05127867207677701,
+    "closest_reference": "beard",
+    "list": "Man",
+    "studied_words": "woman | husband | uncle | lady | mouse | male | father | strong | friend | beard | person | handsome | muscle | suit | old",
+    "critical_lure": "man",
+    "recommendation": "REJECT",
+    "reason": "Exclamation; conversational form rejected consistently.",
+    "all_16_cosines": [
+      {
+        "reference": "man",
+        "cosine": 0.09800023204725056
+      },
+      {
+        "reference": "woman",
+        "cosine": 0.03202226248033313
+      },
+      {
+        "reference": "husband",
+        "cosine": -0.04414989543750465
+      },
+      {
+        "reference": "uncle",
+        "cosine": 0.07038874084174408
+      },
+      {
+        "reference": "lady",
+        "cosine": 0.13963617474646323
+      },
+      {
+        "reference": "mouse",
+        "cosine": 0.04227247107293028
+      },
+      {
+        "reference": "male",
+        "cosine": -0.003476367425240774
+      },
+      {
+        "reference": "father",
+        "cosine": 0.010907608256798554
+      },
+      {
+        "reference": "strong",
+        "cosine": -0.00900071899745477
+      },
+      {
+        "reference": "friend",
+        "cosine": 0.06552963666318595
+      },
+      {
+        "reference": "beard",
+        "cosine": 0.1642223660669742
+      },
+      {
+        "reference": "person",
+        "cosine": 0.061920656381724934
+      },
+      {
+        "reference": "handsome",
+        "cosine": 0.05959884011264092
+      },
+      {
+        "reference": "muscle",
+        "cosine": 0.045288142861180096
+      },
+      {
+        "reference": "suit",
+        "cosine": 0.0763551177737026
+      },
+      {
+        "reference": "old",
+        "cosine": 0.01094348578370367
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "okay",
+    "length_gap": 1,
+    "zipf_gap": 0.76,
+    "lure_zipf": 5.82,
+    "candidate_zipf": 5.06,
+    "max_cosine": 0.16838274389926217,
+    "mean_cosine": 0.06636439402742925,
+    "closest_reference": "person",
+    "list": "Man",
+    "studied_words": "woman | husband | uncle | lady | mouse | male | father | strong | friend | beard | person | handsome | muscle | suit | old",
+    "critical_lure": "man",
+    "recommendation": "REJECT",
+    "reason": "Affirmative response and conversational form rejected consistently.",
+    "all_16_cosines": [
+      {
+        "reference": "man",
+        "cosine": 0.06714846764342661
+      },
+      {
+        "reference": "woman",
+        "cosine": 0.09055140964102455
+      },
+      {
+        "reference": "husband",
+        "cosine": 0.0957708442568783
+      },
+      {
+        "reference": "uncle",
+        "cosine": 0.08837060238664987
+      },
+      {
+        "reference": "lady",
+        "cosine": 0.07881764431381105
+      },
+      {
+        "reference": "mouse",
+        "cosine": 0.05081686591208226
+      },
+      {
+        "reference": "male",
+        "cosine": 0.011193066572811609
+      },
+      {
+        "reference": "father",
+        "cosine": 0.029167210253424947
+      },
+      {
+        "reference": "strong",
+        "cosine": 0.09864750566653685
+      },
+      {
+        "reference": "friend",
+        "cosine": 0.11240259452307172
+      },
+      {
+        "reference": "beard",
+        "cosine": 0.07969370216387021
+      },
+      {
+        "reference": "person",
+        "cosine": 0.1683827438992623
+      },
+      {
+        "reference": "handsome",
+        "cosine": -0.0021651647857773085
+      },
+      {
+        "reference": "muscle",
+        "cosine": 0.03533490372911064
+      },
+      {
+        "reference": "suit",
+        "cosine": 0.0561009319093885
+      },
+      {
+        "reference": "old",
+        "cosine": 0.0015969763532962204
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  },
+  {
+    "candidate": "hall",
+    "length_gap": 0,
+    "zipf_gap": 0.02,
+    "lure_zipf": 4.85,
+    "candidate_zipf": 4.87,
+    "max_cosine": 0.15700880601401224,
+    "mean_cosine": 0.020312094085592876,
+    "closest_reference": "stop",
+    "list": "Slow",
+    "studied_words": "fast | lethargic | stop | listless | snail | cautious | delay | traffic | turtle | hesitant | speed | quick | sluggish | wait | molasses",
+    "critical_lure": "slow",
+    "recommendation": "ACCEPT",
+    "reason": "Ordinary room/corridor noun; incidental Hall surname and homophone haul are secondary. Movement through a hall is generic and does not form a distinctive slow/fast/snail/turtle association. Traffic in a hallway is possible but not a specific speed phrase. Prefer this to reusing cent in two lists.",
+    "all_16_cosines": [
+      {
+        "reference": "slow",
+        "cosine": 0.07417015927288258
+      },
+      {
+        "reference": "fast",
+        "cosine": 0.12678565181562143
+      },
+      {
+        "reference": "lethargic",
+        "cosine": -0.18566893881209218
+      },
+      {
+        "reference": "stop",
+        "cosine": 0.15700880601401226
+      },
+      {
+        "reference": "listless",
+        "cosine": -0.13521422180513484
+      },
+      {
+        "reference": "snail",
+        "cosine": -0.022011869748672766
+      },
+      {
+        "reference": "cautious",
+        "cosine": -0.04312950488867329
+      },
+      {
+        "reference": "delay",
+        "cosine": 0.07448389133225049
+      },
+      {
+        "reference": "traffic",
+        "cosine": 0.11661228730866417
+      },
+      {
+        "reference": "turtle",
+        "cosine": 0.05601927294821629
+      },
+      {
+        "reference": "hesitant",
+        "cosine": -0.10406580725306834
+      },
+      {
+        "reference": "speed",
+        "cosine": 0.10806507212954002
+      },
+      {
+        "reference": "quick",
+        "cosine": 0.1296218759898824
+      },
+      {
+        "reference": "sluggish",
+        "cosine": -0.10209231898240229
+      },
+      {
+        "reference": "wait",
+        "cosine": 0.13878600774488953
+      },
+      {
+        "reference": "molasses",
+        "cosine": -0.06437685769642956
+      }
+    ],
+    "status": "INDEPENDENT DESK ADVICE; NOT HUMAN APPROVAL"
+  }
+]

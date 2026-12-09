@@ -1,0 +1,118 @@
+{
+  "checked_date": "2026-10-31",
+  "repository": "Diya-gupta000/drm-similarity-memory",
+  "remote_branch_result": [
+    {
+      "name": "main",
+      "commit": {
+        "sha": "a6d955cde1915af062c85b21a5df0b1047c607b4",
+        "url": "https://api.github.com/repos/Diya-gupta000/drm-similarity-memory/commits/a6d955cde1915af062c85b21a5df0b1047c607b4"
+      },
+      "protected": false
+    }
+  ],
+  "remote_main_tree_sha": "a6d955cde1915af062c85b21a5df0b1047c607b4",
+  "tree_truncated": false,
+  "tree_entries": 656,
+  "qwen_related_paths": [
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/long_man_and_protocol.md",
+    "data/qc/week6_2026-10-19/github_submission_2026-10-21/approved_source_snapshots/transformer_protocol_review.md",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/README.md",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/actual_tokenizer_validation.json",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/file_manifest.json",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/focused_tests.txt",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/invented_documents.jsonl",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/official_model_metadata.json",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/reproducibility.json",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/scientific_handoff.md",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/tokenizer_dependencies.lock.txt",
+    "data/qc/week6_2026-10-19/qwen_technical_preparation_2026-10-20/tokenizer_resources.json",
+    "docs/qwen_smoke_test_report.md",
+    "docs/similarity_combination_protocol.md",
+    "docs/transformer_protocol.md",
+    "docs/transformer_protocol_review.md",
+    "experiments/qwen_smoke_config.json",
+    "output/qwen_smoke",
+    "output/qwen_smoke/actual_generations.jsonl",
+    "requirements-qwen-tokenizer.txt",
+    "tests/fixtures/qwen_smoke_synthetic.json",
+    "tests/test_qwen_smoke_test.py",
+    "tests/test_qwen_technical_preparation.py",
+    "tests/test_run_qwen_smoke.py",
+    "tools/acquire_qwen_tokenizer.py",
+    "tools/qwen_smoke_test.py",
+    "tools/run_qwen_smoke.py",
+    "tools/validate_qwen_technical_sample.py"
+  ],
+  "report_fetch": {
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+    "error_code": "NOT_FOUND",
+    "error_data": {
+      "message": "Not Found",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "404"
+    }
+  },
+  "report_path_history": [],
+  "drm_8192_path_history": [],
+  "pull_request_search": {
+    "issues": [
+      {
+        "url": "https://github.com/Diya-gupta000/drm-similarity-memory/pull/44",
+        "title": "Repository integrity audit and documentation cleanup",
+        "issue_number": 44,
+        "body": "## Summary\n- add the approved repository cleanup and integrity audit\n- clarify the boundary between the original five-representation release, the completed Week 1–4 combination study, and historical/current Qwen work\n- improve result navigation and narrow temporary-file ignore rules\n- preserve all scientific data, scripts, tests, model configurations, frozen results, provenance, and historical records\n\n## Validation\n- 58 targeted Week 1–4/recall/recognition tests passed\n- 446 default tests passed; 11 expected skips\n- all 99 Week 1–4 provenance hashes matched\n- run_all.py --check-only passed\n- data/v1.0 and criterion checksum manifests passed\n- approved foil portable verification passed with zero Qwen calls\n- JSON validation and diff checks passed\n\nNo scientific files were deleted or modified, and no Qwen/Ollama functionality was changed.",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/Diya-gupta000/drm-similarity-memory/pull/44",
+        "display_title": "Repository integrity audit and documentation cleanup"
+      },
+      {
+        "url": "https://github.com/Diya-gupta000/drm-similarity-memory/pull/39",
+        "title": "Add Qwen protocol and reproducible analysis runner",
+        "issue_number": 39,
+        "body": null,
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/Diya-gupta000/drm-similarity-memory/pull/39",
+        "display_title": "Add Qwen protocol and reproducible analysis runner"
+      },
+      {
+        "url": "https://github.com/Diya-gupta000/drm-similarity-memory/pull/40",
+        "title": "Finalize Week 6 approved foil release and document validation",
+        "issue_number": 40,
+        "body": "## Completed Week 6 release\n\nFinalize the jointly approved 51-list foil set, including Long–okay, and the reconciled revised ASI schedule. The frozen manifest and all original scientific decisions/reviewer history are preserved. The protocol remains full-list/zero-word documents at 512, 2,048 and 4,096 tokens, 10 filler versions, and 9,180 planned calls.\n\nThis branch starts from current main and excludes the five separate human-arm runner commits on the original working branch. Main's existing human-arm work and same-day research notes are retained. No frozen human input/result file changes, new foil searches, model weights or Qwen outcomes are included.\n\n## Submission contents\n\n- Frozen manifest, approval/freeze receipts, schedule PDF, source review history and signed source snapshots.\n- Data-only document generation, contamination validation and pinned-tokenizer preparation.\n- Portable release verifier with only the existing approved-selection vectors/frequency/POS evidence.\n- Tests, dated audit/report, research/public updates and a complete 320-file inventory in `data/qc/week6_2026-10-19/github_submission_2026-10-21/committed_files.txt`.\n\nRegenerable bulk caches (including the 186 MB candidate dump and 49 MB full vector cache), tokenizer/embedding assets and temporary spreadsheet inspection dumps stay out of Git. Their exact exclusions/checksums and historical replay requirements are documented in the submission README. Dated intermediate-proposal tests are explicitly opt-in with `--week6-historical`; they require original resources/provenance and are not claimed as clean-checkout checks.\n\n## Validation\n\n- Original release checkout: **99 tests passed**.\n- Main-based submission with existing pinned tokenizer: **85 selected tests passed**.\n- Cache-free submission with ordinary pinned requirements: **74 passed, 1 skipped** (actual-tokenizer module unavailable).\n- Portable verifier: all **51 unique approved foils** pass numerical/POS/exclusion screening; maximum score difference 1.94e-16 under NumPy 1.26.4.\n- Frozen manifest SHA-256 unchanged: `38814fc51ffb2377cf18a63fec9d77f4ae8714dca2b4f8314aea088dcb0a94e1`.\n- All 57 checked human sources/results match this branch's main base; seven pre-existing older-checkout/main provenance/documentation differences are disclosed, including an item-level difference confined to `prediction_commit`.\n- Git whitespace checks pass while attributes preserve checksum-bound CSV CRLF and archived approval-sheet bytes.\n\n`python tools/verify_week6_release.py` runs without bulk search caches or experimental calls. See the submission README for commands and limitations.\n\n## Review / next step\n\nPlease review before merging. This PR does not authorize or perform Qwen trials. Week 7 still requires runner/parser implementation, final prompts/placement/target rotation/decoding and approved-input dry runs.\n",
+        "state": null,
+        "user": null,
+        "assignees": null,
+        "labels": null,
+        "milestone": null,
+        "state_reason": null,
+        "comments": null,
+        "created_at": null,
+        "updated_at": null,
+        "closed_at": null,
+        "display_url": "https://github.com/Diya-gupta000/drm-similarity-memory/pull/40",
+        "display_title": "Finalize Week 6 approved foil release and document validation"
+      }
+    ]
+  },
+  "scope": "Live read-only GitHub connector queries; no git fetch, checkout, commit, push or model calls."
+}

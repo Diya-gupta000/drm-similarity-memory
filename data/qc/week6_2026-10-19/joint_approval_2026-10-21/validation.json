@@ -1,0 +1,318 @@
+{
+  "ready": false,
+  "status": "BLOCKED; NO APPROVAL OR FREEZE",
+  "assigned_foils": 51,
+  "issues": [
+    "Separate revised schedule and comparison evidence missing.",
+    "Pending/rejected/deferred policy/schedule_verified/Phoebe",
+    "Pending/rejected/deferred policy/schedule_verified/Diya"
+  ],
+  "scores": {
+    "Anger": {
+      "length_gap": 0,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.14536744005639501,
+      "mean_cosine": 0.037243410383660004
+    },
+    "Beautiful": {
+      "length_gap": 0,
+      "zipf_gap": 0.79,
+      "max_cosine": 0.16908062573314722,
+      "mean_cosine": 0.04042110786524822
+    },
+    "Bitter": {
+      "length_gap": 0,
+      "zipf_gap": 0.26,
+      "max_cosine": 0.13305445645437391,
+      "mean_cosine": 0.02843085997975045
+    },
+    "Black": {
+      "length_gap": 1,
+      "zipf_gap": 0.51,
+      "max_cosine": 0.17980617954460834,
+      "mean_cosine": 0.09738600965110256
+    },
+    "Bread": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.12782356529495215,
+      "mean_cosine": 0.00651509659909636
+    },
+    "Butterfly": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.12036318256146125,
+      "mean_cosine": -0.020882969212960813
+    },
+    "Cabbage": {
+      "length_gap": 0,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.03673599774386249,
+      "mean_cosine": -0.005391967755391772
+    },
+    "Car": {
+      "length_gap": 0,
+      "zipf_gap": 0.78,
+      "max_cosine": 0.1639852074341447,
+      "mean_cosine": 0.08455561655868847
+    },
+    "Carpet": {
+      "length_gap": 0,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.07676964933545491,
+      "mean_cosine": 0.0013684364565911492
+    },
+    "Chair": {
+      "length_gap": 0,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.1721413543672856,
+      "mean_cosine": 0.09426611040642045
+    },
+    "Cold": {
+      "length_gap": 0,
+      "zipf_gap": 0.51,
+      "max_cosine": 0.14441294354554768,
+      "mean_cosine": 0.059144130451711366
+    },
+    "Command": {
+      "length_gap": 0,
+      "zipf_gap": 0.17,
+      "max_cosine": 0.09986363586936979,
+      "mean_cosine": -0.0024317142145713283
+    },
+    "Cottage": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.1381419143861649,
+      "mean_cosine": 0.01940749474513557
+    },
+    "Cup": {
+      "length_gap": 0,
+      "zipf_gap": 0.03,
+      "max_cosine": 0.1844620657299534,
+      "mean_cosine": 0.03685047378148848
+    },
+    "Doctor": {
+      "length_gap": 0,
+      "zipf_gap": 0.06,
+      "max_cosine": 0.12854566981114246,
+      "mean_cosine": 0.031235317527084396
+    },
+    "Flag": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.16016722969822988,
+      "mean_cosine": 0.041547382514201106
+    },
+    "Foot": {
+      "length_gap": 0,
+      "zipf_gap": 0.74,
+      "max_cosine": 0.11463054914455481,
+      "mean_cosine": 0.03323602305270667
+    },
+    "Fruit": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.10934282624250716,
+      "mean_cosine": 0.04799299961571476
+    },
+    "Girl": {
+      "length_gap": 0,
+      "zipf_gap": 0.22,
+      "max_cosine": 0.1891424089694046,
+      "mean_cosine": 0.0794957176547162
+    },
+    "Health": {
+      "length_gap": 1,
+      "zipf_gap": 0.79,
+      "max_cosine": 0.16737642199437958,
+      "mean_cosine": 0.07161503433355433
+    },
+    "High": {
+      "length_gap": 1,
+      "zipf_gap": 1.0,
+      "max_cosine": 0.18261804662221132,
+      "mean_cosine": 0.07912136509116097
+    },
+    "Justice": {
+      "length_gap": 0,
+      "zipf_gap": 0.4,
+      "max_cosine": 0.18418053123579411,
+      "mean_cosine": 0.03502763912386701
+    },
+    "King": {
+      "length_gap": 0,
+      "zipf_gap": 0.45,
+      "max_cosine": 0.15685138595246798,
+      "mean_cosine": -0.0011196828978327867
+    },
+    "Lamp": {
+      "length_gap": 0,
+      "zipf_gap": 0.03,
+      "max_cosine": 0.13451533616402073,
+      "mean_cosine": 0.04538684850157312
+    },
+    "Lion": {
+      "length_gap": 0,
+      "zipf_gap": 0.04,
+      "max_cosine": 0.14474784914435973,
+      "mean_cosine": 0.042234002591944764
+    },
+    "Long": {
+      "length_gap": 0,
+      "zipf_gap": 0.75,
+      "max_cosine": 0.16821382190969097,
+      "mean_cosine": 0.043020447449515706
+    },
+    "Man": {
+      "length_gap": 1,
+      "zipf_gap": 0.99,
+      "max_cosine": 0.1878628347367128,
+      "mean_cosine": 0.04646641371074567
+    },
+    "Mountain": {
+      "length_gap": 0,
+      "zipf_gap": 0.42,
+      "max_cosine": 0.16009948892690662,
+      "mean_cosine": 0.00857707160667829
+    },
+    "Music": {
+      "length_gap": 0,
+      "zipf_gap": 0.39,
+      "max_cosine": 0.18561312646189615,
+      "mean_cosine": 0.08258474287517724
+    },
+    "Mutton": {
+      "length_gap": 0,
+      "zipf_gap": 0.04,
+      "max_cosine": 0.09085141025368607,
+      "mean_cosine": -0.014836593766112287
+    },
+    "Needle": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.12463070526239843,
+      "mean_cosine": 0.011498840735650172
+    },
+    "Pen": {
+      "length_gap": 0,
+      "zipf_gap": 0.09,
+      "max_cosine": 0.17784275057499965,
+      "mean_cosine": 0.02252205182945137
+    },
+    "River": {
+      "length_gap": 0,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.15220614651789524,
+      "mean_cosine": 0.08303135927546176
+    },
+    "Rough": {
+      "length_gap": 0,
+      "zipf_gap": 0.11,
+      "max_cosine": 0.1405969129566692,
+      "mean_cosine": 0.010778977283544147
+    },
+    "Shirt": {
+      "length_gap": 0,
+      "zipf_gap": 0.1,
+      "max_cosine": 0.12382410808093977,
+      "mean_cosine": 0.013556830670176247
+    },
+    "Sleep": {
+      "length_gap": 0,
+      "zipf_gap": 0.43,
+      "max_cosine": 0.17011544010308005,
+      "mean_cosine": -0.024737833503268948
+    },
+    "Slow": {
+      "length_gap": 0,
+      "zipf_gap": 0.67,
+      "max_cosine": 0.12677498807153048,
+      "mean_cosine": 0.019345084184926795
+    },
+    "Smell": {
+      "length_gap": 0,
+      "zipf_gap": 0.13,
+      "max_cosine": 0.1826649785781186,
+      "mean_cosine": 0.027243966264606994
+    },
+    "Smoke": {
+      "length_gap": 0,
+      "zipf_gap": 0.08,
+      "max_cosine": 0.13347288119621542,
+      "mean_cosine": -0.008149904823326726
+    },
+    "Soft": {
+      "length_gap": 0,
+      "zipf_gap": 0.4,
+      "max_cosine": 0.1776996614143896,
+      "mean_cosine": -0.01935570997933454
+    },
+    "Spider": {
+      "length_gap": 0,
+      "zipf_gap": 0.06,
+      "max_cosine": 0.17439525196878497,
+      "mean_cosine": 0.020220881148374562
+    },
+    "Stove": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.0715852453235635,
+      "mean_cosine": -0.029488743713688155
+    },
+    "Sweet": {
+      "length_gap": 0,
+      "zipf_gap": 0.67,
+      "max_cosine": 0.09021751006085818,
+      "mean_cosine": -0.03420160630795907
+    },
+    "Swift": {
+      "length_gap": 0,
+      "zipf_gap": 0.28,
+      "max_cosine": 0.1800842748856522,
+      "mean_cosine": 0.05090288368341481
+    },
+    "Thief": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.04758139947016255,
+      "mean_cosine": -0.01215931906443192
+    },
+    "Trash": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.14235821522430736,
+      "mean_cosine": 0.004764810309306143
+    },
+    "Trouble": {
+      "length_gap": 0,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.16302005106603837,
+      "mean_cosine": 0.0578855194656744
+    },
+    "Whiskey": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.09576531652127843,
+      "mean_cosine": 0.014856474602044041
+    },
+    "Whistle": {
+      "length_gap": 0,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.04624420439881122,
+      "mean_cosine": -0.007878277324337952
+    },
+    "Window": {
+      "length_gap": 0,
+      "zipf_gap": 0.44,
+      "max_cosine": 0.13819252771627147,
+      "mean_cosine": 0.025574769135446974
+    },
+    "Wish": {
+      "length_gap": 0,
+      "zipf_gap": 0.45,
+      "max_cosine": 0.14097277260783223,
+      "mean_cosine": 0.09551161608494597
+    }
+  }
+}

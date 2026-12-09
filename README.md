@@ -2,7 +2,8 @@
 
 This ASI/ISEF project asks which representation of similarity best predicts
 published human false-recall and false-recognition rates across the 55
-Deese-Roediger-McDermott (DRM) lists when the memory equation is held fixed.
+Deese-Roediger-McDermott (DRM) source lists when the memory equation is held fixed.
+The primary comparison uses their 51-list complete intersection across all five spaces.
 
 ## Current scientific scope
 

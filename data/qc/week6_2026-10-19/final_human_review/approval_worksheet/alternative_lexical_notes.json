@@ -1,0 +1,157 @@
+{
+  "word_notes": {
+    "trans": "Prefix/standalone identity term with several senses; grammatical and audience suitability needs review.",
+    "saint": "Religious title/noun and possible name component; apply the same lexical policy as other religious terms.",
+    "dutch": "Language/demonym normally capitalized; proper/geographic policy needs review.",
+    "oliver": "REJECT RECOMMENDATION: salient personal name; numerical pass is not lexical clearance.",
+    "wright": "Surname and an uncommon occupational noun; inspect the ordinary English sense.",
+    "leicester": "REJECT RECOMMENDATION: place/name, with nontransparent pronunciation.",
+    "henderson": "REJECT RECOMMENDATION: surname/place name.",
+    "venezuela": "REJECT RECOMMENDATION: country proper name.",
+    "recognise": "Conventional British spelling of recognize. Do not silently change the spelling; review regional form and prompt vocabulary.",
+    "odyssey": "Ordinary journey noun and literary-title association; review sense and familiarity.",
+    "baptism": "Religious noun; apply a consistent content/lexical policy.",
+    "sex": "Adult/topic and noun/verb ambiguity; needs an explicit suitability decision, not an automatic numerical acceptance.",
+    "sir": "Honorific/address token; may appear in conversational text or templates. Not a concrete noun-like probe.",
+    "wow": "Conversational interjection; inspect document and response templates.",
+    "mrs": "REJECT RECOMMENDATION: abbreviation/title, not an ordinary standalone lexical foil.",
+    "app": "Conventional shortening of application; approve shortening policy and inspect prompt/filler context.",
+    "ray": "Common noun and personal name; do not equate the senses automatically.",
+    "grant": "Common noun/verb and surname; apply a consistent sense/name policy.",
+    "hello": "Greeting/interjection likely in conversational templates; document/template absence is not tested.",
+    "paul": "REJECT RECOMMENDATION: salient personal name.",
+    "bill": "Ordinary invoice/law noun and personal name; inspect meaning and capitalization policy.",
+    "holy": "Religious adjective; lexical content policy needs approval.",
+    "whom": "Pronoun/function word; grammatical distinctiveness and template overlap need review.",
+    "screwed": "Past verb/participle with colloquial and sexual senses; inspect suitability rather than silently filtering it.",
+    "goddamn": "REJECT RECOMMENDATION: profanity/religious exclamation omitted from the finite existing exclusion file.",
+    "interim": "Adjective/noun with several senses; review grammatical fit.",
+    "san": "REJECT RECOMMENDATION: often a place/name component; no ordinary English standalone sense established here.",
+    "pro": "Short form with professional/supporting senses; abbreviations/shortenings policy unresolved.",
+    "russia": "REJECT RECOMMENDATION: country proper name.",
+    "google": "Brand/name and lexicalized verb; brand policy and prompt/context use require review.",
+    "jack": "Personal name and common object/verb senses; inspect both.",
+    "dude": "Informal person/address term; register and conversational-template suitability require review.",
+    "mary": "REJECT RECOMMENDATION: salient personal name.",
+    "dick": "REJECT RECOMMENDATION: personal name or vulgar anatomy/slang; numerical thresholds do not settle suitability.",
+    "vice": "Moral office/vice or mechanical-tool sense; inspect polysemy.",
+    "jesus": "REJECT RECOMMENDATION: religious proper name/exclamation under the proposed names policy.",
+    "sorry": "Apology/response adjective; may occur in assistant boilerplate or conversational templates.",
+    "owen": "REJECT RECOMMENDATION: salient personal name.",
+    "ruth": "Personal name and rare common-noun sense; ordinary usage likely name-like.",
+    "stan": "Personal name and modern slang verb/noun; sense and register need review.",
+    "thee": "Archaic pronoun/function word; familiarity and grammatical distinctiveness need review.",
+    "khan": "Title/surname; proper-name and culturally specific meaning need review.",
+    "nope": "Informal negative response token; inspect the recognition-response format.",
+    "carl": "REJECT RECOMMENDATION: salient personal name.",
+    "scotland": "REJECT RECOMMENDATION: country proper name.",
+    "centro": "Non-English/name-like form in English frequency data; ordinary English lexical status not established.",
+    "enmity": "Conventional but potentially less familiar abstract noun; review familiarity.",
+    "schism": "Conventional but potentially specialized/religious noun; review familiarity and senses.",
+    "seward": "REJECT RECOMMENDATION: surname/place name.",
+    "uranus": "REJECT RECOMMENDATION: planetary proper name; also a potential pronunciation joke.",
+    "baines": "REJECT RECOMMENDATION: surname.",
+    "stanza": "Conventional literary term; check familiarity.",
+    "placid": "Conventional adjective; check familiarity and grammatical policy.",
+    "nov": "REJECT RECOMMENDATION: month abbreviation/name-like token.",
+    "bye": "Conversational farewell/interjection; inspect document/response templates.",
+    "sin": "Religious/moral noun and possible abbreviation reading; lexical policy needs review.",
+    "yep": "Informal affirmative token; potential response-format ambiguity.",
+    "nah": "Informal negative token; potential response-format ambiguity.",
+    "doc": "Abbreviation/short form of doctor or document; not automatically a suitable unrelated word.",
+    "oct": "REJECT RECOMMENDATION: month abbreviation/name-like token.",
+    "vol": "REJECT RECOMMENDATION: abbreviation, often volume.",
+    "santa": "REJECT RECOMMENDATION: salient name/title rather than a neutral ordinary word.",
+    "sarah": "REJECT RECOMMENDATION: salient personal name.",
+    "latin": "Language/cultural adjective normally capitalized; names/language policy needs review.",
+    "simon": "REJECT RECOMMENDATION: salient personal name.",
+    "greek": "Language/demonym normally capitalized; names/language policy needs review.",
+    "roman": "Personal-name and historical/cultural adjective senses; not a neutral unambiguous lexical item.",
+    "lewis": "REJECT RECOMMENDATION: salient personal/surname name.",
+    "brian": "REJECT RECOMMENDATION: salient personal name.",
+    "miami": "REJECT RECOMMENDATION: place proper name.",
+    "jason": "REJECT RECOMMENDATION: salient personal name.",
+    "asia": "REJECT RECOMMENDATION: geographic proper name.",
+    "tony": "Personal name and uncommon adjective sense; inspect ordinary usage.",
+    "alex": "REJECT RECOMMENDATION: salient personal name.",
+    "cooper": "Surname and occupation noun; inspect common sense rather than silently banning all surname uses.",
+    "albert": "REJECT RECOMMENDATION: salient personal name.",
+    "warren": "Personal name and rabbit-dwelling noun; multiple senses require review.",
+    "nelson": "REJECT RECOMMENDATION: salient personal/surname name.",
+    "steven": "REJECT RECOMMENDATION: salient personal name.",
+    "divine": "Religious/evaluative adjective or verb; sense and lexical policy need review.",
+    "klein": "REJECT RECOMMENDATION: salient surname/name-like form.",
+    "irene": "REJECT RECOMMENDATION: salient personal name.",
+    "vogue": "Ordinary fashion noun and magazine brand; inspect sense/brand policy.",
+    "macro": "Technical noun/shortening with several senses; review familiarity and context.",
+    "bingo": "Game noun/exclamation; conversational response and register need review.",
+    "brock": "Surname and uncommon animal noun; ordinary intended sense is uncertain.",
+    "harry": "Personal name and uncommon verb; inspect usage and capitalization policy.",
+    "tommy": "REJECT RECOMMENDATION: salient personal/name-like usage.",
+    "thomson": "REJECT RECOMMENDATION: surname/name.",
+    "simmons": "REJECT RECOMMENDATION: surname/name.",
+    "packers": "Plural occupation noun and sports-team name; inspect both senses.",
+    "chapman": "Surname and uncommon occupation noun; ordinary usage likely name-like.",
+    "wyoming": "REJECT RECOMMENDATION: geographic proper name.",
+    "haha": "Conversational laughter token; register and response/template overlap need review.",
+    "grey": "REJECT RECOMMENDATION: spelling variant of globally excluded original studied gray (Black list); the current case/whitespace normalizer does not merge regional spellings.",
+    "luke": "REJECT RECOMMENDATION: salient personal name.",
+    "iii": "REJECT RECOMMENDATION: Roman numeral/name suffix, not an ordinary word.",
+    "suite": "Conventional spelling, but homophonous with the original critical lure sweet; phonetic-variant exclusion is not currently specified."
+  },
+  "pair_notes": {
+    "Pen": {
+      "pot": "POSSIBLE ASSOCIATION: pen pot can hold studied pencils/markers; avoid replacing one associative foil with another.",
+      "hop": "Ordinary verb/noun; no specific connection identified in this desk review. Review all senses and grammatical form before approval."
+    },
+    "Rough": {
+      "quote": "POSSIBLE ASSOCIATION: rough quote can mean an approximate estimate; check whether the phrase cues the lure.",
+      "chart": "Ordinary noun/verb; no specific connection identified in this desk review. Review senses and document use."
+    },
+    "Spider": {
+      "errors": "REJECT RECOMMENDATION: bug is a studied word and can mean a software error.",
+      "fiscal": "Ordinary financial adjective; no specific spider/studied-word relation identified. Grammatical form still needs approval."
+    },
+    "Soft": {
+      "crew": "Ordinary group noun, but crew can suggest clothing/crew-neck senses near studied cotton/fur. Inspect the ambiguity.",
+      "vice": "Mechanical-tool and moral senses; inspect these against studied hard/touch. No specific association is established."
+    },
+    "Sweet": {
+      "coast": "Ordinary noun/verb; no specific taste/evaluative relation identified. Review remaining senses and filler use.",
+      "scale": "Measurement/animal-surface/music senses; assess whether a taste-intensity scale relates to the list."
+    },
+    "High": {
+      "funny": "Ordinary adjective; no specific connection identified in the physical-height list. Review euphoric/high or humor associations.",
+      "thank": "Restores the original scenario's verb. It is still a conversational/template token and not approved."
+    },
+    "Health": {
+      "dating": "Verb/gerund; possible sexual-health topic relation. Review against body/disease and other words.",
+      "studio": "Ordinary noun; consider fitness-studio senses before accepting as unrelated.",
+      "seconds": "Plural time unit or verb; no specific health connection identified, but inspect all senses.",
+      "click": "Noun/verb and instruction/UI token; inspect final prompt and document text.",
+      "artists": "Ordinary plural noun; no specific connection identified in surface review.",
+      "chapter": "Ordinary noun with book/organization senses; no specific connection identified.",
+      "fault": "Noun/verb with blame/defect senses; inspect possible disease/body defect associations."
+    },
+    "Cup": {
+      "key": "Studied handle and foil key can be related in key/door contexts; inspect this indirect association.",
+      "fan": "Object/person senses; inspect ordinary object relations with studied handle/plastic."
+    },
+    "Justice": {
+      "wedding": "Marriage can involve law/ceremony; law/courts/judge are studied, so inspect the legal association."
+    },
+    "Doctor": {
+      "spring": "Season/device/verb senses; no specific list relation identified.",
+      "photos": "Conventional plural shortening; compare with the policy for current photo and inspect document text."
+    },
+    "Mutton": {
+      "fitter": "Person/comparative-adjective senses; fit/fitness can evoke health and studied fat/eat. Review this potential connection."
+    },
+    "Wish": {
+      "rear": "Noun/verb with several senses, including anatomy; no specific wish-theme link identified.",
+      "mill": "Factory/verb and possible informal money/million sense; money is studied, so review carefully.",
+      "index": "Book/measurement/financial senses; inspect the financial sense against studied money."
+    }
+  },
+  "scope": "Assistant desk-review concerns only. No new exclusions, threshold changes, replacements or approvals are applied. Numerical top-ten lists retain problematic candidates transparently."
+}

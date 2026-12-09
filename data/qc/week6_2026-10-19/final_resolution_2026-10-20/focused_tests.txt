@@ -1,0 +1,13 @@
+Command:
+OPENBLAS_NUM_THREADS=1 .venv/bin/python -m pytest tests/test_week6_final_resolution.py tests/test_week6_independent_review.py tests/test_week6_approval_worksheet.py tests/test_week6_final_review.py tests/test_week6_foil_investigation.py tests/test_proposed_foils.py tests/test_week6_continuation.py tests/test_repository_structure.py -q --disable-warnings
+
+Final result: 27 passed in 3.30s.
+Earlier run: 26 passed, 1 failed due to comparing numeric CSV 0 with string 0.0. Corrected numeric serialization assertion; scientific values unchanged.
+
+Reproducibility command (bundled Python):
+OPENBLAS_NUM_THREADS=1 python3 -B -m tools.resolve_week6_foils --reproduce
+Result: 13 scientific artifacts byte-identical after full search and adjudication rebuild.
+CSV validation: every exported field checked against manifest_data.json, with numeric equality and exact text/blank equality.
+
+Protected tracked paths: git diff --name-only -- data/v1.0 results data/embeddings/required_vectors.npz returned no changes.
+Branch remains codex/human-arm-one-command-reproduction. No experiments, Git mutations, approvals or freezes performed.

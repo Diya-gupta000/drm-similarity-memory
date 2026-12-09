@@ -1,0 +1,257 @@
+{
+  "Anger": {
+    "numerical": 3308,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1931
+  },
+  "Beautiful": {
+    "numerical": 178,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 42
+  },
+  "Bitter": {
+    "numerical": 5389,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 690
+  },
+  "Black": {
+    "numerical": 96,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 13
+  },
+  "Bread": {
+    "numerical": 3306,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1887
+  },
+  "Butterfly": {
+    "numerical": 6312,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 2642
+  },
+  "Cabbage": {
+    "numerical": 8514,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3668
+  },
+  "Car": {
+    "numerical": 79,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 64
+  },
+  "Carpet": {
+    "numerical": 5621,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 2621
+  },
+  "Chair": {
+    "numerical": 1991,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1170
+  },
+  "Cold": {
+    "numerical": 713,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 98
+  },
+  "Command": {
+    "numerical": 1399,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 812
+  },
+  "Cottage": {
+    "numerical": 7966,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3460
+  },
+  "Cup": {
+    "numerical": 273,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 204
+  },
+  "Doctor": {
+    "numerical": 1309,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 769
+  },
+  "Flag": {
+    "numerical": 1664,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1009
+  },
+  "Foot": {
+    "numerical": 804,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 511
+  },
+  "Fruit": {
+    "numerical": 3106,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1760
+  },
+  "Girl": {
+    "numerical": 124,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 96
+  },
+  "Health": {
+    "numerical": 43,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 31
+  },
+  "High": {
+    "numerical": 26,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 8
+  },
+  "Justice": {
+    "numerical": 645,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 348
+  },
+  "King": {
+    "numerical": 436,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 313
+  },
+  "Lamp": {
+    "numerical": 4176,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1943
+  },
+  "Lion": {
+    "numerical": 3266,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1736
+  },
+  "Long": {
+    "numerical": 6,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 1
+  },
+  "Man": {
+    "numerical": 4,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3
+  },
+  "Mountain": {
+    "numerical": 1764,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 863
+  },
+  "Music": {
+    "numerical": 221,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 150
+  },
+  "Mutton": {
+    "numerical": 6994,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3003
+  },
+  "Needle": {
+    "numerical": 7869,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3593
+  },
+  "Pen": {
+    "numerical": 1324,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 751
+  },
+  "River": {
+    "numerical": 886,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 544
+  },
+  "Rough": {
+    "numerical": 2707,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 329
+  },
+  "Shirt": {
+    "numerical": 2662,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1508
+  },
+  "Sleep": {
+    "numerical": 676,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 461
+  },
+  "Slow": {
+    "numerical": 964,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 114
+  },
+  "Smell": {
+    "numerical": 2823,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1607
+  },
+  "Smoke": {
+    "numerical": 2313,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1335
+  },
+  "Soft": {
+    "numerical": 1262,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 116
+  },
+  "Spider": {
+    "numerical": 4763,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 2382
+  },
+  "Stove": {
+    "numerical": 6241,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 2918
+  },
+  "Sweet": {
+    "numerical": 1007,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 146
+  },
+  "Swift": {
+    "numerical": 4217,
+    "target_POS": "adj",
+    "dictionary_POS_candidates": 543
+  },
+  "Thief": {
+    "numerical": 5973,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 2901
+  },
+  "Trash": {
+    "numerical": 3083,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 1786
+  },
+  "Trouble": {
+    "numerical": 961,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 544
+  },
+  "Whiskey": {
+    "numerical": 8522,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3767
+  },
+  "Whistle": {
+    "numerical": 7246,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 3283
+  },
+  "Window": {
+    "numerical": 1433,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 807
+  },
+  "Wish": {
+    "numerical": 105,
+    "target_POS": "noun",
+    "dictionary_POS_candidates": 76
+  }
+}

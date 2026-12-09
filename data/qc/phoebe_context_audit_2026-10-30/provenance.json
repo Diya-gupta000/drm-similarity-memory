@@ -1,0 +1,13 @@
+{
+  "authorization": "User explicitly requested preparation of the audit-only sample from approved inputs; no review or experimental execution approved.",
+  "source_files_sha256": {
+    "data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json": "38814fc51ffb2377cf18a63fec9d77f4ae8714dca2b4f8314aea088dcb0a94e1",
+    "data/qc/week6_2026-10-19/final_release_2026-10-21/freeze_receipt.json": "90c0a0a37e1b20eda4b356147849decc3d3e2042628ec0ad0aee01c500b47ff3",
+    "docs/transformer_protocol_review.md": "c5de6a4245f6c1825f917f89b99cd7c7eef74742174830b8a1f7d25910c7bc8c",
+    "/Users/phoebesong/.codex/worktrees/asi-week6-final-release/drm-similarity-memory/docs/transformer_protocol.md": "9bc298041587ca60956f6a244dc498c259b44ba0696baaa2ae08a64852fc9fce",
+    "/Users/phoebesong/Documents/GitHub/drm-qwen-diagnostic/experiments/qwen_smoke_config.json": "ec6ebc27be335b5c7285d7a8ce3aeb860d4e5511c3adb833ebae2254bd305328"
+  },
+  "current_checkout_head": "74ff38fe57148967dae1b4be80d8f4e2faa903a0",
+  "current_checkout_branch": "codex/human-arm-one-command-reproduction",
+  "existing_uncommitted_work_preserved": true
+}

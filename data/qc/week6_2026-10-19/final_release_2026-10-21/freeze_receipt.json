@@ -1,0 +1,15 @@
+{
+  "status": "FROZEN",
+  "date": "2026-10-21",
+  "scope": "Approved 51-foil manifest only; not frozen experimental prompts/documents or permission to run outcomes.",
+  "manifest_path": "data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json",
+  "manifest_sha256": "38814fc51ffb2377cf18a63fec9d77f4ae8714dca2b4f8314aea088dcb0a94e1",
+  "approval_records_sha256": "a88959b6761d28d876a7d57e239b8a5e46ed3fe9e8ded972db7f7a60e37dabb0",
+  "attestation_sha256": {
+    "Phoebe": "77ce2bc44dc7d12917222cd482d55a117306233308096159fac7ffa4bf3f2661",
+    "Diya": "272e890b1d56bd339da2c3f8a5cc7bab0a58e79bb27530fade3b46c52053a47b"
+  },
+  "source_schedule_sha256": "8a7dc2b59d2e10914d73d6c7c0523913b5f57b5715c0f81d251319902cd63b63",
+  "verification_sha256": "1e7217ddaf924fed34c6c291f436aff3200239bed784d93e00030179fa4d1d22",
+  "change_policy": "Do not edit this release; any future scientific change requires a new version and explicit review."
+}

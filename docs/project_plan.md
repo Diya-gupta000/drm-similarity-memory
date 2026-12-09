@@ -1,10 +1,19 @@
 # Current scientific project plan
 
+## Current reconciliation status — 2026-10-21
+
+The user has now supplied [the revised October 2026 ASI schedule](schedules/Diya%20%2B%20Phoebe%20ASI%20Schedule%20%E2%80%94%20revised.pdf). Its core document design and 9,180-call workload agree with this plan/protocol. See `data/qc/week6_2026-10-19/schedule_received_2026-10-21/discrepancy_report.md` for page references and remaining ambiguities. Separate Phoebe and Diya schedule-verification attestations remain unsigned; final release is not yet verified or frozen.
+
+The current scientific decision record approves all 51 foils, including Long–okay, Man–cent, Slow–bare, Window–salary, King–fuel and Music–trust, with the uniform ±1.00 Zipf limit, strict intended-POS matching and documented lexical clarification. Approved intended targets are 39 nouns, 11 adjectives and one verb, including Wish as verb. The authoritative original scientific receipt remains `data/qc/week6_2026-10-19/joint_approval_2026-10-21/scientifically_approved_51_NOT_FROZEN.json`; the current schedule-attached record is `data/qc/week6_2026-10-19/schedule_received_2026-10-21/approval_records.json`. Historical “missing schedule,” unapproved-policy, earlier assignment and POS-status passages below are superseded by this addendum, not new scientific decisions. Final implementation settings and actual-list dry runs remain separate Week 7 prerequisites. No Qwen outcomes have been collected.
+
+## Preserved earlier review history
+
 ## Primary question
 
 Which representation of similarity best predicts published human false-recall
-and false-recognition rates across the 55 DRM lists when the memory equation is
-held fixed?
+and false-recognition rates in the source of 55 DRM lists when the memory
+equation is held fixed? The primary five-space comparison uses the 51 matched
+complete lists; representation-specific secondary samples can differ.
 
 The unit of analysis is one DRM list. The input for a representation is the
 similarity between that list's critical lure and each of its 15 studied words.
@@ -145,3 +154,36 @@ Precomputed embedding artifacts must retain model, source-data, normalization,
 coverage, and checksum metadata.
 
 The completed linear descriptive/in-sample single-space outputs are stored in results/single_space_baselines/.
+
+## Revised transformer input review
+
+The current Week 6 request confirms a separate Qwen behavioral experiment using
+51 matched DRM lists, 15-word full-list and zero-word control documents, document
+lengths of 512, 2,048 and 4,096 tokens, and 10 filler versions per list × condition
+× length. Each full-list document receives one recall call and three recognition
+calls (studied target, critical lure, unrelated foil); each zero-word document
+receives two recognition calls (critical lure and unrelated foil) and no recall.
+This gives 3,060 documents and 9,180 planned calls. These requirements and the
+remaining foil, filler, token-accounting and implementation decisions are recorded
+in [the transformer protocol review](transformer_protocol_review.md). The separate
+latest revised ASI schedule is unavailable, so agreement with that document cannot
+be independently verified. The ±1.00 foil-policy comparison is a proposal, not
+adoption or final approval; no transformer experiment has been run. This does not
+change the frozen human-memory comparisons or finalize experimental inputs.
+
+The latest provisional manifest has all 51 assignments, including Long–app,
+Man–cent and Slow–hall; both uniform ±1.00 Zipf and lexicalized-shortening
+allowance remain proposed scientific decisions. The document-contamination gate
+is now mandatory in the data-only transformer preparation entry point, with
+token/decode, complete-prompt/capacity and deterministic retry checks. The current
+technical request specifies seeded random alphanumeric filler; a reproducible
+factory now supplies it without a natural-text corpus. An isolated tokenizer-only
+runtime pins Qwen2.5-0.5B-Instruct revision 7ae557604adf67be50417f59c2c2f167def9a775.
+Actual-tokenizer dry runs on 24 invented-list documents pass exact lengths, order,
+contamination, repeatability and complete-prompt capacity, using the checkpoint's
+32,768-token limit rather than its generic 131,072-token tokenizer metadata.
+No model weights or experimental responses are used. These tests do not approve
+scientific foils, filler placement, prompt wording/target rotation or actual
+decoding budgets, and do not certify a finalized experimental configuration.
+Joint scientific approval, a versioned approved-input dry run and the remaining
+implementation decisions in the protocol review precede freezing/pilot trials.

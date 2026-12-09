@@ -1,5 +1,9 @@
 # Repository Instructions
 
+## NVIDIA model runs
+
+When Phoebe requests multiple NVIDIA model calls, run independent requests in parallel within the API's rate limits.
+
 ## Research logging
 
 These research-logging rules apply to work done by either Diya or Phoebe. After each substantive research work session, update `docs/research_log.md`. Use the current date in the `America/Los_Angeles` time zone and keep exactly one `## YYYY-MM-DD` heading for each day.

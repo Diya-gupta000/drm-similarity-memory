@@ -1,4 +1,5 @@
 .venv/
+/.env
 data/raw/usf_free_association/
 data/raw/chang_2025/
 data/raw/stadler_1999/
@@ -10,3 +11,18 @@ data/lsa/.cache/
 data/transformer/.cache/
 
 .week13-derived/
+
+# Local NVIDIA credentials
+/auth.json
+
+# Keep local distribution copies, private review inputs, and generated caches out of Git.
+/asi-nvidia-diya-review-2026-11-30.zip
+/data/qc/week6_2026-10-19/final_resolution_2026-10-20/numerical_candidates_all51.json
+/data/qc/week6_2026-10-19/**/source_approvals/
+/data/qc/week6_2026-10-19/**/approval_records*.json
+/data/qc/week6_2026-10-19/**/*attestation*.md
+/docs/schedules/
+__pycache__/
+.pytest_cache/
+run.lock
+collector.lock

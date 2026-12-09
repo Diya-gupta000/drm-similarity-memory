@@ -12,6 +12,90 @@
     "text": "We independently reproduced the five-representation human-memory analyses, passed the original 301 tests, and corrected outdated scope and implementation documentation. We retained the documented cross-study stimulus differences, BAS source distinction, closed-set identification limits, and phonological fallback as reporting caveats rather than changing the scientific results. We preserved the audit separately and integrated the existing headline comparison and regeneration pipeline on a dedicated review branch, resolving the release-packaging blocker. All 322 combined tests and source checks passed, 30 artifact comparisons matched exactly with only three provenance-only differences, and protected scientific files remained unchanged. The complete human arm is ready for review and freezing; optional robustness work remains separate, and the validated integration has not been pushed or merged into main."
   },
   {
+    "id": "asi-2026-10-19",
+    "project": "asi",
+    "date": "2026-10-19",
+    "text": "We verified the 55 original DRM lists and the 51-list matched sample without changing frozen human data or results, then acquired documented resources to produce 48 numerical foil proposals. We found that broader vocabulary searches added no eligible words under the original rules and kept the wider frequency-band search, earlier review package and replacement options separate from final approval. We incorporated an independent review with 21 accept, 18 reject and 12 needs-review recommendations, matched all 51 rows and scores exactly, and documented 16 differences from the earlier advice. We prepared 46 replacement alternatives and 16 unique suggestions, leaving a partial 49-entry proposal with Long and Man unresolved, and passed 21 focused tests with six scientific artifacts matching exactly across repeat runs. All entries remain unapproved while we resolve review differences and lexical concerns, agree on any input-selection changes, obtain the missing schedule, clarify call allocation and complete document checks before the pilot."
+  },
+  {
+    "id": "asi-2026-10-20",
+    "project": "asi",
+    "date": "2026-10-20",
+    "text": "We reviewed all 51 original foil pairings and 46 replacement alternatives, initially prepared 49 unique proposals, then replaced the questionable Long–click suggestion with Long–app in a complete provisional set using Man–cent and Slow–hall while keeping every policy and assignment unapproved. We preserved the separate reviewer approval fields and the confirmed 9,180-call protocol, and retained the earlier 94-test evidence for the contamination and preparation work. We then resolved the tokenizer blocker in an isolated environment and used the pinned actual Qwen tokenizer to validate 24 invented-list documents with random alphanumeric filler at exact 512, 2,048 and 4,096 token lengths, including order, whole-item contamination, repeated seeds and complete-prompt capacity. We passed 67 relevant technical tests and reproduced the new documents and report exactly without reopening the scientific audits, changing frozen human data, loading model weights or collecting Qwen answers. Joint approval of the policies and all 51 foils, final experimental placement/prompt/decoding choices, an approved-input dry run, the response runtime and runner, and the missing revised schedule remain necessary before freezing inputs or starting pilot trials."
+  },
+  {
+    "id": "asi-2026-10-21",
+    "project": "asi",
+    "date": "2026-10-21",
+    "text": "We first screened noun-only foils and preserved the original reviewer records, then audited the lure parts of speech and reviewed the flagged pairings, replacing the rejected music pairing and documenting seven ambiguous grammatical interpretations. We completed the Week 6 audit and joint approval checklist, retaining the earlier test and reproducibility evidence. We subsequently recorded explicit joint scientific approval of all 51 assignments, including the previously conditional adjective foil, and the documented grammatical and numerical policies with a uniform lexical clarification; all 51 selections pass screening. We passed 99 current tests after resolving an environment-only import error by using the existing document runtime, reproduced the validation results and retained the prior source-preservation checks without changing frozen data or collecting model responses. We then received and preserved the actual revised schedule, confirmed all nine core protocol requirements including 9,180 planned calls, corrected superseded status pointers and passed 18 focused approval tests; both reviewers subsequently supplied explicit schedule approval, and the final release passed all 99 tests, reproduced two identical exports and verified 127 protected source files before freezing the 51-foil manifest; technical runner/parser work and final stimulus dry runs remain before experimental outcomes."
+  },
+  {
+    "id": "asi-2026-10-27",
+    "project": "asi",
+    "date": "2026-10-27",
+    "text": "We inspected the available project files to prepare a small independent recognition diagnostic with two present words and one absent word. We found the pinned Qwen tokenizer setup, but could not locate the actual pilot runner, response parser, finalized settings or model weights, and the inspected environments lack a model inference backend. We did not collect responses, so we cannot yet determine whether the reported Unknown answers originate in generation or parsing. We need the actual pilot runtime and code before running the matched diagnostic; official experiments, frozen inputs and results remain unchanged."
+  },
+  {
+    "id": "asi-2026-10-30",
+    "project": "asi",
+    "date": "2026-10-30",
+    "text": "We confirmed the approved Qwen model, frozen 51-list foil release and document-only token counting rule, but could not locate a saved experimental context corpus in the inspected project checkouts. With explicit agreement, we prepared a provisional audit-only sample using a fixed seed to select three approved lists across both conditions and all three lengths, producing 18 documents with exact text and insertion details. We independently verified all document lengths with the actual tokenizer, found no mechanical order, condition or lexical contamination discrepancies in this sample, and reproduced all 18 documents from saved seeds without collecting model answers or changing frozen inputs. We left all human judgments blank and documented the remaining prompt, filler, placement, parser and analysis choices for joint review; these checks do not approve readability, foil appropriateness or an official experimental context corpus."
+  },
+  {
+    "id": "asi-2026-10-31",
+    "project": "asi",
+    "date": "2026-10-31",
+    "text": "We rechecked the project checkouts and live GitHub repository after the latest pull, but the requested Qwen3/Ollama recognition report, context file and exact runtime evidence were still unavailable on the only currently listed remote branch. We confirmed that the preserved recognition smoke results concern the older Qwen2.5 configuration, so the newer reported recognition success and long-context recall failures remain unverified here. We checked the frozen 51-list materials and prepared separate short- and long-length design proposals, proposed scoring rules, reproducible planning inventories and blank manual-review slots; 12 source, planning and fabricated-response tests passed. We generated no Qwen3 contexts or target responses, preserved all 523 recorded existing files, and kept the main experiment at NO-GO pending the exact model evidence, joint scientific choices, recall readiness and actual context audits."
+  },
+  {
+    "id": "asi-2026-11-06",
+    "project": "asi",
+    "date": "2026-11-06",
+    "text": "We verified all 55 files in the November 3 Qwen3 bundle and confirmed six correct recognition answers and three recall failures in the nine saved calls. We corrected the follow-up block-filler tally to six exact full recoveries in eight runs, with one misspelling and one filler-copy failure, and jointly approved binary recognition with invalid replies reported separately. We checked all 51 frozen foils, independently recounted 18 historical audit documents and verified 45 answer keys and the proposed probe-position balance. We reproduced five audit tables and found that the older block-filler script missed nominal lengths in 19 of 33 archived requests. We prepared a joint review packet for the remaining decisions and checks, including the final stimulus set, separate reporting of invalid replies and failed calls, and live validation."
+  },
+  {
+    "id": "asi-2026-11-07",
+    "project": "asi",
+    "date": "2026-11-07",
+    "text": "We consolidated the earlier audit into one proposed short Qwen3 design using the frozen foils, the original call allocation and the approved binary recognition rule. We verified the saved prompt strings and counts, then prepared a joint approval worksheet and a checklist for the files and tests still needed. We still need to agree whether to reopen the study, verify the final documents offline and pass an invented-only feasibility check before any target work."
+  },
+  {
+    "id": "asi-2026-11-08",
+    "project": "asi",
+    "date": "2026-11-08",
+    "text": "We completed the tagged recall sweep with 180 included responses and exact input counts, and recall declined most with repeated foil words. We saw no lure intrusions in recall, although the model sometimes copied filler or changed word order. We completed and audited all 405 Lightning recognition calls, confirming that its 15 false alarms came from the absent Anger lure with repeated a at every length. We repeated the same plan with Nano Omni and received 404 valid replies with matching input counts, while one request timed out. We checked the paired replies and found that Nano Omni corrected all 15 Anger false alarms but missed nine studied probes with @ at the two longest lengths, and the overall accuracy gain disappeared when we left out Anger, so we will check more lists before drawing a broader conclusion."
+  },
+  {
+    "id": "asi-2026-11-09",
+    "project": "asi",
+    "date": "2026-11-09",
+    "text": "We verified the matched 128,000-token documents and completed 108 Lightning calls, with mean recall falling from 14.67 words at 60K to 13.15 at 128K. We then completed all 432 calls at four longer lengths with matching input counts, recovering two requests that timed out. We saw mean recall fall to 8.00 words at 768K, with no exact lure intrusions during recall. We saw recognition false alarms to related lures spread beyond the Anger pattern that persisted with repeated a, and 768K was the first length with missed studied probes and false alarms to unrelated words. We will use the results from these three lists to plan broader checks of how recall omissions and recognition false alarms differ."
+  },
+  {
+    "id": "asi-2026-11-13",
+    "project": "asi",
+    "date": "2026-11-13",
+    "text": "We reproduced the comparison of five similarity measures on 51 published word lists and confirmed that backward association gave the lowest error for human false recall. We found that backward association and DistilBERT were nearly tied for false recognition, and the saved uncertainty ranges did not establish a benefit from combining them. We checked the saved AI replies and study documents, confirmed the completed runs through 768,000 document tokens, and found that the small advantage of one model in the paired test reversed when we left out the Anger list. We will review differences between the human source materials and plan checks with more lists and probes before making broader claims."
+  },
+  {
+    "id": "asi-2026-11-16",
+    "project": "asi",
+    "date": "2026-11-16",
+    "text": "We verified that recall and recognition used the same 90 digit-filled documents from 16,000 to 768,000 tokens and counted three recovered attempts separately. We saw mean recall fall from 14.78 to 5.78 words, and related false alarms first appeared at 256,000 tokens, dipped at the next length, and reached nine out of nine at the longest length, where unrelated false alarms also appeared. We checked 315 saved recall replies and their token counts across all four fillers, reproduced 61 tables and 17 figures, and documented the files needed for offline replay. We then reviewed the retrieval literature and checked a proposed set of position controls for exact token placement and overlap with the study materials. We plan to review the 60-call design before deciding whether to collect responses, and we will use the digits-only results as the primary comparison when planning checks with more lists and probes."
+  },
+  {
+    "id": "asi-2026-11-17",
+    "project": "asi",
+    "date": "2026-11-17",
+    "text": "We checked whether the 60 proposed retrieval-control calls were ready to audit. We reran the offline checks and reproduced the saved records for all 30 documents and 60 planned prompts. We found no documented approval or saved replies for this baseline in the available project records, so position effects, length differences, and false alarms remain unmeasured. We documented what is ready and will need approval and a complete archive of the requests and replies before scoring them."
+  },
+  {
+    "id": "asi-2026-11-18",
+    "project": "asi",
+    "date": "2026-11-18",
+    "text": "We reproduced the 30 documents and 60 original prompts, passed 30 simulated tests, and then archived all 60 baseline replies after both probes passed. We independently reproduced the eight-token scores and found that 23 capped replies began copying the record and its code, while four copied adjacent digits. We ran a separate 16-token replication with the same prompts and scoring rules, and both technical probes and all 60 requests returned successfully. Output-limit stops fell from 27 to two, but exact successes stayed at 16 of 60 as many replies completed in the wrong format. We did not find a clear middle-position decline and will keep the code lookup and earlier word-recognition results distinct when interpreting the errors."
+  },
+  {
     "id": "asi-2026-11-19",
     "project": "asi",
     "date": "2026-11-19",
@@ -21,6 +105,72 @@
     "id": "asi-2026-11-22",
     "project": "asi",
     "date": "2026-11-22",
-    "text": "We reproduced the human-memory results and prepared updated protocols and abstracts for internal review. We found that backward associative strength led false-recall prediction and was close to DistilBERT on recognition. We checked the planned NVIDIA trials and tested the scoring and analysis with invented replies. We still need to confirm account capacity, complete collection checks and obtain approval before collecting new results."
+    "text": "We reproduced the human-memory results and prepared internal materials, finding that backward associative strength led false-recall prediction and was close to DistilBERT on recognition. We verified the model requests, checked scoring independently, and preserved the first gate’s failed verdict while confirming its technical evidence under the revised criteria. We completed all 288 trials and found lower recall and more YES answers to both types of absent probes at 512K, while uncertainty around the human–AI association left its direction unresolved. We corrected two related-word cues and verified the complete 51-list design through 768K, with the earlier trials kept separate. We froze the new offline design and tested the first batch with invented replies while we confirm hosted capacity and account terms before collection."
+  },
+  {
+    "id": "asi-2026-11-23",
+    "project": "asi",
+    "date": "2026-11-23",
+    "text": "We collected the first 27 trials of the expanded experiment, and the requests at 768K worked for both recall and recognition. All requests passed technical validation on their first attempt, and an independent scoring check agreed with the frozen rules. We kept the earlier 288 trials separate and verified where to resume the expanded experiment. We verified every request hash and collected eight more valid replies before a software error stopped collection. We tested a fix offline and drafted a plan to keep the missing reply and any replacement clearly identified before we continue."
+  },
+  {
+    "id": "asi-2026-11-25",
+    "project": "asi",
+    "date": "2026-11-25",
+    "text": "We verified that the frozen experiment and the first 35 results were unchanged. We checked the account terms and used an approved limited restart to collect the replacement and the next 50 trials. All 51 passed technical validation and independent scoring, bringing us to 86 valid observations. We verified the checkpoint and collected another 500 independently checked trials in a separately approved batch, bringing us to 586 valid observations. We tested a parallel collector with mock replies and verified a two-worker setup and kept the remaining trials on hold pending final access and approval."
+  },
+  {
+    "id": "asi-2026-11-27",
+    "project": "asi",
+    "date": "2026-11-27",
+    "text": "We recorded approval for the remaining collection and checked the attempt and token limits. We restored the local test setup and verified the 586 completed trials and all 26 offline tests. We kept collection paused while we finish setting up authorized access."
+  },
+  {
+    "id": "asi-2026-11-30",
+    "project": "asi",
+    "date": "2026-11-30",
+    "text": "We replayed the saved NVIDIA results and verified 586 trials in the 51-list Lightning study and all 288 trials in the earlier 12-list study. We kept the two studies separate because the prompts and request hashes differ even where study documents match. We also verified 404 valid replies from a separate three-list Nano Omni pilot and could not locate the reported 4,896-trial archive in the local records we searched. We prepared a review bundle for independent scoring and will need the missing archive's manifest and request records to compare it with the verified studies. We checked all remaining frozen Lightning requests and passed 26 offline collector tests, with live collection still paused pending authorized access."
+  },
+  {
+    "id": "asi-2026-12-01",
+    "project": "asi",
+    "date": "2026-12-01",
+    "text": "We verified the 586 completed Lightning trials again and checked the frozen requests for the 3,698 remaining trials. We matched the saved collection limits and passed all 26 offline tests. We kept collection paused pending authorized access and will resume at trial 587 once access is confirmed."
+  },
+  {
+    "id": "asi-2026-12-02",
+    "project": "asi",
+    "date": "2026-12-02",
+    "text": "We verified all 586 earlier Lightning trials and archived a provider rejection at trial 587. We confirmed access with one separate test and recovered trial 587 with the same frozen request, counting the valid response once. We resumed under the original limits and reached 604 valid trials before two connection failures stopped collection. We documented both unknown outcomes, prepared the approved replacements, and passed all 38 offline tests. We kept collection paused until the Mac can stay awake on external power."
+  },
+  {
+    "id": "asi-2026-12-03",
+    "project": "asi",
+    "date": "2026-12-03",
+    "text": "We recovered two interrupted Lightning trials with the original frozen requests and verified the sleep-prevention setup. We tested a first pass that skips isolated failures, reached 1,488 valid trials, and added bounded network checks after a cluster of connection failures. We reached 1,610 valid trials before a rate-limit response, preserved the rejection, and passed all 51 offline tests. We resumed with one worker and longer spacing under the original ceilings and will review unresolved attempts separately."
+  },
+  {
+    "id": "asi-2026-12-04",
+    "project": "asi",
+    "date": "2026-12-04",
+    "text": "We verified 1,624 completed Lightning trials after a network interruption stopped collection. We separated network clearance from the rate-limit cooldown and added a low-battery pause. We passed all 57 offline tests and resumed the first pass, then archived a connection failure and continued to the next unattempted trial. We also packaged 404 verified Nano Omni pilot results for comparison and found no saved results for the proposed expansion. We tested a separate notification watcher offline and verified that it could read the live checkpoint without interrupting collection."
+  },
+  {
+    "id": "asi-2026-12-05",
+    "project": "asi",
+    "date": "2026-12-05",
+    "text": "We verified 2,627 completed Lightning trials and reviewed an archived rate-limit response with no retry time. After recording reported support approval, we restarted and reached 2,630 valid trials before another rejection. We tested bounded cooldowns and notifications, then reached 2,635 valid trials before the manual stop. We investigated the failures, tested slower settings, and recorded a one-time clearance based on the reported guidance. We passed all 64 offline tests and verified a new trial after restarting at 90-second spacing."
+  },
+  {
+    "id": "asi-2026-12-07",
+    "project": "asi",
+    "date": "2026-12-07",
+    "text": "We finished the first Lightning pass and verified 4,253 valid trials. We classified the 31 unresolved trials and found no matching successful response in the older archives we checked. We staged eight replacement requests for trials confirmed to have failed before sending. We received specific approval and verified all eight replacements, bringing Lightning to 4,261 valid trials with 23 still unresolved."
+  },
+  {
+    "id": "asi-2026-12-08",
+    "project": "asi",
+    "date": "2026-12-08",
+    "text": "We analyzed 4,261 validated Lightning trials across seven context lengths. We found lower correct recall and more YES responses to absent probes at longer lengths, while studied-word hits stayed near ceiling. We tested missing-data bounds and found that the main trends held. We matched 51 lists to published human norms and reported an exploratory association between human and model lure responses. We also reproduced the Lightning analysis from its archived validated responses."
   }
 ]

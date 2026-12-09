@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "screened_foils": 51,
+  "globally_unique_foils": 51,
+  "joint_assignment_decisions": 102,
+  "joint_policy_and_schedule_decisions": 36,
+  "test_results": {
+    "approval_gate_and_joint_receipt": 18,
+    "original_final_review": 14,
+    "invented_technical": 67,
+    "total": 99
+  },
+  "validation_reports_identical": true,
+  "two_reexports_byte_identical": true,
+  "protected_source_files_verified": 127,
+  "remaining_release_issues": [],
+  "Qwen_responses_collected": 0,
+  "new_candidate_searches": 0
+}

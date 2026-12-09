@@ -1,0 +1,90 @@
+{
+  "original_lists": 55,
+  "original_rows": 825,
+  "matched_lists": 51,
+  "matched_rows": 765,
+  "missing_study_cells": 0,
+  "duplicate_list_positions": 0,
+  "matched_multiword_rows": [],
+  "original_multiword_rows": [
+    {
+      "list": "Army",
+      "position": 3,
+      "word": "United States",
+      "bas": 0.0,
+      "fas": 0.0
+    },
+    {
+      "list": "Army",
+      "position": 5,
+      "word": "Air Force",
+      "bas": 0.133,
+      "fas": 0.014
+    },
+    {
+      "list": "Citizen",
+      "position": 1,
+      "word": "United States",
+      "bas": 0.0,
+      "fas": 0.191
+    },
+    {
+      "list": "City",
+      "position": 8,
+      "word": "New York",
+      "bas": 0.383,
+      "fas": 0.066
+    }
+  ],
+  "spelling_case_variants": {},
+  "source_copy_byte_matches": {
+    "data/verified/appendix_a.csv": true,
+    "data/entry1/appendixA.csv": true,
+    "data/entry2/appendix_a.csv": true,
+    "data/verified/appendix_b.csv": true,
+    "data/entry1/appendixB.csv": true,
+    "data/entry2/appendixB.csv": true
+  },
+  "input_sha256": {
+    "data/v1.0/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/v1.0/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
+    "data/lsa/required_vectors.npz": "5851579ba258992c0f2271e966515dccc9ed292eba31bdcbfc4ef7e14956e3b6",
+    "data/embeddings/required_vectors.npz": "9188e4f4063d2274c37cb834b4796ec4dec02113ca456e80afc80ee70da2022c",
+    "data/transformer/required_vectors.npz": "85f451acddc935b4a81a42d2cfb75bad7ffc66e922f1a6dd869c6349f5e48be1",
+    "data/phonemes.csv": "dd72f9d76034e9db59db63c1602aae3e7e1cbeb1741621651a03958cfc705a2b",
+    "data/embeddings/metadata.json": "9d705e0ddbb25482fa5c19c3302b79a716f1c844636a0b9037f3882fab48af0d",
+    "data/transformer/metadata.json": "f061d0bb1118c50d9140dc9f64c92bd69108593e8e973258b35f81f17bddadc9"
+  },
+  "unresolved_foils": 51,
+  "eligible_non_drm_cached_words": {
+    "data/lsa/required_vectors.npz": [],
+    "data/embeddings/required_vectors.npz": [],
+    "data/transformer/required_vectors.npz": []
+  },
+  "qwen_calls_generated": 0,
+  "recognition_only_calls": 7650,
+  "full_list_recall_plus_recognition_calls": 9180,
+  "both_conditions_recall_plus_recognition_calls": 10710,
+  "exclusion_rows": [
+    {
+      "list": "Army",
+      "included": false,
+      "exclusion_reason": "incomplete required space(s): lsa,glove,phonological"
+    },
+    {
+      "list": "Citizen",
+      "included": false,
+      "exclusion_reason": "incomplete required space(s): lsa,glove,phonological"
+    },
+    {
+      "list": "City",
+      "included": false,
+      "exclusion_reason": "incomplete required space(s): lsa,glove,phonological"
+    },
+    {
+      "list": "Rubber",
+      "included": false,
+      "exclusion_reason": "incomplete required space(s): phonological"
+    }
+  ]
+}

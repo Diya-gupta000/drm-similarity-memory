@@ -1,0 +1,32 @@
+{
+  "status": "PROPOSED; NOT APPROVED; two unresolved rows",
+  "created_or_updated_files": {
+    "data/qc/week6_2026-10-19/proposed_final_51_foils.csv": "9fb1659e0ad825cee5cdb7ba2b7951312de425a20a8f4ad65a5c143ba8860dd0",
+    "data/qc/week6_2026-10-19/report.md": "a88f9f7230decd17342ab924533826b213656f6de7a931c9a82437fdde717374",
+    "docs/transformer_protocol_review.md": "56a3288d9fa9590116d46a8292b1c1efc30286644e106a09a82ec1f6bc05c851",
+    "docs/research_log.md": "3551c83f91dcdef0ca8fc02fabf948851806970e7dcf42a1504a107b4bcd2f68",
+    "docs/public_updates.json": "4e43531287e3e7cd17cd7a8c9c9bc52300df364437f5288d109e43d3aa450aa1",
+    "tools/resolve_week6_foils.py": "8ce320c30bfd7454e5d11e35f3fa20194373201d805c383d42743a7b5c238fc4",
+    "tools/build_week6_final_manifest.mjs": "f96cb0fba376be8b9d174978f7b2257075596ff696ffe3baccb74bac4faab776",
+    "tests/test_week6_final_resolution.py": "b3bc6f6ca5c2ed727aae138f3aa5b9bd5420095bb4a153c2036b8c765a48e4cc",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/README.md": "9a46271aaf92fbe7f043b0e49da485e30c8b799b7fc858db15ac1a7e985da31d",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/adjudications_all51.json": "02e3ce7d3b4f7b37ee5eaebc41d79e0ebbc329014add2ecb58cd6f4e5219a762",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/focused_tests.txt": "7b601ceaf7eb5a2252050a8546be0d0170e9d2ed0d68af33cd1bda7e3f67e16d",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/global_reassignment_sensitivity.json": "6425bdf70c0c3f594a27f06a0a4b8bc0e767abc041676615226c5d354e825fe7",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/long_man_and_protocol.md": "976041e70437821c25c76a0305f8813947fdc186bbfccc3930bc75e598991dd0",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/long_man_constraint_counts.json": "15a9f225ac73faa051b757ff4c00d22b339755b4229014d92ecfdaa793cafc19",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/long_man_sensitivity.json": "884e20c897f5f7afd619221d7ad9b20267478a44d14e33beb7ecaeb895261ec6",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/manifest_data.json": "765c794bc220f36c2879106b73761ad3c18af48ba04a1e7e59e657e6379131de",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/matching_options.json": "0b578463ee48d6debae1240d123b45ddb8bdd3e97a95393ea3246ec44ef0e4d4",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/numerical_candidates_all51.json": "c3a821289e513ca7a7c013617fba7f9ab6dd06777ca83f2fb7a094b052d7f3e1",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/replacement_reviews_all46.json": "af1fa05c19c2f93dc18d31b84b1e293b8748437b28b9c70f00353356e0ac966d",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/reproducibility.json": "ac5f4e9ac71da61a40e4410628d95d5435e35d4489c558be8dd34bc6fccc04b9",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/selected_screening.json": "25a265115f7f51826a5496de740949e4786bea017741ad58171933b4dc124fdb",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/sensitivity_content_shortlist.json": "930a7e399874d0cdad8d9ec6f6e1fda097fdb238461c9a5dc574ef5c7b291a1c",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/summary.json": "607c5aaff0fcbb8319cee4b00635c7e083e53322aa8f1a2dc62d47f0043bc12d",
+    "data/qc/week6_2026-10-19/final_resolution_2026-10-20/vectors.npz": "686ea5e5b8e98adcca6752583638bdc61332ec56d02a7b482eb2740576caeaab"
+  },
+  "preservation": "Earlier source/QC inventories and advice remain unchanged; their input hashes are in summary.json and verified by focused tests.",
+  "focused_tests": "27 passed",
+  "scientific_repeat_artifacts": 13
+}

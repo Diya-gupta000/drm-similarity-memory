@@ -1,0 +1,35 @@
+{
+  "rows": 51,
+  "assigned_proposals": 50,
+  "numerically_valid_foils": 50,
+  "unique_foils": 50,
+  "unresolved": [
+    "Long"
+  ],
+  "final_recommendations": {
+    "ACCEPT": 40,
+    "REJECT": 0,
+    "NEEDS JOINT DECISION": 11
+  },
+  "original_flagged20_recommendations": {
+    "ACCEPT": 9,
+    "NEEDS JOINT DECISION": 10,
+    "REJECT": 1
+  },
+  "explicit_POS_changes": {
+    "Wish": "noun -> verb; proposed, not approved"
+  },
+  "recommended_target_POS": {
+    "noun": 39,
+    "adj": 11,
+    "verb": 1
+  },
+  "changed_foils": {
+    "Music": "labor -> trust"
+  },
+  "withheld": {
+    "Long": "okay"
+  },
+  "jointly_approved": 0,
+  "ready_to_freeze": false
+}

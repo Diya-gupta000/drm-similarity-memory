@@ -1,0 +1,97 @@
+{
+  "all_18_saved_seed_regenerations_identical": true,
+  "blank_human_judgments": 90,
+  "frozen_manifest_receipt_matches": true,
+  "checks": [
+    {
+      "audit_id": "ASI-A01",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A02",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A03",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A04",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A05",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A06",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A07",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A08",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A09",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A10",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A11",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A12",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A13",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A14",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A15",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A16",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A17",
+      "identical_document": true,
+      "identical_character_spans": true
+    },
+    {
+      "audit_id": "ASI-A18",
+      "identical_document": true,
+      "identical_character_spans": true
+    }
+  ]
+}

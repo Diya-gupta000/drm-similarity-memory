@@ -1,0 +1,18 @@
+{
+  "all_equal": true,
+  "files": {
+    "scientific_approval_sheet.md": {
+      "before": "4119afb8b0991e5b17adb15750ff47d2f3ee71b0bd4977073ecb9840ad567cec",
+      "after": "4119afb8b0991e5b17adb15750ff47d2f3ee71b0bd4977073ecb9840ad567cec"
+    },
+    "mock_document_preparation_checks.json": {
+      "before": "adf9bc1b8a5380c862206d74b701e8658b583e2b8070f426db2b38671c92bddc",
+      "after": "adf9bc1b8a5380c862206d74b701e8658b583e2b8070f426db2b38671c92bddc"
+    },
+    "integration_report.json": {
+      "before": "c2c4ce6fb02bcb6cbea408c810ed6315c0d309a196bee71971643cdfe19bba56",
+      "after": "c2c4ce6fb02bcb6cbea408c810ed6315c0d309a196bee71971643cdfe19bba56"
+    }
+  },
+  "scope": "Blank approval document and mock-tokenizer/availability reports. No actual Qwen tokenizer or generated-document validation."
+}

@@ -1,0 +1,88 @@
+{
+  "overall_recommendation": "NO-GO",
+  "document_qa": [
+    {
+      "id": 1,
+      "check": "Exactly 51 distinct DRM lists",
+      "status": "PASS",
+      "evidence": "Frozen manifest/Appendix A join and dynamic recall/recognition intersection both give 51 lists."
+    },
+    {
+      "id": 2,
+      "check": "Exactly 15 correct studied words per full-list document",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 3,
+      "check": "Published study-word order",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 4,
+      "check": "Zero studied words in zero-word documents",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 5,
+      "check": "Critical lure absent",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 6,
+      "check": "Approved foil absent",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 7,
+      "check": "Exact model-specific document-token counts",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 8,
+      "check": "No accidental lexical leakage including multiword variants",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 9,
+      "check": "Deterministic document reproduction from seeds",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 10,
+      "check": "Identical independently regenerated document checksums",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 11,
+      "check": "Complete prompt fits available context",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    },
+    {
+      "id": 12,
+      "check": "Reserved generation budget fits without truncation",
+      "status": "BLOCKED",
+      "evidence": "Qwen3 contexts and exact matching tokenizer/runtime are absent; no document-level pass is inferred from source or synthetic code tests."
+    }
+  ],
+  "contract_tests": {
+    "passed": 12,
+    "failed": 0,
+    "scope": "fabricated responses, source identities and offline planning only; no Qwen3 tokenizer or inference exercised"
+  },
+  "planning_reproduction": "PASS for both 9180-row identity manifests, not actual documents",
+  "human_judgments": "180 blank; no approvals",
+  "long_context_recall": {
+    "status": "FAIL",
+    "verification_scope": "USER-REPORTED ONLY; original 16k/32k/60k validation missing; not independently rerun"
+  }
+}

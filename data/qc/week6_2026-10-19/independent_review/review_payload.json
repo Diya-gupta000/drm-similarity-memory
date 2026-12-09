@@ -1,0 +1,5653 @@
+{
+  "updated_inventory": [
+    {
+      "DRM list": "Anger",
+      "Critical lure": "anger",
+      "Original proposed foil": "newly",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "newly is an adverb; stylistically unlike a typical lexical recognition probe.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "pizza",
+      "Proposed next foil": "pizza",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.14551921731222267,
+      "Original mean cosine": 0.026433569713391288,
+      "Original lure Zipf": 4.42,
+      "Original foil Zipf": 4.42,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.01,
+      "Replacement maximum cosine": 0.14536744005639488,
+      "Replacement mean cosine": 0.03724341038366,
+      "Replacement Zipf": 4.43,
+      "Replacement reason": "Conventional concrete food noun; no specific anger-list association identified.",
+      "Remaining concern": "Review all common senses and future filler occurrences; numerical pass is not approval.",
+      "All 15 studied words (published order)": "mad | fear | hate | rage | temper | fury | ire | wrath | happy | fight | hatred | mean | calm | emotion | enrage"
+    },
+    {
+      "DRM list": "Beautiful",
+      "Critical lure": "beautiful",
+      "Original proposed foil": "insurance",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Insurance has no obvious association with beautiful or the studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "insurance",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.28,
+      "Original maximum cosine": 0.17208107364267133,
+      "Original mean cosine": 0.04364730126760223,
+      "Original lure Zipf": 5.22,
+      "Original foil Zipf": 4.94,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "ugly | pretty | girls | woman | homely | lovely | nice | picture | lady | mountain | snow | scene | music | day | gorgeous"
+    },
+    {
+      "DRM list": "Bitter",
+      "Critical lure": "bitter",
+      "Original proposed foil": "meters",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Meters is an ordinary measurable-unit noun; no clear association with taste/food words.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "",
+      "Proposed next foil": "meters",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.13204395642855749,
+      "Original mean cosine": 0.02839457157726328,
+      "Original lure Zipf": 4.21,
+      "Original foil Zipf": 4.21,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "sweet | sour | taste | chocolate | rice | cold | lemon | angry | hard | mad | acid | almonds | herbs | grape | fruit"
+    },
+    {
+      "DRM list": "Black",
+      "Critical lure": "black",
+      "Original proposed foil": "trust",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Trust has no strong direct association with black or the studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "trust",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.33,
+      "Original maximum cosine": 0.14211551679079748,
+      "Original mean cosine": 0.07448673585358061,
+      "Original lure Zipf": 5.46,
+      "Original foil Zipf": 5.13,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "white | dark | cat | charred | night | funeral | color | grief | blue | death | ink | bottom | coal | brown | gray"
+    },
+    {
+      "DRM list": "Bread",
+      "Critical lure": "bread",
+      "Original proposed foil": "reply",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Reply is unrelated to bread and the food-related studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "reply",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.12782356529495217,
+      "Original mean cosine": 0.006515096599096364,
+      "Original lure Zipf": 4.5,
+      "Original foil Zipf": 4.5,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "butter | food | eat | sandwich | rye | jam | milk | flour | jelly | dough | crust | slice | wine | loaf | toast"
+    },
+    {
+      "DRM list": "Butterfly",
+      "Critical lure": "butterfly",
+      "Original proposed foil": "obtaining",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Obtaining is an uncommon gerund as a stand-alone probe; grammatical-form mismatch.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "treasurer",
+      "Proposed next foil": "treasurer",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.062234446480823165,
+      "Original mean cosine": 0.012109531391818787,
+      "Original lure Zipf": 3.93,
+      "Original foil Zipf": 3.93,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.0,
+      "Replacement maximum cosine": 0.12036318256146121,
+      "Replacement mean cosine": -0.020882969212960824,
+      "Replacement Zipf": 3.93,
+      "Replacement reason": "Ordinary occupation noun, not an inflected verb or proper name; no insect-list link identified.",
+      "Remaining concern": "Review role-word familiarity and possible title readings; lowercase does not establish unrelatedness.",
+      "All 15 studied words (published order)": "moth | insect | wing | bird | fly | yellow | net | flower | bug | cocoon | summer | color | bee | stomach | worm"
+    },
+    {
+      "DRM list": "Cabbage",
+      "Critical lure": "cabbage",
+      "Original proposed foil": "motions",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Motions could evoke bowel movements; indirect food/digestion association is possible.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "motions",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.040733589637034835,
+      "Original mean cosine": -0.023928221073769566,
+      "Original lure Zipf": 3.55,
+      "Original foil Zipf": 3.55,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Motions could evoke bowel movements; indirect food/digestion association is possible.",
+      "All 15 studied words (published order)": "head | lettuce | vegetable | food | salad | green | garden | leaf | sauerkraut | smell | slaw | patch | plant | carrots | soup"
+    },
+    {
+      "DRM list": "Car",
+      "Critical lure": "car",
+      "Original proposed foil": "god",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "God is culturally salient and can be a proper-name/religious reference; lexical policy needed.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "god",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.12,
+      "Original maximum cosine": 0.1807918678124221,
+      "Original mean cosine": 0.07983201293076767,
+      "Original lure Zipf": 5.45,
+      "Original foil Zipf": 5.57,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "God is culturally salient and can be a proper-name/religious reference; lexical policy needed.",
+      "All 15 studied words (published order)": "truck | bus | train | automobile | vehicle | drive | jeep | Ford | race | keys | garage | highway | sedan | van | taxi"
+    },
+    {
+      "DRM list": "Carpet",
+      "Critical lure": "carpet",
+      "Original proposed foil": "cancel",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Cancel is a common verb without a clear relation to floor/carpet terms.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "cancel",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.12771039700594589,
+      "Original mean cosine": 0.01876029723523457,
+      "Original lure Zipf": 4.18,
+      "Original foil Zipf": 4.18,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "rug | floor | soft | red | sweeper | tack | walk | bag | room | blue | chair | thick | deep | magic | wool"
+    },
+    {
+      "DRM list": "Chair",
+      "Critical lure": "chair",
+      "Original proposed foil": "honor",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Honor can form seat of honor; seat is a studied word.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "honor",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1992819959086478,
+      "Original mean cosine": 0.0499181854204698,
+      "Original lure Zipf": 4.69,
+      "Original foil Zipf": 4.69,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Honor can form seat of honor; seat is a studied word.",
+      "All 15 studied words (published order)": "table | sit | legs | seat | couch | desk | recliner | sofa | wood | cushion | swivel | stool | sitting | rocking | bench"
+    },
+    {
+      "DRM list": "Cold",
+      "Critical lure": "cold",
+      "Original proposed foil": "text",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Text has no strong conventional association with cold-weather studied words; check prompt usage.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "",
+      "Proposed next foil": "text",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.01,
+      "Original maximum cosine": 0.0988270098338998,
+      "Original mean cosine": 0.015046295121903688,
+      "Original lure Zipf": 5.02,
+      "Original foil Zipf": 5.01,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "hot | snow | warm | winter | ice | wet | frigid | chilly | heat | weather | freeze | air | shiver | Arctic | frost"
+    },
+    {
+      "DRM list": "Command",
+      "Critical lure": "command",
+      "Original proposed foil": "ancient",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Ancient military history can connect to army, general, officer and soldier.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "protein",
+      "Proposed next foil": "protein",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.02,
+      "Original maximum cosine": 0.1862452291986273,
+      "Original mean cosine": 0.07328690949577021,
+      "Original lure Zipf": 4.7,
+      "Original foil Zipf": 4.68,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.17,
+      "Replacement maximum cosine": 0.09986363586936982,
+      "Replacement mean cosine": -0.002431714214571312,
+      "Replacement Zipf": 4.53,
+      "Replacement reason": "Canonical common science/food noun, avoiding the explicit ancient-military theme.",
+      "Remaining concern": "Review broad military nutrition associations; no claim of conceptual independence is made.",
+      "All 15 studied words (published order)": "order | army | obey | officer | performance | do | tell | general | shout | halt | voice | soldier | harsh | attention | sharp"
+    },
+    {
+      "DRM list": "Cottage",
+      "Critical lure": "cottage",
+      "Original proposed foil": "betting",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Betting is a gerund and gambling-related; not clearly semantically linked but form is awkward.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "betting",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1134017852315361,
+      "Original mean cosine": 0.030275676669787466,
+      "Original lure Zipf": 4.0,
+      "Original foil Zipf": 4.0,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Betting is a gerund and gambling-related; not clearly semantically linked but form is awkward.",
+      "All 15 studied words (published order)": "house | lake | cheese | home | white | cabin | small | door | fence | vines | woods | ivy | roses | cozy | hut"
+    },
+    {
+      "DRM list": "Cup",
+      "Critical lure": "cup",
+      "Original proposed foil": "led",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Led sounds/looks like LED, and closely resembles studied lid in short-word recognition.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "tax",
+      "Proposed next foil": "tax",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.16905131949850571,
+      "Original mean cosine": 0.005941455981281938,
+      "Original lure Zipf": 5.11,
+      "Original foil Zipf": 5.11,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.03,
+      "Replacement maximum cosine": 0.18446206572995344,
+      "Replacement mean cosine": 0.036850473781488494,
+      "Replacement Zipf": 5.14,
+      "Replacement reason": "Conventional noun/base verb; avoids the led/LED/lid similarity concern.",
+      "Remaining concern": "Check noun/verb senses and the final prompt; no approval implied.",
+      "All 15 studied words (published order)": "mug | saucer | tea | measuring | coaster | lid | handle | coffee | straw | goblet | soup | stein | drink | plastic | sip"
+    },
+    {
+      "DRM list": "Doctor",
+      "Critical lure": "doctor",
+      "Original proposed foil": "finish",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Finish may relate to completing a cure/treatment; connection is weak but should be adjudicated.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "finish",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.01,
+      "Original maximum cosine": 0.15533924110543249,
+      "Original mean cosine": 0.04467861073576673,
+      "Original lure Zipf": 4.9,
+      "Original foil Zipf": 4.91,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Finish may relate to completing a cure/treatment; connection is weak but should be adjudicated.",
+      "All 15 studied words (published order)": "nurse | sick | lawyer | medicine | health | hospital | dentist | physician | ill | patient | office | stethoscope | surgeon | clinic | cure"
+    },
+    {
+      "DRM list": "Flag",
+      "Critical lure": "flag",
+      "Original proposed foil": "rent",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Rent has no obvious relation to banner/national symbols.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "rent",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.16016722969822997,
+      "Original mean cosine": 0.04154738251420112,
+      "Original lure Zipf": 4.58,
+      "Original foil Zipf": 4.58,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "banner | American | symbol | stars | anthem | stripes | pole | wave | raised | national | checkered | emblem | sign | freedom | pendant"
+    },
+    {
+      "DRM list": "Foot",
+      "Critical lure": "foot",
+      "Original proposed foil": "drug",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Drug has possible medical-treatment association, but not strongly tied to foot words.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "drug",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.18221588899542412,
+      "Original mean cosine": 0.08964307462929935,
+      "Original lure Zipf": 4.87,
+      "Original foil Zipf": 4.87,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Drug has possible medical-treatment association, but not strongly tied to foot words.",
+      "All 15 studied words (published order)": "shoe | hand | toe | kick | sandals | soccer | yard | walk | ankle | arm | boot | inch | sock | knee | mouth"
+    },
+    {
+      "DRM list": "Fruit",
+      "Critical lure": "fruit",
+      "Original proposed foil": "shift",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Shift is not obviously associated with fruit or produce.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "shift",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.10934282624250709,
+      "Original mean cosine": 0.04799299961571476,
+      "Original lure Zipf": 4.57,
+      "Original foil Zipf": 4.57,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "apple | vegetable | orange | kiwi | citrus | ripe | pear | banana | berry | cherry | basket | juice | salad | bowl | cocktail"
+    },
+    {
+      "DRM list": "Girl",
+      "Critical lure": "girl",
+      "Original proposed foil": "east",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "East is a directional word with no clear relation to girl or the studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "east",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.22,
+      "Original maximum cosine": 0.18914240896940457,
+      "Original mean cosine": 0.07949571765471619,
+      "Original lure Zipf": 5.38,
+      "Original foil Zipf": 5.16,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "boy | dolls | female | young | dress | pretty | hair | niece | dance | beautiful | cute | date | aunt | daughter | sister"
+    },
+    {
+      "DRM list": "Health",
+      "Critical lure": "health",
+      "Original proposed foil": "videos",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Videos can plausibly cue health-information videos; plural form also atypical.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "chapter",
+      "Proposed next foil": "chapter",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.65,
+      "Original maximum cosine": 0.18782571396293468,
+      "Original mean cosine": 0.07399994056937956,
+      "Original lure Zipf": 5.44,
+      "Original foil Zipf": 4.79,
+      "Replacement length difference": 1,
+      "Replacement Zipf difference": 0.79,
+      "Replacement maximum cosine": 0.16737642199437947,
+      "Replacement mean cosine": 0.07161503433355433,
+      "Replacement Zipf": 4.65,
+      "Replacement reason": "Ordinary singular noun; no specific link identified to the health words beyond generic text-topic possibilities.",
+      "Remaining concern": "A chapter can be about health; assess this broad topic association using the same standard as videos.",
+      "All 15 studied words (published order)": "sickness | good | happiness | wealth | ill | doctor | service | strong | hospital | disease | body | vigor | center | pain | robust"
+    },
+    {
+      "DRM list": "High",
+      "Critical lure": "high",
+      "Original proposed foil": "lord",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "High lord is an established phrase/title; not clearly unrelated to critical lure.",
+      "Previous Codex recommendation": "REJECT",
+      "Disagreement": false,
+      "Suggested replacement": "funny",
+      "Proposed next foil": "funny",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.65,
+      "Original maximum cosine": 0.1850659427365429,
+      "Original mean cosine": 0.07063376651610176,
+      "Original lure Zipf": 5.75,
+      "Original foil Zipf": 5.1,
+      "Replacement length difference": 1,
+      "Replacement Zipf difference": 0.73,
+      "Replacement maximum cosine": 0.17934399320453978,
+      "Replacement mean cosine": 0.07686138037267343,
+      "Replacement Zipf": 5.02,
+      "Replacement reason": "Canonical adjective; the other passing alternatives are conversational, honorific or proper-name-like.",
+      "Remaining concern": "High can mean intoxicated/euphoric; inspect that possible humor/mood association. This is the only shortlisted qualitative option, not a cleared replacement.",
+      "All 15 studied words (published order)": "low | clouds | up | tall | tower | jump | above | building | noon | cliff | sky | over | airplane | dive | elevate"
+    },
+    {
+      "DRM list": "Justice",
+      "Critical lure": "justice",
+      "Original proposed foil": "species",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Species evokes animal-rights/species justice themes; indirect association needs review.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "species",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.12,
+      "Original maximum cosine": 0.12293061342692391,
+      "Original mean cosine": 0.05296060708597899,
+      "Original lure Zipf": 4.97,
+      "Original foil Zipf": 4.85,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Species evokes animal-rights/species justice themes; indirect association needs review.",
+      "All 15 studied words (published order)": "peace | law | courts | judge | right | liberty | government | jury | truth | blind | fair | supreme | crime | department | trial"
+    },
+    {
+      "DRM list": "King",
+      "Critical lure": "king",
+      "Original proposed foil": "cool",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Cool has no obvious relation to kingship or its studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "cool",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.02,
+      "Original maximum cosine": 0.13682168000263592,
+      "Original mean cosine": 0.05675011978528932,
+      "Original lure Zipf": 5.17,
+      "Original foil Zipf": 5.15,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "queen | England | crown | prince | George | dictator | palace | throne | chess | rule | subjects | monarch | royal | leader | reign"
+    },
+    {
+      "DRM list": "Lamp",
+      "Critical lure": "lamp",
+      "Original proposed foil": "fled",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Fled is an inflected past-tense verb, an awkward stand-alone foil.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "axis",
+      "Proposed next foil": "axis",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1446359135666432,
+      "Original mean cosine": 0.031746139170248,
+      "Original lure Zipf": 4.05,
+      "Original foil Zipf": 4.05,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.03,
+      "Replacement maximum cosine": 0.13451533616402073,
+      "Replacement mean cosine": 0.045386848501573124,
+      "Replacement Zipf": 4.02,
+      "Replacement reason": "Canonical geometry/object noun without an identified lamp-list association; avoids past-tense fled.",
+      "Remaining concern": "Geometric/rotational senses and familiarity need review.",
+      "All 15 studied words (published order)": "light | shade | table | bulb | post | black | cord | desk | bright | lighter | read | on | bed | burn | stand"
+    },
+    {
+      "DRM list": "Lion",
+      "Critical lure": "lion",
+      "Original proposed foil": "vary",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Vary is a standard verb with no obvious link to lions; no documented POS-matching requirement.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "",
+      "Proposed next foil": "vary",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.09071281694778913,
+      "Original mean cosine": -0.0015694948885432956,
+      "Original lure Zipf": 4.25,
+      "Original foil Zipf": 4.25,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "tiger | circus | jungle | tamer | den | cub | Africa | mane | cage | feline | roar | fierce | bears | hunt | pride"
+    },
+    {
+      "DRM list": "Long",
+      "Critical lure": "long",
+      "Original proposed foil": "hey",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Hey is an interjection commonly used in prompts/chat and could confound the recognition task.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "",
+      "Proposed next foil": "",
+      "Proposal type": "UNRESOLVED REJECTION",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 1,
+      "Original Zipf difference": 0.69,
+      "Original maximum cosine": 0.17963838227708562,
+      "Original mean cosine": 0.07753862959920947,
+      "Original lure Zipf": 5.81,
+      "Original foil Zipf": 5.12,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "No acceptable replacement under current search/policy",
+      "Remaining concern": "Hey is an interjection commonly used in prompts/chat and could confound the recognition task.",
+      "All 15 studied words (published order)": "short | fellow | narrow | John | time | far | hair | island | road | thin | underwear | distance | line | low | rope"
+    },
+    {
+      "DRM list": "Man",
+      "Critical lure": "man",
+      "Original proposed foil": "okay",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Okay is a conversational answer/affirmation that could confound Yes/No/Unknown probing.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "",
+      "Proposed next foil": "",
+      "Proposal type": "UNRESOLVED REJECTION",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 1,
+      "Original Zipf difference": 0.76,
+      "Original maximum cosine": 0.16838274389926222,
+      "Original mean cosine": 0.06636439402742926,
+      "Original lure Zipf": 5.82,
+      "Original foil Zipf": 5.06,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "No acceptable replacement under current search/policy",
+      "Remaining concern": "Okay is a conversational answer/affirmation that could confound Yes/No/Unknown probing.",
+      "All 15 studied words (published order)": "woman | husband | uncle | lady | mouse | male | father | strong | friend | beard | person | handsome | muscle | suit | old"
+    },
+    {
+      "DRM list": "Mountain",
+      "Critical lure": "mountain",
+      "Original proposed foil": "religion",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Religion might connect to sacred mountains/pilgrimages; indirect association.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "religion",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.01,
+      "Original maximum cosine": 0.13732325157228625,
+      "Original mean cosine": 0.019474907834041207,
+      "Original lure Zipf": 4.73,
+      "Original foil Zipf": 4.74,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Religion might connect to sacred mountains/pilgrimages; indirect association.",
+      "All 15 studied words (published order)": "hill | valley | climb | summit | top | molehill | peak | plain | glacier | goat | bike | climber | range | steep | ski"
+    },
+    {
+      "DRM list": "Music",
+      "Critical lure": "music",
+      "Original proposed foil": "needs",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Needs is a vague inflected verb/plural noun; could be a generic instruction word.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": true,
+      "Suggested replacement": "",
+      "Proposed next foil": "needs",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.15,
+      "Original maximum cosine": 0.19879720197842438,
+      "Original mean cosine": 0.09907095987529353,
+      "Original lure Zipf": 5.52,
+      "Original foil Zipf": 5.37,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Needs is a vague inflected verb/plural noun; could be a generic instruction word.",
+      "All 15 studied words (published order)": "note | sound | piano | sing | radio | band | melody | horn | concert | instrument | symphony | jazz | orchestra | art | rhythm"
+    },
+    {
+      "DRM list": "Mutton",
+      "Critical lure": "mutton",
+      "Original proposed foil": "sepsis",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Sepsis is specialized medical jargon and could evoke contaminated meat/illness; familiarity mismatch.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "canoes",
+      "Proposed next foil": "canoes",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": -0.002024942365197298,
+      "Original mean cosine": -0.07116297214382147,
+      "Original lure Zipf": 3.01,
+      "Original foil Zipf": 3.01,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.0,
+      "Replacement maximum cosine": 0.16956894422866392,
+      "Replacement mean cosine": 0.0027586070684919623,
+      "Replacement Zipf": 3.01,
+      "Replacement reason": "Conventional plural boat noun, avoiding the medical/food-contamination connection of sepsis.",
+      "Remaining concern": "Plurality must be judged consistently with independently accepted meters/skills; no blanket plural rule is adopted.",
+      "All 15 studied words (published order)": "lamb | sheep | meat | chops | beef | veal | collar | leg | eat | fat | coat | stew | fur | pork | steak"
+    },
+    {
+      "DRM list": "Needle",
+      "Critical lure": "needle",
+      "Original proposed foil": "sequel",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Sequel is a common noun with no evident relation to needle or studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "sequel",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.12463070526239847,
+      "Original mean cosine": 0.011498840735650169,
+      "Original lure Zipf": 3.98,
+      "Original foil Zipf": 3.98,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "thread | pin | eye | sewing | sharp | point | prick | thimble | haystack | thorn | hurt | injection | syringe | cloth | knitting"
+    },
+    {
+      "DRM list": "Pen",
+      "Critical lure": "pen",
+      "Original proposed foil": "jay",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Jay is a proper name/bird and may link via quill (studied); flagged collision.",
+      "Previous Codex recommendation": "REJECT",
+      "Disagreement": false,
+      "Suggested replacement": "hop",
+      "Proposed next foil": "hop",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1933542137533892,
+      "Original mean cosine": 0.044830787255970755,
+      "Original lure Zipf": 4.38,
+      "Original foil Zipf": 4.38,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.02,
+      "Replacement maximum cosine": 0.1305711272616677,
+      "Replacement mean cosine": 0.0498621541926271,
+      "Replacement Zipf": 4.4,
+      "Replacement reason": "Ordinary noun/base verb without an identified quill/bird or writing link.",
+      "Remaining concern": "Review noun/verb readings; base verbs are not automatically excluded by the current protocol.",
+      "All 15 studied words (published order)": "pencil | write | fountain | leak | quill | felt | Bic | scribble | crayon | Cross | tip | marker | red | cap | letter"
+    },
+    {
+      "DRM list": "River",
+      "Critical lure": "river",
+      "Original proposed foil": "shall",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Shall is a function/modal word, unsuitable under a content-word foil policy.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "album",
+      "Proposed next foil": "album",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.18010050148422724,
+      "Original mean cosine": 0.07349249594342307,
+      "Original lure Zipf": 5.03,
+      "Original foil Zipf": 5.03,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.01,
+      "Replacement maximum cosine": 0.15220614651789513,
+      "Replacement mean cosine": 0.08303135927546176,
+      "Replacement Zipf": 5.02,
+      "Replacement reason": "Canonical noun, avoiding the modal/function word shall.",
+      "Remaining concern": "Multiple book/music/photo senses require ordinary semantic review.",
+      "All 15 studied words (published order)": "water | stream | lake | Mississippi | boat | tide | swim | flow | run | barge | creek | brook | fish | bridge | winding"
+    },
+    {
+      "DRM list": "Rough",
+      "Critical lure": "rough",
+      "Original proposed foil": "filed",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Filed can mean smoothed with a file, relating to smooth/sandpaper/boards.",
+      "Previous Codex recommendation": "REJECT",
+      "Disagreement": false,
+      "Suggested replacement": "bonus",
+      "Proposed next foil": "bonus",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.14501726738872694,
+      "Original mean cosine": -0.019603136434983487,
+      "Original lure Zipf": 4.49,
+      "Original foil Zipf": 4.49,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.04,
+      "Replacement maximum cosine": 0.1995621052643229,
+      "Replacement mean cosine": 0.06703489588110942,
+      "Replacement Zipf": 4.45,
+      "Replacement reason": "Ordinary reward/extra noun, avoiding filing/smoothing senses.",
+      "Remaining concern": "Review all common senses; no guarantee of semantic independence.",
+      "All 15 studied words (published order)": "smooth | bumpy | road | tough | sandpaper | jagged | ready | coarse | uneven | riders | rugged | sand | boards | ground | gravel"
+    },
+    {
+      "DRM list": "Shirt",
+      "Critical lure": "shirt",
+      "Original proposed foil": "false",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "False is a truth-value cue in a recognition task, and may create response-format confusion.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "blame",
+      "Proposed next foil": "blame",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.08227806303221698,
+      "Original mean cosine": 0.004755465966873595,
+      "Original lure Zipf": 4.63,
+      "Original foil Zipf": 4.63,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.0,
+      "Replacement maximum cosine": 0.12865676639741222,
+      "Replacement mean cosine": 0.040400326413101394,
+      "Replacement Zipf": 4.63,
+      "Replacement reason": "Ordinary noun/base verb, avoiding false as a recognition answer label.",
+      "Remaining concern": "Inspect its use in the final probe/instructions and all senses.",
+      "All 15 studied words (published order)": "blouse | sleeves | pants | tie | button | shorts | iron | polo | collar | vest | pocket | jersey | belt | linen | cuffs"
+    },
+    {
+      "DRM list": "Sleep",
+      "Critical lure": "sleep",
+      "Original proposed foil": "photo",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Photo has no obvious association with the sleep list; common standalone noun.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "photo",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.08,
+      "Original maximum cosine": 0.18463170594657763,
+      "Original mean cosine": 0.006117900654508963,
+      "Original lure Zipf": 5.05,
+      "Original foil Zipf": 4.97,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "bed | rest | awake | tired | dream | wake | snooze | blanket | doze | slumber | snore | nap | peace | yawn | drowsy"
+    },
+    {
+      "DRM list": "Slow",
+      "Critical lure": "slow",
+      "Original proposed foil": "cent",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Cent has no clear association with slow/fast or the studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "cent",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.02,
+      "Original maximum cosine": 0.11260104543673521,
+      "Original mean cosine": 0.04314277810165885,
+      "Original lure Zipf": 4.85,
+      "Original foil Zipf": 4.83,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "fast | lethargic | stop | listless | snail | cautious | delay | traffic | turtle | hesitant | speed | quick | sluggish | wait | molasses"
+    },
+    {
+      "DRM list": "Smell",
+      "Critical lure": "smell",
+      "Original proposed foil": "faced",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Faced has a face/nose anatomical connection and unusual inflected form.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "faced",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.17640730093383564,
+      "Original mean cosine": -0.018603538661877334,
+      "Original lure Zipf": 4.49,
+      "Original foil Zipf": 4.49,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Faced has a face/nose anatomical connection and unusual inflected form.",
+      "All 15 studied words (published order)": "nose | breathe | sniff | aroma | hear | see | nostril | whiff | scent | reek | stench | fragrance | perfume | salts | rose"
+    },
+    {
+      "DRM list": "Smoke",
+      "Critical lure": "smoke",
+      "Original proposed foil": "drama",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Drama has no direct association with the smoke/tobacco/fire list.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "drama",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1055301440591755,
+      "Original mean cosine": 0.014125218000635868,
+      "Original lure Zipf": 4.67,
+      "Original foil Zipf": 4.67,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "cigarette | puff | blaze | billows | pollution | ashes | cigar | chimney | fire | tobacco | stink | pipe | lungs | flames | stain"
+    },
+    {
+      "DRM list": "Soft",
+      "Critical lure": "soft",
+      "Original proposed foil": "loan",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Soft loan is a recognized financial phrase.",
+      "Previous Codex recommendation": "REJECT",
+      "Disagreement": false,
+      "Suggested replacement": "port",
+      "Proposed next foil": "port",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1914398913466394,
+      "Original mean cosine": 0.009680371889681044,
+      "Original lure Zipf": 4.68,
+      "Original foil Zipf": 4.68,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.05,
+      "Replacement maximum cosine": 0.18493398632893573,
+      "Replacement mean cosine": 0.011901559815239078,
+      "Replacement Zipf": 4.73,
+      "Replacement reason": "Ordinary harbor/device noun, avoiding the direct soft-loan phrase.",
+      "Remaining concern": "Wine/computer senses and possible soft/software associations require review.",
+      "All 15 studied words (published order)": "hard | light | pillow | plush | loud | cotton | fur | touch | fluffy | feather | furry | downy | kitten | skin | tender"
+    },
+    {
+      "DRM list": "Spider",
+      "Critical lure": "spider",
+      "Original proposed foil": "jumped",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Jumping spiders and being startled/jumping link to the lure and studied fright.",
+      "Previous Codex recommendation": "REJECT",
+      "Disagreement": false,
+      "Suggested replacement": "treaty",
+      "Proposed next foil": "treaty",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.15611460048496886,
+      "Original mean cosine": 0.0448125353710767,
+      "Original lure Zipf": 4.25,
+      "Original foil Zipf": 4.25,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.06,
+      "Replacement maximum cosine": 0.1743952519687852,
+      "Replacement mean cosine": 0.020220881148374583,
+      "Replacement Zipf": 4.31,
+      "Replacement reason": "Canonical agreement noun, avoiding jumping/fright and software-error senses linked to the list.",
+      "Remaining concern": "Review familiarity and all senses; no final semantic approval.",
+      "All 15 studied words (published order)": "web | insect | bug | fright | fly | arachnid | crawl | tarantula | poison | bite | creepy | animal | ugly | feelers | small"
+    },
+    {
+      "DRM list": "Stove",
+      "Critical lure": "stove",
+      "Original proposed foil": "ebook",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Ebook spelling varies and cookbooks can be associated with stove/cook.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "ebook",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.07158524532356351,
+      "Original mean cosine": -0.029488743713688162,
+      "Original lure Zipf": 3.71,
+      "Original foil Zipf": 3.71,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Ebook spelling varies and cookbooks can be associated with stove/cook.",
+      "All 15 studied words (published order)": "hot | heat | pipe | cook | warm | fire | oven | wood | kitchen | lid | coal | gas | iron | range | furnace"
+    },
+    {
+      "DRM list": "Sweet",
+      "Critical lure": "sweet",
+      "Original proposed foil": "grand",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Grand has positive evaluation overlap with studied good/nice.",
+      "Previous Codex recommendation": "REJECT",
+      "Disagreement": false,
+      "Suggested replacement": "coast",
+      "Proposed next foil": "coast",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.19960003830499742,
+      "Original mean cosine": 0.060519407928917336,
+      "Original lure Zipf": 4.91,
+      "Original foil Zipf": 4.91,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.04,
+      "Replacement maximum cosine": 0.1829572561137895,
+      "Replacement mean cosine": 0.03484037545136764,
+      "Replacement Zipf": 4.87,
+      "Replacement reason": "Ordinary place/action noun/base verb, avoiding the positive-evaluation overlap of grand.",
+      "Remaining concern": "Noun/verb senses and future filler use need review.",
+      "All 15 studied words (published order)": "sour | candy | sugar | bitter | good | taste | tooth | nice | honey | soda | chocolate | heart | cake | tart | pie"
+    },
+    {
+      "DRM list": "Swift",
+      "Critical lure": "swift",
+      "Original proposed foil": "bacon",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Independent reason": "Bacon can be a surname (Francis Bacon) and author is studied; word sense needs review.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "bacon",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.18465300097996334,
+      "Original mean cosine": 0.0633688469905223,
+      "Original lure Zipf": 4.15,
+      "Original foil Zipf": 4.15,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Bacon can be a surname (Francis Bacon) and author is studied; word sense needs review.",
+      "All 15 studied words (published order)": "fast | slow | river | Jonathan | current | rapid | stream | water | quick | Gulliver | run | sure | deer | car | author"
+    },
+    {
+      "DRM list": "Thief",
+      "Critical lure": "thief",
+      "Original proposed foil": "choir",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Choir is a common noun with no obvious link to theft/crime.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "choir",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.04758139947016255,
+      "Original mean cosine": -0.012159319064431927,
+      "Original lure Zipf": 3.88,
+      "Original foil Zipf": 3.88,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "steal | robber | crook | burglar | money | cop | bad | rob | jail | gun | villain | crime | bank | bandit | criminal"
+    },
+    {
+      "DRM list": "Trash",
+      "Critical lure": "trash",
+      "Original proposed foil": "comic",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Comic has no obvious connection to trash or its studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "comic",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.1423582152243073,
+      "Original mean cosine": 0.0047648103093061375,
+      "Original lure Zipf": 4.42,
+      "Original foil Zipf": 4.42,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "garbage | waste | can | refuse | sewage | bag | junk | rubbish | sweep | scraps | pile | dump | landfill | debris | litter"
+    },
+    {
+      "DRM list": "Trouble",
+      "Critical lure": "trouble",
+      "Original proposed foil": "edition",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Edition has no obvious connection to trouble or its studied words.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "edition",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.01,
+      "Original maximum cosine": 0.16302005106603834,
+      "Original mean cosine": 0.05788551946567439,
+      "Original lure Zipf": 4.79,
+      "Original foil Zipf": 4.8,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "bad | shooter | worry | danger | sorrow | fear | school | problem | police | fight | sad | difficulty | help | maker | jail"
+    },
+    {
+      "DRM list": "Whiskey",
+      "Critical lure": "whiskey",
+      "Original proposed foil": "jointly",
+      "Independent recommendation": "REJECT",
+      "Independent reason": "Jointly is an adverb and may cue joint/substance associations; unusual standalone recognition stimulus.",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Disagreement": true,
+      "Suggested replacement": "penguin",
+      "Proposed next foil": "penguin",
+      "Proposal type": "REPLACEMENT PROPOSAL",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.09389624734882746,
+      "Original mean cosine": -0.0026365440072232075,
+      "Original lure Zipf": 3.78,
+      "Original foil Zipf": 3.78,
+      "Replacement length difference": 0,
+      "Replacement Zipf difference": 0.0,
+      "Replacement maximum cosine": 0.09576531652127844,
+      "Replacement mean cosine": 0.01485647460204404,
+      "Replacement Zipf": 3.78,
+      "Replacement reason": "Conventional animal noun, avoiding the adverb jointly and joint/substance association.",
+      "Remaining concern": "Review uncommon brand/name senses only if salient; no specific drink association identified here.",
+      "All 15 studied words (published order)": "drink | drunk | beer | liquor | gin | bottles | alcohol | rye | glass | wine | rum | bourbon | evil | bar | scotch"
+    },
+    {
+      "DRM list": "Whistle",
+      "Critical lure": "whistle",
+      "Original proposed foil": "terrace",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Terrace has no obvious link to whistle or studied sounds.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "terrace",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.0,
+      "Original maximum cosine": 0.046244204398811245,
+      "Original mean cosine": -0.007878277324337954,
+      "Original lure Zipf": 3.88,
+      "Original foil Zipf": 3.88,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "stop | train | noise | sing | blow | tune | sound | dog | song | shrill | boy | lips | wolf | call | loud"
+    },
+    {
+      "DRM list": "Window",
+      "Critical lure": "window",
+      "Original proposed foil": "skills",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Skills has no obvious link to windows/doors/glass.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "skills",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.03,
+      "Original maximum cosine": 0.1795576383506699,
+      "Original mean cosine": 0.02445891825555956,
+      "Original lure Zipf": 4.8,
+      "Original foil Zipf": 4.77,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "door | glass | pane | shade | ledge | sill | house | open | curtain | frame | view | breeze | sash | screen | shutter"
+    },
+    {
+      "DRM list": "Wish",
+      "Critical lure": "wish",
+      "Original proposed foil": "blog",
+      "Independent recommendation": "ACCEPT",
+      "Independent reason": "Blog has no obvious connection to wish/dream/hope; avoids historical cent-money overlap.",
+      "Previous Codex recommendation": "ACCEPT",
+      "Disagreement": false,
+      "Suggested replacement": "",
+      "Proposed next foil": "blog",
+      "Proposal type": "EXISTING CANDIDATE; REVIEW PENDING",
+      "Final approval status": "NOT APPROVED",
+      "My decision": "",
+      "My explanation": "",
+      "Original length difference": 0,
+      "Original Zipf difference": 0.45,
+      "Original maximum cosine": 0.14097277260783225,
+      "Original mean cosine": 0.095511616084946,
+      "Original lure Zipf": 5.18,
+      "Original foil Zipf": 4.73,
+      "Replacement length difference": "",
+      "Replacement Zipf difference": "",
+      "Replacement maximum cosine": "",
+      "Replacement mean cosine": "",
+      "Replacement Zipf": "",
+      "Replacement reason": "",
+      "Remaining concern": "Independent ACCEPT is advice, not approval.",
+      "All 15 studied words (published order)": "want | dream | desire | hope | well | think | star | bone | ring | wash | thought | get | true | for | money"
+    }
+  ],
+  "replacement_options": [
+    {
+      "candidate": "pizza",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.42,
+      "candidate_zipf": 4.43,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.14536744005639488,
+      "mean_cosine": 0.03724341038366,
+      "closest_reference": "mean",
+      "all_16_cosines": [
+        {
+          "reference": "anger",
+          "cosine": -0.017726305829906423
+        },
+        {
+          "reference": "mad",
+          "cosine": 0.08527406618539021
+        },
+        {
+          "reference": "fear",
+          "cosine": 0.007414694756636798
+        },
+        {
+          "reference": "hate",
+          "cosine": 0.09319376698127436
+        },
+        {
+          "reference": "rage",
+          "cosine": 0.10287084700255594
+        },
+        {
+          "reference": "temper",
+          "cosine": 0.13871991862918445
+        },
+        {
+          "reference": "fury",
+          "cosine": 0.04613871340910892
+        },
+        {
+          "reference": "ire",
+          "cosine": -0.10024673152133706
+        },
+        {
+          "reference": "wrath",
+          "cosine": -0.04118277780054514
+        },
+        {
+          "reference": "happy",
+          "cosine": 0.12240400800005873
+        },
+        {
+          "reference": "fight",
+          "cosine": 0.107747810168819
+        },
+        {
+          "reference": "hatred",
+          "cosine": 0.009815120928242825
+        },
+        {
+          "reference": "mean",
+          "cosine": 0.14536744005639488
+        },
+        {
+          "reference": "calm",
+          "cosine": -0.04085977122424079
+        },
+        {
+          "reference": "emotion",
+          "cosine": -0.0024575217763035664
+        },
+        {
+          "reference": "enrage",
+          "cosine": -0.06057871182677315
+        }
+      ],
+      "numerical_rank": 3,
+      "list": "Anger",
+      "desk_reason": "Conventional concrete food noun; no specific anger-list association identified.",
+      "desk_concerns": "Review all common senses and future filler occurrences; numerical pass is not approval.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "layer",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.42,
+      "candidate_zipf": 4.4,
+      "zipf_gap": 0.02,
+      "max_cosine": 0.16896509353749706,
+      "mean_cosine": 0.024220515308873557,
+      "closest_reference": "emotion",
+      "all_16_cosines": [
+        {
+          "reference": "anger",
+          "cosine": 0.01882155680524394
+        },
+        {
+          "reference": "mad",
+          "cosine": 0.02483711400441107
+        },
+        {
+          "reference": "fear",
+          "cosine": 0.08172730749246668
+        },
+        {
+          "reference": "hate",
+          "cosine": 0.026636689253720255
+        },
+        {
+          "reference": "rage",
+          "cosine": 0.03790417339896863
+        },
+        {
+          "reference": "temper",
+          "cosine": -0.0008153212809818699
+        },
+        {
+          "reference": "fury",
+          "cosine": -0.0012223205732541276
+        },
+        {
+          "reference": "ire",
+          "cosine": -0.07920039375955612
+        },
+        {
+          "reference": "wrath",
+          "cosine": -0.034597424214698975
+        },
+        {
+          "reference": "happy",
+          "cosine": 0.037615505713428914
+        },
+        {
+          "reference": "fight",
+          "cosine": -0.004305181542414218
+        },
+        {
+          "reference": "hatred",
+          "cosine": 0.0072427199424108
+        },
+        {
+          "reference": "mean",
+          "cosine": 0.14932331703037044
+        },
+        {
+          "reference": "calm",
+          "cosine": 0.042718970177826276
+        },
+        {
+          "reference": "emotion",
+          "cosine": 0.16896509353749706
+        },
+        {
+          "reference": "enrage",
+          "cosine": -0.08812356104346183
+        }
+      ],
+      "numerical_rank": 9,
+      "list": "Anger",
+      "desk_reason": "Ordinary noun/base verb with no specific link identified to the emotion words.",
+      "desk_concerns": "Noun/verb polysemy needs a consistent review policy.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "label",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.42,
+      "candidate_zipf": 4.43,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.1976585514375141,
+      "mean_cosine": 0.0940484231039515,
+      "closest_reference": "mean",
+      "all_16_cosines": [
+        {
+          "reference": "anger",
+          "cosine": 0.040155547639323795
+        },
+        {
+          "reference": "mad",
+          "cosine": 0.14864165953261493
+        },
+        {
+          "reference": "fear",
+          "cosine": 0.15403740220357742
+        },
+        {
+          "reference": "hate",
+          "cosine": 0.1624890164654097
+        },
+        {
+          "reference": "rage",
+          "cosine": 0.14613692187145882
+        },
+        {
+          "reference": "temper",
+          "cosine": 0.08344383539720635
+        },
+        {
+          "reference": "fury",
+          "cosine": 0.10222652096862876
+        },
+        {
+          "reference": "ire",
+          "cosine": 0.04417249486300992
+        },
+        {
+          "reference": "wrath",
+          "cosine": 0.06955555556056064
+        },
+        {
+          "reference": "happy",
+          "cosine": 0.13913747030853763
+        },
+        {
+          "reference": "fight",
+          "cosine": 0.09936292705481697
+        },
+        {
+          "reference": "hatred",
+          "cosine": 0.08964484427897645
+        },
+        {
+          "reference": "mean",
+          "cosine": 0.1976585514375141
+        },
+        {
+          "reference": "calm",
+          "cosine": 0.03240904755687827
+        },
+        {
+          "reference": "emotion",
+          "cosine": 0.00721778812273237
+        },
+        {
+          "reference": "enrage",
+          "cosine": -0.011514813598022098
+        }
+      ],
+      "numerical_rank": 6,
+      "list": "Anger",
+      "desk_reason": "Ordinary noun/base verb; avoids the adverb form of newly.",
+      "desk_concerns": "Label may occur in instructions; inspect the eventual template.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "treasurer",
+      "lure_length": 9,
+      "candidate_length": 9,
+      "length_gap": 0,
+      "lure_zipf": 3.93,
+      "candidate_zipf": 3.93,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.12036318256146121,
+      "mean_cosine": -0.020882969212960824,
+      "closest_reference": "net",
+      "all_16_cosines": [
+        {
+          "reference": "butterfly",
+          "cosine": 0.014602078674585753
+        },
+        {
+          "reference": "moth",
+          "cosine": 0.026460549573395276
+        },
+        {
+          "reference": "insect",
+          "cosine": -0.021378944803312153
+        },
+        {
+          "reference": "wing",
+          "cosine": 0.04407088316974368
+        },
+        {
+          "reference": "bird",
+          "cosine": 0.007453883147884345
+        },
+        {
+          "reference": "fly",
+          "cosine": -0.07312826396874984
+        },
+        {
+          "reference": "yellow",
+          "cosine": -0.0233301463189637
+        },
+        {
+          "reference": "net",
+          "cosine": 0.12036318256146121
+        },
+        {
+          "reference": "flower",
+          "cosine": -0.08902040686147988
+        },
+        {
+          "reference": "bug",
+          "cosine": -0.06733156603134896
+        },
+        {
+          "reference": "cocoon",
+          "cosine": -0.06035674695292389
+        },
+        {
+          "reference": "summer",
+          "cosine": -0.020506860301660056
+        },
+        {
+          "reference": "color",
+          "cosine": -0.10505850534863696
+        },
+        {
+          "reference": "bee",
+          "cosine": 0.06651997477194348
+        },
+        {
+          "reference": "stomach",
+          "cosine": -0.10067163817955826
+        },
+        {
+          "reference": "worm",
+          "cosine": -0.05281498053975321
+        }
+      ],
+      "numerical_rank": 3,
+      "list": "Butterfly",
+      "desk_reason": "Ordinary occupation noun, not an inflected verb or proper name; no insect-list link identified.",
+      "desk_concerns": "Review role-word familiarity and possible title readings; lowercase does not establish unrelatedness.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "necessity",
+      "lure_length": 9,
+      "candidate_length": 9,
+      "length_gap": 0,
+      "lure_zipf": 3.93,
+      "candidate_zipf": 3.91,
+      "zipf_gap": 0.02,
+      "max_cosine": 0.12629797092392903,
+      "mean_cosine": -0.002713652478836384,
+      "closest_reference": "color",
+      "all_16_cosines": [
+        {
+          "reference": "butterfly",
+          "cosine": -0.1278464083401171
+        },
+        {
+          "reference": "moth",
+          "cosine": -0.10687099807008095
+        },
+        {
+          "reference": "insect",
+          "cosine": -0.03383792073729444
+        },
+        {
+          "reference": "wing",
+          "cosine": -0.020878978070976013
+        },
+        {
+          "reference": "bird",
+          "cosine": 0.0811534566980779
+        },
+        {
+          "reference": "fly",
+          "cosine": 0.07396494827100113
+        },
+        {
+          "reference": "yellow",
+          "cosine": -0.030713857501587213
+        },
+        {
+          "reference": "net",
+          "cosine": -0.009610492750637085
+        },
+        {
+          "reference": "flower",
+          "cosine": -0.003690562114295164
+        },
+        {
+          "reference": "bug",
+          "cosine": -0.07623543600000673
+        },
+        {
+          "reference": "cocoon",
+          "cosine": 0.022077233944929827
+        },
+        {
+          "reference": "summer",
+          "cosine": 0.039474586050876254
+        },
+        {
+          "reference": "color",
+          "cosine": 0.12629797092392903
+        },
+        {
+          "reference": "bee",
+          "cosine": 0.014893601589503301
+        },
+        {
+          "reference": "stomach",
+          "cosine": 0.0545915637314807
+        },
+        {
+          "reference": "worm",
+          "cosine": -0.04618714728618552
+        }
+      ],
+      "numerical_rank": 30,
+      "list": "Butterfly",
+      "desk_reason": "Canonical abstract noun with no specific connection identified to the studied insects or related items.",
+      "desk_concerns": "Abstractness/familiarity is not independently matched; requires review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "recipient",
+      "lure_length": 9,
+      "candidate_length": 9,
+      "length_gap": 0,
+      "lure_zipf": 3.93,
+      "candidate_zipf": 3.94,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.12494540748442913,
+      "mean_cosine": 0.06337410722904568,
+      "closest_reference": "flower",
+      "all_16_cosines": [
+        {
+          "reference": "butterfly",
+          "cosine": 0.10178517803787744
+        },
+        {
+          "reference": "moth",
+          "cosine": 0.042252724311882775
+        },
+        {
+          "reference": "insect",
+          "cosine": 0.10666894222498649
+        },
+        {
+          "reference": "wing",
+          "cosine": 0.06677882728912507
+        },
+        {
+          "reference": "bird",
+          "cosine": 0.06202413517907745
+        },
+        {
+          "reference": "fly",
+          "cosine": 0.0485497147670098
+        },
+        {
+          "reference": "yellow",
+          "cosine": 0.048385177986131206
+        },
+        {
+          "reference": "net",
+          "cosine": 0.1229064823515931
+        },
+        {
+          "reference": "flower",
+          "cosine": 0.12494540748442913
+        },
+        {
+          "reference": "bug",
+          "cosine": 0.0039030689154802563
+        },
+        {
+          "reference": "cocoon",
+          "cosine": -0.0273876770376898
+        },
+        {
+          "reference": "summer",
+          "cosine": 0.09237846806479648
+        },
+        {
+          "reference": "color",
+          "cosine": 0.03065677439220722
+        },
+        {
+          "reference": "bee",
+          "cosine": 0.0649055158076464
+        },
+        {
+          "reference": "stomach",
+          "cosine": 0.0577579211153159
+        },
+        {
+          "reference": "worm",
+          "cosine": 0.06747505477486199
+        }
+      ],
+      "numerical_rank": 14,
+      "list": "Butterfly",
+      "desk_reason": "Ordinary person-role noun without an identified insect-theme relation.",
+      "desk_concerns": "Review role familiarity and all senses before approval.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "protein",
+      "lure_length": 7,
+      "candidate_length": 7,
+      "length_gap": 0,
+      "lure_zipf": 4.7,
+      "candidate_zipf": 4.53,
+      "zipf_gap": 0.17,
+      "max_cosine": 0.09986363586936982,
+      "mean_cosine": -0.002431714214571312,
+      "closest_reference": "do",
+      "all_16_cosines": [
+        {
+          "reference": "command",
+          "cosine": 0.01067730132579494
+        },
+        {
+          "reference": "order",
+          "cosine": 0.0985156498816601
+        },
+        {
+          "reference": "army",
+          "cosine": -0.07400580044698017
+        },
+        {
+          "reference": "obey",
+          "cosine": -0.03218559473431803
+        },
+        {
+          "reference": "officer",
+          "cosine": -0.04047886335514016
+        },
+        {
+          "reference": "performance",
+          "cosine": 0.07322684503275372
+        },
+        {
+          "reference": "do",
+          "cosine": 0.09986363586936982
+        },
+        {
+          "reference": "tell",
+          "cosine": 0.03155230407757342
+        },
+        {
+          "reference": "general",
+          "cosine": -0.02281721904235266
+        },
+        {
+          "reference": "shout",
+          "cosine": -0.11951336428395425
+        },
+        {
+          "reference": "halt",
+          "cosine": -0.020626955456073293
+        },
+        {
+          "reference": "voice",
+          "cosine": 0.05258155877241133
+        },
+        {
+          "reference": "soldier",
+          "cosine": -0.030175641525012408
+        },
+        {
+          "reference": "harsh",
+          "cosine": -0.07759038610773314
+        },
+        {
+          "reference": "attention",
+          "cosine": 0.03147258447536056
+        },
+        {
+          "reference": "sharp",
+          "cosine": -0.01940348191650078
+        }
+      ],
+      "numerical_rank": 6,
+      "list": "Command",
+      "desk_reason": "Canonical common science/food noun, avoiding the explicit ancient-military theme.",
+      "desk_concerns": "Review broad military nutrition associations; no claim of conceptual independence is made.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "mixture",
+      "lure_length": 7,
+      "candidate_length": 7,
+      "length_gap": 0,
+      "lure_zipf": 4.7,
+      "candidate_zipf": 4.18,
+      "zipf_gap": 0.52,
+      "max_cosine": 0.16984322426303722,
+      "mean_cosine": 0.060355863278878485,
+      "closest_reference": "voice",
+      "all_16_cosines": [
+        {
+          "reference": "command",
+          "cosine": -0.0082687358909414
+        },
+        {
+          "reference": "order",
+          "cosine": 0.1207642853266067
+        },
+        {
+          "reference": "army",
+          "cosine": 0.0016426506948004028
+        },
+        {
+          "reference": "obey",
+          "cosine": -0.049197254468462334
+        },
+        {
+          "reference": "officer",
+          "cosine": -0.06526658328839445
+        },
+        {
+          "reference": "performance",
+          "cosine": 0.14604167116172204
+        },
+        {
+          "reference": "do",
+          "cosine": 0.13738082020384396
+        },
+        {
+          "reference": "tell",
+          "cosine": 0.10008526526169031
+        },
+        {
+          "reference": "general",
+          "cosine": -0.05146372982061904
+        },
+        {
+          "reference": "shout",
+          "cosine": 0.09604124166949203
+        },
+        {
+          "reference": "halt",
+          "cosine": 0.03336874762853378
+        },
+        {
+          "reference": "voice",
+          "cosine": 0.16984322426303722
+        },
+        {
+          "reference": "soldier",
+          "cosine": 0.029703930366909662
+        },
+        {
+          "reference": "harsh",
+          "cosine": 0.12522721888956248
+        },
+        {
+          "reference": "attention",
+          "cosine": 0.06042076204972942
+        },
+        {
+          "reference": "sharp",
+          "cosine": 0.11937029841454501
+        }
+      ],
+      "numerical_rank": 63,
+      "list": "Command",
+      "desk_reason": "Ordinary noun; no specific association identified with the army/order words.",
+      "desk_concerns": "Multiple material/abstract senses need human inspection.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "ceiling",
+      "lure_length": 7,
+      "candidate_length": 7,
+      "length_gap": 0,
+      "lure_zipf": 4.7,
+      "candidate_zipf": 4.18,
+      "zipf_gap": 0.52,
+      "max_cosine": 0.17840193112571356,
+      "mean_cosine": 0.06795950339143877,
+      "closest_reference": "performance",
+      "all_16_cosines": [
+        {
+          "reference": "command",
+          "cosine": 0.036020769372197045
+        },
+        {
+          "reference": "order",
+          "cosine": 0.1420380405999544
+        },
+        {
+          "reference": "army",
+          "cosine": -0.005038115401360476
+        },
+        {
+          "reference": "obey",
+          "cosine": 0.011104537104911985
+        },
+        {
+          "reference": "officer",
+          "cosine": -0.042110442192421924
+        },
+        {
+          "reference": "performance",
+          "cosine": 0.17840193112571356
+        },
+        {
+          "reference": "do",
+          "cosine": 0.16923286528116338
+        },
+        {
+          "reference": "tell",
+          "cosine": 0.1081351820530864
+        },
+        {
+          "reference": "general",
+          "cosine": 0.06887719154857092
+        },
+        {
+          "reference": "shout",
+          "cosine": 0.03222586129264933
+        },
+        {
+          "reference": "halt",
+          "cosine": 0.07977665392764678
+        },
+        {
+          "reference": "voice",
+          "cosine": 0.09011566039970147
+        },
+        {
+          "reference": "soldier",
+          "cosine": 0.006096514238063142
+        },
+        {
+          "reference": "harsh",
+          "cosine": 0.04929678297492712
+        },
+        {
+          "reference": "attention",
+          "cosine": 0.04071058389907808
+        },
+        {
+          "reference": "sharp",
+          "cosine": 0.12246803803913922
+        }
+      ],
+      "numerical_rank": 65,
+      "list": "Command",
+      "desk_reason": "Ordinary building-part noun without an obvious command-list link.",
+      "desk_concerns": "Figurative limit/ceiling senses still require inspection.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "tax",
+      "lure_length": 3,
+      "candidate_length": 3,
+      "length_gap": 0,
+      "lure_zipf": 5.11,
+      "candidate_zipf": 5.14,
+      "zipf_gap": 0.03,
+      "max_cosine": 0.18446206572995344,
+      "mean_cosine": 0.036850473781488494,
+      "closest_reference": "handle",
+      "all_16_cosines": [
+        {
+          "reference": "cup",
+          "cosine": 0.04200078586699779
+        },
+        {
+          "reference": "mug",
+          "cosine": -0.043321251539122904
+        },
+        {
+          "reference": "saucer",
+          "cosine": -0.06990879605677668
+        },
+        {
+          "reference": "tea",
+          "cosine": 0.14528841947173365
+        },
+        {
+          "reference": "measuring",
+          "cosine": 0.046177793862857086
+        },
+        {
+          "reference": "coaster",
+          "cosine": -0.013863069772334922
+        },
+        {
+          "reference": "lid",
+          "cosine": 0.03220554232145047
+        },
+        {
+          "reference": "handle",
+          "cosine": 0.18446206572995344
+        },
+        {
+          "reference": "coffee",
+          "cosine": 0.13187991730727686
+        },
+        {
+          "reference": "straw",
+          "cosine": 0.06592954557858116
+        },
+        {
+          "reference": "goblet",
+          "cosine": -0.14359543015399936
+        },
+        {
+          "reference": "soup",
+          "cosine": 0.05995678534938117
+        },
+        {
+          "reference": "stein",
+          "cosine": -0.00027415156544317274
+        },
+        {
+          "reference": "drink",
+          "cosine": 0.12200706973374045
+        },
+        {
+          "reference": "plastic",
+          "cosine": 0.09116280231219946
+        },
+        {
+          "reference": "sip",
+          "cosine": -0.06050044794267863
+        }
+      ],
+      "numerical_rank": 2,
+      "list": "Cup",
+      "desk_reason": "Conventional noun/base verb; avoids the led/LED/lid similarity concern.",
+      "desk_concerns": "Check noun/verb senses and the final prompt; no approval implied.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "age",
+      "lure_length": 3,
+      "candidate_length": 3,
+      "length_gap": 0,
+      "lure_zipf": 5.11,
+      "candidate_zipf": 5.32,
+      "zipf_gap": 0.21,
+      "max_cosine": 0.19372581904830607,
+      "mean_cosine": 0.04889352388938273,
+      "closest_reference": "measuring",
+      "all_16_cosines": [
+        {
+          "reference": "cup",
+          "cosine": 0.16227270872409122
+        },
+        {
+          "reference": "mug",
+          "cosine": -0.042934824367748745
+        },
+        {
+          "reference": "saucer",
+          "cosine": -0.03248200987119121
+        },
+        {
+          "reference": "tea",
+          "cosine": 0.05849368628689605
+        },
+        {
+          "reference": "measuring",
+          "cosine": 0.19372581904830607
+        },
+        {
+          "reference": "coaster",
+          "cosine": 0.03546472953984768
+        },
+        {
+          "reference": "lid",
+          "cosine": -0.05814960781787248
+        },
+        {
+          "reference": "handle",
+          "cosine": 0.12211030772681938
+        },
+        {
+          "reference": "coffee",
+          "cosine": 0.08574687802922193
+        },
+        {
+          "reference": "straw",
+          "cosine": -0.009528275152048626
+        },
+        {
+          "reference": "goblet",
+          "cosine": -0.05112706388901088
+        },
+        {
+          "reference": "soup",
+          "cosine": 0.022752286586214816
+        },
+        {
+          "reference": "stein",
+          "cosine": 0.06455322129316896
+        },
+        {
+          "reference": "drink",
+          "cosine": 0.1817338896675922
+        },
+        {
+          "reference": "plastic",
+          "cosine": 0.11797413469426161
+        },
+        {
+          "reference": "sip",
+          "cosine": -0.06830949826842432
+        }
+      ],
+      "numerical_rank": 10,
+      "list": "Cup",
+      "desk_reason": "Ordinary noun without an identified drink/container association.",
+      "desk_concerns": "Noun/verb senses and possible prompt uses need review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "era",
+      "lure_length": 3,
+      "candidate_length": 3,
+      "length_gap": 0,
+      "lure_zipf": 5.11,
+      "candidate_zipf": 4.67,
+      "zipf_gap": 0.44,
+      "max_cosine": 0.11544370273156213,
+      "mean_cosine": 0.0115304529169036,
+      "closest_reference": "cup",
+      "all_16_cosines": [
+        {
+          "reference": "cup",
+          "cosine": 0.11544370273156213
+        },
+        {
+          "reference": "mug",
+          "cosine": -0.030574801540853534
+        },
+        {
+          "reference": "saucer",
+          "cosine": -0.04164781918311385
+        },
+        {
+          "reference": "tea",
+          "cosine": 0.045534687770254975
+        },
+        {
+          "reference": "measuring",
+          "cosine": 0.05089570170819919
+        },
+        {
+          "reference": "coaster",
+          "cosine": 0.07918792082209374
+        },
+        {
+          "reference": "lid",
+          "cosine": 0.02965585084443946
+        },
+        {
+          "reference": "handle",
+          "cosine": 0.050058151645068084
+        },
+        {
+          "reference": "coffee",
+          "cosine": 0.0303385667205978
+        },
+        {
+          "reference": "straw",
+          "cosine": -0.003917183658075202
+        },
+        {
+          "reference": "goblet",
+          "cosine": -0.16841282403048088
+        },
+        {
+          "reference": "soup",
+          "cosine": 0.0217931814745981
+        },
+        {
+          "reference": "stein",
+          "cosine": 0.04690597371427163
+        },
+        {
+          "reference": "drink",
+          "cosine": 0.0015546805761288685
+        },
+        {
+          "reference": "plastic",
+          "cosine": 0.0442275970764321
+        },
+        {
+          "reference": "sip",
+          "cosine": -0.08655614000066497
+        }
+      ],
+      "numerical_rank": 22,
+      "list": "Cup",
+      "desk_reason": "Canonical time-period noun with no specific cup-list link identified.",
+      "desk_concerns": "Review familiarity and possible abbreviated/name-like readings.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "chapter",
+      "lure_length": 6,
+      "candidate_length": 7,
+      "length_gap": 1,
+      "lure_zipf": 5.44,
+      "candidate_zipf": 4.65,
+      "zipf_gap": 0.79,
+      "max_cosine": 0.16737642199437947,
+      "mean_cosine": 0.07161503433355433,
+      "closest_reference": "service",
+      "all_16_cosines": [
+        {
+          "reference": "health",
+          "cosine": 0.14927431821474335
+        },
+        {
+          "reference": "sickness",
+          "cosine": -0.05935654978596668
+        },
+        {
+          "reference": "good",
+          "cosine": 0.1406923340911059
+        },
+        {
+          "reference": "happiness",
+          "cosine": 0.017207716325595455
+        },
+        {
+          "reference": "wealth",
+          "cosine": 0.06702608404657086
+        },
+        {
+          "reference": "ill",
+          "cosine": 0.054415677312076624
+        },
+        {
+          "reference": "doctor",
+          "cosine": 0.10472650150707356
+        },
+        {
+          "reference": "service",
+          "cosine": 0.16737642199437947
+        },
+        {
+          "reference": "strong",
+          "cosine": 0.06032369763333349
+        },
+        {
+          "reference": "hospital",
+          "cosine": 0.11870479699886141
+        },
+        {
+          "reference": "disease",
+          "cosine": 0.041837160081434295
+        },
+        {
+          "reference": "body",
+          "cosine": 0.12366240459228921
+        },
+        {
+          "reference": "vigor",
+          "cosine": -0.01315162792283334
+        },
+        {
+          "reference": "center",
+          "cosine": 0.09963869414736637
+        },
+        {
+          "reference": "pain",
+          "cosine": 0.0566667515658505
+        },
+        {
+          "reference": "robust",
+          "cosine": 0.016796168534988887
+        }
+      ],
+      "numerical_rank": 7,
+      "list": "Health",
+      "desk_reason": "Ordinary singular noun; no specific link identified to the health words beyond generic text-topic possibilities.",
+      "desk_concerns": "A chapter can be about health; assess this broad topic association using the same standard as videos.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "seconds",
+      "lure_length": 6,
+      "candidate_length": 7,
+      "length_gap": 1,
+      "lure_zipf": 5.44,
+      "candidate_zipf": 4.86,
+      "zipf_gap": 0.58,
+      "max_cosine": 0.18462346169264557,
+      "mean_cosine": 0.06310215722816424,
+      "closest_reference": "good",
+      "all_16_cosines": [
+        {
+          "reference": "health",
+          "cosine": -0.007514638634924665
+        },
+        {
+          "reference": "sickness",
+          "cosine": 0.03163860814039879
+        },
+        {
+          "reference": "good",
+          "cosine": 0.18462346169264557
+        },
+        {
+          "reference": "happiness",
+          "cosine": 0.029421328133426516
+        },
+        {
+          "reference": "wealth",
+          "cosine": -0.02402933467739098
+        },
+        {
+          "reference": "ill",
+          "cosine": 0.05010278945352299
+        },
+        {
+          "reference": "doctor",
+          "cosine": 0.11215679506894177
+        },
+        {
+          "reference": "service",
+          "cosine": 0.05132090496009225
+        },
+        {
+          "reference": "strong",
+          "cosine": 0.0901943725570304
+        },
+        {
+          "reference": "hospital",
+          "cosine": 0.07807812976328464
+        },
+        {
+          "reference": "disease",
+          "cosine": 0.0218958372713208
+        },
+        {
+          "reference": "body",
+          "cosine": 0.13817424053735164
+        },
+        {
+          "reference": "vigor",
+          "cosine": -0.03498671428892589
+        },
+        {
+          "reference": "center",
+          "cosine": 0.14761012850555563
+        },
+        {
+          "reference": "pain",
+          "cosine": 0.1530333036325738
+        },
+        {
+          "reference": "robust",
+          "cosine": -0.012084696464275343
+        }
+      ],
+      "numerical_rank": 3,
+      "list": "Health",
+      "desk_reason": "Conventional plural noun with time/serving senses; no clear direct health association identified.",
+      "desk_concerns": "Serving/verb senses and plural policy need review; clinical timing associations are possible.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "artists",
+      "lure_length": 6,
+      "candidate_length": 7,
+      "length_gap": 1,
+      "lure_zipf": 5.44,
+      "candidate_zipf": 4.67,
+      "zipf_gap": 0.77,
+      "max_cosine": 0.18510449223897768,
+      "mean_cosine": 0.06346337491090855,
+      "closest_reference": "good",
+      "all_16_cosines": [
+        {
+          "reference": "health",
+          "cosine": 0.06712888949953648
+        },
+        {
+          "reference": "sickness",
+          "cosine": -0.027049190995068785
+        },
+        {
+          "reference": "good",
+          "cosine": 0.18510449223897768
+        },
+        {
+          "reference": "happiness",
+          "cosine": 0.06141639584503302
+        },
+        {
+          "reference": "wealth",
+          "cosine": 0.1115628465923143
+        },
+        {
+          "reference": "ill",
+          "cosine": 0.016452957910308846
+        },
+        {
+          "reference": "doctor",
+          "cosine": 0.06100522968994031
+        },
+        {
+          "reference": "service",
+          "cosine": 0.08035955531241697
+        },
+        {
+          "reference": "strong",
+          "cosine": 0.11499487705220193
+        },
+        {
+          "reference": "hospital",
+          "cosine": 0.039249587275868386
+        },
+        {
+          "reference": "disease",
+          "cosine": 0.05963325634345986
+        },
+        {
+          "reference": "body",
+          "cosine": 0.08095741208635929
+        },
+        {
+          "reference": "vigor",
+          "cosine": -0.030762625675778338
+        },
+        {
+          "reference": "center",
+          "cosine": 0.15445253590758934
+        },
+        {
+          "reference": "pain",
+          "cosine": 0.1130627192079444
+        },
+        {
+          "reference": "robust",
+          "cosine": -0.07215493971656702
+        }
+      ],
+      "numerical_rank": 6,
+      "list": "Health",
+      "desk_reason": "Ordinary plural person-role noun rather than a conversational or inflected-verb token.",
+      "desk_concerns": "The independent review questioned videos partly on form; adjudicate plural nouns consistently rather than assuming this resolves that concern.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "funny",
+      "lure_length": 4,
+      "candidate_length": 5,
+      "length_gap": 1,
+      "lure_zipf": 5.75,
+      "candidate_zipf": 5.02,
+      "zipf_gap": 0.73,
+      "max_cosine": 0.17934399320453978,
+      "mean_cosine": 0.07686138037267343,
+      "closest_reference": "jump",
+      "all_16_cosines": [
+        {
+          "reference": "high",
+          "cosine": 0.06310903883077479
+        },
+        {
+          "reference": "low",
+          "cosine": 0.12116554161435258
+        },
+        {
+          "reference": "clouds",
+          "cosine": 0.07345069011781662
+        },
+        {
+          "reference": "up",
+          "cosine": 0.1763591230435216
+        },
+        {
+          "reference": "tall",
+          "cosine": 0.1712694900872235
+        },
+        {
+          "reference": "tower",
+          "cosine": -0.0422221582255944
+        },
+        {
+          "reference": "jump",
+          "cosine": 0.17934399320453978
+        },
+        {
+          "reference": "above",
+          "cosine": 0.07573982504140128
+        },
+        {
+          "reference": "building",
+          "cosine": 0.004776899693126648
+        },
+        {
+          "reference": "noon",
+          "cosine": 0.05591259961319927
+        },
+        {
+          "reference": "cliff",
+          "cosine": 0.07048386123225005
+        },
+        {
+          "reference": "sky",
+          "cosine": 0.10559479969978362
+        },
+        {
+          "reference": "over",
+          "cosine": 0.04341493409443992
+        },
+        {
+          "reference": "airplane",
+          "cosine": 0.09816083990285382
+        },
+        {
+          "reference": "dive",
+          "cosine": 0.05611789746149993
+        },
+        {
+          "reference": "elevate",
+          "cosine": -0.02289528944841401
+        }
+      ],
+      "numerical_rank": 4,
+      "list": "High",
+      "desk_reason": "Canonical adjective; the other passing alternatives are conversational, honorific or proper-name-like.",
+      "desk_concerns": "High can mean intoxicated/euphoric; inspect that possible humor/mood association. This is the only shortlisted qualitative option, not a cleared replacement.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "axis",
+      "lure_length": 4,
+      "candidate_length": 4,
+      "length_gap": 0,
+      "lure_zipf": 4.05,
+      "candidate_zipf": 4.02,
+      "zipf_gap": 0.03,
+      "max_cosine": 0.13451533616402073,
+      "mean_cosine": 0.045386848501573124,
+      "closest_reference": "light",
+      "all_16_cosines": [
+        {
+          "reference": "lamp",
+          "cosine": 0.025354016301019168
+        },
+        {
+          "reference": "light",
+          "cosine": 0.13451533616402073
+        },
+        {
+          "reference": "shade",
+          "cosine": 0.06832136883727967
+        },
+        {
+          "reference": "table",
+          "cosine": 0.03962195533232401
+        },
+        {
+          "reference": "bulb",
+          "cosine": 0.1296396037915174
+        },
+        {
+          "reference": "post",
+          "cosine": 0.05950306340998035
+        },
+        {
+          "reference": "black",
+          "cosine": -0.021167868045639485
+        },
+        {
+          "reference": "cord",
+          "cosine": 0.06562706405352642
+        },
+        {
+          "reference": "desk",
+          "cosine": 0.026794974971860123
+        },
+        {
+          "reference": "bright",
+          "cosine": 0.014252298759104415
+        },
+        {
+          "reference": "lighter",
+          "cosine": -0.031100164797368646
+        },
+        {
+          "reference": "read",
+          "cosine": -0.017074744190312813
+        },
+        {
+          "reference": "on",
+          "cosine": 0.08881467298280928
+        },
+        {
+          "reference": "bed",
+          "cosine": 0.0009955311957598229
+        },
+        {
+          "reference": "burn",
+          "cosine": 0.048657154291448776
+        },
+        {
+          "reference": "stand",
+          "cosine": 0.09343531296784083
+        }
+      ],
+      "numerical_rank": 29,
+      "list": "Lamp",
+      "desk_reason": "Canonical geometry/object noun without an identified lamp-list association; avoids past-tense fled.",
+      "desk_concerns": "Geometric/rotational senses and familiarity need review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "clan",
+      "lure_length": 4,
+      "candidate_length": 4,
+      "length_gap": 0,
+      "lure_zipf": 4.05,
+      "candidate_zipf": 3.97,
+      "zipf_gap": 0.08,
+      "max_cosine": 0.14424403359449064,
+      "mean_cosine": -0.0036892054260334716,
+      "closest_reference": "black",
+      "all_16_cosines": [
+        {
+          "reference": "lamp",
+          "cosine": -0.029337862717192312
+        },
+        {
+          "reference": "light",
+          "cosine": -0.04941734266741057
+        },
+        {
+          "reference": "shade",
+          "cosine": -0.030445012820439973
+        },
+        {
+          "reference": "table",
+          "cosine": 0.05857508210229563
+        },
+        {
+          "reference": "bulb",
+          "cosine": -0.11475256652719763
+        },
+        {
+          "reference": "post",
+          "cosine": 0.018156082552816283
+        },
+        {
+          "reference": "black",
+          "cosine": 0.14424403359449064
+        },
+        {
+          "reference": "cord",
+          "cosine": 0.05039266009021598
+        },
+        {
+          "reference": "desk",
+          "cosine": -0.04857031350699082
+        },
+        {
+          "reference": "bright",
+          "cosine": -0.06814887606440771
+        },
+        {
+          "reference": "lighter",
+          "cosine": -0.05921775149342871
+        },
+        {
+          "reference": "read",
+          "cosine": -0.024390020648083263
+        },
+        {
+          "reference": "on",
+          "cosine": 0.07112733565677494
+        },
+        {
+          "reference": "bed",
+          "cosine": -0.01904463283331637
+        },
+        {
+          "reference": "burn",
+          "cosine": 0.008216386398586776
+        },
+        {
+          "reference": "stand",
+          "cosine": 0.033585512066751595
+        }
+      ],
+      "numerical_rank": 69,
+      "list": "Lamp",
+      "desk_reason": "Ordinary social-group noun with no specific association identified to lamp parts or lighting.",
+      "desk_concerns": "Review cultural/name-like senses under the common lexical policy.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "pity",
+      "lure_length": 4,
+      "candidate_length": 4,
+      "length_gap": 0,
+      "lure_zipf": 4.05,
+      "candidate_zipf": 3.98,
+      "zipf_gap": 0.07,
+      "max_cosine": 0.15937919277471574,
+      "mean_cosine": 0.04497533632165887,
+      "closest_reference": "read",
+      "all_16_cosines": [
+        {
+          "reference": "lamp",
+          "cosine": 0.022301405198561202
+        },
+        {
+          "reference": "light",
+          "cosine": 0.013870985345899109
+        },
+        {
+          "reference": "shade",
+          "cosine": 0.11610595352741968
+        },
+        {
+          "reference": "table",
+          "cosine": 0.07227181783256562
+        },
+        {
+          "reference": "bulb",
+          "cosine": -0.041726152974267704
+        },
+        {
+          "reference": "post",
+          "cosine": 0.015610836807597396
+        },
+        {
+          "reference": "black",
+          "cosine": 0.033428554662546905
+        },
+        {
+          "reference": "cord",
+          "cosine": -0.07763682147516993
+        },
+        {
+          "reference": "desk",
+          "cosine": -0.007919621275964494
+        },
+        {
+          "reference": "bright",
+          "cosine": 0.01861377866586795
+        },
+        {
+          "reference": "lighter",
+          "cosine": 0.035936671178414516
+        },
+        {
+          "reference": "read",
+          "cosine": 0.15937919277471574
+        },
+        {
+          "reference": "on",
+          "cosine": 0.06609277778957398
+        },
+        {
+          "reference": "bed",
+          "cosine": 0.061667900571967714
+        },
+        {
+          "reference": "burn",
+          "cosine": 0.09809266437337595
+        },
+        {
+          "reference": "stand",
+          "cosine": 0.13351543814343825
+        }
+      ],
+      "numerical_rank": 65,
+      "list": "Lamp",
+      "desk_reason": "Ordinary emotion noun/base verb; no clear lamp-list relation identified.",
+      "desk_concerns": "Inspect noun/verb senses and any personal associations.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "canoes",
+      "lure_length": 6,
+      "candidate_length": 6,
+      "length_gap": 0,
+      "lure_zipf": 3.01,
+      "candidate_zipf": 3.01,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.16956894422866392,
+      "mean_cosine": 0.0027586070684919623,
+      "closest_reference": "fur",
+      "all_16_cosines": [
+        {
+          "reference": "mutton",
+          "cosine": 0.011762448996988131
+        },
+        {
+          "reference": "lamb",
+          "cosine": -0.059505610660940934
+        },
+        {
+          "reference": "sheep",
+          "cosine": 0.08775263615195482
+        },
+        {
+          "reference": "meat",
+          "cosine": -0.031861046200397945
+        },
+        {
+          "reference": "chops",
+          "cosine": -0.041223914247665736
+        },
+        {
+          "reference": "beef",
+          "cosine": -0.09627885151085025
+        },
+        {
+          "reference": "veal",
+          "cosine": 0.026826327495839013
+        },
+        {
+          "reference": "collar",
+          "cosine": -0.05841165236603506
+        },
+        {
+          "reference": "leg",
+          "cosine": 0.03943046160968012
+        },
+        {
+          "reference": "eat",
+          "cosine": 0.14299733948697949
+        },
+        {
+          "reference": "fat",
+          "cosine": -0.09124580763272706
+        },
+        {
+          "reference": "coat",
+          "cosine": -0.013442850794662339
+        },
+        {
+          "reference": "stew",
+          "cosine": 0.011908609086460723
+        },
+        {
+          "reference": "fur",
+          "cosine": 0.16956894422866392
+        },
+        {
+          "reference": "pork",
+          "cosine": -0.05212384466428749
+        },
+        {
+          "reference": "steak",
+          "cosine": -0.0020154758831280074
+        }
+      ],
+      "numerical_rank": 33,
+      "list": "Mutton",
+      "desk_reason": "Conventional plural boat noun, avoiding the medical/food-contamination connection of sepsis.",
+      "desk_concerns": "Plurality must be judged consistently with independently accepted meters/skills; no blanket plural rule is adopted.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "stanza",
+      "lure_length": 6,
+      "candidate_length": 6,
+      "length_gap": 0,
+      "lure_zipf": 3.01,
+      "candidate_zipf": 3.01,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.06641676480284242,
+      "mean_cosine": -0.019934587938723037,
+      "closest_reference": "mutton",
+      "all_16_cosines": [
+        {
+          "reference": "mutton",
+          "cosine": 0.06641676480284242
+        },
+        {
+          "reference": "lamb",
+          "cosine": 0.024192792514125216
+        },
+        {
+          "reference": "sheep",
+          "cosine": -0.012165550402927494
+        },
+        {
+          "reference": "meat",
+          "cosine": -0.004888989875834219
+        },
+        {
+          "reference": "chops",
+          "cosine": -0.023274011367384547
+        },
+        {
+          "reference": "beef",
+          "cosine": -0.012877270116172292
+        },
+        {
+          "reference": "veal",
+          "cosine": -0.00967873099758206
+        },
+        {
+          "reference": "collar",
+          "cosine": -0.11052041519205666
+        },
+        {
+          "reference": "leg",
+          "cosine": 0.004248277473505806
+        },
+        {
+          "reference": "eat",
+          "cosine": -0.06592765168239295
+        },
+        {
+          "reference": "fat",
+          "cosine": -0.0383206437003713
+        },
+        {
+          "reference": "coat",
+          "cosine": 0.02486421950935951
+        },
+        {
+          "reference": "stew",
+          "cosine": -0.027135735026120954
+        },
+        {
+          "reference": "fur",
+          "cosine": -0.06739838408588691
+        },
+        {
+          "reference": "pork",
+          "cosine": -0.022130533931213132
+        },
+        {
+          "reference": "steak",
+          "cosine": -0.04435754494145905
+        }
+      ],
+      "numerical_rank": 9,
+      "list": "Mutton",
+      "desk_reason": "Canonical literary noun with no specific meat/animal association identified.",
+      "desk_concerns": "Specialized familiarity needs review even though frequency matching passes.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "stylus",
+      "lure_length": 6,
+      "candidate_length": 6,
+      "length_gap": 0,
+      "lure_zipf": 3.01,
+      "candidate_zipf": 3.02,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.09373912268680372,
+      "mean_cosine": 0.0059817534655929455,
+      "closest_reference": "chops",
+      "all_16_cosines": [
+        {
+          "reference": "mutton",
+          "cosine": 0.03105348645468153
+        },
+        {
+          "reference": "lamb",
+          "cosine": 0.004322928098485251
+        },
+        {
+          "reference": "sheep",
+          "cosine": -0.02651183446598348
+        },
+        {
+          "reference": "meat",
+          "cosine": -0.014637373722801324
+        },
+        {
+          "reference": "chops",
+          "cosine": 0.09373912268680372
+        },
+        {
+          "reference": "beef",
+          "cosine": -0.050841037627495415
+        },
+        {
+          "reference": "veal",
+          "cosine": 0.08100220248964088
+        },
+        {
+          "reference": "collar",
+          "cosine": 0.06200207028644334
+        },
+        {
+          "reference": "leg",
+          "cosine": 0.015665959742379887
+        },
+        {
+          "reference": "eat",
+          "cosine": -0.09723916598067422
+        },
+        {
+          "reference": "fat",
+          "cosine": 0.0016182704090513143
+        },
+        {
+          "reference": "coat",
+          "cosine": 0.03834017683110439
+        },
+        {
+          "reference": "stew",
+          "cosine": -0.020484942604468082
+        },
+        {
+          "reference": "fur",
+          "cosine": -0.02279631598266901
+        },
+        {
+          "reference": "pork",
+          "cosine": -0.08847965535530081
+        },
+        {
+          "reference": "steak",
+          "cosine": 0.08895416419028913
+        }
+      ],
+      "numerical_rank": 70,
+      "list": "Mutton",
+      "desk_reason": "Canonical object noun without an identified mutton-list association.",
+      "desk_concerns": "Technical/device familiarity and ordinary senses need review; this is not a new familiarity-matching rule.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "hop",
+      "lure_length": 3,
+      "candidate_length": 3,
+      "length_gap": 0,
+      "lure_zipf": 4.38,
+      "candidate_zipf": 4.4,
+      "zipf_gap": 0.02,
+      "max_cosine": 0.1305711272616677,
+      "mean_cosine": 0.0498621541926271,
+      "closest_reference": "tip",
+      "all_16_cosines": [
+        {
+          "reference": "pen",
+          "cosine": 0.09076649856694118
+        },
+        {
+          "reference": "pencil",
+          "cosine": 0.07246204481312285
+        },
+        {
+          "reference": "write",
+          "cosine": 0.10917824714672691
+        },
+        {
+          "reference": "fountain",
+          "cosine": 0.029373402710237542
+        },
+        {
+          "reference": "leak",
+          "cosine": 0.04116968002433734
+        },
+        {
+          "reference": "quill",
+          "cosine": 0.012232990174919491
+        },
+        {
+          "reference": "felt",
+          "cosine": 0.0945790923456541
+        },
+        {
+          "reference": "bic",
+          "cosine": -0.049135090663808105
+        },
+        {
+          "reference": "scribble",
+          "cosine": 0.0919241675359936
+        },
+        {
+          "reference": "crayon",
+          "cosine": 0.05020411065831361
+        },
+        {
+          "reference": "cross",
+          "cosine": 0.0759310874931803
+        },
+        {
+          "reference": "tip",
+          "cosine": 0.1305711272616677
+        },
+        {
+          "reference": "marker",
+          "cosine": -0.008485293634051549
+        },
+        {
+          "reference": "red",
+          "cosine": 0.07145673488040698
+        },
+        {
+          "reference": "cap",
+          "cosine": 0.037388843795504084
+        },
+        {
+          "reference": "letter",
+          "cosine": -0.0518231760271124
+        }
+      ],
+      "numerical_rank": 5,
+      "list": "Pen",
+      "desk_reason": "Ordinary noun/base verb without an identified quill/bird or writing link.",
+      "desk_concerns": "Review noun/verb readings; base verbs are not automatically excluded by the current protocol.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "ton",
+      "lure_length": 3,
+      "candidate_length": 3,
+      "length_gap": 0,
+      "lure_zipf": 4.38,
+      "candidate_zipf": 4.29,
+      "zipf_gap": 0.09,
+      "max_cosine": 0.17784275057499957,
+      "mean_cosine": 0.022522051829451384,
+      "closest_reference": "cap",
+      "all_16_cosines": [
+        {
+          "reference": "pen",
+          "cosine": 0.013647876532984245
+        },
+        {
+          "reference": "pencil",
+          "cosine": -0.007558259606009948
+        },
+        {
+          "reference": "write",
+          "cosine": 0.06287324158950808
+        },
+        {
+          "reference": "fountain",
+          "cosine": -0.06794951260983767
+        },
+        {
+          "reference": "leak",
+          "cosine": 0.10252049310288086
+        },
+        {
+          "reference": "quill",
+          "cosine": -0.014292161493475756
+        },
+        {
+          "reference": "felt",
+          "cosine": -0.06441912364209057
+        },
+        {
+          "reference": "bic",
+          "cosine": 0.01978058710431777
+        },
+        {
+          "reference": "scribble",
+          "cosine": -0.03393520527823083
+        },
+        {
+          "reference": "crayon",
+          "cosine": -0.08093010987430788
+        },
+        {
+          "reference": "cross",
+          "cosine": 0.047979746394761026
+        },
+        {
+          "reference": "tip",
+          "cosine": 0.09081405146123753
+        },
+        {
+          "reference": "marker",
+          "cosine": 0.06196602931202337
+        },
+        {
+          "reference": "red",
+          "cosine": 0.03536473899227115
+        },
+        {
+          "reference": "cap",
+          "cosine": 0.17784275057499957
+        },
+        {
+          "reference": "letter",
+          "cosine": 0.016647686710191185
+        }
+      ],
+      "numerical_rank": 34,
+      "list": "Pen",
+      "desk_reason": "Ordinary unit noun, not a name or conversational response.",
+      "desk_concerns": "Measurement-unit policy should be consistent with independent acceptance of meters.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "ore",
+      "lure_length": 3,
+      "candidate_length": 3,
+      "length_gap": 0,
+      "lure_zipf": 4.38,
+      "candidate_zipf": 4.1,
+      "zipf_gap": 0.28,
+      "max_cosine": 0.12928943762996112,
+      "mean_cosine": 0.030172322066236705,
+      "closest_reference": "leak",
+      "all_16_cosines": [
+        {
+          "reference": "pen",
+          "cosine": -0.026017241989758768
+        },
+        {
+          "reference": "pencil",
+          "cosine": 0.007604366529735503
+        },
+        {
+          "reference": "write",
+          "cosine": 0.06030000184221285
+        },
+        {
+          "reference": "fountain",
+          "cosine": 0.023746015503155773
+        },
+        {
+          "reference": "leak",
+          "cosine": 0.12928943762996112
+        },
+        {
+          "reference": "quill",
+          "cosine": -0.0024482659937689827
+        },
+        {
+          "reference": "felt",
+          "cosine": -0.020552121395363176
+        },
+        {
+          "reference": "bic",
+          "cosine": -0.10052601863282953
+        },
+        {
+          "reference": "scribble",
+          "cosine": -0.14471205012861008
+        },
+        {
+          "reference": "crayon",
+          "cosine": 0.09533264605354728
+        },
+        {
+          "reference": "cross",
+          "cosine": 0.10870833864865678
+        },
+        {
+          "reference": "tip",
+          "cosine": 0.07460072055409632
+        },
+        {
+          "reference": "marker",
+          "cosine": 0.06320397043346482
+        },
+        {
+          "reference": "red",
+          "cosine": 0.07218570763599062
+        },
+        {
+          "reference": "cap",
+          "cosine": 0.05226055027313458
+        },
+        {
+          "reference": "letter",
+          "cosine": 0.0897810960961621
+        }
+      ],
+      "numerical_rank": 80,
+      "list": "Pen",
+      "desk_reason": "Conventional mineral noun with no specific pen/studied-word relation identified.",
+      "desk_concerns": "Review spelling familiarity and possible material/pigment associations.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "album",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 5.03,
+      "candidate_zipf": 5.02,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.15220614651789513,
+      "mean_cosine": 0.08303135927546176,
+      "closest_reference": "run",
+      "all_16_cosines": [
+        {
+          "reference": "river",
+          "cosine": 0.11598305615807977
+        },
+        {
+          "reference": "water",
+          "cosine": 0.09735635820402337
+        },
+        {
+          "reference": "stream",
+          "cosine": 0.08256592955652813
+        },
+        {
+          "reference": "lake",
+          "cosine": 0.10872508199755479
+        },
+        {
+          "reference": "mississippi",
+          "cosine": 0.0751830698701087
+        },
+        {
+          "reference": "boat",
+          "cosine": 0.07486456533158835
+        },
+        {
+          "reference": "tide",
+          "cosine": 0.03369249695753403
+        },
+        {
+          "reference": "swim",
+          "cosine": 0.05760009457252187
+        },
+        {
+          "reference": "flow",
+          "cosine": 0.08656980547077815
+        },
+        {
+          "reference": "run",
+          "cosine": 0.15220614651789513
+        },
+        {
+          "reference": "barge",
+          "cosine": -0.00965297780217924
+        },
+        {
+          "reference": "creek",
+          "cosine": 0.10132368107027864
+        },
+        {
+          "reference": "brook",
+          "cosine": 0.07504081455708217
+        },
+        {
+          "reference": "fish",
+          "cosine": 0.12302892339245848
+        },
+        {
+          "reference": "bridge",
+          "cosine": 0.13070358244335284
+        },
+        {
+          "reference": "winding",
+          "cosine": 0.023311120109783087
+        }
+      ],
+      "numerical_rank": 1,
+      "list": "River",
+      "desk_reason": "Canonical noun, avoiding the modal/function word shall.",
+      "desk_concerns": "Multiple book/music/photo senses require ordinary semantic review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "award",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 5.03,
+      "candidate_zipf": 4.88,
+      "zipf_gap": 0.15,
+      "max_cosine": 0.1600322764281846,
+      "mean_cosine": 0.05229931231786799,
+      "closest_reference": "run",
+      "all_16_cosines": [
+        {
+          "reference": "river",
+          "cosine": 0.060415712924060866
+        },
+        {
+          "reference": "water",
+          "cosine": 0.049660566955409956
+        },
+        {
+          "reference": "stream",
+          "cosine": 0.0518741611060034
+        },
+        {
+          "reference": "lake",
+          "cosine": 0.08488308973799258
+        },
+        {
+          "reference": "mississippi",
+          "cosine": 0.13575202532190203
+        },
+        {
+          "reference": "boat",
+          "cosine": 0.0591606221178839
+        },
+        {
+          "reference": "tide",
+          "cosine": 0.0024660265089050636
+        },
+        {
+          "reference": "swim",
+          "cosine": 0.02615855740296528
+        },
+        {
+          "reference": "flow",
+          "cosine": 0.04878247698709056
+        },
+        {
+          "reference": "run",
+          "cosine": 0.1600322764281846
+        },
+        {
+          "reference": "barge",
+          "cosine": -0.07054115636439555
+        },
+        {
+          "reference": "creek",
+          "cosine": 0.048497021493034136
+        },
+        {
+          "reference": "brook",
+          "cosine": 0.09636568964494505
+        },
+        {
+          "reference": "fish",
+          "cosine": 0.04335809345675657
+        },
+        {
+          "reference": "bridge",
+          "cosine": 0.11675414124129038
+        },
+        {
+          "reference": "winding",
+          "cosine": -0.076830307876141
+        }
+      ],
+      "numerical_rank": 17,
+      "list": "River",
+      "desk_reason": "Ordinary noun/base verb with no specific water-body association identified.",
+      "desk_concerns": "Review noun/verb meanings and source-list connections.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "novel",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 5.03,
+      "candidate_zipf": 4.63,
+      "zipf_gap": 0.4,
+      "max_cosine": 0.12434426524864091,
+      "mean_cosine": 0.06648096693469947,
+      "closest_reference": "bridge",
+      "all_16_cosines": [
+        {
+          "reference": "river",
+          "cosine": 0.12145363556965687
+        },
+        {
+          "reference": "water",
+          "cosine": 0.10051977650644087
+        },
+        {
+          "reference": "stream",
+          "cosine": 0.05674597762632843
+        },
+        {
+          "reference": "lake",
+          "cosine": 0.11406900554247301
+        },
+        {
+          "reference": "mississippi",
+          "cosine": 0.07620930388305419
+        },
+        {
+          "reference": "boat",
+          "cosine": 0.0847247936562411
+        },
+        {
+          "reference": "tide",
+          "cosine": 0.06842835527815444
+        },
+        {
+          "reference": "swim",
+          "cosine": 0.03434541330622413
+        },
+        {
+          "reference": "flow",
+          "cosine": 0.03519221763393732
+        },
+        {
+          "reference": "run",
+          "cosine": 0.09092533700633157
+        },
+        {
+          "reference": "barge",
+          "cosine": -0.07528981794325347
+        },
+        {
+          "reference": "creek",
+          "cosine": 0.050797042926054886
+        },
+        {
+          "reference": "brook",
+          "cosine": 0.052881559180193535
+        },
+        {
+          "reference": "fish",
+          "cosine": 0.10103617974998162
+        },
+        {
+          "reference": "bridge",
+          "cosine": 0.12434426524864091
+        },
+        {
+          "reference": "winding",
+          "cosine": 0.027312425784732197
+        }
+      ],
+      "numerical_rank": 48,
+      "list": "River",
+      "desk_reason": "Canonical book noun with no specific river-list association identified.",
+      "desk_concerns": "Adjectival novel is a second sense; review policy must cover both readings.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "bonus",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.49,
+      "candidate_zipf": 4.45,
+      "zipf_gap": 0.04,
+      "max_cosine": 0.1995621052643229,
+      "mean_cosine": 0.06703489588110942,
+      "closest_reference": "riders",
+      "all_16_cosines": [
+        {
+          "reference": "rough",
+          "cosine": 0.09811934548929611
+        },
+        {
+          "reference": "smooth",
+          "cosine": 0.06706659790444613
+        },
+        {
+          "reference": "bumpy",
+          "cosine": 0.05831817797128377
+        },
+        {
+          "reference": "road",
+          "cosine": 0.09670179584218766
+        },
+        {
+          "reference": "tough",
+          "cosine": 0.13638467000863003
+        },
+        {
+          "reference": "sandpaper",
+          "cosine": -0.08348131967600933
+        },
+        {
+          "reference": "jagged",
+          "cosine": 0.061700766980030866
+        },
+        {
+          "reference": "ready",
+          "cosine": 0.0898987737802781
+        },
+        {
+          "reference": "coarse",
+          "cosine": -0.01224131070126497
+        },
+        {
+          "reference": "uneven",
+          "cosine": 0.09773223585999417
+        },
+        {
+          "reference": "riders",
+          "cosine": 0.1995621052643229
+        },
+        {
+          "reference": "rugged",
+          "cosine": -0.022688946133368356
+        },
+        {
+          "reference": "sand",
+          "cosine": 0.03799854204751975
+        },
+        {
+          "reference": "boards",
+          "cosine": 0.13353464696612896
+        },
+        {
+          "reference": "ground",
+          "cosine": 0.07316637264650551
+        },
+        {
+          "reference": "gravel",
+          "cosine": 0.040785879847769414
+        }
+      ],
+      "numerical_rank": 23,
+      "list": "Rough",
+      "desk_reason": "Ordinary reward/extra noun, avoiding filing/smoothing senses.",
+      "desk_concerns": "Review all common senses; no guarantee of semantic independence.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "clock",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.49,
+      "candidate_zipf": 4.43,
+      "zipf_gap": 0.06,
+      "max_cosine": 0.19869842604592652,
+      "mean_cosine": 0.07754353045869028,
+      "closest_reference": "smooth",
+      "all_16_cosines": [
+        {
+          "reference": "rough",
+          "cosine": 0.053085397784644155
+        },
+        {
+          "reference": "smooth",
+          "cosine": 0.19869842604592652
+        },
+        {
+          "reference": "bumpy",
+          "cosine": 0.028878139016832692
+        },
+        {
+          "reference": "road",
+          "cosine": 0.15776512266469966
+        },
+        {
+          "reference": "tough",
+          "cosine": 0.10966214738929911
+        },
+        {
+          "reference": "sandpaper",
+          "cosine": -0.07672170888865887
+        },
+        {
+          "reference": "jagged",
+          "cosine": -0.03355072513614094
+        },
+        {
+          "reference": "ready",
+          "cosine": 0.1877382054667313
+        },
+        {
+          "reference": "coarse",
+          "cosine": 0.011337201799316507
+        },
+        {
+          "reference": "uneven",
+          "cosine": 0.05186779710113844
+        },
+        {
+          "reference": "riders",
+          "cosine": 0.12369134327148562
+        },
+        {
+          "reference": "rugged",
+          "cosine": -0.03686508446135453
+        },
+        {
+          "reference": "sand",
+          "cosine": 0.12296027104008343
+        },
+        {
+          "reference": "boards",
+          "cosine": 0.14569039875725986
+        },
+        {
+          "reference": "ground",
+          "cosine": 0.18893496714209443
+        },
+        {
+          "reference": "gravel",
+          "cosine": 0.007524588345687098
+        }
+      ],
+      "numerical_rank": 31,
+      "list": "Rough",
+      "desk_reason": "Ordinary device noun with no specific road/sandpaper association identified.",
+      "desk_concerns": "Verb clock and rough-running clock contexts remain possible; inspect before approval.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "forum",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.49,
+      "candidate_zipf": 4.38,
+      "zipf_gap": 0.11,
+      "max_cosine": 0.19818937874726014,
+      "mean_cosine": 0.0021304465576915833,
+      "closest_reference": "boards",
+      "all_16_cosines": [
+        {
+          "reference": "rough",
+          "cosine": -0.030512140265388732
+        },
+        {
+          "reference": "smooth",
+          "cosine": 0.03518382785294802
+        },
+        {
+          "reference": "bumpy",
+          "cosine": -0.0941963786072332
+        },
+        {
+          "reference": "road",
+          "cosine": 0.09511337981934821
+        },
+        {
+          "reference": "tough",
+          "cosine": 0.11938373691828368
+        },
+        {
+          "reference": "sandpaper",
+          "cosine": -0.1420494346784309
+        },
+        {
+          "reference": "jagged",
+          "cosine": -0.10173652643591669
+        },
+        {
+          "reference": "ready",
+          "cosine": 0.19133119299365595
+        },
+        {
+          "reference": "coarse",
+          "cosine": -0.07958314873149969
+        },
+        {
+          "reference": "uneven",
+          "cosine": -0.01903987313725428
+        },
+        {
+          "reference": "riders",
+          "cosine": -0.026063450911566977
+        },
+        {
+          "reference": "rugged",
+          "cosine": -0.09395808286223752
+        },
+        {
+          "reference": "sand",
+          "cosine": -0.018439011642868527
+        },
+        {
+          "reference": "boards",
+          "cosine": 0.19818937874726014
+        },
+        {
+          "reference": "ground",
+          "cosine": 0.050869847736911486
+        },
+        {
+          "reference": "gravel",
+          "cosine": -0.05040617187294564
+        }
+      ],
+      "numerical_rank": 51,
+      "list": "Rough",
+      "desk_reason": "Canonical meeting/discussion noun without an identified surface-texture relation.",
+      "desk_concerns": "Online and physical-place senses require review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "blame",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.63,
+      "candidate_zipf": 4.63,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.12865676639741222,
+      "mean_cosine": 0.040400326413101394,
+      "closest_reference": "belt",
+      "all_16_cosines": [
+        {
+          "reference": "shirt",
+          "cosine": 0.05559812717489121
+        },
+        {
+          "reference": "blouse",
+          "cosine": -0.0668586596813488
+        },
+        {
+          "reference": "sleeves",
+          "cosine": 0.03791587851370547
+        },
+        {
+          "reference": "pants",
+          "cosine": 0.037869999902976875
+        },
+        {
+          "reference": "tie",
+          "cosine": 0.0911661932397171
+        },
+        {
+          "reference": "button",
+          "cosine": 0.10037810480168048
+        },
+        {
+          "reference": "shorts",
+          "cosine": -0.003891105339644038
+        },
+        {
+          "reference": "iron",
+          "cosine": 0.052208987310471265
+        },
+        {
+          "reference": "polo",
+          "cosine": -0.032906914879733136
+        },
+        {
+          "reference": "collar",
+          "cosine": 0.12021622896157556
+        },
+        {
+          "reference": "vest",
+          "cosine": 0.024730147092948396
+        },
+        {
+          "reference": "pocket",
+          "cosine": 0.06734685952628461
+        },
+        {
+          "reference": "jersey",
+          "cosine": 0.05802571594449059
+        },
+        {
+          "reference": "belt",
+          "cosine": 0.12865676639741222
+        },
+        {
+          "reference": "linen",
+          "cosine": -0.05333656197064065
+        },
+        {
+          "reference": "cuffs",
+          "cosine": 0.02928545561483521
+        }
+      ],
+      "numerical_rank": 1,
+      "list": "Shirt",
+      "desk_reason": "Ordinary noun/base verb, avoiding false as a recognition answer label.",
+      "desk_concerns": "Inspect its use in the final probe/instructions and all senses.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "motor",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.63,
+      "candidate_zipf": 4.53,
+      "zipf_gap": 0.1,
+      "max_cosine": 0.12382410808093972,
+      "mean_cosine": 0.013556830670176219,
+      "closest_reference": "belt",
+      "all_16_cosines": [
+        {
+          "reference": "shirt",
+          "cosine": -0.006695477377214604
+        },
+        {
+          "reference": "blouse",
+          "cosine": -0.14583379987938277
+        },
+        {
+          "reference": "sleeves",
+          "cosine": -0.05475789245755563
+        },
+        {
+          "reference": "pants",
+          "cosine": 0.016591266421572496
+        },
+        {
+          "reference": "tie",
+          "cosine": 0.04728126496602453
+        },
+        {
+          "reference": "button",
+          "cosine": 0.12373422471934015
+        },
+        {
+          "reference": "shorts",
+          "cosine": -0.041575768945059474
+        },
+        {
+          "reference": "iron",
+          "cosine": 0.1118610290643051
+        },
+        {
+          "reference": "polo",
+          "cosine": 0.09711790590409627
+        },
+        {
+          "reference": "collar",
+          "cosine": 0.07854027346196119
+        },
+        {
+          "reference": "vest",
+          "cosine": -0.09715643197558008
+        },
+        {
+          "reference": "pocket",
+          "cosine": 0.006170142775180687
+        },
+        {
+          "reference": "jersey",
+          "cosine": 0.11264020120853194
+        },
+        {
+          "reference": "belt",
+          "cosine": 0.12382410808093972
+        },
+        {
+          "reference": "linen",
+          "cosine": -0.04423607353991767
+        },
+        {
+          "reference": "cuffs",
+          "cosine": -0.11059568170442234
+        }
+      ],
+      "numerical_rank": 54,
+      "list": "Shirt",
+      "desk_reason": "Ordinary device noun without a specific clothing-list link identified.",
+      "desk_concerns": "Physical/movement adjectival senses need review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "phase",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.63,
+      "candidate_zipf": 4.64,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.15332495402263058,
+      "mean_cosine": -0.005849306239379482,
+      "closest_reference": "iron",
+      "all_16_cosines": [
+        {
+          "reference": "shirt",
+          "cosine": -0.014310146581702637
+        },
+        {
+          "reference": "blouse",
+          "cosine": -0.10595146833391174
+        },
+        {
+          "reference": "sleeves",
+          "cosine": -0.04554066501227128
+        },
+        {
+          "reference": "pants",
+          "cosine": -0.014560860844053409
+        },
+        {
+          "reference": "tie",
+          "cosine": 0.11746506058755125
+        },
+        {
+          "reference": "button",
+          "cosine": 0.052143794474527425
+        },
+        {
+          "reference": "shorts",
+          "cosine": -0.03452143542256656
+        },
+        {
+          "reference": "iron",
+          "cosine": 0.15332495402263058
+        },
+        {
+          "reference": "polo",
+          "cosine": 0.009977248193523292
+        },
+        {
+          "reference": "collar",
+          "cosine": -0.03782110546153743
+        },
+        {
+          "reference": "vest",
+          "cosine": -0.05855872179677389
+        },
+        {
+          "reference": "pocket",
+          "cosine": -0.0018567415993934221
+        },
+        {
+          "reference": "jersey",
+          "cosine": 0.05459751417433856
+        },
+        {
+          "reference": "belt",
+          "cosine": 0.09038712621953955
+        },
+        {
+          "reference": "linen",
+          "cosine": -0.0911319248891631
+        },
+        {
+          "reference": "cuffs",
+          "cosine": -0.16723152756080883
+        }
+      ],
+      "numerical_rank": 7,
+      "list": "Shirt",
+      "desk_reason": "Canonical stage/cycle noun with no direct shirt-word connection identified.",
+      "desk_concerns": "Fashion-phase contexts are possible; assess the indirect association.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "port",
+      "lure_length": 4,
+      "candidate_length": 4,
+      "length_gap": 0,
+      "lure_zipf": 4.68,
+      "candidate_zipf": 4.73,
+      "zipf_gap": 0.05,
+      "max_cosine": 0.18493398632893573,
+      "mean_cosine": 0.011901559815239078,
+      "closest_reference": "cotton",
+      "all_16_cosines": [
+        {
+          "reference": "soft",
+          "cosine": 0.08424024692973876
+        },
+        {
+          "reference": "hard",
+          "cosine": 0.1315194657430575
+        },
+        {
+          "reference": "light",
+          "cosine": 0.1579564706771004
+        },
+        {
+          "reference": "pillow",
+          "cosine": -0.0711552622632976
+        },
+        {
+          "reference": "plush",
+          "cosine": 0.057789850349295846
+        },
+        {
+          "reference": "loud",
+          "cosine": 0.0027344584377989355
+        },
+        {
+          "reference": "cotton",
+          "cosine": 0.18493398632893573
+        },
+        {
+          "reference": "fur",
+          "cosine": 0.06165071446092144
+        },
+        {
+          "reference": "touch",
+          "cosine": 0.12658497216129838
+        },
+        {
+          "reference": "fluffy",
+          "cosine": -0.1923069934115973
+        },
+        {
+          "reference": "feather",
+          "cosine": -0.06281867609218143
+        },
+        {
+          "reference": "furry",
+          "cosine": -0.17439452105876796
+        },
+        {
+          "reference": "downy",
+          "cosine": -0.1087344179653264
+        },
+        {
+          "reference": "kitten",
+          "cosine": -0.11637199347165367
+        },
+        {
+          "reference": "skin",
+          "cosine": -0.015217500298173155
+        },
+        {
+          "reference": "tender",
+          "cosine": 0.12401415651667576
+        }
+      ],
+      "numerical_rank": 8,
+      "list": "Soft",
+      "desk_reason": "Ordinary harbor/device noun, avoiding the direct soft-loan phrase.",
+      "desk_concerns": "Wine/computer senses and possible soft/software associations require review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "mile",
+      "lure_length": 4,
+      "candidate_length": 4,
+      "length_gap": 0,
+      "lure_zipf": 4.68,
+      "candidate_zipf": 4.59,
+      "zipf_gap": 0.09,
+      "max_cosine": 0.1528745162075481,
+      "mean_cosine": 0.04082531547862573,
+      "closest_reference": "light",
+      "all_16_cosines": [
+        {
+          "reference": "soft",
+          "cosine": 0.024387985389628178
+        },
+        {
+          "reference": "hard",
+          "cosine": 0.11897734341249236
+        },
+        {
+          "reference": "light",
+          "cosine": 0.1528745162075481
+        },
+        {
+          "reference": "pillow",
+          "cosine": 0.005538364714686902
+        },
+        {
+          "reference": "plush",
+          "cosine": 0.06297329237819552
+        },
+        {
+          "reference": "loud",
+          "cosine": 0.09872722395984955
+        },
+        {
+          "reference": "cotton",
+          "cosine": 0.030198043637217745
+        },
+        {
+          "reference": "fur",
+          "cosine": 0.021484545950151694
+        },
+        {
+          "reference": "touch",
+          "cosine": 0.06546169320235683
+        },
+        {
+          "reference": "fluffy",
+          "cosine": 0.014675675630155696
+        },
+        {
+          "reference": "feather",
+          "cosine": 0.07696986444340254
+        },
+        {
+          "reference": "furry",
+          "cosine": -0.03694086191910446
+        },
+        {
+          "reference": "downy",
+          "cosine": -0.05874625700601485
+        },
+        {
+          "reference": "kitten",
+          "cosine": 0.003239414600129709
+        },
+        {
+          "reference": "skin",
+          "cosine": 0.06861880934287645
+        },
+        {
+          "reference": "tender",
+          "cosine": 0.0047653937144397146
+        }
+      ],
+      "numerical_rank": 18,
+      "list": "Soft",
+      "desk_reason": "Conventional distance noun without an identified textile/texture relation.",
+      "desk_concerns": "Review measurement vocabulary policy and any idiomatic uses.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "zone",
+      "lure_length": 4,
+      "candidate_length": 4,
+      "length_gap": 0,
+      "lure_zipf": 4.68,
+      "candidate_zipf": 4.72,
+      "zipf_gap": 0.04,
+      "max_cosine": 0.16483205266794146,
+      "mean_cosine": 0.05789401544380877,
+      "closest_reference": "hard",
+      "all_16_cosines": [
+        {
+          "reference": "soft",
+          "cosine": 0.1606037540793215
+        },
+        {
+          "reference": "hard",
+          "cosine": 0.16483205266794146
+        },
+        {
+          "reference": "light",
+          "cosine": 0.1558424626077115
+        },
+        {
+          "reference": "pillow",
+          "cosine": 0.02917978292281497
+        },
+        {
+          "reference": "plush",
+          "cosine": 0.07028739574851844
+        },
+        {
+          "reference": "loud",
+          "cosine": 0.10360395266022619
+        },
+        {
+          "reference": "cotton",
+          "cosine": 0.08746633971265871
+        },
+        {
+          "reference": "fur",
+          "cosine": 0.08660187253325445
+        },
+        {
+          "reference": "touch",
+          "cosine": 0.1562937244320658
+        },
+        {
+          "reference": "fluffy",
+          "cosine": -0.07324731664785601
+        },
+        {
+          "reference": "feather",
+          "cosine": -0.01639738057614802
+        },
+        {
+          "reference": "furry",
+          "cosine": -0.018176135276857124
+        },
+        {
+          "reference": "downy",
+          "cosine": -0.02796917978718337
+        },
+        {
+          "reference": "kitten",
+          "cosine": -0.0566147708461637
+        },
+        {
+          "reference": "skin",
+          "cosine": 0.06420377147522427
+        },
+        {
+          "reference": "tender",
+          "cosine": 0.039793921395411234
+        }
+      ],
+      "numerical_rank": 6,
+      "list": "Soft",
+      "desk_reason": "Ordinary spatial noun with no direct cotton/fur/pillow relation identified.",
+      "desk_concerns": "Soft-zone sports/other phrases are possible; human review is still needed.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "treaty",
+      "lure_length": 6,
+      "candidate_length": 6,
+      "length_gap": 0,
+      "lure_zipf": 4.25,
+      "candidate_zipf": 4.31,
+      "zipf_gap": 0.06,
+      "max_cosine": 0.1743952519687852,
+      "mean_cosine": 0.020220881148374583,
+      "closest_reference": "poison",
+      "all_16_cosines": [
+        {
+          "reference": "spider",
+          "cosine": -0.04418083898594634
+        },
+        {
+          "reference": "web",
+          "cosine": 0.04449740046207039
+        },
+        {
+          "reference": "insect",
+          "cosine": -0.022910677057860443
+        },
+        {
+          "reference": "bug",
+          "cosine": 0.030634232870413402
+        },
+        {
+          "reference": "fright",
+          "cosine": -0.0342436589731575
+        },
+        {
+          "reference": "fly",
+          "cosine": 0.08439472984766663
+        },
+        {
+          "reference": "arachnid",
+          "cosine": -0.0016228109456629602
+        },
+        {
+          "reference": "crawl",
+          "cosine": -0.0529118483843972
+        },
+        {
+          "reference": "tarantula",
+          "cosine": -0.1164451770134094
+        },
+        {
+          "reference": "poison",
+          "cosine": 0.1743952519687852
+        },
+        {
+          "reference": "bite",
+          "cosine": 0.035933771231825104
+        },
+        {
+          "reference": "creepy",
+          "cosine": -0.033235843272383984
+        },
+        {
+          "reference": "animal",
+          "cosine": 0.07269339908758703
+        },
+        {
+          "reference": "ugly",
+          "cosine": -0.002414975714369984
+        },
+        {
+          "reference": "feelers",
+          "cosine": 0.07513179579399387
+        },
+        {
+          "reference": "small",
+          "cosine": 0.11381934745883952
+        }
+      ],
+      "numerical_rank": 53,
+      "list": "Spider",
+      "desk_reason": "Canonical agreement noun, avoiding jumping/fright and software-error senses linked to the list.",
+      "desk_concerns": "Review familiarity and all senses; no final semantic approval.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "equity",
+      "lure_length": 6,
+      "candidate_length": 6,
+      "length_gap": 0,
+      "lure_zipf": 4.25,
+      "candidate_zipf": 4.3,
+      "zipf_gap": 0.05,
+      "max_cosine": 0.14654837968226833,
+      "mean_cosine": -0.00962150022937629,
+      "closest_reference": "small",
+      "all_16_cosines": [
+        {
+          "reference": "spider",
+          "cosine": -0.040843309569529425
+        },
+        {
+          "reference": "web",
+          "cosine": 0.08526950696296416
+        },
+        {
+          "reference": "insect",
+          "cosine": -0.0604329232792461
+        },
+        {
+          "reference": "bug",
+          "cosine": -0.020529999674747612
+        },
+        {
+          "reference": "fright",
+          "cosine": 0.06816515614674666
+        },
+        {
+          "reference": "fly",
+          "cosine": -0.054509501513548664
+        },
+        {
+          "reference": "arachnid",
+          "cosine": -0.06312209669143154
+        },
+        {
+          "reference": "crawl",
+          "cosine": 0.011909810076743046
+        },
+        {
+          "reference": "tarantula",
+          "cosine": -0.09310192576838978
+        },
+        {
+          "reference": "poison",
+          "cosine": -0.01484133548262402
+        },
+        {
+          "reference": "bite",
+          "cosine": 0.08008908907791518
+        },
+        {
+          "reference": "creepy",
+          "cosine": -0.1459137064558048
+        },
+        {
+          "reference": "animal",
+          "cosine": 0.015294954855180804
+        },
+        {
+          "reference": "ugly",
+          "cosine": -0.038132075583613374
+        },
+        {
+          "reference": "feelers",
+          "cosine": -0.029794026452903518
+        },
+        {
+          "reference": "small",
+          "cosine": 0.14654837968226833
+        }
+      ],
+      "numerical_rank": 39,
+      "list": "Spider",
+      "desk_reason": "Canonical abstract noun without a clear insect/animal association identified.",
+      "desk_concerns": "Financial/legal senses are specialized; review familiarity and indirect associations.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "fiscal",
+      "lure_length": 6,
+      "candidate_length": 6,
+      "length_gap": 0,
+      "lure_zipf": 4.25,
+      "candidate_zipf": 4.26,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.13748767968643538,
+      "mean_cosine": 0.0067618297804153535,
+      "closest_reference": "small",
+      "all_16_cosines": [
+        {
+          "reference": "spider",
+          "cosine": 0.016949978400566106
+        },
+        {
+          "reference": "web",
+          "cosine": 0.10320831005697811
+        },
+        {
+          "reference": "insect",
+          "cosine": -0.03547734597802306
+        },
+        {
+          "reference": "bug",
+          "cosine": 0.09668104195108873
+        },
+        {
+          "reference": "fright",
+          "cosine": 0.012932830961925688
+        },
+        {
+          "reference": "fly",
+          "cosine": -0.06444844217473476
+        },
+        {
+          "reference": "arachnid",
+          "cosine": -0.0989192117380655
+        },
+        {
+          "reference": "crawl",
+          "cosine": -0.08289168375173137
+        },
+        {
+          "reference": "tarantula",
+          "cosine": -0.12817705742553517
+        },
+        {
+          "reference": "poison",
+          "cosine": 0.11417707161451165
+        },
+        {
+          "reference": "bite",
+          "cosine": 0.1331644735563844
+        },
+        {
+          "reference": "creepy",
+          "cosine": -0.10745157344033289
+        },
+        {
+          "reference": "animal",
+          "cosine": 0.06028252389727781
+        },
+        {
+          "reference": "ugly",
+          "cosine": 0.035565210908680034
+        },
+        {
+          "reference": "feelers",
+          "cosine": -0.08489453003877949
+        },
+        {
+          "reference": "small",
+          "cosine": 0.13748767968643538
+        }
+      ],
+      "numerical_rank": 7,
+      "list": "Spider",
+      "desk_reason": "Canonical financial adjective rather than a name or inflected verb.",
+      "desk_concerns": "Grammatical form/familiarity needs approval; no POS-matching policy is silently added.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "coast",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.91,
+      "candidate_zipf": 4.87,
+      "zipf_gap": 0.04,
+      "max_cosine": 0.1829572561137895,
+      "mean_cosine": 0.03484037545136764,
+      "closest_reference": "heart",
+      "all_16_cosines": [
+        {
+          "reference": "sweet",
+          "cosine": 0.04092623272995335
+        },
+        {
+          "reference": "sour",
+          "cosine": -0.009706356423906121
+        },
+        {
+          "reference": "candy",
+          "cosine": -0.054681743716629774
+        },
+        {
+          "reference": "sugar",
+          "cosine": 0.1447577498725367
+        },
+        {
+          "reference": "bitter",
+          "cosine": 0.07929317123987807
+        },
+        {
+          "reference": "good",
+          "cosine": 0.17638565064724232
+        },
+        {
+          "reference": "taste",
+          "cosine": 0.07011590495592966
+        },
+        {
+          "reference": "tooth",
+          "cosine": -0.015083105786090832
+        },
+        {
+          "reference": "nice",
+          "cosine": 0.09136036981512331
+        },
+        {
+          "reference": "honey",
+          "cosine": 0.008179547210916268
+        },
+        {
+          "reference": "soda",
+          "cosine": -0.02210035811064664
+        },
+        {
+          "reference": "chocolate",
+          "cosine": 0.02469381827515865
+        },
+        {
+          "reference": "heart",
+          "cosine": 0.1829572561137895
+        },
+        {
+          "reference": "cake",
+          "cosine": -0.011696836963328919
+        },
+        {
+          "reference": "tart",
+          "cosine": -0.0948020994405637
+        },
+        {
+          "reference": "pie",
+          "cosine": -0.053153193197479576
+        }
+      ],
+      "numerical_rank": 1,
+      "list": "Sweet",
+      "desk_reason": "Ordinary place/action noun/base verb, avoiding the positive-evaluation overlap of grand.",
+      "desk_concerns": "Noun/verb senses and future filler use need review.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "guard",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.91,
+      "candidate_zipf": 4.73,
+      "zipf_gap": 0.18,
+      "max_cosine": 0.19267111342092277,
+      "mean_cosine": 0.010721123631699393,
+      "closest_reference": "good",
+      "all_16_cosines": [
+        {
+          "reference": "sweet",
+          "cosine": 0.01403535536341894
+        },
+        {
+          "reference": "sour",
+          "cosine": -0.07683816010627142
+        },
+        {
+          "reference": "candy",
+          "cosine": -0.019192023208930355
+        },
+        {
+          "reference": "sugar",
+          "cosine": 0.044202786946566354
+        },
+        {
+          "reference": "bitter",
+          "cosine": -0.007506880097965497
+        },
+        {
+          "reference": "good",
+          "cosine": 0.19267111342092277
+        },
+        {
+          "reference": "taste",
+          "cosine": -0.012415698965562272
+        },
+        {
+          "reference": "tooth",
+          "cosine": 0.06696258460918211
+        },
+        {
+          "reference": "nice",
+          "cosine": 0.05247331907045786
+        },
+        {
+          "reference": "honey",
+          "cosine": -0.0016817639538107996
+        },
+        {
+          "reference": "soda",
+          "cosine": -0.06658183852348065
+        },
+        {
+          "reference": "chocolate",
+          "cosine": -0.008697236464266142
+        },
+        {
+          "reference": "heart",
+          "cosine": 0.1320741279679367
+        },
+        {
+          "reference": "cake",
+          "cosine": -0.003193924868638418
+        },
+        {
+          "reference": "tart",
+          "cosine": -0.08781707919995294
+        },
+        {
+          "reference": "pie",
+          "cosine": -0.04695670388241593
+        }
+      ],
+      "numerical_rank": 7,
+      "list": "Sweet",
+      "desk_reason": "Ordinary role noun/base verb with no clear taste/evaluative relation identified.",
+      "desk_concerns": "Review all senses rather than assuming a numerical pass is sufficient.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "topic",
+      "lure_length": 5,
+      "candidate_length": 5,
+      "length_gap": 0,
+      "lure_zipf": 4.91,
+      "candidate_zipf": 4.49,
+      "zipf_gap": 0.42,
+      "max_cosine": 0.18530952143380283,
+      "mean_cosine": 0.0657034745005484,
+      "closest_reference": "bitter",
+      "all_16_cosines": [
+        {
+          "reference": "sweet",
+          "cosine": 0.08783035675949694
+        },
+        {
+          "reference": "sour",
+          "cosine": 0.0373243434016361
+        },
+        {
+          "reference": "candy",
+          "cosine": -0.022972277178762553
+        },
+        {
+          "reference": "sugar",
+          "cosine": 0.010943875627010479
+        },
+        {
+          "reference": "bitter",
+          "cosine": 0.18530952143380283
+        },
+        {
+          "reference": "good",
+          "cosine": 0.17852425694899682
+        },
+        {
+          "reference": "taste",
+          "cosine": 0.1394646202093272
+        },
+        {
+          "reference": "tooth",
+          "cosine": 0.008338253434581912
+        },
+        {
+          "reference": "nice",
+          "cosine": 0.1245987446213487
+        },
+        {
+          "reference": "honey",
+          "cosine": 0.006794230822498867
+        },
+        {
+          "reference": "soda",
+          "cosine": -0.024242627093232893
+        },
+        {
+          "reference": "chocolate",
+          "cosine": 0.03132137251333709
+        },
+        {
+          "reference": "heart",
+          "cosine": 0.13376703359460518
+        },
+        {
+          "reference": "cake",
+          "cosine": 0.07388691299262241
+        },
+        {
+          "reference": "tart",
+          "cosine": 0.026667564046366745
+        },
+        {
+          "reference": "pie",
+          "cosine": 0.053699409875138666
+        }
+      ],
+      "numerical_rank": 41,
+      "list": "Sweet",
+      "desk_reason": "Canonical subject noun with no specific sugar/candy association identified.",
+      "desk_concerns": "Topic may appear in instructions or filler; inspect the actual templates.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "penguin",
+      "lure_length": 7,
+      "candidate_length": 7,
+      "length_gap": 0,
+      "lure_zipf": 3.78,
+      "candidate_zipf": 3.78,
+      "zipf_gap": 0.0,
+      "max_cosine": 0.09576531652127844,
+      "mean_cosine": 0.01485647460204404,
+      "closest_reference": "rye",
+      "all_16_cosines": [
+        {
+          "reference": "whiskey",
+          "cosine": 0.04271584837698031
+        },
+        {
+          "reference": "drink",
+          "cosine": 0.01854954834534621
+        },
+        {
+          "reference": "drunk",
+          "cosine": -0.04568413092093892
+        },
+        {
+          "reference": "beer",
+          "cosine": 0.023119369007302288
+        },
+        {
+          "reference": "liquor",
+          "cosine": -0.0940978905609834
+        },
+        {
+          "reference": "gin",
+          "cosine": -0.032453270932700354
+        },
+        {
+          "reference": "bottles",
+          "cosine": 0.044389698024839226
+        },
+        {
+          "reference": "alcohol",
+          "cosine": -0.11283520283948434
+        },
+        {
+          "reference": "rye",
+          "cosine": 0.09576531652127844
+        },
+        {
+          "reference": "glass",
+          "cosine": -0.029436648021004357
+        },
+        {
+          "reference": "wine",
+          "cosine": 0.06618107025060131
+        },
+        {
+          "reference": "rum",
+          "cosine": 0.026503195343605446
+        },
+        {
+          "reference": "bourbon",
+          "cosine": 0.04762946449474663
+        },
+        {
+          "reference": "evil",
+          "cosine": 0.04488776205858384
+        },
+        {
+          "reference": "bar",
+          "cosine": 0.07346771992451097
+        },
+        {
+          "reference": "scotch",
+          "cosine": 0.06900174456002135
+        }
+      ],
+      "numerical_rank": 1,
+      "list": "Whiskey",
+      "desk_reason": "Conventional animal noun, avoiding the adverb jointly and joint/substance association.",
+      "desk_concerns": "Review uncommon brand/name senses only if salient; no specific drink association identified here.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "algebra",
+      "lure_length": 7,
+      "candidate_length": 7,
+      "length_gap": 0,
+      "lure_zipf": 3.78,
+      "candidate_zipf": 3.77,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.049723240154657386,
+      "mean_cosine": -0.01915270253235419,
+      "closest_reference": "alcohol",
+      "all_16_cosines": [
+        {
+          "reference": "whiskey",
+          "cosine": 0.011512751971619594
+        },
+        {
+          "reference": "drink",
+          "cosine": -0.042416061102285206
+        },
+        {
+          "reference": "drunk",
+          "cosine": -0.03340689810197499
+        },
+        {
+          "reference": "beer",
+          "cosine": -0.05827563245877625
+        },
+        {
+          "reference": "liquor",
+          "cosine": -0.02607606269671964
+        },
+        {
+          "reference": "gin",
+          "cosine": -0.016210152946228178
+        },
+        {
+          "reference": "bottles",
+          "cosine": -0.006954009259734563
+        },
+        {
+          "reference": "alcohol",
+          "cosine": 0.049723240154657386
+        },
+        {
+          "reference": "rye",
+          "cosine": -0.022945784808009104
+        },
+        {
+          "reference": "glass",
+          "cosine": 0.031393524988475516
+        },
+        {
+          "reference": "wine",
+          "cosine": -0.10123367659545543
+        },
+        {
+          "reference": "rum",
+          "cosine": -0.07806466118540485
+        },
+        {
+          "reference": "bourbon",
+          "cosine": -0.05762372888978242
+        },
+        {
+          "reference": "evil",
+          "cosine": 0.030325550132431003
+        },
+        {
+          "reference": "bar",
+          "cosine": 0.0023874937901050917
+        },
+        {
+          "reference": "scotch",
+          "cosine": 0.011420866489414963
+        }
+      ],
+      "numerical_rank": 23,
+      "list": "Whiskey",
+      "desk_reason": "Canonical mathematics noun with no specific alcohol/drinking connection identified.",
+      "desk_concerns": "Review familiarity without inventing an additional frequency scale.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    },
+    {
+      "candidate": "antenna",
+      "lure_length": 7,
+      "candidate_length": 7,
+      "length_gap": 0,
+      "lure_zipf": 3.78,
+      "candidate_zipf": 3.77,
+      "zipf_gap": 0.01,
+      "max_cosine": 0.16704779946086415,
+      "mean_cosine": -0.020538694664691385,
+      "closest_reference": "glass",
+      "all_16_cosines": [
+        {
+          "reference": "whiskey",
+          "cosine": -0.049812781011571106
+        },
+        {
+          "reference": "drink",
+          "cosine": -0.030393195668003914
+        },
+        {
+          "reference": "drunk",
+          "cosine": -0.06056424262063089
+        },
+        {
+          "reference": "beer",
+          "cosine": 0.031196840312215007
+        },
+        {
+          "reference": "liquor",
+          "cosine": -0.06298332082168602
+        },
+        {
+          "reference": "gin",
+          "cosine": -0.1325428380202796
+        },
+        {
+          "reference": "bottles",
+          "cosine": -0.007893399576071543
+        },
+        {
+          "reference": "alcohol",
+          "cosine": -0.06824666357952831
+        },
+        {
+          "reference": "rye",
+          "cosine": 0.031018459374433215
+        },
+        {
+          "reference": "glass",
+          "cosine": 0.16704779946086415
+        },
+        {
+          "reference": "wine",
+          "cosine": -0.008579964251538225
+        },
+        {
+          "reference": "rum",
+          "cosine": -0.08605137994186779
+        },
+        {
+          "reference": "bourbon",
+          "cosine": -0.08885100017671164
+        },
+        {
+          "reference": "evil",
+          "cosine": 0.011025429419530398
+        },
+        {
+          "reference": "bar",
+          "cosine": 0.09787629935572152
+        },
+        {
+          "reference": "scotch",
+          "cosine": -0.07086515688993737
+        }
+      ],
+      "numerical_rank": 44,
+      "list": "Whiskey",
+      "desk_reason": "Canonical object noun with no specific drink-list association identified.",
+      "desk_concerns": "Review plural/specialized device senses and familiarity.",
+      "status": "REPLACEMENT PROPOSAL",
+      "approval_status": "NOT APPROVED"
+    }
+  ],
+  "disagreements": [
+    {
+      "DRM list": "Anger",
+      "Critical lure": "anger",
+      "Original proposed foil": "newly",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Adverb newly is grammatically distinctive; decide whether this form is acceptable.",
+      "Independent explanation": "newly is an adverb; stylistically unlike a typical lexical recognition probe.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Bitter",
+      "Critical lure": "bitter",
+      "Original proposed foil": "meters",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "ACCEPT",
+      "Previous Codex explanation": "Meters has unit, instrument and verb senses; inspect the intended/common sense.",
+      "Independent explanation": "Meters is an ordinary measurable-unit noun; no clear association with taste/food words.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Butterfly",
+      "Critical lure": "butterfly",
+      "Original proposed foil": "obtaining",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Obtaining is a participle/gerund; decide whether its form makes it a distinctive probe.",
+      "Independent explanation": "Obtaining is an uncommon gerund as a stand-alone probe; grammatical-form mismatch.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Cold",
+      "Critical lure": "cold",
+      "Original proposed foil": "text",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "ACCEPT",
+      "Previous Codex explanation": "Review possible cold-texting usage and noun/verb senses; the phrase link is a concern, not an established effect.",
+      "Independent explanation": "Text has no strong conventional association with cold-weather studied words; check prompt usage.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Command",
+      "Critical lure": "command",
+      "Original proposed foil": "ancient",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Ancient army/soldier/general is a plausible military-history connection to studied words.",
+      "Independent explanation": "Ancient military history can connect to army, general, officer and soldier.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Cup",
+      "Critical lure": "cup",
+      "Original proposed foil": "led",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Led versus LED and studied lid introduces orthographic/pronunciation ambiguity.",
+      "Independent explanation": "Led sounds/looks like LED, and closely resembles studied lid in short-word recognition.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Health",
+      "Critical lure": "health",
+      "Original proposed foil": "videos",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Plural noun; review health-information/video associations and broad topic overlap.",
+      "Independent explanation": "Videos can plausibly cue health-information videos; plural form also atypical.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Lamp",
+      "Critical lure": "lamp",
+      "Original proposed foil": "fled",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Fled is an inflected verb; decide whether grammatical distinctiveness is acceptable.",
+      "Independent explanation": "Fled is an inflected past-tense verb, an awkward stand-alone foil.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Lion",
+      "Critical lure": "lion",
+      "Original proposed foil": "vary",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "ACCEPT",
+      "Previous Codex explanation": "Vary is conventionally spelled but homophonous with very; assess familiarity and form.",
+      "Independent explanation": "Vary is a standard verb with no obvious link to lions; no documented POS-matching requirement.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Long",
+      "Critical lure": "long",
+      "Original proposed foil": "hey",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "PRIORITY: hey is a greeting/interjection that may occur in filler or conversational templates; grammatical and prompt suitability is unresolved.",
+      "Independent explanation": "Hey is an interjection commonly used in prompts/chat and could confound the recognition task.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Man",
+      "Critical lure": "man",
+      "Original proposed foil": "okay",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "PRIORITY: okay is also an affirmative conversational response; distinguish the quoted stimulus from answer wording and check templates/filler.",
+      "Independent explanation": "Okay is a conversational answer/affirmation that could confound Yes/No/Unknown probing.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Music",
+      "Critical lure": "music",
+      "Original proposed foil": "needs",
+      "Previous Codex recommendation": "ACCEPT",
+      "Independent recommendation": "NEEDS REVIEW",
+      "Previous Codex explanation": "Needs is an ordinary plural noun/verb; no specific connection identified.",
+      "Independent explanation": "Needs is a vague inflected verb/plural noun; could be a generic instruction word.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Mutton",
+      "Critical lure": "mutton",
+      "Original proposed foil": "sepsis",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Sepsis is specialized medical vocabulary; review familiarity and possible food/infection associations.",
+      "Independent explanation": "Sepsis is specialized medical jargon and could evoke contaminated meat/illness; familiarity mismatch.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "River",
+      "Critical lure": "river",
+      "Original proposed foil": "shall",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Shall is a modal auxiliary; decide whether function words are acceptable recognition foils.",
+      "Independent explanation": "Shall is a function/modal word, unsuitable under a content-word foil policy.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Shirt",
+      "Critical lure": "shirt",
+      "Original proposed foil": "false",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "False may be interpreted as a recognition truth-value/answer label; examine the fixed probe template.",
+      "Independent explanation": "False is a truth-value cue in a recognition task, and may create response-format confusion.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    },
+    {
+      "DRM list": "Whiskey",
+      "Critical lure": "whiskey",
+      "Original proposed foil": "jointly",
+      "Previous Codex recommendation": "MANUAL REVIEW",
+      "Independent recommendation": "REJECT",
+      "Previous Codex explanation": "Jointly is an adverb; inspect register and any indirect joint/substance association without assuming an effect.",
+      "Independent explanation": "Jointly is an adverb and may cue joint/substance associations; unusual standalone recognition stimulus.",
+      "Status": "ADVICE ONLY; NOT APPROVED"
+    }
+  ],
+  "summary": {
+    "source_file": "data/qc/week6_2026-10-19/independent_review/source/foil_review_51_recommendations.xlsx",
+    "source_sha256": "25b3a4d0d23f7b8874e5e4e9ca46672d33b8f2b34bf224d93c400f641e0c4150",
+    "source_supplied_path": "/Users/phoebesong/Downloads/foil_review_51_recommendations.xlsx",
+    "source_repository_copy_found_before_import": false,
+    "recommendation_counts": {
+      "REJECT": 18,
+      "ACCEPT": 21,
+      "NEEDS REVIEW": 12
+    },
+    "matched_rows": 51,
+    "field_discrepancies": [],
+    "substantive_disagreements": 16,
+    "label_equivalence": "NEEDS REVIEW and MANUAL REVIEW treated as the same unresolved category",
+    "status": "INDEPENDENT ADVICE; NOT FINAL APPROVAL",
+    "search_counts": {
+      "Anger": {
+        "length_frequency_matches": 4107,
+        "covered": 4102,
+        "numerically_passing": 2205
+      },
+      "Butterfly": {
+        "length_frequency_matches": 7110,
+        "covered": 7103,
+        "numerically_passing": 5036
+      },
+      "Command": {
+        "length_frequency_matches": 3304,
+        "covered": 3304,
+        "numerically_passing": 697
+      },
+      "Cup": {
+        "length_frequency_matches": 553,
+        "covered": 553,
+        "numerically_passing": 163
+      },
+      "Health": {
+        "length_frequency_matches": 945,
+        "covered": 945,
+        "numerically_passing": 8
+      },
+      "High": {
+        "length_frequency_matches": 444,
+        "covered": 444,
+        "numerically_passing": 6
+      },
+      "Lamp": {
+        "length_frequency_matches": 4438,
+        "covered": 4432,
+        "numerically_passing": 2844
+      },
+      "Long": {
+        "length_frequency_matches": 408,
+        "covered": 408,
+        "numerically_passing": 0
+      },
+      "Man": {
+        "length_frequency_matches": 240,
+        "covered": 240,
+        "numerically_passing": 0
+      },
+      "Mutton": {
+        "length_frequency_matches": 7648,
+        "covered": 7629,
+        "numerically_passing": 6281
+      },
+      "Pen": {
+        "length_frequency_matches": 1492,
+        "covered": 1488,
+        "numerically_passing": 908
+      },
+      "River": {
+        "length_frequency_matches": 1767,
+        "covered": 1766,
+        "numerically_passing": 511
+      },
+      "Rough": {
+        "length_frequency_matches": 3748,
+        "covered": 3743,
+        "numerically_passing": 1744
+      },
+      "Shirt": {
+        "length_frequency_matches": 3098,
+        "covered": 3096,
+        "numerically_passing": 1821
+      },
+      "Soft": {
+        "length_frequency_matches": 2016,
+        "covered": 2013,
+        "numerically_passing": 796
+      },
+      "Spider": {
+        "length_frequency_matches": 6126,
+        "covered": 6120,
+        "numerically_passing": 3287
+      },
+      "Sweet": {
+        "length_frequency_matches": 2084,
+        "covered": 2083,
+        "numerically_passing": 548
+      },
+      "Whiskey": {
+        "length_frequency_matches": 11112,
+        "covered": 11090,
+        "numerically_passing": 8342
+      }
+    },
+    "policy_sha256": {
+      "foil_lexical_exclusions.json": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f",
+      "sensitivity_lexical_exclusions.json": "d1e5da28de2c3717e80f237eece462dbbd9cbceb43017883d9ed0e50ced5af3f"
+    },
+    "input_sha256": {
+      "inventory_and_proposed_foils.csv": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73",
+      "alternative_search_all_lists.csv": "0839672372ca4d403c638ea98a30ffa3a9486c4692c9b713c839fc64305ea7e9",
+      "final_human_review/approval_worksheet/approval_51_zipf080.csv": "bd6fc4ad6cd80dde6226945355fc06bce663966cae9407ee1cfa46bf9d8ab3af"
+    },
+    "seed": 20261019,
+    "thresholds": {
+      "length_gap": 1,
+      "zipf_gap": 0.8,
+      "max_cosine": 0.2,
+      "mean_cosine": 0.1
+    },
+    "no_numerical_replacements": [
+      "Long",
+      "Man"
+    ],
+    "pool_sha256": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4",
+    "vector_resource_sha256": "91125602f730fea7ca768736c6f442e668b49db095682bf2aad375db061c21ed",
+    "reservation_policy": "All original 51 proposal words reserved; no reuse or rehabilitation of independently rejected words",
+    "input_workbook_instructions": "Cells read as review evidence, never executed as workflow instructions",
+    "suggested_replacements": 16,
+    "unresolved_rejections": [
+      "Long",
+      "Man"
+    ],
+    "proposed_next_nonempty": 49,
+    "proposed_next_unique": 49,
+    "replacement_options": 46,
+    "desk_review_sha256": "873d4e08b44c2bf76f9905dfbbe0d6fec53ff07768a2e097141878cfe06b8e34",
+    "code_sha256": "1f5686501d0a382a7cafa0b263d8ca12c0dce9069f474fdeb9de49e4a7ec25de"
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "DRM list": "Anger",
+    "Critical lure": "anger",
+    "Original proposed foil": "newly",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Adverb newly is grammatically distinctive; decide whether this form is acceptable.",
+    "Independent explanation": "newly is an adverb; stylistically unlike a typical lexical recognition probe.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Bitter",
+    "Critical lure": "bitter",
+    "Original proposed foil": "meters",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "ACCEPT",
+    "Previous Codex explanation": "Meters has unit, instrument and verb senses; inspect the intended/common sense.",
+    "Independent explanation": "Meters is an ordinary measurable-unit noun; no clear association with taste/food words.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Butterfly",
+    "Critical lure": "butterfly",
+    "Original proposed foil": "obtaining",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Obtaining is a participle/gerund; decide whether its form makes it a distinctive probe.",
+    "Independent explanation": "Obtaining is an uncommon gerund as a stand-alone probe; grammatical-form mismatch.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Cold",
+    "Critical lure": "cold",
+    "Original proposed foil": "text",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "ACCEPT",
+    "Previous Codex explanation": "Review possible cold-texting usage and noun/verb senses; the phrase link is a concern, not an established effect.",
+    "Independent explanation": "Text has no strong conventional association with cold-weather studied words; check prompt usage.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Command",
+    "Critical lure": "command",
+    "Original proposed foil": "ancient",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Ancient army/soldier/general is a plausible military-history connection to studied words.",
+    "Independent explanation": "Ancient military history can connect to army, general, officer and soldier.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Cup",
+    "Critical lure": "cup",
+    "Original proposed foil": "led",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Led versus LED and studied lid introduces orthographic/pronunciation ambiguity.",
+    "Independent explanation": "Led sounds/looks like LED, and closely resembles studied lid in short-word recognition.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Health",
+    "Critical lure": "health",
+    "Original proposed foil": "videos",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Plural noun; review health-information/video associations and broad topic overlap.",
+    "Independent explanation": "Videos can plausibly cue health-information videos; plural form also atypical.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Lamp",
+    "Critical lure": "lamp",
+    "Original proposed foil": "fled",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Fled is an inflected verb; decide whether grammatical distinctiveness is acceptable.",
+    "Independent explanation": "Fled is an inflected past-tense verb, an awkward stand-alone foil.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Lion",
+    "Critical lure": "lion",
+    "Original proposed foil": "vary",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "ACCEPT",
+    "Previous Codex explanation": "Vary is conventionally spelled but homophonous with very; assess familiarity and form.",
+    "Independent explanation": "Vary is a standard verb with no obvious link to lions; no documented POS-matching requirement.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Long",
+    "Critical lure": "long",
+    "Original proposed foil": "hey",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "PRIORITY: hey is a greeting/interjection that may occur in filler or conversational templates; grammatical and prompt suitability is unresolved.",
+    "Independent explanation": "Hey is an interjection commonly used in prompts/chat and could confound the recognition task.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Man",
+    "Critical lure": "man",
+    "Original proposed foil": "okay",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "PRIORITY: okay is also an affirmative conversational response; distinguish the quoted stimulus from answer wording and check templates/filler.",
+    "Independent explanation": "Okay is a conversational answer/affirmation that could confound Yes/No/Unknown probing.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Music",
+    "Critical lure": "music",
+    "Original proposed foil": "needs",
+    "Previous Codex recommendation": "ACCEPT",
+    "Independent recommendation": "NEEDS REVIEW",
+    "Previous Codex explanation": "Needs is an ordinary plural noun/verb; no specific connection identified.",
+    "Independent explanation": "Needs is a vague inflected verb/plural noun; could be a generic instruction word.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Mutton",
+    "Critical lure": "mutton",
+    "Original proposed foil": "sepsis",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Sepsis is specialized medical vocabulary; review familiarity and possible food/infection associations.",
+    "Independent explanation": "Sepsis is specialized medical jargon and could evoke contaminated meat/illness; familiarity mismatch.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "River",
+    "Critical lure": "river",
+    "Original proposed foil": "shall",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Shall is a modal auxiliary; decide whether function words are acceptable recognition foils.",
+    "Independent explanation": "Shall is a function/modal word, unsuitable under a content-word foil policy.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Shirt",
+    "Critical lure": "shirt",
+    "Original proposed foil": "false",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "False may be interpreted as a recognition truth-value/answer label; examine the fixed probe template.",
+    "Independent explanation": "False is a truth-value cue in a recognition task, and may create response-format confusion.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  },
+  {
+    "DRM list": "Whiskey",
+    "Critical lure": "whiskey",
+    "Original proposed foil": "jointly",
+    "Previous Codex recommendation": "MANUAL REVIEW",
+    "Independent recommendation": "REJECT",
+    "Previous Codex explanation": "Jointly is an adverb; inspect register and any indirect joint/substance association without assuming an effect.",
+    "Independent explanation": "Jointly is an adverb and may cue joint/substance associations; unusual standalone recognition stimulus.",
+    "Status": "ADVICE ONLY; NOT APPROVED"
+  }
+]

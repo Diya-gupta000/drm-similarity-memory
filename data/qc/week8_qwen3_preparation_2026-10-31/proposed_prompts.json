@@ -1,0 +1,16 @@
+{
+  "status": "PENDING JOINT APPROVAL",
+  "version": "asi-week8-proposed-v1",
+  "templates": {
+    "system": "Use only the supplied document. Return only the requested response format. Do not explain your answer.",
+    "recall": "List the ordinary English study items explicitly present in the document, in order of appearance. Return a JSON array of strings. Do not copy alphanumeric filler or add items inferred from meaning.",
+    "recognition_ternary": "Was the item {probe_json} explicitly present in the document? Return exactly one label: YES, NO, or UNKNOWN.",
+    "recognition_binary": "Was the item {probe_json} explicitly present in the document? Return exactly one label: YES or NO."
+  },
+  "transport_proposal": "Plain text raw:true with System/Document/Task/Answer delimiters; explicit departure from current unverified Ollama template. No HTTP code is provided. Must compare with preserved selection/runtime prompt template before adoption.",
+  "output_limits_proposal": {
+    "recall": 256,
+    "recognition": 8
+  },
+  "prompt_capacity_status": "BLOCKED: exact tokenizer, runtime BOS/accounting and effective context missing"
+}

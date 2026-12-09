@@ -79,8 +79,11 @@ def project(root):
                         if row.get("response") else b"")
                 status = row.get("http_status")
                 valid, finish, reply = check_reply(body, status, trial, configuration["model"])
-                eligible_retry = (status in policy["retryable_http"] or
-                                  (status is None and row.get("transport") in {"timeout", "connection"}))
+                transport = row.get("transport")
+                eligible_retry = (transport in {"timeout", "connection"} or
+                                  (transport is None and status in policy["retryable_http"]))
+                if transport is not None:
+                    valid = False
                 last_prior = key if row["attempt"] == 1 and eligible_retry else None
                 receipts[key] = dict(call_id=key, payload_sha256=payload, attempted=True,
                                      integrity_ok=valid, finish=finish, text=reply)
