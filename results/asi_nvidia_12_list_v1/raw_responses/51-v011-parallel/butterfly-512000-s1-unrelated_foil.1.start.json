@@ -1,0 +1,19 @@
+{
+  "attempt_id": "butterfly-512000-s1-unrelated_foil.1",
+  "attempt": 1,
+  "trial_id": "butterfly-512000-s1-unrelated_foil",
+  "started": 1796344015.293565,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "657755697d3231eeac61a4e7269c82dfaeadf18a4d8f3ea9509d700ae4c88270",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "butterfly-512000-s1",
+  "document_tokens": "512000",
+  "list_id": "Butterfly",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "4ec3960fb991bd8d8271f0ebdd9a7fd2d6bc84c9465dcf05a00b5402c252f531",
+  "prompt_sha256": "131ea979871249972962a10a6f5d2322bcd7632fbdf43788e50e90cdd5c0e27e",
+  "skip_revisit": true
+}

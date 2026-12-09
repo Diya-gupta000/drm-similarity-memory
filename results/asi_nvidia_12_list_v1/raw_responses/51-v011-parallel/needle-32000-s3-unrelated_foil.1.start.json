@@ -1,0 +1,19 @@
+{
+  "attempt_id": "needle-32000-s3-unrelated_foil.1",
+  "attempt": 1,
+  "trial_id": "needle-32000-s3-unrelated_foil",
+  "started": 1796342720.1876428,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "9c161c547660b3f7321f3a7b7e28d0a7c4a93b73d4abce286a9c03a05ece2dce",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "needle-32000-s3",
+  "document_tokens": "32000",
+  "list_id": "Needle",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "b841e507a24d560f816da6ed1f11b3d0301ffab8b0c2439e4475fcbefbd678af",
+  "prompt_sha256": "8f5470381c5b7f240756f286143f3d404ba002f9c1e33f5223963b26182f0eed",
+  "skip_revisit": true
+}

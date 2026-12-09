@@ -1,0 +1,20 @@
+{
+  "attempt_id": "sleep-16000-s2-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "sleep-16000-s2-critical_lure",
+  "started": 1796434154.768833,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "fb23ed9c4b2d98c26d7779550ec9ab673aa4f036389a64132b08efcbb98f5e3a",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "sleep-16000-s2",
+  "document_tokens": "16000",
+  "list_id": "Sleep",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "e9c8ffa9b6630b6ddc47354c204d8668dab342eeb3e406b0d212415b95092952",
+  "prompt_sha256": "fcbfff1a458f8a31fbe4d742c9301b70e57ae9634bc8722da719f8e896ce7729",
+  "skip_revisit": true,
+  "network_recovery": true
+}

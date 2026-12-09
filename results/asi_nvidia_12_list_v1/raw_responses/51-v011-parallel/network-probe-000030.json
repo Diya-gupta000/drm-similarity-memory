@@ -1,0 +1,15 @@
+{
+  "sequence": 30,
+  "tested_unix": 1796661485.989393,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "doctor-768000-s2-unrelated_foil.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.021426,
+    "tcp_seconds": 0.02732,
+    "tls_seconds": 0.075942
+  }
+}

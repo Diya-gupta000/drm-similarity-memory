@@ -1,0 +1,15 @@
+{
+  "sequence": 47,
+  "tested_unix": 1796684311.421794,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "justice-512000-s2-unrelated_foil.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.367398,
+    "tcp_seconds": 0.389279,
+    "tls_seconds": 0.726504
+  }
+}

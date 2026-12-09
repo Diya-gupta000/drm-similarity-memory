@@ -1,0 +1,20 @@
+{
+  "attempt_id": "pen-768000-s2-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "pen-768000-s2-critical_lure",
+  "started": 1796435277.3956292,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "7b0a76a5f3c3d6125fc8c111f9fa8a4e5102afd6ffb7656ad7abc0d455ecc8c7",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "pen-768000-s2",
+  "document_tokens": "768000",
+  "list_id": "Pen",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "ab2b391c5ef5ec5ea8d2495ece794813f9792cc3b3eb600abe04dc124a1ed70a",
+  "prompt_sha256": "64e6f27e426718086886e1a2dea2143408f8e97ba460f2088435783a8ccf71ab",
+  "skip_revisit": true,
+  "network_recovery": true
+}

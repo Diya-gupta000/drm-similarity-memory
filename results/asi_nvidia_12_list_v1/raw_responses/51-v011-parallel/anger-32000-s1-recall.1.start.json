@@ -1,0 +1,20 @@
+{
+  "attempt_id": "anger-32000-s1-recall.1",
+  "attempt": 1,
+  "trial_id": "anger-32000-s1-recall",
+  "started": 1796425229.434591,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "503352af76ac57ef0d61bafdd3bd2adf9e63d3d470a30a4b0138d9776b57dab1",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "anger-32000-s1",
+  "document_tokens": "32000",
+  "list_id": "Anger",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "55602895bd5a193091c51ea28aedb8d63f5b961b1045dce6dc28a79092b8235c",
+  "prompt_sha256": "04024eaf57820993ff7100449afcb151190b718f7f4941bd8857f954a1f92a35",
+  "skip_revisit": true,
+  "network_recovery": true
+}

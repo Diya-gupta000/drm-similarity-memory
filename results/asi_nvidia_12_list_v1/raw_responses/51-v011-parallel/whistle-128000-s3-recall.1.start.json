@@ -1,0 +1,21 @@
+{
+  "attempt_id": "whistle-128000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "whistle-128000-s3-recall",
+  "started": 1796548676.942465,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "5789a621a82febeadf51a868478ce9f7c366babd586d945eaa1fedc7ad26b554",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "whistle-128000-s3",
+  "document_tokens": "128000",
+  "list_id": "Whistle",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "0127cbaa03a407e48b731cf2194ead0c8735b0b5eacec2754b7b2f54df17854a",
+  "prompt_sha256": "61f63710dea7af19c1dec4de7bc8c13c3532b0a78aad3eb3ae20bdd6128df9cc",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

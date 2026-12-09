@@ -1,0 +1,19 @@
+{
+  "attempt_id": "smell-128000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "smell-128000-s3-recall",
+  "started": 1796344667.3597949,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "0d61c9c3c4c9bcde99ce8d2bb6830844854b8427c35c0f6c05ac4a5affa2ff5d",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "smell-128000-s3",
+  "document_tokens": "128000",
+  "list_id": "Smell",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "f14dabb120b07eb4e9b0d90f5d70cc612542d6d64853d25ba2b6869b6c10ab8d",
+  "prompt_sha256": "39a43af16e70df821cf69e30ac5e8ec04ebc37f042a80f73f7d7945e7b089130",
+  "skip_revisit": true
+}

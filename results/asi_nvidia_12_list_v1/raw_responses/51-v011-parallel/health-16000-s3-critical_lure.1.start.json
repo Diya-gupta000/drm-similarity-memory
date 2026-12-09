@@ -1,0 +1,21 @@
+{
+  "attempt_id": "health-16000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "health-16000-s3-critical_lure",
+  "started": 1796602692.350265,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "d88c06dbc750c2ef4ed575f17e262ae7f95ec5cdad853d56eccfa7817bead895",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "health-16000-s3",
+  "document_tokens": "16000",
+  "list_id": "Health",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "d745a4a8ff7b2b387f3dfcdf5f6e69d374a674579aa986e5fa4f58f48c3c9ee0",
+  "prompt_sha256": "18f94e24bfaf0ca29790259bfd3d41647bc5a5d9a05fa22df8b8104b1328c481",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

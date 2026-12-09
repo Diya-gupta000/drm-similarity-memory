@@ -1,0 +1,20 @@
+{
+  "attempt_id": "swift-512000-s2-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "swift-512000-s2-critical_lure",
+  "started": 1796426091.222304,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "339b0fd17315a96efe940e4dafcef621679064cd4583e8a4962df21df4ce1acc",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "swift-512000-s2",
+  "document_tokens": "512000",
+  "list_id": "Swift",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "14a8a14e3f45e590da609d95801308814569d4606a8c08332d04a1d045e8a587",
+  "prompt_sha256": "e46e15f136fdb056de85a0019df203d64d435a9180ce5245f7353e1427ec6ced",
+  "skip_revisit": true,
+  "network_recovery": true
+}

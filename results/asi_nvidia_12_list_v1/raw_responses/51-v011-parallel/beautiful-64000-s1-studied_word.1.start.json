@@ -1,0 +1,19 @@
+{
+  "attempt_id": "beautiful-64000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "beautiful-64000-s1-studied_word",
+  "started": 1796346465.863434,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "7d79b430cba2c7d70b3ba1af0548816fc79870d9ecbf316586c99c3042638541",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "beautiful-64000-s1",
+  "document_tokens": "64000",
+  "list_id": "Beautiful",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "8c7137e5b42e3b8efc5ec23fa2d77a03a322966f9ea63d80a7e13c5ab811bed9",
+  "prompt_sha256": "0465e695a3496dc89708fec7220a780c5ce057aa347f8adbf69607168a4a7296",
+  "skip_revisit": true
+}

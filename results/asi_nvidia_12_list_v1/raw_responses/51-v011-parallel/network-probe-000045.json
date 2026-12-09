@@ -1,0 +1,15 @@
+{
+  "sequence": 45,
+  "tested_unix": 1796683991.1243362,
+  "reachable": false,
+  "http_status": null,
+  "attempts": [
+    "justice-512000-s2-unrelated_foil.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 6,
+    "dns_seconds": 0.0,
+    "tcp_seconds": 0.0,
+    "tls_seconds": 0.0
+  }
+}

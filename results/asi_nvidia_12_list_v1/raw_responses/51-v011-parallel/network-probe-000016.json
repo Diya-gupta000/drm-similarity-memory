@@ -1,0 +1,13 @@
+{
+  "sequence": 16,
+  "tested_unix": 1796499609.444572,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.00204,
+    "tcp_seconds": 0.412374,
+    "tls_seconds": 0.550347
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "attempt_id": "mountain-768000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "mountain-768000-s3-studied_word",
+  "started": 1796504021.096152,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "b776d17c936be2cc48ec1270b27882b49530d38f2e6c836dac62ca05bafaefa6",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "mountain-768000-s3",
+  "document_tokens": "768000",
+  "list_id": "Mountain",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "172423ea0593cb3c14815b3d582146f72c05b29673455bfecd99a15ef943419e",
+  "prompt_sha256": "0c2e41689a3ca410ee200530fb8f447ce5a466847e1636b17bbbd4b0e246fb49",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

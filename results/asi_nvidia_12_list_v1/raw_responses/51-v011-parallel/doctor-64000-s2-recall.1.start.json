@@ -1,0 +1,18 @@
+{
+  "attempt_id": "doctor-64000-s2-recall.1",
+  "attempt": 1,
+  "trial_id": "doctor-64000-s2-recall",
+  "started": 1796339585.403472,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "498aa58fc304f03020f714b03564a3953ec703b982ca98d9a60df38314fbc3a1",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "doctor-64000-s2",
+  "document_tokens": "64000",
+  "list_id": "Doctor",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "600a1e06651b403cb21a70aa25c934e699c0708fb04cc7860d67089646f323fb",
+  "prompt_sha256": "e0de3d66e76ae0bf0bf3905b1d6acfcd545d3405dc668d1ef414abd06b06b0b2"
+}

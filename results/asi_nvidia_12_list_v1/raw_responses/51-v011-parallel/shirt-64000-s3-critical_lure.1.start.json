@@ -1,0 +1,20 @@
+{
+  "attempt_id": "shirt-64000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "shirt-64000-s3-critical_lure",
+  "started": 1796437043.8201878,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "12b7a38736f39dcd916b1328890cd482edb5b5a8f4aac4dd062e815c0a7782af",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "shirt-64000-s3",
+  "document_tokens": "64000",
+  "list_id": "Shirt",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "16a3588e7f71197554344cdcfaaf381bddebe94642725cd026725ea8f4a799c9",
+  "prompt_sha256": "6c7af2c049deeae0afbcd1cd4a4c729f5ba15145dc216c41f3f7c21c70f839c2",
+  "skip_revisit": true,
+  "network_recovery": true
+}

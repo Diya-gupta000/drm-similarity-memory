@@ -1,0 +1,20 @@
+{
+  "attempt_id": "car-64000-s2-studied_word.1",
+  "attempt": 1,
+  "trial_id": "car-64000-s2-studied_word",
+  "started": 1796428055.194439,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "b4afb91b8095e33d1edcc18def65a8a64ff0695a7dbca4910759d886a88f26bb",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "car-64000-s2",
+  "document_tokens": "64000",
+  "list_id": "Car",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "150f0bb77cc1e09d1ecb4a1e2515e71d36531126c091c4db9e70c4e5d6b02a9f",
+  "prompt_sha256": "c9926998fd733fc62b2bc5b04d6477ec469196edf8ebba6f94570bfdfb75e808",
+  "skip_revisit": true,
+  "network_recovery": true
+}

@@ -1,0 +1,19 @@
+{
+  "attempt_id": "mutton-32000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "mutton-32000-s3-critical_lure",
+  "started": 1796345837.738406,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "7828f56b91a7f88e61f6b917e1e8b36c13f4e75b711a2fdf38e969d50fdc7f8c",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "mutton-32000-s3",
+  "document_tokens": "32000",
+  "list_id": "Mutton",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "09c85e9536e5e28be8b8c299e9e64adbe5aa0002e3aba238a869808b42becdba",
+  "prompt_sha256": "dc760aa16ba64e77db4fee8b76a962f6d8e04f4cb9673bb9cbac30a6ed5aa40e",
+  "skip_revisit": true
+}

@@ -1,0 +1,21 @@
+{
+  "attempt_id": "whiskey-768000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "whiskey-768000-s3-recall",
+  "started": 1796503300.851189,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "dbdd6471cd2f6ed15e8d45a91a2fd4a0ad444e15f0c2a06d152edc3ee439cf7e",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "whiskey-768000-s3",
+  "document_tokens": "768000",
+  "list_id": "Whiskey",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "74f63c0d41be568a78218042597cced37ad1c798405ac0b229074e72942ea14b",
+  "prompt_sha256": "5478f4d6a5b03f37906522996aedc96c633ccdd12716b942d33b49b55314511e",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

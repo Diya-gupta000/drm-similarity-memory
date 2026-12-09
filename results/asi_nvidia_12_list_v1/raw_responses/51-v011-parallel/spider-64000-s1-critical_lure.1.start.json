@@ -1,0 +1,21 @@
+{
+  "attempt_id": "spider-64000-s1-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "spider-64000-s1-critical_lure",
+  "started": 1796539223.380712,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "48f72cc2d08a69973326456c49cc85cf754260ef94049ad0f31f1f41556be0a0",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "spider-64000-s1",
+  "document_tokens": "64000",
+  "list_id": "Spider",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "676c0ad2b7f3bd393014cb2a4e735bf6c87c0e4172b098947a97e8dfb6747431",
+  "prompt_sha256": "6fab36ea7023a8b48c7e059ba52a94a3a0916f39577874b765c4dd882d5760f8",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

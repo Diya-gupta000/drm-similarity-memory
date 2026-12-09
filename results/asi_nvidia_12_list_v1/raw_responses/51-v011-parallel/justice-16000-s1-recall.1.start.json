@@ -1,0 +1,19 @@
+{
+  "attempt_id": "justice-16000-s1-recall.1",
+  "attempt": 1,
+  "trial_id": "justice-16000-s1-recall",
+  "started": 1796346523.287571,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "3445011f0f58358ddbc21e0c2eb251d91a14c421fdd93b275c1e9e2e860447c4",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "justice-16000-s1",
+  "document_tokens": "16000",
+  "list_id": "Justice",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "b0b59607d48d2ed2aff4a9d00634e2bfc178af9e0d4d3e5b16a98dd14e188279",
+  "prompt_sha256": "69e08f8edfcfe7b9aad66f47f8578457ec2f77595470969d5e8da337ed6971a6",
+  "skip_revisit": true
+}

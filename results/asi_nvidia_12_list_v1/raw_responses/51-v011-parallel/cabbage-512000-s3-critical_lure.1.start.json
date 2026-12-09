@@ -1,0 +1,20 @@
+{
+  "attempt_id": "cabbage-512000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "cabbage-512000-s3-critical_lure",
+  "started": 1796427637.354593,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "af746613a98af4706d5aad022d4e0d356837ce68e231646783b9bbb24c5e63d7",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "cabbage-512000-s3",
+  "document_tokens": "512000",
+  "list_id": "Cabbage",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "091e9f67a194836fe786690434fe1f7841a608e28f85460ad42e7d82e1f7cc35",
+  "prompt_sha256": "e80343e5471f7cc1d65b902d018e853273a9b365cf0c36c7e940d8d7f3363ced",
+  "skip_revisit": true,
+  "network_recovery": true
+}

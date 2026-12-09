@@ -1,0 +1,15 @@
+{
+  "sequence": 20,
+  "tested_unix": 1796511554.993212,
+  "reachable": false,
+  "http_status": null,
+  "attempts": [
+    "doctor-64000-s2-critical_lure.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 6,
+    "dns_seconds": 0.0,
+    "tcp_seconds": 0.0,
+    "tls_seconds": 0.0
+  }
+}

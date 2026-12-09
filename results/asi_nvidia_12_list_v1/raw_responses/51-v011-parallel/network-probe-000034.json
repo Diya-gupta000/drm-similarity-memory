@@ -1,0 +1,15 @@
+{
+  "sequence": 34,
+  "tested_unix": 1796668053.6472409,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "trouble-64000-s3-recall.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 2.687069,
+    "tcp_seconds": 2.740192,
+    "tls_seconds": 3.793547
+  }
+}

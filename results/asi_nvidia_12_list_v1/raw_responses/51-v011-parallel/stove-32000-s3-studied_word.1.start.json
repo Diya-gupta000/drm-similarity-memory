@@ -1,0 +1,18 @@
+{
+  "attempt_id": "stove-32000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "stove-32000-s3-studied_word",
+  "started": 1796339125.146088,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "12aecf5465a3896fbc2c690abacf1a5a75bc363215393fe80c0d7b05464c46dc",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "stove-32000-s3",
+  "document_tokens": "32000",
+  "list_id": "Stove",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "01c8e116000939302d83ee69325e95a6bc3adf5373205706ec94cd6f02125670",
+  "prompt_sha256": "efffbd9377d3ad17406c54460049a6fdedf8cd2cce6e7628275cde2aa6fb80cb"
+}

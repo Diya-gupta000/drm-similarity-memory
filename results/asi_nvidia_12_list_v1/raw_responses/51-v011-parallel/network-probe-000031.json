@@ -1,0 +1,15 @@
+{
+  "sequence": 31,
+  "tested_unix": 1796665897.5434182,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "lion-768000-s2-unrelated_foil.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.012918,
+    "tcp_seconds": 0.023406,
+    "tls_seconds": 0.078127
+  }
+}

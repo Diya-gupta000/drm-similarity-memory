@@ -1,0 +1,156 @@
+{
+  "completed": 2635,
+  "total": 4284,
+  "remaining": 1649,
+  "active": [],
+  "concurrency": 1,
+  "aliases": {
+    "key1": {
+      "attempts": 1,
+      "responses": 1,
+      "latency_seconds": 0.2710111141204834,
+      "http_429": 0,
+      "errors": 1
+    },
+    "legacy": {
+      "attempts": 2067,
+      "responses": 2066,
+      "latency_seconds": 49562.17769408226,
+      "http_429": 6,
+      "errors": 17
+    }
+  },
+  "by_length": {
+    "16000": {
+      "responses": 290,
+      "latency_seconds": 291.7670912742615,
+      "http_429": 2,
+      "errors": 3
+    },
+    "64000": {
+      "responses": 291,
+      "latency_seconds": 816.8724761009216,
+      "http_429": 0,
+      "errors": 1
+    },
+    "768000": {
+      "responses": 298,
+      "latency_seconds": 24079.274149894714,
+      "http_429": 0,
+      "errors": 1
+    },
+    "256000": {
+      "responses": 305,
+      "latency_seconds": 4038.9189069271088,
+      "http_429": 0,
+      "errors": 2
+    },
+    "512000": {
+      "responses": 289,
+      "latency_seconds": 18065.969838619232,
+      "http_429": 0,
+      "errors": 2
+    },
+    "128000": {
+      "responses": 282,
+      "latency_seconds": 1739.2171385288239,
+      "http_429": 2,
+      "errors": 6
+    },
+    "32000": {
+      "responses": 312,
+      "latency_seconds": 530.4291038513184,
+      "http_429": 2,
+      "errors": 3
+    }
+  },
+  "attempts_per_minute": 0.9029767867649068,
+  "average_latency": 23.97796260531997,
+  "eta_minutes": 1826.182050490876,
+  "provider_reported_tokens": {
+    "prompt_tokens": 521256374,
+    "completion_tokens": 17575
+  },
+  "combined_reported_tokens": {
+    "input": 661352542,
+    "output": 22681
+  },
+  "illustrative_partner_usd": 36.76514592,
+  "estimated_cost_warning": false,
+  "account_reservations": {
+    "shared": {
+      "attempts": 2068,
+      "input": 524794976,
+      "output": 147488
+    }
+  },
+  "authorization_remaining": {
+    "attempts": 1641,
+    "input": 431056600,
+    "output": 113816
+  },
+  "unresolved": [
+    "black-32000-s3-unrelated_foil.1",
+    "bread-128000-s1-unrelated_foil.1",
+    "doctor-32000-s3-critical_lure.1",
+    "flag-16000-s3-recall.1",
+    "justice-768000-s3-critical_lure.1",
+    "mutton-128000-s2-recall.1",
+    "mutton-256000-s3-recall.1",
+    "pen-64000-s2-unrelated_foil.1",
+    "river-256000-s3-studied_word.1",
+    "soft-16000-s2-unrelated_foil.1",
+    "spider-32000-s1-studied_word.1",
+    "thief-256000-s1-critical_lure.1",
+    "trash-128000-s2-unrelated_foil.1",
+    "trouble-128000-s1-unrelated_foil.1",
+    "trouble-128000-s2-critical_lure.1",
+    "wish-128000-s1-studied_word.1"
+  ],
+  "stopped": "Three HTTP 429 responses without sustained recovery; manual review required",
+  "unknown_provider_outcomes": [
+    "justice-768000-s3-critical_lure.1",
+    "lamp-512000-s3-studied_word.1",
+    "mutton-128000-s2-recall.1",
+    "mutton-256000-s3-recall.1",
+    "river-256000-s3-studied_word.1",
+    "whistle-512000-s1-studied_word.1"
+  ],
+  "automatic_recoveries": 0,
+  "dispatch_spacing_seconds": 30,
+  "automatic_recovery_remaining": null,
+  "last_successful_response_unix": 1796492445.226274,
+  "backoff_until_unix": null,
+  "awaiting_nvidia_reachability": false,
+  "network_probes": 15,
+  "provider_cooldown_until_unix": null,
+  "provider_cooldown_attempt": "flag-16000-s3-recall.1",
+  "provider_cooldown_resumed_attempt": "trash-128000-s2-unrelated_foil.1",
+  "provider_rate_limit_streak": 3,
+  "network_incidents_recovered": 3,
+  "unattempted": 1633,
+  "unresolved_slots": [
+    "black-32000-s3-unrelated_foil",
+    "bread-128000-s1-unrelated_foil",
+    "doctor-32000-s3-critical_lure",
+    "flag-16000-s3-recall",
+    "justice-768000-s3-critical_lure",
+    "mutton-128000-s2-recall",
+    "mutton-256000-s3-recall",
+    "pen-64000-s2-unrelated_foil",
+    "river-256000-s3-studied_word",
+    "soft-16000-s2-unrelated_foil",
+    "spider-32000-s1-studied_word",
+    "thief-256000-s1-critical_lure",
+    "trash-128000-s2-unrelated_foil",
+    "trouble-128000-s1-unrelated_foil",
+    "trouble-128000-s2-critical_lure",
+    "wish-128000-s1-studied_word"
+  ],
+  "first_pass_attempted": 2651,
+  "battery_paused": false,
+  "power_wait_reason": null,
+  "external_power": false,
+  "battery_percent": 94.0,
+  "state": "paused"
+}

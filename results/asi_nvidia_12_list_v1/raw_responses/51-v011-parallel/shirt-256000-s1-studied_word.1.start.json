@@ -1,0 +1,20 @@
+{
+  "attempt_id": "shirt-256000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "shirt-256000-s1-studied_word",
+  "started": 1796430080.7265348,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "fb460d3a31409967258ab5dd6bd93ae055ac10bdf5b0827c01eb33ef72033669",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "shirt-256000-s1",
+  "document_tokens": "256000",
+  "list_id": "Shirt",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "5e8957bf0f89be88ecd5b536ec566119935c3ddd33dfa110f2d6c0d1f86ec2b1",
+  "prompt_sha256": "12a1a0f1061e683b37e5f6e54f77bbffaf5ec79a12965e919b0375e48ac28904",
+  "skip_revisit": true,
+  "network_recovery": true
+}

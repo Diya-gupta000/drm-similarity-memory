@@ -1,0 +1,10 @@
+{
+  "http_status": 429,
+  "transport_error": null,
+  "headers": {
+    "x-request-id": "9558c5f0-24a8-4796-8cb4-193be019b784"
+  },
+  "latency_seconds": 0.22653794288635254,
+  "ended": 1796451701.632552,
+  "response_sha256": "0d3547631eca2eb532bed207750656b5170ec07809f5a6b33eefe00d7258b305"
+}

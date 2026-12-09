@@ -1,0 +1,21 @@
+{
+  "attempt_id": "whiskey-512000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "whiskey-512000-s1-studied_word",
+  "started": 1796629433.517269,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "44d574be72c6a4d2515b1460b73e0327b3098c11c0037c3c5a8051bcf170c0da",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "whiskey-512000-s1",
+  "document_tokens": "512000",
+  "list_id": "Whiskey",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "d4c6cc031e58d5d825e54ceff6d4d78fba92185bf07b0b7c1d98cf974772cbcf",
+  "prompt_sha256": "9db9f483ccd038b9e7d4e39893850b319c9e15c74f4a60df77f0d312724a769b",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

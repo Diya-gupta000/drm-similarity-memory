@@ -1,0 +1,15 @@
+{
+  "sequence": 27,
+  "tested_unix": 1796578232.800559,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "lion-128000-s1-studied_word.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.025425,
+    "tcp_seconds": 0.041778,
+    "tls_seconds": 0.10364
+  }
+}

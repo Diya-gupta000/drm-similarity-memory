@@ -1,0 +1,15 @@
+{
+  "sequence": 26,
+  "tested_unix": 1796575111.183258,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "spider-256000-s1-recall.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.020579,
+    "tcp_seconds": 0.111352,
+    "tls_seconds": 0.190595
+  }
+}

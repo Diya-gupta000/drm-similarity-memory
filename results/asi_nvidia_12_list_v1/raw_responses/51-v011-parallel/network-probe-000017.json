@@ -1,0 +1,15 @@
+{
+  "sequence": 17,
+  "tested_unix": 1796508046.3724759,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "king-768000-s1-unrelated_foil.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.022141,
+    "tcp_seconds": 0.035368,
+    "tls_seconds": 0.101534
+  }
+}

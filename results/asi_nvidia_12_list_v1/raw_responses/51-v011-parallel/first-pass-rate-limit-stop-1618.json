@@ -1,0 +1,130 @@
+{
+  "completed": 1610,
+  "total": 4284,
+  "remaining": 2674,
+  "active": [],
+  "concurrency": 2,
+  "aliases": {
+    "key1": {
+      "attempts": 1,
+      "responses": 1,
+      "latency_seconds": 0.2710111141204834,
+      "http_429": 0,
+      "errors": 1
+    },
+    "legacy": {
+      "attempts": 1034,
+      "responses": 1033,
+      "latency_seconds": 28768.77415704727,
+      "http_429": 1,
+      "errors": 9
+    }
+  },
+  "by_length": {
+    "16000": {
+      "responses": 154,
+      "latency_seconds": 160.391987323761,
+      "http_429": 1,
+      "errors": 2
+    },
+    "64000": {
+      "responses": 139,
+      "latency_seconds": 396.1176562309265,
+      "http_429": 0,
+      "errors": 1
+    },
+    "768000": {
+      "responses": 149,
+      "latency_seconds": 12144.963164329529,
+      "http_429": 0,
+      "errors": 1
+    },
+    "256000": {
+      "responses": 150,
+      "latency_seconds": 2106.336984395981,
+      "http_429": 0,
+      "errors": 2
+    },
+    "512000": {
+      "responses": 155,
+      "latency_seconds": 12956.9768409729,
+      "http_429": 0,
+      "errors": 2
+    },
+    "128000": {
+      "responses": 143,
+      "latency_seconds": 748.7292563915253,
+      "http_429": 0,
+      "errors": 1
+    },
+    "32000": {
+      "responses": 144,
+      "latency_seconds": 255.5292785167694,
+      "http_429": 0,
+      "errors": 1
+    }
+  },
+  "attempts_per_minute": 5.286073279231639,
+  "average_latency": 27.823061091065178,
+  "eta_minutes": 505.8575352153804,
+  "provider_reported_tokens": {
+    "prompt_tokens": 264044108,
+    "completion_tokens": 8927
+  },
+  "combined_reported_tokens": {
+    "input": 404140276,
+    "output": 14033
+  },
+  "illustrative_partner_usd": 18.695162720000003,
+  "estimated_cost_warning": false,
+  "account_reservations": {
+    "shared": {
+      "attempts": 1035,
+      "input": 266861616,
+      "output": 74248
+    }
+  },
+  "authorization_remaining": {
+    "attempts": 2674,
+    "input": 688989960,
+    "output": 187056
+  },
+  "unresolved": [
+    "bread-128000-s1-unrelated_foil.1",
+    "justice-768000-s3-critical_lure.1",
+    "mutton-256000-s3-recall.1",
+    "pen-64000-s2-unrelated_foil.1",
+    "river-256000-s3-studied_word.1",
+    "soft-16000-s2-unrelated_foil.1",
+    "spider-32000-s1-studied_word.1",
+    "thief-256000-s1-critical_lure.1"
+  ],
+  "stopped": "soft-16000-s2-unrelated_foil.1: retryable_failure",
+  "unknown_provider_outcomes": [
+    "justice-768000-s3-critical_lure.1",
+    "lamp-512000-s3-studied_word.1",
+    "mutton-256000-s3-recall.1",
+    "river-256000-s3-studied_word.1",
+    "whistle-512000-s1-studied_word.1"
+  ],
+  "automatic_recoveries": 0,
+  "automatic_recovery_remaining": null,
+  "last_successful_response_unix": 1796358720.709398,
+  "backoff_until_unix": null,
+  "awaiting_nvidia_reachability": false,
+  "network_probes": 1,
+  "network_incidents_recovered": 0,
+  "unattempted": 2666,
+  "unresolved_slots": [
+    "bread-128000-s1-unrelated_foil",
+    "justice-768000-s3-critical_lure",
+    "mutton-256000-s3-recall",
+    "pen-64000-s2-unrelated_foil",
+    "river-256000-s3-studied_word",
+    "soft-16000-s2-unrelated_foil",
+    "spider-32000-s1-studied_word",
+    "thief-256000-s1-critical_lure"
+  ],
+  "first_pass_attempted": 1618,
+  "state": "paused"
+}

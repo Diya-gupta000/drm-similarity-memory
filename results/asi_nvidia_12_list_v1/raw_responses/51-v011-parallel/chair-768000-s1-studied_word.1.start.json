@@ -1,0 +1,19 @@
+{
+  "attempt_id": "chair-768000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "chair-768000-s1-studied_word",
+  "started": 1796342794.838306,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "887f4dc55d5024b6be21f1e7e5fe61e081c94f63d9f9b71c1554dfa2f25dbaaf",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "chair-768000-s1",
+  "document_tokens": "768000",
+  "list_id": "Chair",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "52a73d2048f7fe6a46a1ef912052f19b6f12d31a04978f499cf3c5dbe8813919",
+  "prompt_sha256": "20e39d09d67e3d514f104ab52374fcf967a8d2f10064c9ebd9ad321e0caa6e98",
+  "skip_revisit": true
+}

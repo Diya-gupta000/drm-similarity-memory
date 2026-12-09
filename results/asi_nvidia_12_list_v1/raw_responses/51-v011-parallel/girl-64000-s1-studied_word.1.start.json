@@ -1,0 +1,19 @@
+{
+  "attempt_id": "girl-64000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "girl-64000-s1-studied_word",
+  "started": 1796345731.319426,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "d123d32ed95e274da75c13722636b98a241e7cac142f2a5e605d6bfaa5e8f9a6",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "girl-64000-s1",
+  "document_tokens": "64000",
+  "list_id": "Girl",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "4028c205036ebcffe304bd7fcba818e1bcdb3a137e565b4fc3db8494f3d0c886",
+  "prompt_sha256": "6ed9d5810ee6af3bab5e638193f31f6c6b00f0f04fd5510e275d345312c2c2a2",
+  "skip_revisit": true
+}

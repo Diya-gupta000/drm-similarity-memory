@@ -1,0 +1,19 @@
+{
+  "attempt_id": "music-128000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "music-128000-s3-recall",
+  "started": 1796348236.899742,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "1ce36e92d304d4213529d99e9ca4b861af7cca9dcf168ffa7a5a9048337901fe",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "music-128000-s3",
+  "document_tokens": "128000",
+  "list_id": "Music",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "2f75d2be4401756ca09415367cbadd9fca785eddab88fcba18dd21f9f0c13852",
+  "prompt_sha256": "b90b9558c42593bafcddd8a8683b1504427f87152026d501f11148c85d972ce3",
+  "skip_revisit": true
+}

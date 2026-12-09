@@ -1,0 +1,21 @@
+{
+  "attempt_id": "rough-512000-s2-unrelated_foil.1",
+  "attempt": 1,
+  "trial_id": "rough-512000-s2-unrelated_foil",
+  "started": 1796544535.391531,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "5ca1f2860b165f456827fbab9b24bf457e9fd8c6a7c4bd308e67404658c3a3c3",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "rough-512000-s2",
+  "document_tokens": "512000",
+  "list_id": "Rough",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "48a41234999abf8d6e09cff9c9dcdb45a1dc703433e31b68b33655b91ebfb2fb",
+  "prompt_sha256": "20741e7bcf5037600895e8e6f6265baa78dc11484acc4eab15132636f514829a",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

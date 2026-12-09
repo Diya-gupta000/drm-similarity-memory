@@ -1,0 +1,21 @@
+{
+  "attempt_id": "bread-256000-s1-recall.1",
+  "attempt": 1,
+  "trial_id": "bread-256000-s1-recall",
+  "started": 1796579283.5065799,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "8c6cab1042ed8aa9a978ec6b740d7c44d8872c7a75fccd1c655adc77fb9e78d9",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "bread-256000-s1",
+  "document_tokens": "256000",
+  "list_id": "Bread",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "39276bb11f7e64992f615933089749187c50bbd71d1e33ef2d104b553587ddfb",
+  "prompt_sha256": "7502c268687ef28a463d334216be7e608e669c0b28fcf04eb5b2d4a695430366",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

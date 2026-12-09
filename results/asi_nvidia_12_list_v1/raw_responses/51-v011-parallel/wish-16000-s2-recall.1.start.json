@@ -1,0 +1,20 @@
+{
+  "attempt_id": "wish-16000-s2-recall.1",
+  "attempt": 1,
+  "trial_id": "wish-16000-s2-recall",
+  "started": 1796445925.6697211,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "b7e3f2e5e0aa750e0bfb450e8a485f71b3547b6c9e66fb5fd096761f57b0544a",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "wish-16000-s2",
+  "document_tokens": "16000",
+  "list_id": "Wish",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "3e23b1e34169f03cfeb8054f1b5b8693855dc5e658ab6006943f4a61ef97ddeb",
+  "prompt_sha256": "3fb9d3e08e84115433df599d67a9aec555fdf1100f7e38638d8118e9628e57ba",
+  "skip_revisit": true,
+  "network_recovery": true
+}

@@ -1,0 +1,21 @@
+{
+  "attempt_id": "cold-128000-s2-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "cold-128000-s2-critical_lure",
+  "started": 1796516354.744392,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "ba6254f4e82de5276bb5ef0456b30fd326326c45caa1a39153a8aeef54c46b3c",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "cold-128000-s2",
+  "document_tokens": "128000",
+  "list_id": "Cold",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "fe7c8dc87b12f1064dd3624e4c512ef531f9469f1678d903ca7ba6d70024f054",
+  "prompt_sha256": "e975aaaeb5af4776f9c3ece7b73bb526e1de7685e732a50776985c61846ff319",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

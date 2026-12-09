@@ -1,0 +1,20 @@
+{
+  "attempt_id": "car-256000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "car-256000-s3-recall",
+  "started": 1796451686.379242,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "a10f841c80d412cdb050569583dfb6391c1c62eec1adf3c38a9c8e9bafb3d01b",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "car-256000-s3",
+  "document_tokens": "256000",
+  "list_id": "Car",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "f737f6a5f8f9f38decb4258bac427b44c10f3e4260703c1c7da6c684ce5565cc",
+  "prompt_sha256": "d68f5989732a88255e63d3c801ba1fde936b56a55fb4329d39c10f005bd02289",
+  "skip_revisit": true,
+  "network_recovery": true
+}

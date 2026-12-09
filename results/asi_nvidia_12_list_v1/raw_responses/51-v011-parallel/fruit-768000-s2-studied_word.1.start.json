@@ -1,0 +1,21 @@
+{
+  "attempt_id": "fruit-768000-s2-studied_word.1",
+  "attempt": 1,
+  "trial_id": "fruit-768000-s2-studied_word",
+  "started": 1796624481.634929,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "051d159b332906f4f71952bba8d73dd812de3a6087bd4924552de44ac5cd3295",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "fruit-768000-s2",
+  "document_tokens": "768000",
+  "list_id": "Fruit",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "db023673581ee8c99797789f62012f9effd3323d537005015afdfcf23831a52e",
+  "prompt_sha256": "582a4e2d8043b0ef5016feff0b5d43e7dc141767260f6c63053ac2d8fd0e1452",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

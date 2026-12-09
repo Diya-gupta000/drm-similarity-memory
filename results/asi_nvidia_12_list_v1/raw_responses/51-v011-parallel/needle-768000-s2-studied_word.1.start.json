@@ -1,0 +1,18 @@
+{
+  "attempt_id": "needle-768000-s2-studied_word.1",
+  "attempt": 1,
+  "trial_id": "needle-768000-s2-studied_word",
+  "started": 1796337188.180882,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "7a191581a1660be041bb4e286a210ce419d84a9972447c9c572ea7cb3466ad85",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "needle-768000-s2",
+  "document_tokens": "768000",
+  "list_id": "Needle",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "0bfe129c95c84fa5171b57d2b1d6d5a8f7387d0250df579fa7d8e56a7cdf9678",
+  "prompt_sha256": "b3831b83d487056a1b58e7f1d7575d268df2ce060fefc155620fe313a988d24f"
+}

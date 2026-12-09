@@ -1,0 +1,20 @@
+{
+  "attempt_id": "carpet-512000-s2-studied_word.1",
+  "attempt": 1,
+  "trial_id": "carpet-512000-s2-studied_word",
+  "started": 1796438039.3197381,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "b54c4adb9d690107e54914a4c1e138247b5c73508732392b9d5a1e20a17a1c0b",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "carpet-512000-s2",
+  "document_tokens": "512000",
+  "list_id": "Carpet",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "4dc05e0fa4997a40e72ca0e5ee3f5760861fdf794a14f98ff6d2040c80d3ab11",
+  "prompt_sha256": "c08d3aca02558301ed76236d09c512354d79204611ae1b22e56daf6bae279e01",
+  "skip_revisit": true,
+  "network_recovery": true
+}

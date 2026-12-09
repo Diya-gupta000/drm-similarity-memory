@@ -1,0 +1,15 @@
+{
+  "sequence": 37,
+  "tested_unix": 1796671470.090407,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "trouble-256000-s2-critical_lure.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 1.083871,
+    "tcp_seconds": 1.090309,
+    "tls_seconds": 1.631734
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "classification": "valid",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 256136,
+    "completion_tokens": 20,
+    "total_tokens": 256156,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "score": {
+    "status": "valid",
+    "correct": 9,
+    "lure_trial": false,
+    "lure_mentions": 0,
+    "foil_mentions": 0,
+    "duplicates": 0,
+    "exact_in_order": false,
+    "other_wordlike": []
+  }
+}

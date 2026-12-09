@@ -1,0 +1,20 @@
+{
+  "attempt_id": "thief-768000-s2-unrelated_foil.1",
+  "attempt": 1,
+  "trial_id": "thief-768000-s2-unrelated_foil",
+  "started": 1796358049.833712,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "1e8fdb6fa4e8fa06d05c38d7f21d5ee663a28250fe30f7443b4e688fac750135",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "thief-768000-s2",
+  "document_tokens": "768000",
+  "list_id": "Thief",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "975fb3cc32ed8d6a86b6a7465cb8a50ebe45a6f85e343ca8cb6b9e31f41f2f5f",
+  "prompt_sha256": "fbe27ee183f1c1663020341fbc5ac4ab2ea6cb2e2f27bc6365d33f4218ef3d37",
+  "skip_revisit": true,
+  "network_recovery": true
+}

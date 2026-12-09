@@ -1,0 +1,21 @@
+{
+  "attempt_id": "smell-32000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "smell-32000-s3-studied_word",
+  "started": 1796621240.378624,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "479155f8af150df5511b8105de818f0338791d7b4db04470875a4da29c40624c",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "smell-32000-s3",
+  "document_tokens": "32000",
+  "list_id": "Smell",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "2c1162bdf8c63b28cb2132bd699e5038a8b4fab62d5a17ef3b5fa16b94e0c3fc",
+  "prompt_sha256": "e90917d5e9568e76101e6ab1b1a008bdfdfc6a5beec2402305e99c325250eb5e",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}
