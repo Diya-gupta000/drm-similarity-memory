@@ -1,5 +1,45 @@
 # Repository Instructions
 
+## QWEN prompt logging
+
+Every prompt sent to any QWEN model must be recorded in
+`docs/QWEN_PROMPT_LOG.md` before the model request is made.
+
+Use the repository helper so entries are consistently dated and appended:
+
+```bash
+python3 scripts/log_qwen_prompt.py \
+  --model "<QWEN model name>" \
+  --source "<script, notebook, or experiment name>" \
+  --prompt-file "<path containing the exact final prompt>"
+```
+
+For a prompt already available on standard input, use:
+
+```bash
+printf '%s' "$QWEN_PROMPT" | python3 scripts/log_qwen_prompt.py \
+  --model "<QWEN model name>" \
+  --source "<script, notebook, or experiment name>"
+```
+
+Requirements:
+
+- Log the exact final prompt payload sent to QWEN. For chat payloads, include
+  every message with its role in transmission order.
+- Create a separate log entry for every request, including retries, tests, and
+  failed requests.
+- Write the log entry before sending the request. If logging fails, do not send
+  the request until logging succeeds.
+- Always include the QWEN model identifier and a useful source label when they
+  are known.
+- Append entries; never edit or delete earlier entries merely to clean up the
+  history. If a correction is necessary, add a new dated correction entry.
+- Never put passwords, API keys, access tokens, or other credentials in a QWEN
+  prompt. Remove them before constructing the final prompt so the logged text
+  remains identical to what QWEN receives.
+- Any new QWEN client or call site must integrate this logging step. Do not add
+  a code path that can call QWEN without recording the prompt.
+
 ## NVIDIA model runs
 
 When Phoebe requests multiple NVIDIA model calls, run independent requests in parallel within the API's rate limits.
