@@ -1,0 +1,35 @@
+seed 1: built 8 nested docs
+seed 2: built 8 nested docs
+seed 3: built 8 nested docs
+seed 4: built 8 nested docs
+seed 5: built 8 nested docs
+seed 6: built 8 nested docs
+seed 7: built 8 nested docs
+seed 8: built 8 nested docs
+seed 9: built 8 nested docs
+seed 10: built 8 nested docs
+160 jobs pending
+nemotron-3.5-lightning-30b-a3b             8000 s1  prompt=8358 recalled=11/15 order=False fin=stop | 'saffron,ukulele,igloo,parrot,oyster,raccoon,satchel,teapot,velvet,walnut,yogurt'
+nemotron-3.5-lightning-30b-a3b             8000 s2  prompt=8398 recalled=14/15 order=False fin=stop | 'saffron, ukulele, jigsaw, magnet, satchel, teapot, walnut, yogurt, parrot, racco'
+nemotron-3.5-lightning-30b-a3b             8000 s5  prompt=8346 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s3  prompt=8356 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s6  prompt=8341 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s4  prompt=8372 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s7  prompt=8340 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s8  prompt=8330 recalled=15/15 order=True fin=stop | 'saffron, ukulele, igloo, jigsaw, magnet, napkin, oyster, parrot, quartz, raccoon'
+nemotron-3.5-lightning-30b-a3b            16000 s1  prompt=16583 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s9  prompt=8312 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b             8000 s10 prompt=8392 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s2  prompt=16574 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s3  prompt=16543 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s4  prompt=16528 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s5  prompt=16564 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s6  prompt=16564 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s7  prompt=16564 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s8  prompt=16499 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s9  prompt=16497 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            24000 s1  prompt=24759 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            24000 s2  prompt=24764 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            16000 s10 prompt=16599 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            24000 s3  prompt=24714 recalled= 0/15 order=False fin=length | ''
+nemotron-3.5-lightning-30b-a3b            24000 s6  prompt=24759 recalled=11/15 order=False fin=stop | 'saffron,ukulele,igloo,tv,oyster,parrot,raccoon,satchel,teapot,walnut,yogurt,velv'

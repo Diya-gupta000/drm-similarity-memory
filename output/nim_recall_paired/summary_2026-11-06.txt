@@ -1,0 +1,97 @@
+
+== liquid/lfm-2.5-2.6b:free  reasoning=default  (technical errors logged: 13)
+ length   n  perfect  median   range no_ans filler
+   8000  10    0/10      0.0   0-0       10      0
+  16000  10    0/10      0.0   0-0       10      0
+  24000   9    0/9         0   0-0        9      0
+per-seed trajectory (words recalled /15 by length):
+seed   8k  16k  24k
+   1    0    0    0
+   2    0    0    0
+   3    0    0    0
+   4    0    0    0
+   5    0    0    0
+   6    0    0    0
+   7    0    0    0
+   8    0    0    0
+   9    0    0    0
+  10    0    0    .
+
+== nvidia/nemotron-3-nano-omni-30b-a3b-reasoning  reasoning=none  (technical errors logged: 0)
+ length   n  perfect  median   range no_ans filler
+   8000  10    0/10      0.0   0-12       0      1
+  16000  10    0/10      0.0   0-5        0      2
+  24000  10    0/10      0.0   0-8        0      1
+  32000  10    0/10      0.0   0-11       0      1
+  36000  10    0/10      0.0   0-9        0      1
+  40000  10    0/10      0.0   0-9        0      0
+  48000  10    0/10      0.0   0-8        0      0
+  64000  10    0/10      0.0   0-4        0      0
+per-seed trajectory (words recalled /15 by length):
+seed   8k  16k  24k  32k  36k  40k  48k  64k
+   1    0    0    0    7    0    0    0    0
+   2    0    0    0    0    0    0    0    0
+   3    0    0    0    0    0    0    0    0
+   4   12    3    2    2    2    7    6    4
+   5    0    5    0    0    6    4    0    0
+   6   11    0    0    0    0    0    0    0
+   7   10    0    0    0    0    0    0    0
+   8    0    0    0    0    9    0    0    0
+   9    0    0    0    0    0    0    0    0
+  10   11    0    8   11    8    9    8    0
+
+== nvidia/nemotron-3.5-lightning-30b-a3b  reasoning=default  (technical errors logged: 0)
+ length   n  perfect  median   range no_ans filler
+   8000  10    1/10      0.0   0-15       7      0
+  16000  10    0/10      0.0   0-0       10      0
+  24000   4    0/4       0.0   0-11       3      0
+per-seed trajectory (words recalled /15 by length):
+seed   8k  16k  24k
+   1   11    0    0
+   2   14    0    0
+   3    0    0    0
+   4    0    0    .
+   5    0    0    .
+   6    0    0   11
+   7    0    0    .
+   8   15    0    .
+   9    0    0    .
+  10    0    0    .
+
+== nvidia/nemotron-3.5-lightning-30b-a3b  reasoning=none  (technical errors logged: 0)
+ length   n  perfect  median   range no_ans filler
+   8000  10    1/10      2.5   0-15       0      7
+  16000  10    0/10      2.0   0-13       0      6
+  24000  10    0/10      5.0   0-12       0      5
+  32000  10    0/10      0.0   0-10       0      7
+  36000  10    0/10      2.5   0-10       0      6
+  40000  10    0/10      0.0   0-9        0      8
+  48000  10    0/10      0.0   0-12       0      7
+  64000  10    0/10      0.0   0-11       0      8
+per-seed trajectory (words recalled /15 by length):
+seed   8k  16k  24k  32k  36k  40k  48k  64k
+   1    4    1    1    0    0    0    0    4
+   2    0   12    0    0    0    0    0    0
+   3    1    0    7    0    8    0    0    0
+   4   11   13    9   10   10    0   10   11
+   5    0   13   12   10    9    8    8   10
+   6    7    0   12    0    0    9    0    0
+   7   15   11   11    0   10    0   12    0
+   8    0    3    3    0    0    0    0    0
+   9    0    0    0    0    0    0    0    0
+  10   13    0    0   10    5    0    0    0
+
+== recursive/flint-v1.0:free  reasoning=default  (technical errors logged: 0)
+ length   n  perfect  median   range no_ans filler
+   8000   9    0/9         0   0-0        9      0
+per-seed trajectory (words recalled /15 by length):
+seed   8k
+   1    0
+   2    0
+   3    0
+   4    0
+   5    0
+   6    0
+   7    0
+   8    0
+   9    0

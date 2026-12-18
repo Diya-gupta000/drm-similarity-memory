@@ -1,0 +1,6 @@
+model,reasoning,lengths,runs,perfect,median,mean,range,filler,NONE,no_answer,partial
+Nemotron 3.5 Lightning 30B-A3B,off,8k-64k,80,1,0.0,3.8,0-15,54,0,0,25
+Nemotron 3.5 Lightning 30B-A3B,on,8k-24k,24,1,0.0,2.1,0-15,0,0,20,3
+Nemotron 3 Nano Omni 30B-A3B,off,8k-64k,80,0,0.0,1.8,0-12,6,59,0,15
+Liquid LFM 2.5 2.6B (OpenRouter free),on,8k-24k,29,0,0,0,0-0,0,0,29,0
+Recursive Flint v1.0 (OpenRouter free),on,8k-8k,9,0,0,0,0-0,0,0,9,0

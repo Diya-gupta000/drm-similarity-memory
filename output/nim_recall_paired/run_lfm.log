@@ -1,0 +1,40 @@
+seed 1: built 7 nested docs
+seed 2: built 7 nested docs
+seed 3: built 7 nested docs
+seed 4: built 7 nested docs
+seed 5: built 7 nested docs
+seed 6: built 7 nested docs
+seed 7: built 7 nested docs
+seed 8: built 7 nested docs
+seed 9: built 7 nested docs
+seed 10: built 7 nested docs
+70 jobs pending
+lfm-2.5-2.6b:free                          8000 s1  prompt=7272 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s2  prompt=7216 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s3  prompt=7206 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s4  prompt=7168 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s5  prompt=7216 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s6  prompt=7223 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s7  prompt=7194 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s8  prompt=7194 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s9  prompt=7139 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                          8000 s10 prompt=7252 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s1  prompt=14325 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s2  prompt=14173 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s3  prompt=14203 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s4  prompt=14174 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s5  prompt=14254 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s6  prompt=14275 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s7  prompt=14191 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s8  prompt=14248 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s9  prompt=14162 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         16000 s10 prompt=14361 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s1  prompt=21332 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s2  prompt=21164 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s3  prompt=21204 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s4  prompt=21200 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s5  prompt=21320 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s6  prompt=21293 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s7  prompt=21205 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s8  prompt=21280 recalled= 0/15 order=False fin=length | ''
+lfm-2.5-2.6b:free                         24000 s9  prompt=21182 recalled= 0/15 order=False fin=length | ''
