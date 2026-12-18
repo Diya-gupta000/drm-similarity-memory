@@ -10,7 +10,7 @@ The approved 51-foil release is frozen at `data/qc/week6_2026-10-19/final_releas
 
 The user has now supplied [the revised October 2026 ASI schedule](schedules/Diya%20%2B%20Phoebe%20ASI%20Schedule%20%E2%80%94%20revised.pdf). Its core document design and 9,180-call workload agree with this plan/protocol. See `data/qc/week6_2026-10-19/schedule_received_2026-10-21/discrepancy_report.md` for page references and remaining ambiguities. Separate Phoebe and Diya schedule-verification attestations remain unsigned; final release is not yet verified or frozen.
 
-The current scientific decision record approves all 51 foils, including Long–okay, Man–cent, Slow–bare, Window–salary, King–fuel and Music–trust, with the uniform ±1.00 Zipf limit, strict intended-POS matching and documented lexical clarification. Approved intended targets are 39 nouns, 11 adjectives and one verb, including Wish as verb. The authoritative original scientific receipt remains `data/qc/week6_2026-10-19/joint_approval_2026-10-21/scientifically_approved_51_NOT_FROZEN.json`; the current schedule-attached record is `data/qc/week6_2026-10-19/schedule_received_2026-10-21/approval_records.json`. Historical “missing schedule,” unapproved-policy, earlier assignment and POS-status passages below are superseded by this addendum, not new scientific decisions. Final implementation settings and actual-list dry runs remain separate Week 7 prerequisites. No Qwen outcomes have been collected.
+The current scientific decision record approves all 51 foils, including Long–okay, Man–cent, Slow–bare, Window–salary, King–fuel and Music–trust, with the uniform ±1.00 Zipf limit, strict intended-POS matching and documented lexical clarification. Approved intended targets are 39 nouns, 11 adjectives and one verb, including Wish as verb. The authoritative original scientific receipt remains `data/qc/week6_2026-10-19/joint_approval_2026-10-21/scientifically_approved_51_NOT_FROZEN.json`; the current schedule-attached record is `data/qc/week6_2026-10-19/schedule_received_2026-10-21/approval_records.json`. Historical “missing schedule,” unapproved-policy, earlier assignment and POS-status passages below are superseded by this addendum, not new scientific decisions. Final implementation settings and actual-list dry runs remain separate Week 7 prerequisites. No behavioral-model outcomes had been collected at the time of that approval.
 
 ## Preserved earlier review history
 
@@ -142,17 +142,15 @@ comparison. Their structural mechanism must follow
 [`models/SPEC.md`](../models/SPEC.md). `models/weighting.py` and `experiments/weighting_feasibility.py`
 reserve this scope; no weighting model is implemented.
 
-A transformer/LLM behavioral false-memory experiment is also exploratory. Its
-authoritative milestone-1 protocol is now
-[`docs/transformer_protocol.md`](transformer_protocol.md): it uses
-`Qwen/Qwen2.5-0.5B-Instruct` on the verified 51-list intersection, with 512-,
-2,048-, and 4,096-token full-list and zero-word documents, 10 filler versions,
-fresh task/probe calls, and 9,180 planned calls. The 2,048-token full-list
-condition is primary; the other lengths are analyzed separately. This experiment
-is distinct from using DistilBERT embeddings as a similarity representation for
-the human analysis. `experiments/transformer_comparison.py` remains an
-unimplemented placeholder and must not replace, tune, or contaminate human
-outcomes or held-out predictions.
+The LLM behavioral false-memory experiment is separate from the human analysis.
+Its final form is the NVIDIA Nemotron 3.5 Lightning v0.1.1 context-length study
+([protocol](asi_nvidia_51_list_seven_lengths_v0.1.1_2026-11-22/README.md),
+[analysis](../results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/README.md)).
+An earlier small-model protocol, [`docs/transformer_protocol.md`](transformer_protocol.md),
+was superseded and is kept only as provenance for the Week 6 foil approval. The
+LLM study is distinct from using DistilBERT embeddings as a similarity
+representation for the human analysis, and it must not replace, tune, or
+contaminate human outcomes or held-out predictions.
 
 An MLP is neither required nor planned for the confirmatory analysis. If a
 future authoritative plan introduces one, it must be labeled exploratory and
@@ -171,7 +169,7 @@ The completed linear descriptive/in-sample single-space outputs are stored in re
 ## Week 6 document-preparation evidence
 
 
-The historical Week 6 input review confirmed a separate Qwen behavioral experiment using
+The historical Week 6 input review confirmed a separate (later superseded) LLM behavioral experiment using
 51 matched DRM lists, 15-word full-list and zero-word control documents, document
 lengths of 512, 2,048 and 4,096 tokens, and 10 filler versions per list × condition
 × length. Each full-list document receives one recall call and three recognition
@@ -192,7 +190,7 @@ is now mandatory in the data-only transformer preparation entry point, with
 token/decode, complete-prompt/capacity and deterministic retry checks. The current
 technical request specifies seeded random alphanumeric filler; a reproducible
 factory now supplies it without a natural-text corpus. An isolated tokenizer-only
-runtime pins Qwen2.5-0.5B-Instruct revision 7ae557604adf67be50417f59c2c2f167def9a775.
+runtime pinned a small instruction-tuned model revision (superseded; no longer in this repository).
 Actual-tokenizer dry runs on 24 invented-list documents pass exact lengths, order,
 contamination, repeatability and complete-prompt capacity, using the checkpoint's
 32,768-token limit rather than its generic 131,072-token tokenizer metadata.

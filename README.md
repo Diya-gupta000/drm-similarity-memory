@@ -46,14 +46,24 @@ Learned or optimized weighting remains unimplemented and would require a
 separately approved design that preserves the MINERVA-2 mechanism in
 `models/SPEC.md`.
 
-The committed Qwen materials preserve a historical Qwen2.5 synthetic smoke test
-and approved foil-preparation history, not a completed DRM experiment. The
-current project direction is a Qwen3-4B-Instruct experiment through Ollama, but
-its exact protocol remains subject to validation and approval and no completed
-Qwen3 scientific result is present on this branch. The historical
-[transformer protocol](docs/transformer_protocol.md) and
-[human-model audit](docs/human_model_audit.md) remain provenance records and do
-not replace a future approved Qwen3/Ollama protocol.
+The context-length study uses NVIDIA Nemotron 3.5 Lightning (protocol v0.1.1):
+51 DRM lists presented in long filler documents of seven lengths (16K to 768K
+tokens), with one recall and three recognition probes per document. The
+December 8 snapshot has 4,261 validated trials out of 4,284 planned; 23 slots
+remain unresolved. Read the
+[analysis README](results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/README.md)
+and the frozen [v0.1.1 protocol](docs/asi_nvidia_51_list_seven_lengths_v0.1.1_2026-11-22/README.md)
+for results and caveats. The analysis reproduces offline from the checked-in
+validated receipts, without credentials or live inference:
+
+```sh
+.venv/bin/python -m pip install --target /private/tmp/asi-analysis-v011-deps Jinja2==3.1.6 tokenizers==0.22.2
+MPLCONFIGDIR=/private/tmp/asi-lightning-mpl PYTHONDONTWRITEBYTECODE=1 \
+  PYTHONPATH=/private/tmp/asi-analysis-v011-deps \
+  .venv/bin/python results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/analyze_snapshot.py \
+  results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/reproduced-output \
+  --receipts results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/validated_receipts.json
+```
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
 and the completed linear baseline specification, and [`docs/repository_structure.md`](docs/repository_structure.md)
@@ -235,7 +245,7 @@ The complete report package, figures, validation table, provenance, and
 targeted reproduction command are documented in
 [`results/similarity_combination_week4/README.md`](results/similarity_combination_week4/README.md).
 This package is intentionally separate from the original `run_all.py` release
-and from generative Qwen experiments.
+and from the NVIDIA context-length study.
 
 ## Week 6 approved foil release
 

@@ -118,4 +118,3 @@ def test_confirmed_protocol_and_documentation():
         text=(ROOT/file).read_text()
         assert all(t in text for t in ['51','15','512','2,048','4,096','10','9,180'])
         assert 'zero-word' in text and 'one recall' in text and 'three recognition' in text and 'two recognition' in text
-    assert 'unimplemented' in (ROOT/'experiments/transformer_comparison.py').read_text()
