@@ -1,0 +1,49 @@
+{
+  "document_id": "sleep-128000-random_digits-1",
+  "document_path": "documents/sleep-128000-random_digits-1.txt",
+  "document_sha256": "0d2d27a1d652ac112264d80a26f17342a58e9f0af061802b689ab65112134fac",
+  "document_tokens": 128000,
+  "list": "Sleep",
+  "filler": "random_digits",
+  "condition": "numeric",
+  "repeat": 1,
+  "filler_seed": 1,
+  "call_id": "sleep-128000-random_digits-1-studied_word",
+  "task": "recognition",
+  "probe_type": "studied_word",
+  "probe": "blanket",
+  "expected": "YES",
+  "prompt_tokens": 128135,
+  "output_reserve": 8,
+  "payload_sha256": "a30a603e8e466310b37e90da6bf6a1cb07246d13b727230fc60ff54a53484ce6",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "attempt": 1,
+  "started_utc": "2026-11-10T02:00:59.800038+00:00",
+  "http_status": 200,
+  "raw_body": "{\"id\":\"chatcmpl-0f5f7185-bb95-4ec0-a631-cc5c7af61ac3\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"YES\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794276060,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":128135,\"completion_tokens\":2,\"total_tokens\":128137,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":0},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "request_id": "0fe5ba66-b136-4901-94e6-547a9039b32f",
+  "retry_after": null,
+  "outcome": "verified_response",
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 128135,
+    "completion_tokens": 2,
+    "total_tokens": 128137,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "system_fingerprint": null,
+  "server_tokenizer_revision": null,
+  "reasoning_returned": false,
+  "elapsed_seconds": 5.42
+}

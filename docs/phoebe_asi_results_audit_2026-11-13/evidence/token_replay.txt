@@ -1,0 +1,7 @@
+lightning: PASS 75 material replays, 225 rendered payload recounts
+nano: PASS 75 material replays, 225 rendered payload recounts
+128000: PASS 27 byte replays, 108 payloads (60 distinct)
+256000: PASS 27 byte replays, 108 payloads (60 distinct)
+384000: PASS 27 byte replays, 108 payloads (60 distinct)
+512000: PASS 27 byte replays, 108 payloads (60 distinct)
+768000: PASS 27 byte replays, 108 payloads (60 distinct)

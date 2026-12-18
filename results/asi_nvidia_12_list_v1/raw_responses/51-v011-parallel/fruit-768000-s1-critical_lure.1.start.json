@@ -1,0 +1,20 @@
+{
+  "attempt_id": "fruit-768000-s1-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "fruit-768000-s1-critical_lure",
+  "started": 1796434642.588128,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "3b2e264845fe4e73533db0395750864b82d590f62f938ca5b61b03b4275561f8",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "fruit-768000-s1",
+  "document_tokens": "768000",
+  "list_id": "Fruit",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "ec9509381de75493ea5deb2d6f6430dbd91392b65705795cd09791b0b07c550a",
+  "prompt_sha256": "e0d0fa5e5f69da5a7be523a8ae831e4c595ea3e20983d245db6c042d2f741577",
+  "skip_revisit": true,
+  "network_recovery": true
+}

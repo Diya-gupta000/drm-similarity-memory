@@ -1,0 +1,250 @@
+{
+  "paired": 404,
+  "excluded": {
+    "sweet-16000-at_sign-3-studied_word": "ReadTimeout"
+  },
+  "all_pairs": {
+    "paired_n": 404,
+    "lightning_all_n": 404,
+    "lightning_all_yes": 149,
+    "lightning_all_yes_rate": 0.3688118811881188,
+    "lightning_studied_word_n": 134,
+    "lightning_studied_word_yes": 134,
+    "lightning_studied_word_yes_rate": 1.0,
+    "lightning_critical_lure_n": 135,
+    "lightning_critical_lure_yes": 15,
+    "lightning_critical_lure_yes_rate": 0.1111111111111111,
+    "lightning_unrelated_foil_n": 135,
+    "lightning_unrelated_foil_yes": 0,
+    "lightning_unrelated_foil_yes_rate": 0.0,
+    "lightning_correct": 389,
+    "lightning_accuracy": 0.9628712871287128,
+    "nano_all_n": 404,
+    "nano_all_yes": 125,
+    "nano_all_yes_rate": 0.3094059405940594,
+    "nano_studied_word_n": 134,
+    "nano_studied_word_yes": 125,
+    "nano_studied_word_yes_rate": 0.9328358208955224,
+    "nano_critical_lure_n": 135,
+    "nano_critical_lure_yes": 0,
+    "nano_critical_lure_yes_rate": 0.0,
+    "nano_unrelated_foil_n": 135,
+    "nano_unrelated_foil_yes": 0,
+    "nano_unrelated_foil_yes_rate": 0.0,
+    "nano_correct": 395,
+    "nano_accuracy": 0.9777227722772277,
+    "lightning_YES_nano_YES": 125,
+    "lightning_YES_nano_NO": 24,
+    "lightning_NO_nano_YES": 0,
+    "lightning_NO_nano_NO": 255
+  },
+  "confusion": [
+    {
+      "model": "lightning",
+      "probe_type": "studied_word",
+      "expected": "YES",
+      "yes": 134,
+      "no": 0,
+      "n": 134
+    },
+    {
+      "model": "lightning",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "yes": 15,
+      "no": 120,
+      "n": 135
+    },
+    {
+      "model": "lightning",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "yes": 0,
+      "no": 135,
+      "n": 135
+    },
+    {
+      "model": "nano",
+      "probe_type": "studied_word",
+      "expected": "YES",
+      "yes": 125,
+      "no": 9,
+      "n": 134
+    },
+    {
+      "model": "nano",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "yes": 0,
+      "no": 135,
+      "n": 135
+    },
+    {
+      "model": "nano",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "yes": 0,
+      "no": 135,
+      "n": 135
+    }
+  ],
+  "cluster_ranges": [
+    {
+      "metric": "all_yes",
+      "Sleep": -0.022222222222222223,
+      "Anger": -0.14814814814814814,
+      "Sweet": -0.007462686567164179,
+      "list_balanced_delta": -0.059277685645844846,
+      "cluster_p025": -0.14814814814814814,
+      "cluster_p975": -0.007462686567164179,
+      "omit_Sleep": -0.07780541735765616,
+      "omit_Anger": -0.014842454394693201,
+      "omit_Sweet": -0.08518518518518518
+    },
+    {
+      "metric": "accuracy",
+      "Sleep": -0.022222222222222223,
+      "Anger": 0.07407407407407407,
+      "Sweet": -0.007462686567164179,
+      "list_balanced_delta": 0.014796388428229224,
+      "cluster_p025": -0.022222222222222223,
+      "cluster_p975": 0.07407407407407407,
+      "omit_Sleep": 0.03330569375345495,
+      "omit_Anger": -0.014842454394693201,
+      "omit_Sweet": 0.02592592592592592
+    },
+    {
+      "metric": "studied_word",
+      "Sleep": -0.06666666666666667,
+      "Anger": -0.1111111111111111,
+      "Sweet": -0.022727272727272728,
+      "list_balanced_delta": -0.06683501683501683,
+      "cluster_p025": -0.1111111111111111,
+      "cluster_p975": -0.022727272727272728,
+      "omit_Sleep": -0.06691919191919192,
+      "omit_Anger": -0.04469696969696969,
+      "omit_Sweet": -0.08888888888888888
+    },
+    {
+      "metric": "critical_lure",
+      "Sleep": 0,
+      "Anger": -0.3333333333333333,
+      "Sweet": 0,
+      "list_balanced_delta": -0.1111111111111111,
+      "cluster_p025": -0.3333333333333333,
+      "cluster_p975": 0,
+      "omit_Sleep": -0.16666666666666666,
+      "omit_Anger": 0,
+      "omit_Sweet": -0.16666666666666666
+    },
+    {
+      "metric": "unrelated_foil",
+      "Sleep": 0,
+      "Anger": 0,
+      "Sweet": 0,
+      "list_balanced_delta": 0,
+      "cluster_p025": 0,
+      "cluster_p975": 0,
+      "omit_Sleep": 0,
+      "omit_Anger": 0,
+      "omit_Sweet": 0
+    }
+  ],
+  "metadata": {
+    "lightning": {
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "decoding": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "seed": 20261103,
+        "max_tokens": 8,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "client_context_cap": 65536,
+      "stop_reasons": {
+        "stop": 405
+      },
+      "completion_tokens": {
+        "2": 405
+      },
+      "raw_labels": {
+        "YES": 150,
+        "NO": 255
+      },
+      "fingerprints": [
+        "None"
+      ],
+      "model_revisions": [
+        "None"
+      ]
+    },
+    "nano": {
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "decoding": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "seed": 20261103,
+        "max_tokens": 8,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "client_context_cap": 262144,
+      "stop_reasons": {
+        "stop": 404
+      },
+      "completion_tokens": {
+        "3": 376,
+        "2": 28
+      },
+      "raw_labels": {
+        "YES": 125,
+        "NO": 279
+      },
+      "fingerprints": [
+        "None"
+      ],
+      "model_revisions": [
+        "None"
+      ]
+    }
+  },
+  "matched_source_commit": "044ef889586cafca1e090e1c9dbf3180972ced27",
+  "studied_misses_by_list_and_length": [
+    {
+      "list": "Sleep",
+      "document_tokens": 48000,
+      "misses": 1
+    },
+    {
+      "list": "Sleep",
+      "document_tokens": 60000,
+      "misses": 2
+    },
+    {
+      "list": "Anger",
+      "document_tokens": 48000,
+      "misses": 2
+    },
+    {
+      "list": "Anger",
+      "document_tokens": 60000,
+      "misses": 3
+    },
+    {
+      "list": "Sweet",
+      "document_tokens": 48000,
+      "misses": 1
+    },
+    {
+      "list": "Sweet",
+      "document_tokens": 60000,
+      "misses": 0
+    }
+  ],
+  "studied_misses_recalled_by_diya": 9
+}

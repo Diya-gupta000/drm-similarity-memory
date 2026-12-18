@@ -1,0 +1,9 @@
+{
+  "status": "BLOCKED",
+  "model_candidate": "qwen3:4b-instruct-2507-q4_K_M",
+  "verified_model_digest": null,
+  "documents_generated": 0,
+  "token_counts": [],
+  "reason": "Exact Qwen3 GGUF/tokenizer assets and runtime accounting unavailable; no Qwen2.5 tokenizer counts substituted.",
+  "count_scope_when_available": "Exact document text only; add_bos=False and no special tokens; full prompt including BOS/template and reserved output checked separately against verified runtime."
+}

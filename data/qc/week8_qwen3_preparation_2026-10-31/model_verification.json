@@ -1,0 +1,24 @@
+{
+  "requested_tag": "qwen3:4b-instruct-2507-q4_K_M",
+  "requested_model_source": "user message",
+  "verified_exact_tag": false,
+  "pinned_ollama_digest": null,
+  "verified_quantization": null,
+  "effective_context_limit": null,
+  "configured_num_ctx": null,
+  "tokenizer_identity": null,
+  "actual_decoding_parameters": null,
+  "output_token_limits": null,
+  "prompt_template_version": null,
+  "status": "BLOCKED",
+  "missing_evidence": [
+    "model-selection and independent rerun records",
+    "Ollama manifest/digest/show/Modelfile/template/parameters/version",
+    "GGUF model layer and exact tokenizer/token-accounting evidence",
+    "hardware/runtime settings and effective context",
+    "recognition test scripts plus raw outputs and ground truth",
+    "long-context recall gate definition and raw validation",
+    "drm-8192.jsonl and generation metadata"
+  ],
+  "do_not_substitute": "Available Qwen2.5 smoke configuration is a different model/runtime."
+}

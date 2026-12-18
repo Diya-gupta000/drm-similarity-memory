@@ -1,0 +1,87 @@
+{
+  "replay": {
+    "planned": 60,
+    "http_200": 60,
+    "output_limit": 27,
+    "technically_valid": 33,
+    "present_correct": 11,
+    "absent_correct": 5,
+    "absent_false_alarms": 7,
+    "present_wrong_codes": 10,
+    "all_planned_exact_success": 16
+  },
+  "probe_checks": [
+    {
+      "trial_id": "tech-128000-p50-s901",
+      "server_input_tokens": 128101,
+      "visible_output": "T2H0G2",
+      "server_completion_tokens": 7
+    },
+    {
+      "trial_id": "tech-512000-p50-s901",
+      "server_input_tokens": 512101,
+      "visible_output": "T2H0G2",
+      "server_completion_tokens": 7
+    }
+  ],
+  "recovered_attempts": [
+    {
+      "trial_id": "rc-512000-p50-s1-absent",
+      "attempt": 1,
+      "transport_error": "timeout"
+    }
+  ],
+  "capped_forms": {
+    "label and partial visible code": 23,
+    "digits immediately after visible record": 4
+  },
+  "capped_text_counts": {
+    "M5T3O7 K8": 12,
+    "M6H2P1 E6": 6,
+    "93967368": 1,
+    "Y9O6S9 P2": 5,
+    "21309766": 3
+  },
+  "wrong_text_counts": {
+    "Y9O6S9": 5,
+    "E6F6P4": 3,
+    "N2U1H7": 3,
+    "M6H2P1": 2,
+    "M5T3O7": 3,
+    "A0Z6D6": 1
+  },
+  "usage_comparison": [
+    {
+      "stop": "length",
+      "server": 8,
+      "local": 8,
+      "reasoning": 0,
+      "count": 27
+    },
+    {
+      "stop": "stop",
+      "server": 4,
+      "local": 3,
+      "reasoning": 0,
+      "count": 5
+    },
+    {
+      "stop": "stop",
+      "server": 7,
+      "local": 6,
+      "reasoning": 0,
+      "count": 28
+    }
+  ],
+  "local_target_tokens": {
+    "E6F6P4": 6,
+    "P2J2I9": 6,
+    "K8O7G7": 6,
+    "NOT FOUND": 3
+  },
+  "local_label_and_code_tokens": {
+    "M6H2P1 E6F6P4": 12,
+    "Y9O6S9 P2J2I9": 12,
+    "M5T3O7 K8O7G7": 12
+  }
+}

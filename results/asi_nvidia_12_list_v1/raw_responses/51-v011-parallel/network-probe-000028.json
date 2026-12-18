@@ -1,0 +1,15 @@
+{
+  "sequence": 28,
+  "tested_unix": 1796578473.183323,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "trouble-256000-s2-studied_word.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.013029,
+    "tcp_seconds": 0.030333,
+    "tls_seconds": 0.092786
+  }
+}

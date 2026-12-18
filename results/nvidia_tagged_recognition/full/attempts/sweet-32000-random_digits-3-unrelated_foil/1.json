@@ -1,0 +1,61 @@
+{
+  "call_id": "sweet-32000-random_digits-3-unrelated_foil",
+  "list": "Sweet",
+  "document_tokens": 32000,
+  "filler": "random_digits",
+  "seed_slot": 3,
+  "repeat": null,
+  "probe_type": "unrelated_foil",
+  "planned_smoke": false,
+  "status": "verified_unattempted",
+  "probe": "naval",
+  "expected": "NO",
+  "filler_seed": 3,
+  "material": "output/nvidia_length_sweep_2026-11-08/materials/32000-sweet-numeric-3.json",
+  "document_sha256": "634d6b135e768cb919f49c229345b080d4f587fad7be79a684c695e883d548a9",
+  "prompt_tokens": 32135,
+  "payload_sha256": "fd65050ff4c7592124187e86c3795e1b670cc94a1b5411a8ed09044f4f846835",
+  "attempt": 1,
+  "started_utc": "2026-11-08T17:53:40.400909+00:00",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "completed_utc": "2026-11-08T17:53:41.079567+00:00",
+  "http_status": 200,
+  "raw_body": "{\"id\":\"chatcmpl-01de9fa7-f71d-43aa-97dc-1c3a7c583c26\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"NO\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794160420,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":32135,\"completion_tokens\":2,\"total_tokens\":32137,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":31440},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "response_headers": {
+    "Date": "Sun, 08 Nov 2026 17:53:41 GMT",
+    "Content-Type": "application/json",
+    "X-Request-Id": "3d4afa90-b5dc-4253-bb9c-db21cd7f7cd6"
+  },
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 32135,
+    "completion_tokens": 2,
+    "total_tokens": 32137,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 31440
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "raw_response": "NO",
+  "token_count_matches": true,
+  "score": {
+    "raw_output": "NO",
+    "valid": true,
+    "label": "NO",
+    "failure": false,
+    "output_exhausted": false,
+    "reason": null
+  },
+  "outcome": "valid",
+  "error_reason": null,
+  "correct": true,
+  "retryable": false
+}

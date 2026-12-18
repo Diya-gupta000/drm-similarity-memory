@@ -1,0 +1,20 @@
+{
+  "attempt_id": "sleep-256000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "sleep-256000-s3-studied_word",
+  "started": 1796442923.264628,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "012adb09632b70b2183c843b031c277748c585d63f96e43eb1513e857e4d3069",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "sleep-256000-s3",
+  "document_tokens": "256000",
+  "list_id": "Sleep",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "f3bc80c494b6a9b37161347c0266e2f53f830c97f8df13b0e6dc2a45d6d37eda",
+  "prompt_sha256": "a082956c9b13aac7a0086baf4416e0bfa2c05a6d240737c1987f9e2015495c34",
+  "skip_revisit": true,
+  "network_recovery": true
+}

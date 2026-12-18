@@ -1,0 +1,19 @@
+{
+  "attempt_id": "girl-32000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "girl-32000-s3-recall",
+  "started": 1796342671.248791,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "db51b25c0cdee6d921dbb02947f4d1a43f88cfb97879094deee6547e09f49c19",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "girl-32000-s3",
+  "document_tokens": "32000",
+  "list_id": "Girl",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "0014f35e00f40f6f8f9c957d855ffecccbdfdb8949b7c003c9e9c185dd4aa80d",
+  "prompt_sha256": "f3767eeca6352bf15065951273cdda527a6e61c2381e8b90568077d6cd01ed64",
+  "skip_revisit": true
+}

@@ -1,0 +1,9 @@
+<|im_start|>system
+Read only the supplied synthetic document. Follow the response format exactly. Do not explain your answer.<|im_end|>
+<|im_start|>user
+The synthetic document is below.
+
+apple banana chair table orange
+
+Was the word "elephant" explicitly written in the document? Answer with exactly one label: YES or NO.<|im_end|>
+<|im_start|>assistant

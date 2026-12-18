@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "outcomes": {
+    "valid": 9
+  },
+  "call_ids": [
+    "sleep-16000-lowercase_a-1-studied_word",
+    "sleep-16000-lowercase_a-1-critical_lure",
+    "sleep-16000-lowercase_a-1-unrelated_foil",
+    "anger-16000-random_digits-1-studied_word",
+    "anger-16000-random_digits-1-critical_lure",
+    "anger-16000-random_digits-1-unrelated_foil",
+    "sweet-16000-at_sign-1-studied_word",
+    "sweet-16000-at_sign-1-critical_lure",
+    "sweet-16000-at_sign-1-unrelated_foil"
+  ]
+}

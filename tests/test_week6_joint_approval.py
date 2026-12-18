@@ -32,9 +32,23 @@ class JointApprovalTests(unittest.TestCase):
         self.assertFalse(self.receipt['final_export_ready'])
         self.assertEqual(self.receipt['freeze_status'],'NOT FROZEN')
         self.assertFalse((D/'approved_foil_manifest.json').exists())
+    def assert_screening_matches(self, actual, expected):
+        self.assertEqual(actual.keys(), expected.keys())
+        for key, value in expected.items():
+            if key in {"max_cosine", "mean_cosine"}:
+                # Equivalent dot products differ in their last bits across BLAS builds.
+                self.assertAlmostEqual(actual[key], value, delta=1e-14)
+            else:
+                self.assertEqual(actual[key], value)
+
     def test_all_51_revalidate_identically(self):
         actual=gate.validate(self.records,self.context)
-        self.assertEqual(actual,json.loads((D/'validation.json').read_text()))
+        expected=json.loads((D/'validation.json').read_text())
+        self.assertEqual({k:v for k,v in actual.items() if k != "scores"},
+                         {k:v for k,v in expected.items() if k != "scores"})
+        self.assertEqual(actual["scores"].keys(), expected["scores"].keys())
+        for name, score in actual["scores"].items():
+            self.assert_screening_matches(score, expected["scores"][name])
         self.assertEqual(actual['assigned_foils'],51)
         self.assertEqual(len(actual['scores']),51)
         self.assertEqual(len(actual['issues']),3)
@@ -42,7 +56,7 @@ class JointApprovalTests(unittest.TestCase):
         self.assertEqual(len(set(foils)),51)
         self.assertEqual(self.receipt['approval_records_sha256'],gate.sha(D/'approval_records.json'))
         for row in self.receipt['assignments']:
-            self.assertEqual(row['screening'],actual['scores'][row['list']])
+            self.assert_screening_matches(actual['scores'][row['list']], row['screening'])
     def test_original_blank_records_preserved(self):
         self.assertEqual(gate.sha(D/'approval_records_before.json'),gate.sha(gate.DEFAULT_RECORDS))
         old=json.loads(gate.DEFAULT_RECORDS.read_text())

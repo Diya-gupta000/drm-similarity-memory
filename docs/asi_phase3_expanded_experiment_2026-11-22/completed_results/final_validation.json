@@ -1,0 +1,30 @@
+{
+  "attempts": 288,
+  "retries": 0,
+  "status_counts": {
+    "valid": 288
+  },
+  "reported_tokens": {
+    "prompt_tokens": 92198700,
+    "completion_tokens": 2291
+  },
+  "journal_sha256": "b94783c14eafb75381f5f9eb23a7751233552650b0c6d509b8ef966fc98f272b",
+  "source_journal_sha256": {
+    "v1-initial-four-authorized": "c4a0eaf4c8b07c28f07cdab6434c39eebf3717d065390e12cd5834f80e3b0895",
+    "v1-authorized-suffix": "29d386c6ee12c5535221b5db3c4f8af46ed01d2222aa961aa899ba7e89865ef3"
+  },
+  "replay": {
+    "archive_receipts": 288,
+    "planned_slots": 288,
+    "valid": 288,
+    "synthetic": false,
+    "collection_status": "archive_replay",
+    "primary_evaluable_lists": 12,
+    "primary_pearson": 0.442138874641835,
+    "primary_ci95": [
+      -0.2983983530517848,
+      0.9065716516361351
+    ],
+    "finite_bootstrap_draws": 9990
+  }
+}

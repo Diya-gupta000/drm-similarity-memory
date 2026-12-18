@@ -1,0 +1,17 @@
+test_both_designs_preserve_calls_and_independence (__main__.Contracts) ... ok
+test_filler_malformed_duplicate_and_truncated_never_scored (__main__.Contracts) ... ok
+test_frozen_stimulus_coverage (__main__.Contracts) ... ok
+test_lure_and_other_intrusions_whole_item_only (__main__.Contracts) ... ok
+test_missing_digest_fails_before_tokenizer_import (__main__.Contracts) ... ok
+test_multiword_normalization_is_explicit (__main__.Contracts) ... ok
+test_predetermined_sample_covers_all_cells (__main__.Contracts) ... ok
+test_recall_empty_valid_and_partial_recovery (__main__.Contracts) ... ok
+test_recognition_valid_unknown_and_invalid_denominator (__main__.Contracts) ... ok
+test_rendering_is_independent_and_ground_truth_not_in_prompt (__main__.Contracts) ... ok
+test_seed_and_target_rotation (__main__.Contracts) ... ok
+test_wrong_receipt_fails_before_tokenizer_import (__main__.Contracts) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.210s
+
+OK

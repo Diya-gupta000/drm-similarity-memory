@@ -4,6 +4,16 @@
 
 The approved 51-foil release is frozen at `data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json`. Both schedule attestations are complete; 99 release tests passed. The signed plan/protocol source versions are archived as checksum-matching evidence in `data/qc/week6_2026-10-19/github_submission_2026-10-21/approved_source_snapshots/`. See the submission README for the relation between this main-branch plan and those signed sources. The approved numerical/POS rules and 9,180-call protocol are unchanged; final experimental settings and actual-input dry runs remain pending.
 
+## Earlier reconciliation status — 2026-10-21 (superseded by the final release above)
+
+*Superseded: both schedule attestations were later completed and the release was frozen, as recorded in the Week 6 final release section above; the text below is retained as history.*
+
+The user has now supplied [the revised October 2026 ASI schedule](schedules/Diya%20%2B%20Phoebe%20ASI%20Schedule%20%E2%80%94%20revised.pdf). Its core document design and 9,180-call workload agree with this plan/protocol. See `data/qc/week6_2026-10-19/schedule_received_2026-10-21/discrepancy_report.md` for page references and remaining ambiguities. Separate Phoebe and Diya schedule-verification attestations remain unsigned; final release is not yet verified or frozen.
+
+The current scientific decision record approves all 51 foils, including Long–okay, Man–cent, Slow–bare, Window–salary, King–fuel and Music–trust, with the uniform ±1.00 Zipf limit, strict intended-POS matching and documented lexical clarification. Approved intended targets are 39 nouns, 11 adjectives and one verb, including Wish as verb. The authoritative original scientific receipt remains `data/qc/week6_2026-10-19/joint_approval_2026-10-21/scientifically_approved_51_NOT_FROZEN.json`; the current schedule-attached record is `data/qc/week6_2026-10-19/schedule_received_2026-10-21/approval_records.json`. Historical “missing schedule,” unapproved-policy, earlier assignment and POS-status passages below are superseded by this addendum, not new scientific decisions. Final implementation settings and actual-list dry runs remain separate Week 7 prerequisites. No Qwen outcomes have been collected.
+
+## Preserved earlier review history
+
 ## Primary question
 
 Which representation of similarity best predicts published human false-recall

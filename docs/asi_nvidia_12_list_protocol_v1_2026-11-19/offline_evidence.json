@@ -1,0 +1,52 @@
+{
+  "artifact_sha256": {
+    "document_manifest.csv": "3b2dd3d8f4e14a68ad045a7d1443a066a29321451517526a7be7bd37e8f7744f",
+    "frozen_12_list_manifest.csv": "3949c12468592c37ebaf5692c56d249b783077cacf3684e83c7170d146ed78da",
+    "frozen_configuration.json": "8bf94aae37e15664f8b09a933258dbe17bc91e33fc96f0f43e9151d847b649c0",
+    "trial_manifest.csv": "2fffeaa0f43f40a06b94835f00adbb5838af29b51e8fba702330e0c82719dd96"
+  },
+  "calls": 288,
+  "correct_answer_token_range_with_eos": {
+    "recall": [
+      30,
+      36
+    ],
+    "recognition": [
+      2,
+      2
+    ]
+  },
+  "documents": 72,
+  "generic_instruction_word_overlap": [],
+  "max_context_with_output": 512391,
+  "output_token_budget_total": 20160,
+  "prompt_token_range": {
+    "128000-recall": [
+      128135,
+      128135
+    ],
+    "128000-recognition": [
+      128134,
+      128136
+    ],
+    "512000-recall": [
+      512135,
+      512135
+    ],
+    "512000-recognition": [
+      512134,
+      512136
+    ]
+  },
+  "prompt_tokens_total": 92198700,
+  "simulated_scorer_checks": 20,
+  "source_sha256": {
+    "data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json": "38814fc51ffb2377cf18a63fec9d77f4ae8714dca2b4f8314aea088dcb0a94e1",
+    "data/verified/appendix_a.csv": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+    "data/verified/appendix_b.csv": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36",
+    "docs/asi_12_drm_list_extension_2026-11-19/extension_manifest.csv": "ec1b7008c648857a7a23e32ddc8d1bfdad3228229c4389d3cacb0d8cb77e6868",
+    "results/nvidia_extended_context_2026_11/512000/configuration.json": "3ff8d33b50505f5d6135c41bb361b7a3d2b8113bfdf79b38b4681b617dcb8ea4",
+    "results/nvidia_extended_context_2026_11/stress.py": "b0debd85e2600c564ab7814a2644b35d0b1a12cac1737b05a4f0ae78858bab04"
+  },
+  "version": "asi-nvidia-drm-v1.0.0"
+}

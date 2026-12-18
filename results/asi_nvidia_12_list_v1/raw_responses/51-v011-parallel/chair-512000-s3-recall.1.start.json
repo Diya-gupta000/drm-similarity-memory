@@ -1,0 +1,21 @@
+{
+  "attempt_id": "chair-512000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "chair-512000-s3-recall",
+  "started": 1796647441.568085,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "a650d960233035ef2ca06c461b0c54138925f8465349306d1f7a0abe796cd0e9",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "chair-512000-s3",
+  "document_tokens": "512000",
+  "list_id": "Chair",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "480e8261140053517b3889592d9dba2ae76393b80d880a6b3ae8a3a0f0b4c6e5",
+  "prompt_sha256": "e5b57c959c8a05327179dbc5da47d272afece6827c7fc9ee90de7c472a36640e",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

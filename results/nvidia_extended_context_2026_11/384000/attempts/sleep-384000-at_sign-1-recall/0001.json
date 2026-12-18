@@ -1,0 +1,49 @@
+{
+  "document_id": "sleep-384000-at_sign-1",
+  "document_path": "documents/sleep-384000-at_sign-1.txt",
+  "document_sha256": "9cd79bf80b0530c4724ce293f105eb5f5ccd3360e2d91da7dcc60dded105e8b7",
+  "document_tokens": 384000,
+  "list": "Sleep",
+  "filler": "at_sign",
+  "condition": "at",
+  "repeat": 1,
+  "filler_seed": null,
+  "call_id": "sleep-384000-at_sign-1-recall",
+  "task": "recall",
+  "probe_type": null,
+  "probe": null,
+  "expected": null,
+  "prompt_tokens": 384138,
+  "output_reserve": 256,
+  "payload_sha256": "60897c59a7d5126f4e8a6aecd9da47df70d219b5faa2d91efda5d112bb198ced",
+  "attempt": 1,
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "started_utc": "2026-11-10T03:24:48.458534+00:00",
+  "http_status": 200,
+  "raw_body": "{\"id\":\"chatcmpl-ecde8993-73fc-43fc-b94c-ccb103ef1cb1\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"bed, rest, awake, dream, snooze, blanket, peace, yawn, tired, doze, slumber, awake, blanket, rest, dream\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794281089,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":384138,\"completion_tokens\":36,\"total_tokens\":384174,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":0},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "request_id": "06b83418-70ae-4c3e-9db8-f8a9489a7c82",
+  "retry_after": null,
+  "rate_headers": {},
+  "outcome": "verified_response",
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 384138,
+    "completion_tokens": 36,
+    "total_tokens": 384174,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "system_fingerprint": null,
+  "server_tokenizer_revision": null,
+  "elapsed_seconds": 23.389
+}

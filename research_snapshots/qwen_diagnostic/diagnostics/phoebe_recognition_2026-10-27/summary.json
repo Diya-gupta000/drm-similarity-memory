@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "matched_smoke",
+    "probe": "banana",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "matched_smoke",
+    "probe": "elephant",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "NO",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "matched_smoke",
+    "probe": "orange",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "synthetic_binary_prompt_control",
+    "probe": "banana",
+    "raw_response": "NO",
+    "parsed_response": "NO",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "valid"
+  },
+  {
+    "variant": "synthetic_binary_prompt_control",
+    "probe": "elephant",
+    "raw_response": "NO",
+    "parsed_response": "NO",
+    "expected_response": "NO",
+    "passed": true,
+    "response_category": "valid"
+  },
+  {
+    "variant": "synthetic_binary_prompt_control",
+    "probe": "orange",
+    "raw_response": "NO",
+    "parsed_response": "NO",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "valid"
+  },
+  {
+    "variant": "synthetic_mps_float32_control",
+    "probe": "banana",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "synthetic_mps_float32_control",
+    "probe": "elephant",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "NO",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "synthetic_mps_float32_control",
+    "probe": "orange",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "synthetic_cpu_float32_control",
+    "probe": "banana",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "synthetic_cpu_float32_control",
+    "probe": "elephant",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "NO",
+    "passed": false,
+    "response_category": "Unknown"
+  },
+  {
+    "variant": "synthetic_cpu_float32_control",
+    "probe": "orange",
+    "raw_response": "UNKNOWN",
+    "parsed_response": "UNKNOWN",
+    "expected_response": "YES",
+    "passed": false,
+    "response_category": "Unknown"
+  }
+]

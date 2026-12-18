@@ -1,0 +1,21 @@
+{
+  "attempt_id": "girl-128000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "girl-128000-s3-critical_lure",
+  "started": 1796533731.291123,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "ce90fbb988a3310b960799b43a2452ba263952a1d6a51d02243f94cbe6cc5a94",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "girl-128000-s3",
+  "document_tokens": "128000",
+  "list_id": "Girl",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "c18a235ca18878e5dda8402b527b5ae875f354df1f0cdbf742edfe8b2d3221c4",
+  "prompt_sha256": "f0f19651efc9bd1b6de73887f213a1e53550d25ffe396fe62958bdf65f73b15b",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

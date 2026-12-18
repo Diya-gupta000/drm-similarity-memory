@@ -1,0 +1,5 @@
+document_tokens,list,task,call_id,attempt,reason,source,recovered
+16000,Sleep,recall,16000-sleep-numeric-2,1,HTTP 429,output/nvidia_length_sweep_2026-11-08/events.jsonl,True
+16000,Sweet,recall,16000-sweet-foils-3,1,HTTP 429,output/nvidia_length_sweep_2026-11-08/events.jsonl,True
+32000,Anger,recall,32000-anger-at-1,1,HTTP 429,output/nvidia_length_sweep_2026-11-08/events.jsonl,True
+384000,Sleep,recall,sleep-384000-random_digits-2-recall,1,ReadTimeout,results/nvidia_extended_context_2026_11/384000/attempts/sleep-384000-random_digits-2-recall/0001.json,True

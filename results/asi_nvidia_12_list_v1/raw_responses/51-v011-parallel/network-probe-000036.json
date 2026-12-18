@@ -1,0 +1,15 @@
+{
+  "sequence": 36,
+  "tested_unix": 1796671455.917803,
+  "reachable": false,
+  "http_status": null,
+  "attempts": [
+    "trouble-256000-s2-critical_lure.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 6,
+    "dns_seconds": 0.0,
+    "tcp_seconds": 0.0,
+    "tls_seconds": 0.0
+  }
+}

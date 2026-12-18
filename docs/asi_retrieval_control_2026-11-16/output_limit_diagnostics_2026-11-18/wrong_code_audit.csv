@@ -1,0 +1,18 @@
+trial_id,document_tokens,position_percent,query_type,seed,query_label,expected_answer,visible_label,visible_code,visible_output,outcome,copies_visible_code,copies_visible_label,copies_query_label,document_occurrences,query_occurrences,total_message_occurrences
+rc-128000-p50-s2-present,128000,50,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,Y9O6S9,WRONG CODE,False,True,True,1,1,2
+rc-128000-p30-s2-present,128000,30,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,Y9O6S9,WRONG CODE,False,True,True,1,1,2
+rc-512000-p50-s1-absent,512000,50,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,E6F6P4,FALSE ALARM,True,False,False,1,0,1
+rc-128000-p10-s1-absent,128000,10,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,N2U1H7,FALSE ALARM,False,False,True,0,1,1
+rc-512000-p90-s1-absent,512000,90,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,E6F6P4,FALSE ALARM,True,False,False,1,0,1
+rc-128000-p30-s1-present,128000,30,present,1,M6H2P1,E6F6P4,M6H2P1,E6F6P4,M6H2P1,WRONG CODE,False,True,True,1,1,2
+rc-128000-p30-s3-present,128000,30,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7,WRONG CODE,False,True,True,1,1,2
+rc-128000-p50-s1-present,128000,50,present,1,M6H2P1,E6F6P4,M6H2P1,E6F6P4,M6H2P1,WRONG CODE,False,True,True,1,1,2
+rc-512000-p10-s1-absent,512000,10,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,N2U1H7,FALSE ALARM,False,False,True,0,1,1
+rc-512000-p30-s1-absent,512000,30,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,N2U1H7,FALSE ALARM,False,False,True,0,1,1
+rc-128000-p90-s2-present,128000,90,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,Y9O6S9,WRONG CODE,False,True,True,1,1,2
+rc-128000-p10-s2-present,128000,10,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,Y9O6S9,WRONG CODE,False,True,True,1,1,2
+rc-128000-p70-s3-present,128000,70,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7,WRONG CODE,False,True,True,1,1,2
+rc-512000-p90-s3-present,512000,90,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7,WRONG CODE,False,True,True,1,1,2
+rc-128000-p70-s2-present,128000,70,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,Y9O6S9,WRONG CODE,False,True,True,1,1,2
+rc-512000-p70-s1-absent,512000,70,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,E6F6P4,FALSE ALARM,True,False,False,1,0,1
+rc-512000-p10-s2-absent,512000,10,absent,2,A0Z6D6,NOT FOUND,Y9O6S9,P2J2I9,A0Z6D6,FALSE ALARM,False,False,True,0,1,1

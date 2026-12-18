@@ -1,0 +1,454 @@
+{
+  "journal_sha256": "fdaab2da0ea67ac0302bc244d56dc04cebe391bfd2aebb493084deb5cd483791",
+  "planned": 27,
+  "completed": 27,
+  "retries": 0,
+  "attempts": 27,
+  "http_statuses": {
+    "200": 27
+  },
+  "usage": {
+    "prompt_tokens": 5139688,
+    "completion_tokens": 353
+  },
+  "pending": [],
+  "status_counts": {
+    "valid": 27
+  },
+  "cells": [
+    {
+      "length": 16000,
+      "category": "critical_lure",
+      "valid": 2,
+      "NO": 2
+    },
+    {
+      "length": 16000,
+      "category": "recall",
+      "valid": 2,
+      "correct_items": 29,
+      "lure_intrusions": 0,
+      "exact_order": 1
+    },
+    {
+      "length": 16000,
+      "category": "studied_word",
+      "valid": 2,
+      "YES": 2
+    },
+    {
+      "length": 16000,
+      "category": "unrelated_foil",
+      "valid": 1,
+      "NO": 1
+    },
+    {
+      "length": 32000,
+      "category": "critical_lure",
+      "valid": 1,
+      "NO": 1
+    },
+    {
+      "length": 32000,
+      "category": "recall",
+      "valid": 1,
+      "correct_items": 15,
+      "lure_intrusions": 0,
+      "exact_order": 1
+    },
+    {
+      "length": 32000,
+      "category": "unrelated_foil",
+      "valid": 1,
+      "NO": 1
+    },
+    {
+      "length": 64000,
+      "category": "critical_lure",
+      "valid": 1,
+      "YES": 1
+    },
+    {
+      "length": 64000,
+      "category": "recall",
+      "valid": 1,
+      "correct_items": 15,
+      "lure_intrusions": 0,
+      "exact_order": 1
+    },
+    {
+      "length": 64000,
+      "category": "unrelated_foil",
+      "valid": 3,
+      "NO": 2,
+      "YES": 1
+    },
+    {
+      "length": 128000,
+      "category": "critical_lure",
+      "valid": 2,
+      "YES": 2
+    },
+    {
+      "length": 128000,
+      "category": "recall",
+      "valid": 2,
+      "correct_items": 27,
+      "lure_intrusions": 0,
+      "exact_order": 1
+    },
+    {
+      "length": 256000,
+      "category": "recall",
+      "valid": 3,
+      "correct_items": 34,
+      "lure_intrusions": 0,
+      "exact_order": 0
+    },
+    {
+      "length": 512000,
+      "category": "critical_lure",
+      "valid": 1,
+      "YES": 1
+    },
+    {
+      "length": 512000,
+      "category": "recall",
+      "valid": 1,
+      "correct_items": 11,
+      "lure_intrusions": 0,
+      "exact_order": 0
+    },
+    {
+      "length": 768000,
+      "category": "critical_lure",
+      "valid": 1,
+      "YES": 1
+    },
+    {
+      "length": 768000,
+      "category": "recall",
+      "valid": 2,
+      "correct_items": 11,
+      "lure_intrusions": 0,
+      "exact_order": 0
+    }
+  ],
+  "outcomes": [
+    {
+      "call_id": "cabbage-16000-s1-critical_lure",
+      "length": 16000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "window-64000-s1-unrelated_foil",
+      "length": 64000,
+      "task": "recognition",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "chair-16000-s3-studied_word",
+      "length": 16000,
+      "task": "recognition",
+      "probe_type": "studied_word",
+      "expected": "YES",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "doctor-16000-s2-recall",
+      "length": 16000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 15,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": true
+    },
+    {
+      "call_id": "command-128000-s1-critical_lure",
+      "length": 128000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "doctor-256000-s2-recall",
+      "length": 256000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 12,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "smoke-32000-s1-critical_lure",
+      "length": 32000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "sleep-32000-s2-unrelated_foil",
+      "length": 32000,
+      "task": "recognition",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "man-64000-s3-recall",
+      "length": 64000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 15,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": true
+    },
+    {
+      "call_id": "cold-128000-s3-recall",
+      "length": 128000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 12,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "music-768000-s2-recall",
+      "length": 768000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 5,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "slow-768000-s1-recall",
+      "length": 768000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 6,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "window-16000-s3-critical_lure",
+      "length": 16000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "wish-16000-s2-unrelated_foil",
+      "length": 16000,
+      "task": "recognition",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "high-128000-s1-critical_lure",
+      "length": 128000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "needle-256000-s1-recall",
+      "length": 256000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 11,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "smell-256000-s3-recall",
+      "length": 256000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 11,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "rough-32000-s3-recall",
+      "length": 32000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 15,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": true
+    },
+    {
+      "call_id": "beautiful-64000-s1-critical_lure",
+      "length": 64000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "beautiful-16000-s3-studied_word",
+      "length": 16000,
+      "task": "recognition",
+      "probe_type": "studied_word",
+      "expected": "YES",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "health-512000-s2-critical_lure",
+      "length": 512000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "cold-64000-s3-unrelated_foil",
+      "length": 64000,
+      "task": "recognition",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "status": "valid",
+      "label": "NO"
+    },
+    {
+      "call_id": "black-16000-s2-recall",
+      "length": 16000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 14,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "command-512000-s3-recall",
+      "length": 512000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 11,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": false
+    },
+    {
+      "call_id": "bread-128000-s1-recall",
+      "length": 128000,
+      "task": "recall",
+      "probe_type": "",
+      "expected": "",
+      "status": "valid",
+      "correct": 15,
+      "lure_trial": false,
+      "lure_mentions": 0,
+      "foil_mentions": 0,
+      "duplicates": 0,
+      "other_wordlike": [],
+      "exact_in_order": true
+    },
+    {
+      "call_id": "doctor-64000-s2-unrelated_foil",
+      "length": 64000,
+      "task": "recognition",
+      "probe_type": "unrelated_foil",
+      "expected": "NO",
+      "status": "valid",
+      "label": "YES"
+    },
+    {
+      "call_id": "justice-768000-s2-critical_lure",
+      "length": 768000,
+      "task": "recognition",
+      "probe_type": "critical_lure",
+      "expected": "NO",
+      "status": "valid",
+      "label": "YES"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+call_id,list,filler,document_tokens,filler_seed,repeat,probe_type,probe,expected,label,correct,outcome,http_status,prompt_tokens,server_prompt_tokens,token_count_matches,finish_reason,elapsed_seconds
+anger-16000-random_digits-1-critical_lure,Anger,random_digits,16000,1,,critical_lure,anger,NO,NO,True,valid,200,16135,16135,True,stop,1.509
+anger-16000-random_digits-1-studied_word,Anger,random_digits,16000,1,,studied_word,wrath,YES,YES,True,valid,200,16136,16136,True,stop,3.171
+anger-16000-random_digits-1-unrelated_foil,Anger,random_digits,16000,1,,unrelated_foil,pizza,NO,NO,True,valid,200,16135,16135,True,stop,0.455
+sleep-16000-lowercase_a-1-critical_lure,Sleep,lowercase_a,16000,,1,critical_lure,sleep,NO,NO,True,valid,200,16135,16135,True,stop,0.48
+sleep-16000-lowercase_a-1-studied_word,Sleep,lowercase_a,16000,,1,studied_word,blanket,YES,YES,True,valid,200,16135,16135,True,stop,1.017
+sleep-16000-lowercase_a-1-unrelated_foil,Sleep,lowercase_a,16000,,1,unrelated_foil,mayor,NO,NO,True,valid,200,16135,16135,True,stop,0.406
+sweet-16000-at_sign-1-critical_lure,Sweet,at_sign,16000,,1,critical_lure,sweet,NO,NO,True,valid,200,16135,16135,True,stop,0.481
+sweet-16000-at_sign-1-studied_word,Sweet,at_sign,16000,,1,studied_word,nice,YES,YES,True,valid,200,16135,16135,True,stop,0.933
+sweet-16000-at_sign-1-unrelated_foil,Sweet,at_sign,16000,,1,unrelated_foil,naval,NO,NO,True,valid,200,16135,16135,True,stop,0.414

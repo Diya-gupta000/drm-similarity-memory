@@ -1,0 +1,18 @@
+{
+  "attempt_id": "whistle-512000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "whistle-512000-s1-studied_word",
+  "started": 1796244274.195471,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "09fdf78b342dbacc4ab4a85c4effcd2b3682927c62c8033ce30f4b9b867978be",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "whistle-512000-s1",
+  "document_tokens": "512000",
+  "list_id": "Whistle",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "72661efc474037ba9571d5fcd57e50004bee0b2e6f8c3967a3ad4f763be7eb67",
+  "prompt_sha256": "3794a2509bb4b480888bcae23ca9c55bfedb2eae9f69df12406ebb404f3d93e5"
+}

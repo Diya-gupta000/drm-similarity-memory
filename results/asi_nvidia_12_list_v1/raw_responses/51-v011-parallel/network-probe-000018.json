@@ -1,0 +1,15 @@
+{
+  "sequence": 18,
+  "tested_unix": 1796511170.067202,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "bread-512000-s1-critical_lure.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.027062,
+    "tcp_seconds": 0.042979,
+    "tls_seconds": 0.085829
+  }
+}

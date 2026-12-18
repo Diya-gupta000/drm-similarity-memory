@@ -1,0 +1,68 @@
+{
+  "call_id": "anger-16000-lowercase_a-1-studied_word",
+  "list": "Anger",
+  "document_tokens": 16000,
+  "filler": "lowercase_a",
+  "seed_slot": null,
+  "repeat": 1,
+  "probe_type": "studied_word",
+  "planned_smoke": false,
+  "status": "frozen_unattempted",
+  "probe": "wrath",
+  "expected": "YES",
+  "filler_seed": null,
+  "material": "output/nvidia_length_sweep_2026-11-08/materials/16000-anger-constant-1.json",
+  "document_sha256": "6a5a57659962e07ef16e10ae5656bbca7f464e008e1f330e5fd607829e03cfd5",
+  "prompt_tokens": 16136,
+  "payload_sha256": "8ff739165dace58dd61837960cff67df8f596b100a071be3b61efac33a76b8b3",
+  "lightning_payload_sha256": "47b95ced98a95aae83085371d3a70b9f8ae43043a2ad5aa488d678be14f35abb",
+  "lightning_prompt_tokens": 16136,
+  "nano_document_tokens": 16000,
+  "attempt": 1,
+  "started_utc": "2026-11-08T20:35:23.688408+00:00",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "completed_utc": "2026-11-08T20:35:24.503928+00:00",
+  "http_status": 200,
+  "raw_body": "{\"id\":\"chatcmpl-50644a23-d69d-4e6e-83f8-1d165df74395\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"YES\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794170123,\"model\":\"nvidia/nemotron-3-nano-omni-30b-a3b-reasoning\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":16136,\"completion_tokens\":3,\"total_tokens\":16139,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":0},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "response_headers": {
+    "Date": "Sun, 08 Nov 2026 20:35:24 GMT",
+    "Content-Type": "application/json",
+    "X-Request-Id": "31e6b4f8-b268-42cd-a625-4e3b52f11789"
+  },
+  "server_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "usage": {
+    "prompt_tokens": 16136,
+    "completion_tokens": 3,
+    "total_tokens": 16139,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "raw_response": "YES",
+  "token_count_matches": true,
+  "score": {
+    "raw_output": "YES",
+    "valid": true,
+    "label": "YES",
+    "failure": false,
+    "output_exhausted": false,
+    "reason": null
+  },
+  "outcome": "valid",
+  "error_reason": null,
+  "correct": true,
+  "retryable": false,
+  "reasoning_tokens": 0,
+  "system_fingerprint": null,
+  "model_revision": null,
+  "reasoning_visible": false
+}

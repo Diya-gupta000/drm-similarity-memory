@@ -1,0 +1,13 @@
+synthetic,count,length,probe,status,task
+False,35,128000,,missing,recall
+False,1,128000,,valid,recall
+False,36,512000,,missing,recall
+False,35,128000,critical_lure,missing,recognition
+False,1,128000,critical_lure,valid,recognition
+False,36,512000,critical_lure,missing,recognition
+False,36,128000,studied_word,missing,recognition
+False,35,512000,studied_word,missing,recognition
+False,1,512000,studied_word,valid,recognition
+False,35,128000,unrelated_foil,missing,recognition
+False,1,128000,unrelated_foil,valid,recognition
+False,36,512000,unrelated_foil,missing,recognition

@@ -1,0 +1,49 @@
+{
+  "document_id": "sweet-512000-lowercase_a-2",
+  "document_path": "documents/sweet-512000-lowercase_a-2.txt",
+  "document_sha256": "0d8ac336e4dfd4e39cbc2060dd5e414345359167232d12cf68c0f4e962a56294",
+  "document_tokens": 512000,
+  "list": "Sweet",
+  "filler": "lowercase_a",
+  "condition": "constant",
+  "repeat": 2,
+  "filler_seed": null,
+  "call_id": "sweet-512000-lowercase_a-2-recall",
+  "task": "recall",
+  "probe_type": null,
+  "probe": null,
+  "expected": null,
+  "prompt_tokens": 512138,
+  "output_reserve": 256,
+  "payload_sha256": "375422eef180f52a232855aa2a90204bd17a660ef30b2ac72799f108cd93cbb9",
+  "attempt": 1,
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "started_utc": "2026-11-10T03:42:23.917386+00:00",
+  "http_status": 200,
+  "raw_body": "{\"id\":\"chatcmpl-d049fdfc-6e8e-4298-a7c2-2f151821acbf\",\"choices\":[{\"index\":0,\"message\":{\"content\":\"sour,candy,sugar,bitter,good,taste,honey,tooth,chocolate,tart,pie\",\"role\":\"assistant\",\"reasoning_content\":null},\"finish_reason\":\"stop\",\"logprobs\":null}],\"created\":1794282144,\"model\":\"nvidia/nemotron-3.5-lightning-30b-a3b\",\"service_tier\":null,\"system_fingerprint\":null,\"object\":\"chat.completion\",\"usage\":{\"prompt_tokens\":512138,\"completion_tokens\":26,\"total_tokens\":512164,\"prompt_tokens_details\":{\"audio_tokens\":null,\"cached_tokens\":511424},\"completion_tokens_details\":{\"accepted_prediction_tokens\":null,\"audio_tokens\":null,\"reasoning_tokens\":0,\"rejected_prediction_tokens\":null}}}",
+  "request_id": "c1393018-698b-4838-8175-7cf278b147fa",
+  "retry_after": null,
+  "rate_headers": {},
+  "outcome": "verified_response",
+  "server_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "usage": {
+    "prompt_tokens": 512138,
+    "completion_tokens": 26,
+    "total_tokens": 512164,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 511424
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    }
+  },
+  "finish_reason": "stop",
+  "system_fingerprint": null,
+  "server_tokenizer_revision": null,
+  "elapsed_seconds": 1.984
+}

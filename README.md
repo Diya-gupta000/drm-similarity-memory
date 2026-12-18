@@ -169,6 +169,12 @@ has not been run.
 
 ## Complete human-arm release reproduction
 
+Run the complete required human-memory package from the repository root:
+
+```bash
+.venv/bin/python run_all.py
+```
+
 By default, `run_all.py` validates dependencies and regenerates the complete
 final inventory in dependency order: representation QC, BAS diagnostics, linear
 baselines, recall, recognition, the Week 13 headline, Task D, residual/gist
@@ -181,10 +187,38 @@ commands remain available for isolated reproduction:
 .venv/bin/python -m tools.build_dissociation_figure --output-root /tmp/dissociation-reproduction
 ```
 
-See the dated integrated-release addendum in
+For a one-command isolated check, run
+`.venv/bin/python run_all.py --headline-only --compare-supplementary`. This
+regenerates **recall, recognition, and Week 13 headline outputs**, then
+independently runs **Task D, residual/gist diagnostics, and the dissociation
+figure/memo** in the ignored `.week13-derived/supplementary/` directory. It
+checks the regenerated scientific artifacts against the approved canonical
+files byte-for-byte. Existing generators and frozen scientific methods are
+unchanged; Task D's commit-dependent provenance file is retained in the
+temporary destination rather than compared as a scientific artifact.
+
+The residual runner reads the previously validated, canonical held-out CV
+predictions by design; its saved-prediction provenance and arithmetic checks
+are retained. The supplementary commands execute after the core CV
+regeneration and headline verification. The canonical supplementary outputs
+are **not overwritten**.
+
+Use `--core-only` (an alias of `--headline-only`) to reproduce just the
+original recall, recognition and headline package. `--work-dir PATH` changes
+the isolated working directory; `--output-root PATH` changes where the Week 13
+headline package is written; `--check-only` validates the required inputs and
+existing final outputs without regenerating.
+For a clean-checkout verification, install the pinned dependencies and run
+the complete command above, then run `.venv/bin/python -m pytest -q`.
+Byte-identical plot rendering depends on the recorded plotting environment.
+
+See the original dated integrated-release addendum in
 [`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
-evidence for the verified combined state. Optional Stadler robustness and other
-exploratory extensions are not performed by these commands.
+evidence for the verified combined state. The one-command isolated comparison
+(`--headline-only --compare-supplementary`) requires its own clean-checkout
+execution and verification before being marked validated. Optional Stadler
+robustness and other exploratory extensions are not performed by these
+commands.
 
 ## Completed similarity-combination study
 

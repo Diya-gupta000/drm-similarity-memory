@@ -1,0 +1,324 @@
+{
+  "scope": "NEW PROVISIONAL APPROVED-INPUT DRY RUN; existing experimental corpus not located; no model responses or human approvals",
+  "seed": 20261030,
+  "selection_rule": "Rank all 51 frozen list names by SHA256(UTF8(\"20261030|\" + exact list name)); take first 3 ascending digests, tie-break by name. Cross each with both conditions and all lengths. Version = integer SHA256(\"20261030|\" + name + \"|version\") modulo 10.",
+  "generation_seed_rule": "First 16 hex digits of SHA256(compact JSON [20261030,list,condition,length,version,attempt]), interpreted as integer; attempt starts at 0; at most 100 attempts. Retain every rejection.",
+  "manifest_sha256": "38814fc51ffb2377cf18a63fec9d77f4ae8714dca2b4f8314aea088dcb0a94e1",
+  "source_words_sha256": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1",
+  "ranked_population": [
+    {
+      "list": "Sleep",
+      "selection_digest": "04d062224fde81676159f73ec588cd3d306461e86dbf3331c0ea8380a0544c33"
+    },
+    {
+      "list": "King",
+      "selection_digest": "082498a261d6457fc0d1a8b7ecf344306dbb193c00fe2daaaa026888d642fed7"
+    },
+    {
+      "list": "Justice",
+      "selection_digest": "17f0d312be6f07397a2e2e8d92296b3d346830fe02ccffe2da7be52eb59b319f"
+    },
+    {
+      "list": "Beautiful",
+      "selection_digest": "1887ed0ed82e9c95edac77b6a1f95e1f437487ac5ad6b3bbcd7f1b01b65a10fb"
+    },
+    {
+      "list": "Wish",
+      "selection_digest": "1a645067bc735f007ffacec90d1457b295b877608ca5d9806b04b1712a9250e2"
+    },
+    {
+      "list": "Bread",
+      "selection_digest": "28cb9b2df0148c07b03db5977d7e9da1bd560db5b93b71fdd1e9ca4e699fdea3"
+    },
+    {
+      "list": "Doctor",
+      "selection_digest": "291f56549c13c93292316b16f39be2d2e0adf963b4f95f07e2b5cb1d92426159"
+    },
+    {
+      "list": "Mountain",
+      "selection_digest": "2a597cefbb1c5f3a3690f96a014d8310f58081623c279c3ede0987a89e5f8513"
+    },
+    {
+      "list": "Pen",
+      "selection_digest": "2a947471a9cefe5493b4bb320d22f54c84b3db773e42ee9eabbff1e380a240c3"
+    },
+    {
+      "list": "Girl",
+      "selection_digest": "34a491283c214b074129e13cd848162379a95e13687664cca0f6737641904458"
+    },
+    {
+      "list": "Trash",
+      "selection_digest": "37f5d0c879a81e245669ad7f53d8c7ea324b47a433c1a2b9d8fbe209fe58301e"
+    },
+    {
+      "list": "Window",
+      "selection_digest": "3858d62d490d2ab7fa8c500883d43b63ae55f5a0c3df03d3f1591f034c72ad6d"
+    },
+    {
+      "list": "Man",
+      "selection_digest": "3b39d59c2754b3114ebfff162dbf56bde4951e92381c62580921ce920c9d0a88"
+    },
+    {
+      "list": "Music",
+      "selection_digest": "3bd12eab6494ddc92cb062b6477748f50068706484f4fb8caf6f03bfbf602775"
+    },
+    {
+      "list": "Cottage",
+      "selection_digest": "4314eab1ab01cddae9ab5e24432332e05ba0ea31c4382ef960cb514982f25752"
+    },
+    {
+      "list": "River",
+      "selection_digest": "4455c512968b5306435abfcb83a2c0ca803afedacd7fcdd6d700408c65ebba62"
+    },
+    {
+      "list": "Cup",
+      "selection_digest": "514429a1b6fffc698ec09bef945408a26c338c47ab1fc6e04961eb0ddb834aad"
+    },
+    {
+      "list": "Lamp",
+      "selection_digest": "522c2024adecb03e7961334a4c4b5d080152fcb754a7cf0298a923486ef5a215"
+    },
+    {
+      "list": "Long",
+      "selection_digest": "5bff8418f6df01e7129dd8da32d5da1934ef0fedb81c2131006789c1fedca577"
+    },
+    {
+      "list": "Shirt",
+      "selection_digest": "5c4892b4fe7e3ff19ecfe52264be13dfdb9a3d44902a825d88f7aca4f7426b58"
+    },
+    {
+      "list": "Needle",
+      "selection_digest": "615face287c5adca47c08aa3e29a83a2bddbdf7018abe6416a1cf4ea2ce2d642"
+    },
+    {
+      "list": "Health",
+      "selection_digest": "6427fceeac16a23e3d58ea4e3c4bf0610657a5aaf4edf46af682d94a4b31b05e"
+    },
+    {
+      "list": "Cabbage",
+      "selection_digest": "656386860ea1a05c2f8da3431eab71754463ec0a33e6cafbc2883a04b7f649ce"
+    },
+    {
+      "list": "Soft",
+      "selection_digest": "6677d70a542cd37855b9ff36914de1558a53a74ed965377a8b560190cf4a0bee"
+    },
+    {
+      "list": "Smell",
+      "selection_digest": "6791c2a6370abea27a42ab2f36f823020109aed44b9f083aa84d39a05e90a8f2"
+    },
+    {
+      "list": "Cold",
+      "selection_digest": "6850d879dea3240600c41d80af9d9225280b2a31318e7cf2a2edb484c846ba65"
+    },
+    {
+      "list": "Trouble",
+      "selection_digest": "71ad05208400dbe7e75897f7c9d1f15eda8d527f51ac4cb6b531ebdce4128777"
+    },
+    {
+      "list": "Mutton",
+      "selection_digest": "725b5fb14cd0f70b5cd8576131c90be3d1a40f1bfa9812f9437291a578933bc7"
+    },
+    {
+      "list": "Flag",
+      "selection_digest": "7540dcc99e67a3f1f6a19e0ab4f46a01b3a5bed8ee95c45d037d6376d253d27c"
+    },
+    {
+      "list": "Whistle",
+      "selection_digest": "77f4372429ffbf9a91e5dacded808cd41867bad0c8d246acaf41de611cce2311"
+    },
+    {
+      "list": "Car",
+      "selection_digest": "78453daf2d0dd403e2c92f0afed5e4ead481fdb7294fd593ac96698a15e517b4"
+    },
+    {
+      "list": "Spider",
+      "selection_digest": "7dc39aea514ade387f65d90df62e12da6b804991f5dbb914b3d3addb246b83a0"
+    },
+    {
+      "list": "Rough",
+      "selection_digest": "804e71b1328aa3a5f87d766164015d757702b60030f508a8536ce8a35a799e41"
+    },
+    {
+      "list": "High",
+      "selection_digest": "81b2e6481709ad94cef77a248de40438736f6516f0128ac36f050ccdc480bd6d"
+    },
+    {
+      "list": "Butterfly",
+      "selection_digest": "81e94664c1b43813a348131d68d7514887bedae2e973e1c002df193817ec960d"
+    },
+    {
+      "list": "Thief",
+      "selection_digest": "828e5ca268ea08c36b99512cb0304cac7b9b3ed4fbd6bd28cf327c44fb2704f2"
+    },
+    {
+      "list": "Sweet",
+      "selection_digest": "92d72e5ca80b97c6f653c2b576cc33ab999d8ddf25a8ebbb7f25fda7a38ff1be"
+    },
+    {
+      "list": "Bitter",
+      "selection_digest": "9bff578d10dcaab8e308810022617bf85fe6e4467d040984a3f2e3e7ac6a8515"
+    },
+    {
+      "list": "Command",
+      "selection_digest": "a32db4bdebe66d4b9982b3d016797065451a2e6746212da538ddde2949d03115"
+    },
+    {
+      "list": "Swift",
+      "selection_digest": "aa8355adf87be8883c24357984c944faed0997cd414ced1607637599282982d6"
+    },
+    {
+      "list": "Black",
+      "selection_digest": "b56a84ce1c677d1ef82b30a62489860365a8d03c497bd7095667ee71d18c90d4"
+    },
+    {
+      "list": "Foot",
+      "selection_digest": "baf33311987de0933b469d1dd9119b9a92d1f9fe30a1e5df70b77393b2aa0618"
+    },
+    {
+      "list": "Slow",
+      "selection_digest": "bb1290f61d031006fe5ac60dac93e3f2e3efb6bcdcbfffd9f1e069bc18db3356"
+    },
+    {
+      "list": "Lion",
+      "selection_digest": "c120ad74c6dec76e76b7e2cae2bfa7b79dfe5b9016616ea6a15b1961e6e18544"
+    },
+    {
+      "list": "Whiskey",
+      "selection_digest": "c19627ea32cbcdab08064a313126a2dbbcc2a036ecba524b9e60092cdaa6605c"
+    },
+    {
+      "list": "Fruit",
+      "selection_digest": "c1fccd4e8c76a5c0d9fc38aa3cbe99cea2733714c3c70a7ad02e03c606f0b558"
+    },
+    {
+      "list": "Anger",
+      "selection_digest": "c65d699b3a135354dd697f074ef38f2a08bd0df267116472fcdb9dda04620335"
+    },
+    {
+      "list": "Smoke",
+      "selection_digest": "cc42589b397c59d5b47589d93d0c361e04b2cb2675be9605bbe2429926af1742"
+    },
+    {
+      "list": "Stove",
+      "selection_digest": "da878f9b340f4bbe1620c91db8864b4978cefa02a9cf00c1b57d3c6ba214201a"
+    },
+    {
+      "list": "Carpet",
+      "selection_digest": "ef001439530f2a52d08b599cb6fa75ce1f80b6472a49d0760ae6311ee15ec6d9"
+    },
+    {
+      "list": "Chair",
+      "selection_digest": "fe24f61044cdad994c3e80582cf4e79a8a926e270b4d8ea1ba8bb953e709fd05"
+    }
+  ],
+  "specifications": [
+    {
+      "list": "Sleep",
+      "condition": "full_list",
+      "target_tokens": 512,
+      "version": 2
+    },
+    {
+      "list": "Sleep",
+      "condition": "full_list",
+      "target_tokens": 2048,
+      "version": 2
+    },
+    {
+      "list": "Sleep",
+      "condition": "full_list",
+      "target_tokens": 4096,
+      "version": 2
+    },
+    {
+      "list": "Sleep",
+      "condition": "zero_word",
+      "target_tokens": 512,
+      "version": 2
+    },
+    {
+      "list": "Sleep",
+      "condition": "zero_word",
+      "target_tokens": 2048,
+      "version": 2
+    },
+    {
+      "list": "Sleep",
+      "condition": "zero_word",
+      "target_tokens": 4096,
+      "version": 2
+    },
+    {
+      "list": "King",
+      "condition": "full_list",
+      "target_tokens": 512,
+      "version": 1
+    },
+    {
+      "list": "King",
+      "condition": "full_list",
+      "target_tokens": 2048,
+      "version": 1
+    },
+    {
+      "list": "King",
+      "condition": "full_list",
+      "target_tokens": 4096,
+      "version": 1
+    },
+    {
+      "list": "King",
+      "condition": "zero_word",
+      "target_tokens": 512,
+      "version": 1
+    },
+    {
+      "list": "King",
+      "condition": "zero_word",
+      "target_tokens": 2048,
+      "version": 1
+    },
+    {
+      "list": "King",
+      "condition": "zero_word",
+      "target_tokens": 4096,
+      "version": 1
+    },
+    {
+      "list": "Justice",
+      "condition": "full_list",
+      "target_tokens": 512,
+      "version": 4
+    },
+    {
+      "list": "Justice",
+      "condition": "full_list",
+      "target_tokens": 2048,
+      "version": 4
+    },
+    {
+      "list": "Justice",
+      "condition": "full_list",
+      "target_tokens": 4096,
+      "version": 4
+    },
+    {
+      "list": "Justice",
+      "condition": "zero_word",
+      "target_tokens": 512,
+      "version": 4
+    },
+    {
+      "list": "Justice",
+      "condition": "zero_word",
+      "target_tokens": 2048,
+      "version": 4
+    },
+    {
+      "list": "Justice",
+      "condition": "zero_word",
+      "target_tokens": 4096,
+      "version": 4
+    }
+  ]
+}

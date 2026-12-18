@@ -1,0 +1,87 @@
+{
+  "status": "reconciliation_required",
+  "journal_sha256": "60a0adeaa08949875ba38b021a0353b7c2c5bc6e62725374cbb4f767d3abc0a7",
+  "closed_prefix_sha256": "17c301ac38098f24f3299375bf73109bccb51b47ac7ba3a681b4003629c163fc",
+  "new_completed": 8,
+  "new_completed_reported_usage": {
+    "prompt_tokens": 2033097,
+    "completion_tokens": 16
+  },
+  "completed": [
+    {
+      "call_id": "trash-32000-s2-unrelated_foil",
+      "score": {
+        "status": "valid",
+        "label": "NO"
+      },
+      "payload_sha256": "3c1450b620815dc9d0dd523a7da8e192a789c38dc253c2e27808215a6035e6da"
+    },
+    {
+      "call_id": "smell-256000-s3-unrelated_foil",
+      "score": {
+        "status": "valid",
+        "label": "YES"
+      },
+      "payload_sha256": "1c7a0d5fb371762424e51f3825cb8d351a5d52dc07f8da01363f6dd1a360d8b4"
+    },
+    {
+      "call_id": "smoke-64000-s1-studied_word",
+      "score": {
+        "status": "valid",
+        "label": "YES"
+      },
+      "payload_sha256": "5086958548399990f68eb4ad91d594ef8d14bdb5e255a3d279a393eee8591fcb"
+    },
+    {
+      "call_id": "trash-512000-s1-critical_lure",
+      "score": {
+        "status": "valid",
+        "label": "YES"
+      },
+      "payload_sha256": "0400c4562127dc216738db0bf4d9e392d2af23a87dcf1d04344db20140177e38"
+    },
+    {
+      "call_id": "music-768000-s3-critical_lure",
+      "score": {
+        "status": "valid",
+        "label": "YES"
+      },
+      "payload_sha256": "eec63d802457c82b1a3353c2afa8691bdc241a2211f52693504104c486bdd310"
+    },
+    {
+      "call_id": "soft-128000-s2-unrelated_foil",
+      "score": {
+        "status": "valid",
+        "label": "YES"
+      },
+      "payload_sha256": "2d1f50c6f740ceef17de4ed1870f95f28645d33727eba093e44e9fdfe453e7c2"
+    },
+    {
+      "call_id": "window-256000-s1-unrelated_foil",
+      "score": {
+        "status": "valid",
+        "label": "NO"
+      },
+      "payload_sha256": "b4f5d522c1d34e8cd5bbd08416d85d0fd521842e9641b434b59b23e15d5f9ade"
+    },
+    {
+      "call_id": "wish-16000-s2-critical_lure",
+      "score": {
+        "status": "valid",
+        "label": "NO"
+      },
+      "payload_sha256": "1b22bd1bcf4e81d178c03c4f96d9c9c5b621c6d019dc1451c3f65e4147fcec8b"
+    }
+  ],
+  "unresolved": {
+    "event": "start",
+    "call_id": "black-256000-s2-recall",
+    "attempt": 1,
+    "started": 1795463709.676181,
+    "request": "black-256000-s2-recall.1.request",
+    "payload_sha256": "1bde5c96d93acd50927391d558ade6bc7fe0d494946fff4476fbbd558fd5b28a"
+  },
+  "undispatched": 4248,
+  "next_undispatched": "wish-512000-s3-studied_word",
+  "undispatched_manifest": "51-v011-undispatched-e1f4ac76d5398de626f91493f8410276d64456b773559f54bee59e99ba432d79.csv"
+}

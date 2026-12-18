@@ -1,0 +1,26 @@
+{
+  "release_ledger_sha256": "cbaff6a5b8b12bf41eaf73bed2bd47ee91a87a911e400adc337d80bb883b706d",
+  "full_manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "initial_manifest_sha256": "eb1e8a9427b464de518638dd0e96098d41a9a7407af58ac743c7815b1cc6e1b0",
+  "status": "not_dispatched",
+  "first_index": 1,
+  "last_index": 27,
+  "completed": 0,
+  "next_call_id": "cabbage-16000-s1-critical_lure",
+  "budget": {
+    "base_calls": 27,
+    "max_retries": 12,
+    "input": {
+      "base": 5139688,
+      "retry_ceiling": 4609636
+    },
+    "output_reserve": {
+      "base": 3192,
+      "retry_ceiling": 3072
+    },
+    "wire_bytes": {
+      "base": 5161615,
+      "retry_ceiling": 4619397
+    }
+  }
+}

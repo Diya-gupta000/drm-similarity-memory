@@ -1,0 +1,15 @@
+{
+  "repeat_artifact_exact_matches": {
+    "synthetic_cases.csv": true,
+    "evidence.json": true
+  },
+  "csv_rows": 230,
+  "observed_failures": {
+    "saved_known_answer": 20,
+    "current_helper_vs_proposed_phrase_policy": 15
+  },
+  "unexpected_failures": 0,
+  "official_smoke_hashes_unchanged": true,
+  "new_qwen_calls": 0,
+  "checks": "CSV source separation, classification and denominator expectations, retained raw output, exact repeated artifacts and official hashes verified."
+}

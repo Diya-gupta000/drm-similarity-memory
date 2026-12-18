@@ -1,0 +1,55 @@
+{
+  "status": "analysis_complete",
+  "configuration_sha256": "ea9f4a8ffe8c074c646544370fb6f1a27c97c48ee29e9d391b81034e079d2eae",
+  "manifest_sha256": "f4b901a0bc7f99dfb8a75ce21a5877d3720782f35b1e597e6d799b46b21699c1",
+  "stimuli_sha256": "79d3704d5d9a6f8dbb277bb279f31d06e91b626c8fdf1f9c40ca0a4a6aea5938",
+  "reproduced_documents": 27,
+  "unique_document_hashes": 15,
+  "verified_calls": 108,
+  "unique_payload_hashes": 60,
+  "prompt_tokens_by_task": {
+    "recall": [
+      256138
+    ],
+    "recognition": [
+      256135,
+      256136
+    ]
+  },
+  "maximum_prompt_plus_output": 256394,
+  "resource_estimate": {
+    "pricing": "NVIDIA catalog free prototype access for this exact endpoint, estimated USD 0",
+    "pricing_sources": [
+      "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b",
+      "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"
+    ],
+    "prompt_tokens_planned": 27662670,
+    "max_output_tokens_planned": 7560,
+    "max_attempts_including_retries": 120,
+    "max_extra_prompt_tokens_at_maximum_retries": 3073656,
+    "max_extra_output_tokens_at_maximum_retries": 3072,
+    "attempt_spacing_seconds": 2.05,
+    "execution_deadline_seconds_per_invocation": 3600,
+    "quota": "Catalog registry does not expose account token credits. Stop on quota exhaustion or repeated rate limits.",
+    "native_context_reference": "https://docs.nvidia.com/nim/large-language-models/2.0.10/get-started/advanced/get-started-nemotron-3.5-lightning.html"
+  },
+  "hosted_registry": {
+    "http_status": 200,
+    "model_entry": {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "object": "model",
+      "created": 735790403,
+      "owned_by": "nvidia"
+    },
+    "limits": {}
+  },
+  "technical_smoke_reused": [
+    "sleep-256000-lowercase_a-1-recall",
+    "sweet-256000-at_sign-1-studied_word",
+    "sleep-256000-random_digits-1-studied_word"
+  ],
+  "smoke_concurrency": 1,
+  "batch_concurrency": 2,
+  "successful_calls": 108,
+  "retries_used": 0
+}

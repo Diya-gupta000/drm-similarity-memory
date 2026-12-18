@@ -1,0 +1,5 @@
+## 2026-11-19
+
+We tested Arush’s ideas that word order might slip before word identity and that surrounding filler might affect retrieval at the same length. We rescored 315 saved recall replies and 810 recognition replies, finding small order errors by 32K even in some complete replies and high pairwise order at 768K despite much lower identity recall. We saw fixed-length recall differences across the archived fillers and found that recognition false alarms were mostly to related probes, although unrelated false alarms appeared with digits at 768K. We could verify the saved requests and token counts, while the three lists, fixed probes and unidentified serving revision limit what we can conclude. We proposed a 36-call matched pilot with a varied structured filler and collected no new replies.
+
+Evidence: `docs/asi_order_filler_hypotheses_2026-11-19/order_accuracy_summary.csv`, `docs/asi_order_filler_hypotheses_2026-11-19/filler_comparison_summary.csv`, `docs/asi_order_filler_hypotheses_2026-11-19/validation_report.md`.

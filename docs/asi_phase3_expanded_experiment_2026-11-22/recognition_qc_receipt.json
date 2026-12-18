@@ -1,0 +1,16 @@
+{
+  "release_ledger_sha256": "ccb1b12269d9c1de9bc9adbad87794879f5884f46176003dcaab210ec04a6531",
+  "lists": 12,
+  "study_words": 180,
+  "documents": 72,
+  "requests": 288,
+  "recognition_requests": 216,
+  "answer_keys": {
+    "studied_word:YES": 72,
+    "critical_lure:NO": 72,
+    "recall:ordered_words": 72,
+    "unrelated_foil:NO": 72
+  },
+  "gate_roster_sha256": "b0a11cde3d371dd8aa23ae01e8d030fd3d16ef36a515455032474bcb0f4d79cf",
+  "live_requests": 0
+}

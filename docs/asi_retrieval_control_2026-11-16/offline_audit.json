@@ -1,0 +1,161 @@
+{
+  "accepted_strings": 24,
+  "archived_collisions": 0,
+  "archived_document_references": 675,
+  "candidate_rows": 12,
+  "candidate_seed": 2026111601,
+  "decoding": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_tokens": 8,
+    "seed": 20261103,
+    "stream": false,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "maximum_prompt_plus_output": 512109,
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "model_calls_run": 0,
+  "normalized_vocabulary_count": 26767,
+  "order_seed": 2026111602,
+  "planned_prompt_tokens": 19206060,
+  "proposed_calls": 60,
+  "proposed_documents": 30,
+  "rejected_draws": 0,
+  "source_commit": "044ef889586cafca1e090e1c9dbf3180972ced27",
+  "status": "OFFLINE PASS / PROPOSED",
+  "tokenizer": {
+    "files": {
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc"
+    },
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8"
+  },
+  "unique_archived_documents": 165,
+  "vocabulary_sources": {
+    "data/qc/week6_2026-10-19/alternative_search_all_lists.csv": {
+      "distinct_terms": 71,
+      "sha256": "0839672372ca4d403c638ea98a30ffa3a9486c4692c9b713c839fc64305ea7e9"
+    },
+    "data/qc/week6_2026-10-19/final_human_review/approval_worksheet/alternatives_zipf080.csv": {
+      "distinct_terms": 317,
+      "sha256": "d1d45a903269f1255eb9747e87251b7535bc2d9c4b19bd01b879ade14b04bbca"
+    },
+    "data/qc/week6_2026-10-19/final_human_review/comparison_all_51.csv": {
+      "distinct_terms": 53,
+      "sha256": "f23ff90c417e19674d91ca882e4db719e453be2b97c55228f72230929e00abdc"
+    },
+    "data/qc/week6_2026-10-19/final_human_review/pair_review_all_54.csv": {
+      "distinct_terms": 53,
+      "sha256": "1f9ed5ffbef4c6a82309539d1c1b2d88466c5e641b6cd5c50fcbf64abb321e4b"
+    },
+    "data/qc/week6_2026-10-19/final_pos_review_2026-10-21/final_pos_matched_51_proposed.csv": {
+      "distinct_terms": 74,
+      "sha256": "c01a432b74ae104115ffa82124446fd3100fac4676e3dfb7f76e5193f2c30edb"
+    },
+    "data/qc/week6_2026-10-19/final_release_2026-10-21/approved_foil_manifest.json": {
+      "distinct_terms": 51,
+      "sha256": "38814fc51ffb2377cf18a63fec9d77f4ae8714dca2b4f8314aea088dcb0a94e1"
+    },
+    "data/qc/week6_2026-10-19/foil_candidate_pool.json": {
+      "distinct_terms": 25941,
+      "sha256": "cb88914830add8ed57ecbb5553e1594277ffbedbdc589a26e567c3839a5e04f4"
+    },
+    "data/qc/week6_2026-10-19/foil_lexical_exclusions.json": {
+      "distinct_terms": 49,
+      "sha256": "07949b12cdbeb089d1a9da8d20ec88a75443441d6f198874d862571dbb316a2f"
+    },
+    "data/qc/week6_2026-10-19/foil_screening.csv.gz": {
+      "distinct_terms": 19866,
+      "sha256": "e32d673aa305de3b00ec9dd336ea8c1829f737a93750c656a0541141a10b28d5"
+    },
+    "data/qc/week6_2026-10-19/frequency_boundary_candidates.csv": {
+      "distinct_terms": 73,
+      "sha256": "58f33ea51082ec376fb533e0b3cc3108f1b77dcc6d94799a0e905703d112b529"
+    },
+    "data/qc/week6_2026-10-19/human_review_48.csv": {
+      "distinct_terms": 48,
+      "sha256": "d2f854c1cee78e2f70733feca7be312190fcb459f7ab93e41a785bc3ecfe6351"
+    },
+    "data/qc/week6_2026-10-19/independent_review/updated_51_foil_review.csv": {
+      "distinct_terms": 67,
+      "sha256": "94a37a900d78026e678df11890d93f09e6ec3c21c34f7393f42a9db62454c562"
+    },
+    "data/qc/week6_2026-10-19/inventory_and_proposed_foils.csv": {
+      "distinct_terms": 48,
+      "sha256": "19a3463f9cc48976793b3554b30fed39065f4cdcb7160539a6e7f215f0baca73"
+    },
+    "data/qc/week6_2026-10-19/noun_only_2026-10-21/foil_pos_audit_51.csv": {
+      "distinct_terms": 52,
+      "sha256": "f99b5867653615270ec760c9453c58bd080e12c45961b13c9f6722c716b1bc76"
+    },
+    "data/qc/week6_2026-10-19/noun_only_2026-10-21/proposed_noun_only_51.csv": {
+      "distinct_terms": 68,
+      "sha256": "c6e922938f6342a20de4c14fae7c14b6c460a5ef7a60cebd5d757b4bd06230a1"
+    },
+    "data/qc/week6_2026-10-19/numeric_first_pass_inventory.csv": {
+      "distinct_terms": 51,
+      "sha256": "16c344dbcbe2612c3a52e4d364674d465cd485767d8aff173d06a3605906df60"
+    },
+    "data/qc/week6_2026-10-19/policy_comparison_2026-10-20/approval_comparison_51.csv": {
+      "distinct_terms": 52,
+      "sha256": "66bf8caca645bd8cfc2c45e0532d0344f54fc8a18f8e54711974988ae5a5e554"
+    },
+    "data/qc/week6_2026-10-19/pos_matching_2026-10-21/proposed_pos_matched_51.csv": {
+      "distinct_terms": 78,
+      "sha256": "1369b6f0acf932cca22e8fac28f25d1cf30838e4eb7e9b0565a68103a07f13da"
+    },
+    "data/qc/week6_2026-10-19/proposed_final_51_foils.csv": {
+      "distinct_terms": 49,
+      "sha256": "9fb1659e0ad825cee5cdb7ba2b7951312de425a20a8f4ad65a5c143ba8860dd0"
+    },
+    "data/qc/week6_2026-10-19/provisional_51_2026-10-20/foil_manifest_51.csv": {
+      "distinct_terms": 51,
+      "sha256": "dd1eb89e75aa62a9a1e218af4f6400766079f4e2655b6a66779a6c5aecd3447e"
+    },
+    "data/qc/week6_2026-10-19/unresolved_diagnosis.csv": {
+      "distinct_terms": 3,
+      "sha256": "68b5b796ccb5c1ebe52bcd61460aa8d864ac0c88dcb5611038b306c6f21e05fc"
+    },
+    "data/qc/week6_2026-10-19/unresolved_lexical_rejections.csv": {
+      "distinct_terms": 6,
+      "sha256": "7a675a6bb8a1312035018cbb448c4212f8969b659cc21bd1c1cde7ed3c6a720b"
+    },
+    "data/qc/week6_2026-10-19/unresolved_near_misses.csv": {
+      "distinct_terms": 44,
+      "sha256": "7d7e400a6d833d99cbbe5b2fe9516e40cdd50a34497a696613efc3f5d7ee03e3"
+    },
+    "data/qc/week8_qwen3_preparation_2026-10-31/approved_stimuli_joined.json": {
+      "distinct_terms": 774,
+      "sha256": "f219da57a6f91a0d097be88f45b835432f19c4ec5d058c744015a6fb3798d6aa"
+    },
+    "data/v1.0/appendix_a.csv": {
+      "distinct_terms": 743,
+      "sha256": "baeed8b26f64f0cfbd52610f783aae703b3fa65364c089bfa2cf28d09f58cea1"
+    },
+    "data/v1.0/appendix_b.csv": {
+      "distinct_terms": 55,
+      "sha256": "24573e8c448404ee85304a2a83ae861b2ee1b4bb51dc23c6dd6b67a712463f36"
+    },
+    "docs/phoebe_asi_results_audit_2026-11-13/evidence/workbook_stimulus_differences.csv": {
+      "distinct_terms": 10,
+      "sha256": "cfda8e0f171ba434b19bff4044f763d8d32b38d145eb9dab9020bc26cdf62750"
+    },
+    "results/nvidia_tagged_recognition/manifest.json": {
+      "distinct_terms": 9,
+      "sha256": "a204f441a4f610c21508e9aef9a735c581acac6862d0b04a179ea4da63d8525c"
+    },
+    "results/recall_cv/support.csv": {
+      "distinct_terms": 51,
+      "sha256": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac"
+    },
+    "results/recognition_cv/support.csv": {
+      "distinct_terms": 51,
+      "sha256": "09ff71acc644ac26d78be4ef083348dd819ecccfacd1cb9dd302b19395a359ac"
+    }
+  }
+}

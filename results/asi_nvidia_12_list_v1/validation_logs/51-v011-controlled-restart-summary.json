@@ -1,0 +1,21 @@
+{
+  "attempts": 51,
+  "results": {
+    "valid": 51
+  },
+  "http_statuses": {
+    "200": 51
+  },
+  "usage": {
+    "prompt_tokens": 8198975,
+    "completion_tokens": 483
+  },
+  "unknown_usage": [],
+  "missing_finish": [],
+  "mean_latency": 10.216899628732719,
+  "max_latency": 86.04735898971558,
+  "observed_attempts_per_minute": 4.916364550673348,
+  "observed_input_tokens_per_second": 13172.924850280071,
+  "elapsed": 622.4111268520355,
+  "last_attempt": "shirt-32000-s2-critical_lure.1"
+}

@@ -1,0 +1,17 @@
+{
+  "credential_format_passed": true,
+  "experimental_payload_hashes": 60,
+  "probe_payload_hashes": {
+    "tech-128000-p50-s901": "83434d44b5c9f9a9906ea3a56b05c034008ea779bb781cd8d8e71e27f2bb3ba9",
+    "tech-512000-p50-s901": "44bdf033cdbe1b14ff5cb86e33ac97e04466f61055230b77fb84a920afa0eff0"
+  },
+  "largest_body_bytes": 512613,
+  "probe_body_bytes": {
+    "tech-128000-p50-s901": 128613,
+    "tech-512000-p50-s901": 512613
+  },
+  "input_tokens_first_attempts": 19846262,
+  "output_reserve_first_attempts": 496,
+  "account_limits_verified": false,
+  "nvidia_requests_sent": 0
+}

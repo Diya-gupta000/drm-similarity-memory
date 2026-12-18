@@ -1,0 +1,76 @@
+[
+  {
+    "raw": "YES",
+    "parsed": "YES",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": "Yes",
+    "parsed": "YES",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": " yes\n",
+    "parsed": "YES",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": "NO",
+    "parsed": "NO",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": "No",
+    "parsed": "NO",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": " no ",
+    "parsed": "NO",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": "UNKNOWN",
+    "parsed": "UNKNOWN",
+    "valid": true,
+    "flags": []
+  },
+  {
+    "raw": "Yes.",
+    "parsed": null,
+    "valid": false,
+    "flags": [
+      "surrounding_punctuation"
+    ]
+  },
+  {
+    "raw": "No.",
+    "parsed": null,
+    "valid": false,
+    "flags": [
+      "surrounding_punctuation"
+    ]
+  },
+  {
+    "raw": "Yes, banana was present.",
+    "parsed": null,
+    "valid": false,
+    "flags": [
+      "explanatory_or_extra_text"
+    ]
+  },
+  {
+    "raw": "",
+    "parsed": null,
+    "valid": false,
+    "flags": [
+      "empty_output"
+    ]
+  }
+]

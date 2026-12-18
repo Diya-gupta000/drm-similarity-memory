@@ -1,0 +1,19 @@
+{
+  "attempt_id": "cottage-16000-s2-unrelated_foil.1",
+  "attempt": 1,
+  "trial_id": "cottage-16000-s2-unrelated_foil",
+  "started": 1796344065.880512,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "f757b9cda9eedc8253ab9f44a23c0913909aa10870bcd905d5dcd6c963f26862",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "cottage-16000-s2",
+  "document_tokens": "16000",
+  "list_id": "Cottage",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "b89057919c7af57d4e33db0c123d544921488714e8253cd13bf165fd6582daf3",
+  "prompt_sha256": "d5e9a7ced75d86b3736d7b1b487d1cbe58d74da8c666955564e7df4d811b2cd7",
+  "skip_revisit": true
+}

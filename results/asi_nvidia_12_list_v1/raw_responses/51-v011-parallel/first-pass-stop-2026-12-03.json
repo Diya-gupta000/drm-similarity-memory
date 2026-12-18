@@ -1,0 +1,125 @@
+{
+  "completed": 1488,
+  "total": 4284,
+  "remaining": 2796,
+  "active": [],
+  "concurrency": 2,
+  "aliases": {
+    "key1": {
+      "attempts": 1,
+      "responses": 1,
+      "latency_seconds": 0.2710111141204834,
+      "http_429": 0,
+      "errors": 1
+    },
+    "legacy": {
+      "attempts": 911,
+      "responses": 910,
+      "latency_seconds": 26240.03293466568,
+      "http_429": 0,
+      "errors": 8
+    }
+  },
+  "by_length": {
+    "16000": {
+      "responses": 135,
+      "latency_seconds": 141.21304178237915,
+      "http_429": 0,
+      "errors": 1
+    },
+    "64000": {
+      "responses": 122,
+      "latency_seconds": 355.75446009635925,
+      "http_429": 0,
+      "errors": 1
+    },
+    "768000": {
+      "responses": 128,
+      "latency_seconds": 10644.078930854797,
+      "http_429": 0,
+      "errors": 1
+    },
+    "256000": {
+      "responses": 129,
+      "latency_seconds": 1836.7378542423248,
+      "http_429": 0,
+      "errors": 2
+    },
+    "512000": {
+      "responses": 140,
+      "latency_seconds": 12371.98303437233,
+      "http_429": 0,
+      "errors": 2
+    },
+    "128000": {
+      "responses": 123,
+      "latency_seconds": 649.0045285224915,
+      "http_429": 0,
+      "errors": 1
+    },
+    "32000": {
+      "responses": 134,
+      "latency_seconds": 241.53209590911865,
+      "http_429": 0,
+      "errors": 1
+    }
+  },
+  "attempts_per_minute": 5.111539554189011,
+  "average_latency": 28.80384626320505,
+  "eta_minutes": 546.9976257365789,
+  "provider_reported_tokens": {
+    "prompt_tokens": 230587416,
+    "completion_tokens": 7847
+  },
+  "combined_reported_tokens": {
+    "input": 370683584,
+    "output": 12953
+  },
+  "illustrative_partner_usd": 16.35023109,
+  "estimated_cost_warning": false,
+  "account_reservations": {
+    "shared": {
+      "attempts": 912,
+      "input": 233388787,
+      "output": 65080
+    }
+  },
+  "authorization_remaining": {
+    "attempts": 2797,
+    "input": 722462789,
+    "output": 196224
+  },
+  "unresolved": [
+    "bread-128000-s1-unrelated_foil.1",
+    "justice-768000-s3-critical_lure.1",
+    "mutton-256000-s3-recall.1",
+    "pen-64000-s2-unrelated_foil.1",
+    "river-256000-s3-studied_word.1",
+    "spider-32000-s1-studied_word.1",
+    "thief-256000-s1-critical_lure.1"
+  ],
+  "stopped": "Three first-pass failures among ten outcomes",
+  "unknown_provider_outcomes": [
+    "justice-768000-s3-critical_lure.1",
+    "lamp-512000-s3-studied_word.1",
+    "mutton-256000-s3-recall.1",
+    "river-256000-s3-studied_word.1",
+    "whistle-512000-s1-studied_word.1"
+  ],
+  "automatic_recoveries": 0,
+  "automatic_recovery_remaining": null,
+  "last_successful_response_unix": 1796349213.765932,
+  "backoff_until_unix": null,
+  "unattempted": 2789,
+  "unresolved_slots": [
+    "bread-128000-s1-unrelated_foil",
+    "justice-768000-s3-critical_lure",
+    "mutton-256000-s3-recall",
+    "pen-64000-s2-unrelated_foil",
+    "river-256000-s3-studied_word",
+    "spider-32000-s1-studied_word",
+    "thief-256000-s1-critical_lure"
+  ],
+  "first_pass_attempted": 1495,
+  "state": "paused"
+}

@@ -1,0 +1,26 @@
+{
+  "version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "lists": 51,
+  "lengths": [
+    16000,
+    32000,
+    64000,
+    128000,
+    256000,
+    512000,
+    768000
+  ],
+  "documents": 1071,
+  "calls": 4284,
+  "audited_phase3": 288,
+  "reused": 0,
+  "remaining": 4284,
+  "input": 1087498215,
+  "reserve": 299880,
+  "max_context": 768392,
+  "max_request_bytes": 768966,
+  "max_context_call": "anger-768000-s1-recall",
+  "max_body_call": "doctor-768000-s1-studied_word",
+  "hosted_capacity_verified": false,
+  "live_calls": 0
+}

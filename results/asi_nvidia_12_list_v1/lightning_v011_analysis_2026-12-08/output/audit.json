@@ -1,0 +1,13 @@
+{
+  "validated": 4261,
+  "historical_valid": 586,
+  "parallel_valid": 3675,
+  "unresolved": 23,
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "reconciliation_sha256": "fe3f65c5e9900db09619e856c1780f3d92729ecf383a6b84341916e9abf445c0",
+  "python": "3.9.6",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "pandas": "2.2.3",
+  "matplotlib": "3.9.2"
+}

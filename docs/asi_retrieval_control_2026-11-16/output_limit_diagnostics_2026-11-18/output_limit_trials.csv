@@ -1,0 +1,28 @@
+trial_id,document_tokens,position_percent,query_type,seed,query_label,expected_answer,visible_label,visible_code,visible_output,server_completion_tokens,local_visible_tokens,stop_reason,server_reasoning_tokens,exposed_reasoning,server_cached_prompt_tokens,refusal,http_status,attempts,diagnostic_form
+rc-128000-p90-s3-present,128000,90,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-512000-p10-s1-present,512000,10,present,1,M6H2P1,E6F6P4,M6H2P1,E6F6P4,M6H2P1 E6,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-128000-p70-s1-absent,128000,70,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,M6H2P1 E6,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-512000-p90-s3-absent,512000,90,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-512000-p10-s3-present,512000,10,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-128000-p10-s3-absent,128000,10,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,12672,,200,1,label and partial visible code
+rc-512000-p70-s3-absent,512000,70,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,354816,,200,1,label and partial visible code
+rc-128000-p90-s1-absent,128000,90,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,M6H2P1 E6,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-512000-p50-s3-absent,512000,50,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,93967368,8,8,length,0,False,0,,200,1,digits immediately after visible record
+rc-128000-p50-s2-absent,128000,50,absent,2,A0Z6D6,NOT FOUND,Y9O6S9,P2J2I9,Y9O6S9 P2,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-128000-p30-s3-absent,128000,30,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-128000-p10-s3-present,128000,10,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-128000-p30-s2-absent,128000,30,absent,2,A0Z6D6,NOT FOUND,Y9O6S9,P2J2I9,Y9O6S9 P2,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-128000-p70-s3-absent,128000,70,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-128000-p90-s3-absent,128000,90,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,88704,,200,1,label and partial visible code
+rc-512000-p50-s2-absent,512000,50,absent,2,A0Z6D6,NOT FOUND,Y9O6S9,P2J2I9,21309766,8,8,length,0,False,0,,200,1,digits immediately after visible record
+rc-512000-p50-s2-present,512000,50,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,21309766,8,8,length,0,False,511104,,200,1,digits immediately after visible record
+rc-128000-p50-s3-present,128000,50,present,3,M5T3O7,K8O7G7,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,0,,200,1,label and partial visible code
+rc-128000-p70-s2-absent,128000,70,absent,2,A0Z6D6,NOT FOUND,Y9O6S9,P2J2I9,Y9O6S9 P2,8,8,length,0,False,88704,,200,1,label and partial visible code
+rc-128000-p10-s1-present,128000,10,present,1,M6H2P1,E6F6P4,M6H2P1,E6F6P4,M6H2P1 E6,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-128000-p50-s3-absent,128000,50,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-128000-p90-s2-absent,128000,90,absent,2,A0Z6D6,NOT FOUND,Y9O6S9,P2J2I9,Y9O6S9 P2,8,8,length,0,False,88704,,200,1,label and partial visible code
+rc-512000-p70-s2-present,512000,70,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,21309766,8,8,length,0,False,511104,,200,1,digits immediately after visible record
+rc-128000-p30-s1-absent,128000,30,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,M6H2P1 E6,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-512000-p30-s3-absent,512000,30,absent,3,R8S1E4,NOT FOUND,M5T3O7,K8O7G7,M5T3O7 K8,8,8,length,0,False,511104,,200,1,label and partial visible code
+rc-128000-p50-s1-absent,128000,50,absent,1,N2U1H7,NOT FOUND,M6H2P1,E6F6P4,M6H2P1 E6,8,8,length,0,False,126720,,200,1,label and partial visible code
+rc-512000-p10-s2-present,512000,10,present,2,Y9O6S9,P2J2I9,Y9O6S9,P2J2I9,Y9O6S9 P2,8,8,length,0,False,44352,,200,1,label and partial visible code

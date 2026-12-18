@@ -1,0 +1,25 @@
+Verified 315 unique recall replies, 165 unique documents/rendered prompts, 35 length/filler groups and 4 separately logged failed attempts.
+All local document and prompt counts, saved SHA-256 hashes, server usage, and unique recall scores matched.
+lightning: PASS 75 material replays, 225 rendered payload recounts
+nano: PASS 75 material replays, 225 rendered payload recounts
+128000: PASS 27 byte replays, 108 payloads (60 distinct)
+256000: PASS 27 byte replays, 108 payloads (60 distinct)
+384000: PASS 27 byte replays, 108 payloads (60 distinct)
+512000: PASS 27 byte replays, 108 payloads (60 distinct)
+768000: PASS 27 byte replays, 108 payloads (60 distinct)
+Independent recall means matched 60 sweep and 90 matched list/filler/length rows.
+Verified 61 CSVs byte-for-byte and 17 PNGs pixel-for-pixel.
+Original frozen checksum manifests: 152/152 at 128K, 610/610 at 256K–768K, 667/667 for Nano Omni.
+Short sweep SVG: all 175 path geometries identical.
+Digits-only PDFs: both 100-dpi PNG renders identical under the same Poppler version.
+Foil screening: all six archived foil/list pairs replayed from frozen GloVe vectors within 1e-7.
+Short Lightning: independent Anger audit scored 390/405 and matched its five summary tables byte-for-byte.
+Short Nano Omni: 404 valid / 405 planned, 395 correct, 404 exact prompt matches, 12 HTTP 429 events and one terminal timeout.
+Model comparison: 405 matched slots, 404 valid pairs, 24 response disagreements.
+nvidia_tagged_recognition PASS 405 raw bodies verified
+nvidia_nano_omni_recognition PASS 404 raw bodies verified
+nvidia_128k_matched_recall_recognition PASS 108 raw bodies verified
+256000 PASS 108 raw bodies verified
+384000 PASS 108 raw bodies verified
+512000 PASS 108 raw bodies verified
+768000 PASS 108 raw bodies verified

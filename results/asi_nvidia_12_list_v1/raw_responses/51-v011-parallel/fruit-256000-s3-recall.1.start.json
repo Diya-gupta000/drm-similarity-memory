@@ -1,0 +1,21 @@
+{
+  "attempt_id": "fruit-256000-s3-recall.1",
+  "attempt": 1,
+  "trial_id": "fruit-256000-s3-recall",
+  "started": 1796595129.4780622,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "c0765d326fe17640f91020dd12d7e3a32e118cd33a0d4fec76ec418ea5c3a8df",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "fruit-256000-s3",
+  "document_tokens": "256000",
+  "list_id": "Fruit",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "24aaa25f6be715dffef730212a69f5b09a49096943703a8b0444c48aa8062cd5",
+  "prompt_sha256": "64d467acae73ffa8dc6eacb23a9f804384511ba401074864900665938a34477e",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

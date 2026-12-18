@@ -1,0 +1,25 @@
+{
+  "historical_short": {
+    "planning_checks": "PASS",
+    "calls": 9180,
+    "documents": 3060,
+    "regenerated_planning_file_sha256": "5b6186eb1ddb570b10e823d5acdbad887aa18b3eab095a0d3625ceba849e3509",
+    "identical_replanned_bytes": true,
+    "execution_readiness": "BLOCKED",
+    "reason": "All model digests and document/prompt checksums/counts absent; scientific settings unapproved"
+  },
+  "proposed_long": {
+    "planning_checks": "PASS",
+    "calls": 9180,
+    "documents": 3060,
+    "regenerated_planning_file_sha256": "72cf63f602d5b18275e1c9def87f40e2f5d695e8fe73c56572111c5c46d6898b",
+    "identical_replanned_bytes": true,
+    "execution_readiness": "BLOCKED",
+    "reason": "All model digests and document/prompt checksums/counts absent; scientific settings unapproved"
+  },
+  "human_review": {
+    "blank_rows": 180,
+    "blank_integrity": "PASS",
+    "actual_review": "BLOCKED: no Qwen3 contexts"
+  }
+}

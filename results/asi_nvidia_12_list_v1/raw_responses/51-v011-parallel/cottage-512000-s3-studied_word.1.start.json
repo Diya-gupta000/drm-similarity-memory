@@ -1,0 +1,20 @@
+{
+  "attempt_id": "cottage-512000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "cottage-512000-s3-studied_word",
+  "started": 1796451054.539087,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "7a72429aef4119cef6b5c57fb65ffd81b70a71f0645f4e6572fba7eebcc39b44",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "cottage-512000-s3",
+  "document_tokens": "512000",
+  "list_id": "Cottage",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "cec13c44fc2c44622b03047f8baf42b46719bd378643f6d5db9cc4c2dbadba16",
+  "prompt_sha256": "8d443264516b163f29a1da73b8d1a9d5386437ca0daa61c8e1c0b1125c560b6f",
+  "skip_revisit": true,
+  "network_recovery": true
+}

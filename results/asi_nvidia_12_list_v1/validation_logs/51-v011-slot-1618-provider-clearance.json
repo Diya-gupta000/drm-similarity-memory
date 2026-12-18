@@ -1,0 +1,146 @@
+{
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "checkpoint": 586,
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "live_authorized": true,
+  "billing_risk_accepted": true,
+  "verified_account_limits": false,
+  "credentials": [
+    {
+      "alias": "legacy",
+      "account": "shared",
+      "source": "historical_local_configuration",
+      "authorized": true,
+      "not_exposed": null
+    }
+  ],
+  "accounts": {
+    "shared": {
+      "attempts": 3709,
+      "input": 955851576,
+      "output": 261304,
+      "spacing_seconds": 5,
+      "concurrency": 2
+    }
+  },
+  "retries": 11,
+  "estimated_cost_warning_usd": 100,
+  "attempts": 3709,
+  "input": 955851576,
+  "output": 261304,
+  "spacing_seconds": 5,
+  "concurrency": 2,
+  "slot_587_recovery": {
+    "credential_sha256": "1bc698ef0a4b7f2d1c16399b67af9112216e8b795e027050f8c738d0b486c17a",
+    "credential_source": "repository_dotenv",
+    "owner_authorization_basis": "reported_specific_owner_confirmation",
+    "owner_authorization_evidence": "The user reported on December 2, 2026 that the account owner authorized the specific tested historical .env credential for the full remaining ASI collection and accepted the existing billing uncertainty.",
+    "ownership_independently_verified": false,
+    "exposure_status": "unverified",
+    "authentication_receipt_sha256": "38bb532bac9b0bb17765d102d947ecc67f17c117bfbb6116806ad586c819d7b2",
+    "original_authorization_sha256": "b53d3b16222f0eca5b9c602c1ba27445459ec365b912797087175216e6d90032",
+    "original_artifact_sha256": {
+      "request": "0864d3f12bb7f1bc89e8a4a2558021820efb45b5ebb81a0cc0b91e3e90c3b269",
+      "start.json": "f30d6bc5339351e52fc75771648aae2afc05ffd9d87fea347a8d518357129e59",
+      "response": "b40aa602d6c63bbb90557007ccfb5998a40d89b33a112a8966538555977622cf",
+      "transport.json": "dda70f336415fd018539e542f59e9b9b5d854b896921d8de3204dd779ca35d8a",
+      "finish.json": "853560baaebe45c2de897d4028c7bbf0fdedd43d87cd6afe9d892633a6ce7b5d"
+    }
+  },
+  "connection_recovery": {
+    "replacement_attempts_authorized": true,
+    "duplicate_usage_and_billing_accepted": true,
+    "approval_date": "2026-12-02",
+    "approval_basis": "User expressly authorized exactly one replacement for each named slot using the existing owner-authorized legacy credential, accepting possible duplicate provider usage and billing.",
+    "original_artifact_sha256": {
+      "whistle-512000-s1-studied_word": {
+        "request": "09fdf78b342dbacc4ab4a85c4effcd2b3682927c62c8033ce30f4b9b867978be",
+        "start.json": "6f28a47971ce05d2b92dedee12f6b8bcf781ed3213c50f60f43f7d95703c3f8b",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "617911572461d6e643e65fffddbe3a96827356789fde7a2a6fe0a3e5cce8cb33",
+        "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+      },
+      "lamp-512000-s3-studied_word": {
+        "request": "ddccfd00aeb8a987ce5f359c092549dd5c18f3a8aae31d939d91935e051cd49e",
+        "start.json": "e941910af4dad6d98290766296c86151c5ec1f5207cd010481511617e5d6108e",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "d0b020a1d3a08f996ce143333d2c34e3b7bc1d1e83f046dddf2eb49f256a0aa6",
+        "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+      }
+    }
+  },
+  "skip_revisit": {
+    "unattempted_only_authorized": true,
+    "approval_basis": "Existing reported owner approval covers the frozen remaining experiment with unchanged billing risk and ceilings. The user requested a narrower first pass sending unattempted slots only, with no replacement attempts.",
+    "slot_903_artifacts": {
+      "request": "82ede173db378976947481a8c33f85e13b662217dd353a99e1136590260d1c00",
+      "start.json": "5f30809cebd85f52b7908d739b493f34c18e715e3e5dd8122d0b84ed3c3f208b",
+      "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transport.json": "158515e086753742c53d21ef00f2ea692a98827ad5e205ac0292ef2c8d3e7c70",
+      "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+    }
+  },
+  "network_clearance": {
+    "unattempted_only": true,
+    "incident_attempts": {
+      "pen-64000-s2-unrelated_foil.1": {
+        "request": "b3727e20f383b532c70b0621feae9274b9f1b4245dd7169f684c7361de051edf",
+        "start.json": "d536fd1c0a38f5857ae17922336853a86a5a2b037fcfb23f93003d004119dcc2",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "6ff93849b531ce69272ecc28ecbdefa9834820622e419d45e1d7db0a504dc8d6",
+        "finish.json": "853560baaebe45c2de897d4028c7bbf0fdedd43d87cd6afe9d892633a6ce7b5d"
+      },
+      "thief-256000-s1-critical_lure.1": {
+        "request": "79fff167b1c56ad2151764c59dcd11f40373c0f0c5ed61b3686825bfbfbc05a6",
+        "start.json": "f1b1a45c72e8fb14a38df587ec992f08f658d69ad5cfd873becacad180e24bde",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "9031ecf3bdae47c4b805746438b6e0b58549d1e5066e0845dd7bb54118659080",
+        "finish.json": "853560baaebe45c2de897d4028c7bbf0fdedd43d87cd6afe9d892633a6ce7b5d"
+      },
+      "bread-128000-s1-unrelated_foil.1": {
+        "request": "7454e94f98f2ee44fe3166e82927e2ffd154f30ba4d723c891e163a2f829628a",
+        "start.json": "2418c35060de286ecbd050c836b14c1cebadc61b027471f0fab72ff2cb481fd4",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "e733e0a323279dccff4531c6af94bf6d9dfb39b2222f2cedb5ec7bd0092422cb",
+        "finish.json": "853560baaebe45c2de897d4028c7bbf0fdedd43d87cd6afe9d892633a6ce7b5d"
+      },
+      "spider-32000-s1-studied_word.1": {
+        "request": "665859fa4fc4c0a65e7b513c1ee8551550ec7ebaeda9f828f681dbc2a50bb08b",
+        "start.json": "c80990230b7b8406bb7fd137e5f493ffa25d6e5c54acc6dbecc794348eb57d5d",
+        "response": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "transport.json": "6a5851c50cd9b347940c91a74b277bd5620f20998c8c82007778fcffeff19019",
+        "finish.json": "853560baaebe45c2de897d4028c7bbf0fdedd43d87cd6afe9d892633a6ce7b5d"
+      }
+    },
+    "stop_status_sha256": "8e945311a46a75054ead44522abf834573ecd10cdfc3b162b06f08ba4d934013",
+    "approval_basis": "User authorized a one-time clearance and unattempted-only continuation. Existing owner approval covers the same frozen experiment, credential, billing uncertainty and ceilings. The four pre-send errors followed the documented Wi-Fi disassociation and count as a single network incident rather than four provider failures. Original attempts and stop are retained."
+  },
+  "provider_clearance": {
+    "access_confirmed": false,
+    "unattempted_only_authorized": true,
+    "evidence": "On 2026-12-03 the user reported that NVIDIA support said the experiment may continue. No support correspondence, case reference, provider response date, exact wording, or current provider rate limit was independently verified. The archived generic 429 has no Retry-After or quota/billing indication. Apply one worker, at least 15 seconds between starts, and stop immediately on any new 429 or provider restriction.",
+    "concurrency": 1,
+    "spacing_seconds": 15,
+    "not_before_unix": 1796359614,
+    "attempt_artifacts": {
+      "request": "36b9ffe131b99740710b896b6e5b743158acbb315de88854e61cfc8c508e67e5",
+      "start.json": "f034bd453a12c6c6c9c6c920cf89c846070af7b1953332d16711f36bef90ae54",
+      "response": "0d3547631eca2eb532bed207750656b5170ec07809f5a6b33eefe00d7258b305",
+      "transport.json": "e8dd1ba98b6b7005667ba7ad6fb5e51e80115fb79eae4bbea1e03f5f8ebb6301",
+      "finish.json": "82739ac83d5ea8ebf5a58f820aca1d8435d3ce5bed1f1c96392d44453684c8e3"
+    },
+    "stop_status_sha256": "222d5d21fd8c4bc96c891d96d7106fba2ff4b4084adf062cd18e075157b85ebe",
+    "reported_owner_approval": {
+      "name": "Diya",
+      "basis": "The user reported that Diya owns the NVIDIA account and explicitly approved the slower unattempted-only restart.",
+      "account_ownership_independently_verified": false,
+      "date": "2026-12-03",
+      "unattempted_trials": 2666,
+      "workers": 1,
+      "minimum_spacing_seconds": 15,
+      "existing_billing_risk_and_ceilings_accepted": true,
+      "leave_eight_unresolved_deferred": true
+    },
+    "reported_support_resume": true
+  }
+}

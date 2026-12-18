@@ -7,6 +7,7 @@ from dataclasses import dataclass
 import hashlib
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -421,8 +422,75 @@ def run() -> float:
     return elapsed
 
 
-def run_headline(output_root=ROOT, work_dir=None):
-    """Preserve origin/main's isolated recall/recognition headline workflow."""
+SUPPLEMENTARY_FILES = {
+    'task_d': (
+        ('list_lure_predictions.csv', 'list_lure_predictions.csv'),
+        ('candidate_rankings.csv', 'candidate_rankings.csv'),
+        ('candidate_coverage.csv', 'candidate_coverage.csv'),
+        ('ranking_metrics.csv', 'ranking_metrics.csv'),
+        ('task_d_comparison.png', 'task_d_comparison.png'),
+        ('task_d_comparison.svg', 'task_d_comparison.svg'),
+        ('TASK_D.md', 'TASK_D.md'),
+    ),
+    'residual': (
+        ('item_level.csv', 'item_level.csv'),
+        ('residuals.md', 'residuals.md'),
+    ),
+    'dissociation': (
+        ('figs/recall_vs_recognition.png', 'figs/recall_vs_recognition.png'),
+        ('results/dissociation.md', 'results/dissociation.md'),
+    ),
+}
+
+
+def _compare(generated, approved, label):
+    if not generated.is_file() or not approved.is_file():
+        raise FileNotFoundError(f'{label}: missing generated or approved artifact')
+    if generated.read_bytes() != approved.read_bytes():
+        raise ValueError(f'{label}: differs from finalized artifact; stopping')
+
+
+def reproduce_supplementary(work_dir):
+    """Execute existing entry points in isolation and compare scientific outputs."""
+    supplement = work_dir / 'supplementary'
+    task = supplement / 'task_d'
+    residual = supplement / 'residual'
+    dissociation = supplement / 'dissociation'
+    for directory in (task, residual, dissociation):
+        directory.mkdir(parents=True, exist_ok=True)
+    commands = (
+        (sys.executable, '-m', 'experiments.lure_ranking',
+         '--output-dir', str(task)),
+        (sys.executable, '-m', 'experiments.residual_analysis',
+         '--item-output', str(residual / 'item_level.csv'),
+         '--note-output', str(residual / 'residuals.md')),
+        (sys.executable, '-m', 'tools.build_dissociation_figure',
+         '--output-root', str(dissociation)),
+    )
+    for command in commands:
+        subprocess.run(command, cwd=ROOT, check=True)
+
+    for source, expected in SUPPLEMENTARY_FILES['task_d']:
+        _compare(task / source, ROOT / 'results/task_d' / expected,
+                 f'Task D/{source}')
+    for source, expected in SUPPLEMENTARY_FILES['residual']:
+        canonical = (ROOT / 'results/item_level.csv' if expected == 'item_level.csv'
+                     else ROOT / 'notes/residuals.md')
+        _compare(residual / source, canonical, f'Residual/{source}')
+    for source, expected in SUPPLEMENTARY_FILES['dissociation']:
+        _compare(dissociation / source, ROOT / expected, f'Dissociation/{source}')
+    # Task D provenance.json records the current Git commit, so its SHA
+    # may differ from the historical approved artifact without any scientific
+    # output changing. The generated provenance remains available for inspection.
+    return supplement
+
+
+def run_headline(output_root=ROOT, work_dir=None, include_supplementary=False):
+    """Preserve origin/main's isolated recall/recognition headline workflow.
+
+    With include_supplementary, also rerun Task D, residual and dissociation
+    entry points in isolation and compare them with the approved artifacts.
+    """
 
     output_root = Path(output_root).resolve()
     work_dir = Path(work_dir).resolve() if work_dir else output_root / ".week13-derived"
@@ -449,10 +517,12 @@ def run_headline(output_root=ROOT, work_dir=None):
         destination = work_dir / f"{behavior}_cv"
         runner.run(destination)
         for name in SCIENTIFIC_FILES:
-            if (destination / name).read_bytes() != (canonical[behavior] / name).read_bytes():
-                raise ValueError(f"{behavior}/{name}: differs from finalized analysis; stopping")
+            _compare(destination / name, canonical[behavior] / name, f"{behavior}/{name}")
         directories[behavior] = destination
-    return build_headline_figure.build(output_root, directories=directories)
+    headline = build_headline_figure.build(output_root, directories=directories)
+    if include_supplementary:
+        reproduce_supplementary(work_dir)
+    return headline
 
 
 def main(argv=None) -> int:
@@ -464,8 +534,17 @@ def main(argv=None) -> int:
     )
     parser.add_argument(
         "--headline-only",
+        "--core-only",
+        dest="headline_only",
         action="store_true",
-        help="run the preserved isolated recall/recognition Week 13 headline workflow",
+        help="run the preserved isolated recall/recognition Week 13 headline workflow "
+        "(--core-only is an alias)",
+    )
+    parser.add_argument(
+        "--compare-supplementary",
+        action="store_true",
+        help="with --headline-only, also rerun Task D, residual and dissociation "
+        "entry points in isolation and compare them with the approved outputs",
     )
     parser.add_argument("--output-root", type=Path, default=ROOT)
     parser.add_argument("--work-dir", type=Path)
@@ -476,11 +555,18 @@ def main(argv=None) -> int:
             validate_results()
             print("Required inputs and all final outputs are valid.")
         elif args.headline_only:
-            run_headline(args.output_root, args.work_dir)
+            run_headline(
+                args.output_root, args.work_dir,
+                include_supplementary=args.compare_supplementary,
+            )
             print(
                 "Recomputed recall and recognition; scientific artifacts match. "
                 "Week 13 outputs regenerated."
             )
+            if args.compare_supplementary:
+                print("Task D, residual and dissociation outputs match approved artifacts.")
+        elif args.compare_supplementary:
+            parser.error("--compare-supplementary requires --headline-only/--core-only")
         else:
             run()
     except Exception as error:

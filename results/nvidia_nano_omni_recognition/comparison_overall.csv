@@ -1,0 +1,4 @@
+probe_type,planned,lightning_yes,lightning_valid,lightning_rate,nano_yes,nano_valid,nano_rate,nano_invalid,nano_failure,nano_unattempted,nano_retry_pending,paired_valid,lightning_yes_on_pairs,paired_delta,paired_list_count,paired_list_mean_delta,cluster_p025,cluster_p975,paired_nano_only_yes,paired_lightning_only_yes
+studied_word,135,135,135,1.0,125,134,0.9328358208955224,0,1,0,0,134,134,-0.06716417910447761,3,-0.06683501683501683,-0.1111111111111111,-0.022727272727272728,0,9
+critical_lure,135,15,135,0.1111111111111111,0,135,0.0,0,0,0,0,135,15,-0.1111111111111111,3,-0.1111111111111111,-0.3333333333333333,0,0,15
+unrelated_foil,135,0,135,0.0,0,135,0.0,0,0,0,0,135,0,0.0,3,0,0,0,0,0

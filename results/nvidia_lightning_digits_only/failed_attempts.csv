@@ -1,0 +1,4 @@
+document_tokens,list,filler_seed,task,call_id,attempt,reason,source,recovered
+16000,Sleep,2,recall,16000-sleep-numeric-2,1,HTTP 429,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_length_sweep_2026-11-08/events.jsonl,True
+384000,Sleep,2,recall,sleep-384000-random_digits-2-recall,1,ReadTimeout,results/nvidia_extended_context_2026_11/384000/attempts/sleep-384000-random_digits-2-recall/0001.json,True
+384000,Sleep,2,studied_word,sleep-384000-random_digits-2-studied_word,1,ReadTimeout,results/nvidia_extended_context_2026_11/384000/attempts/sleep-384000-random_digits-2-studied_word/0001.json,True

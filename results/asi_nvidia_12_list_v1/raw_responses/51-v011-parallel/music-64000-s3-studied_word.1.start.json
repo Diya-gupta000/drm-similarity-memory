@@ -1,0 +1,19 @@
+{
+  "attempt_id": "music-64000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "music-64000-s3-studied_word",
+  "started": 1796348016.088256,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "5570c050b2aa571fdbd7af297e1b7cf5b28e95787dac650509c4493cf67c0c58",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "music-64000-s3",
+  "document_tokens": "64000",
+  "list_id": "Music",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "b3aaf4a1d98d16978ce48d2e939d5030ba1c69b034977f11b4989159796aa20d",
+  "prompt_sha256": "73c0d15e667b0798cff46ba3f97856bbcf207b2fc92f184e2be539b82a4824bb",
+  "skip_revisit": true
+}

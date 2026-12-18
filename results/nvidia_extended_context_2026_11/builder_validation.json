@@ -1,0 +1,6 @@
+{
+  "verified_128k_unique_documents": 15,
+  "verified_128k_slots": 27,
+  "method": "Gap-local measurement reproduces frozen 128K bytes and original gap lengths at every seed and filler.",
+  "baseline_stimuli_sha256": "4b0454a0a1558d6eb6c79b7e036f793b5a9ac33626d45d40b226a680d6046af5"
+}
