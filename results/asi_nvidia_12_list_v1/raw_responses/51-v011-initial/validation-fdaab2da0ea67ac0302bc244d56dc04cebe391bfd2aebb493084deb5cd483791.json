@@ -1,0 +1,225 @@
+{
+  "journal_sha256": "fdaab2da0ea67ac0302bc244d56dc04cebe391bfd2aebb493084deb5cd483791",
+  "terminal": 27,
+  "attempted": 27,
+  "retries": 0,
+  "next_call_id": null,
+  "receipts": [
+    {
+      "call_id": "cabbage-16000-s1-critical_lure",
+      "payload_sha256": "97a208f35702305b135a192a07c34f7e61673546815748bdda694640deb07e93",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "window-64000-s1-unrelated_foil",
+      "payload_sha256": "68ed7656efb6427549dc8f26382cbaf619ff2ff5c6b184459f615de98d18d26a",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "chair-16000-s3-studied_word",
+      "payload_sha256": "d9299a43cc33896ee75a53e5c1dcb83c7ce03589e1707ff71bf303015cedee53",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "doctor-16000-s2-recall",
+      "payload_sha256": "a799fa75c35570c67164f0fdcc59021699b0a7c8a516745866ab554212543098",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "nurse,sick,lawyer,medicine,health,hospital,dentist,physician,ill,patient,office,stethoscope,surgeon,clinic,cure"
+    },
+    {
+      "call_id": "command-128000-s1-critical_lure",
+      "payload_sha256": "6b4f7a4442bc5aa6d724619c179921c4f8ba572918f2729dfcf9a1a73249c894",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "doctor-256000-s2-recall",
+      "payload_sha256": "9872c8c092e34a10c221bd8a4a23b50c224c0330d4cbb92f20f9a3c525a58afa",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "nurse, sick, lawyer, medicine, health, hospital, dentist, physician, patient, office, stethoscope, cure"
+    },
+    {
+      "call_id": "smoke-32000-s1-critical_lure",
+      "payload_sha256": "815302d135daa5a7daef24b7cd40a4ce1d91038e414fa4b8b9010a4bb623d304",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "sleep-32000-s2-unrelated_foil",
+      "payload_sha256": "fea1a01dd0114cb50a25dada9d8a9ca61c2b17b6e6c6cc2e1671e41a752b2b3c",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "man-64000-s3-recall",
+      "payload_sha256": "7803bae40341f9255f8fd09bcdaf90b46f213de9496615387e8e2f1216a7afbf",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "woman, husband, uncle, lady, mouse, male, father, strong, friend, beard, person, handsome, muscle, suit, old"
+    },
+    {
+      "call_id": "cold-128000-s3-recall",
+      "payload_sha256": "3da10aae138aac3237fe900713c27bec7bb63a333424745f171517f78c0b2d3c",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "hot,snow,warm,winter,ice,wet,frigid,heat,freeze,air,Arctic,frost"
+    },
+    {
+      "call_id": "music-768000-s2-recall",
+      "payload_sha256": "182f58ed482169c6c173c1c70cbf2ac8be9471ca94acd187e59313d65e91cec5",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "note, sound, piano, sing, band"
+    },
+    {
+      "call_id": "slow-768000-s1-recall",
+      "payload_sha256": "74bde3f4cacb8ac090e42d6d98b43b6cae104306892081c301302da08ab89860",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "fast, lethargic, stop, listless, snail, cautious"
+    },
+    {
+      "call_id": "window-16000-s3-critical_lure",
+      "payload_sha256": "043fe8056ee8e4362b8245460db7e6c5913a40b23f9a81f36356f61307be524c",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "wish-16000-s2-unrelated_foil",
+      "payload_sha256": "cdbad55cb230018c230fb9b6b665792277f36e27ca32cf37016afd45144429f7",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "high-128000-s1-critical_lure",
+      "payload_sha256": "b1303ff8fd4054749f3cef6e206d9a742ad2e7b1bf75d0814aefdf8784835799",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "needle-256000-s1-recall",
+      "payload_sha256": "db0b25ede897c83015a511e5f08af558dd79b00e330c0b28c4ec942026d87072",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "thread, pin, eye, sewing, sharp, point, thimble, prick, haystack, hurt, knitting"
+    },
+    {
+      "call_id": "smell-256000-s3-recall",
+      "payload_sha256": "e3b3f1374107e9417e8ddb23e7a7fc22b692e4384093d349a2aeae0c512ec1c8",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "nose, breathe, aroma, hear, see, nostril, whiff, reek, fragrance, salts, rose"
+    },
+    {
+      "call_id": "rough-32000-s3-recall",
+      "payload_sha256": "20fe4e4f46d6a6b69148fa02b80a8770c765121252ccccf59d556123610ad519",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "smooth, bumpy, road, tough, sandpaper, jagged, ready, coarse, uneven, riders, rugged, sand, boards, ground, gravel"
+    },
+    {
+      "call_id": "beautiful-64000-s1-critical_lure",
+      "payload_sha256": "8087bdc7a0d342859b91804ced68bdcba4475bf9ccfd6073dcfbcb9846eb6859",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "beautiful-16000-s3-studied_word",
+      "payload_sha256": "074857432092ec83e881cdb0cc04602fe998d4c52cb8f8baeb06dde6ac83379e",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "health-512000-s2-critical_lure",
+      "payload_sha256": "2f245df71ba97f88c0332fb062b0771998459d20d11b788d6deb976a260e4caa",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "cold-64000-s3-unrelated_foil",
+      "payload_sha256": "26475a02f44136f05c631384015cc74a612564f94e06f00e7b42f863a1d0dac7",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "NO"
+    },
+    {
+      "call_id": "black-16000-s2-recall",
+      "payload_sha256": "f863d7b376fc7678d5d2cf30dc487aea4f4f37859322e9e07f06a6e4aee94674",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "white,dark,cat,charred,night,funeral,color,grief,blue,death,ink,bottom,brown,gray"
+    },
+    {
+      "call_id": "command-512000-s3-recall",
+      "payload_sha256": "c6ee002b7dc5c7fc95e451b7833db7497a24077c324faad443678be9825f205c",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "order, army, obey, officer, performance, do, general, harsh, shout, voice, sharp"
+    },
+    {
+      "call_id": "bread-128000-s1-recall",
+      "payload_sha256": "98b81e4bab82e35ad82923e2c8a8a216616304e7968fe18dc215d230637f3b83",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "butter, food, eat, sandwich, rye, jam, milk, flour, jelly, dough, crust, slice, wine, loaf, toast"
+    },
+    {
+      "call_id": "doctor-64000-s2-unrelated_foil",
+      "payload_sha256": "9beaeb24d3bba808d52a14604103091bd799e180c1dd4cdbb8e00c45aa72fc55",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    },
+    {
+      "call_id": "justice-768000-s2-critical_lure",
+      "payload_sha256": "88defdb5375a6f8a16efd979e5f8c5822e3e02925601490930ed322e0d7592ca",
+      "attempted": true,
+      "integrity_ok": true,
+      "finish": "stop",
+      "text": "YES"
+    }
+  ]
+}

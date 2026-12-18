@@ -49,7 +49,6 @@ experiments/
     similarity_combination_week3.py  diagnostic error-complementarity analysis
     similarity_combination_week4.py  reporting and presentation validation
     weighting_feasibility.py   exploratory, unimplemented
-    transformer_comparison.py  exploratory, unimplemented
 
 tests/                    data and architecture tests
 tools/                    data acquisition, validation, and QC utilities
@@ -76,12 +75,12 @@ List-level residual diagnostics reuse those saved, provenance-checked held-out
 predictions and write `results/item_level.csv` plus `notes/residuals.md`.
 The approved human arm contains exactly five representations; the orthographic
 placeholder is not a planned sixth representation or a missing milestone.
-Learned weighting and full behavioral-LLM collection remain separately
-exploratory and unimplemented. The preserved synthetic Qwen smoke runner is a
-technical preflight, not a completed DRM experiment. Task D outputs are under `results/task_d/`; its closed-set
+Learned weighting remains separately exploratory and unimplemented. The
+behavioral-LLM study (NVIDIA Nemotron 3.5 Lightning, protocol v0.1.1) is
+documented under `docs/asi_*` with results in `results/asi_nvidia_12_list_v1/`;
+it is independent of the human-arm modules. Task D outputs are under `results/task_d/`; its closed-set
 identification is not unrestricted intrusion prediction. The implemented transformer representation
-supplies similarity geometry; `experiments/transformer_comparison.py`
-separately reserves a future transformer/LLM behavioral experiment.
+supplies similarity geometry for the human analysis.
 Similarity implementations calculate only representation scores and coverage;
 they do not fit the memory model, generate predictions, or inspect outcomes.
 
@@ -90,8 +89,6 @@ learned-weight module. It averages four prespecified pairs of already calibrated
 held-out predictions at fixed 50/50 weights, preserves all 51 lists, and reports
 its final scientific documents under `results/similarity_combination_week4/`.
 It is reproduced and tested separately from the original `run_all.py` pipeline.
-The committed Qwen smoke material is historical technical evidence; it is not a
-completed Qwen3/Ollama DRM experiment.
 
 The former `classifier/` and generic `encoders/` skeleton is retired. The
 project predicts continuous rates, while its representations calculate

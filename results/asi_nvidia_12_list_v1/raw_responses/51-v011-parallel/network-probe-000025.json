@@ -1,0 +1,15 @@
+{
+  "sequence": 25,
+  "tested_unix": 1796575070.8808599,
+  "reachable": false,
+  "http_status": null,
+  "attempts": [
+    "spider-256000-s1-recall.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 28,
+    "dns_seconds": 0.0,
+    "tcp_seconds": 0.0,
+    "tls_seconds": 0.0
+  }
+}

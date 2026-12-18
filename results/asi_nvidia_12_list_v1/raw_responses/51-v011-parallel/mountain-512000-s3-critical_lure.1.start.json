@@ -1,0 +1,21 @@
+{
+  "attempt_id": "mountain-512000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "mountain-512000-s3-critical_lure",
+  "started": 1796552368.241288,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "0b3f689afa9a3f49a17d419f5ec30d32018941e049742db86a91257f6ec09d0f",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "mountain-512000-s3",
+  "document_tokens": "512000",
+  "list_id": "Mountain",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "30abeb8516d813ed47b2bcb4d3272d705b35fd0d038e343667b32b431f23fbe3",
+  "prompt_sha256": "7db6c34701b1eac9b01a26d5439893a5f51117ed1beb5c59a1a2d5efa034263e",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

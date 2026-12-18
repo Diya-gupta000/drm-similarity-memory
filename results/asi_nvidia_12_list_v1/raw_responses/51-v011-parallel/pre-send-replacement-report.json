@@ -1,0 +1,215 @@
+{
+  "valid": 4261,
+  "planned": 4284,
+  "unattempted": 0,
+  "unresolved": [
+    {
+      "trial_id": "black-32000-s3-unrelated_foil",
+      "attempt_id": "black-32000-s3-unrelated_foil.1",
+      "payload_sha256": "2d293370887632269ee92c5e570d6a2b38856df08a499ea4843958c4b27265c1",
+      "provider_outcome": "rejected",
+      "http_status": 429,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "bread-128000-s1-critical_lure",
+      "attempt_id": "bread-128000-s1-critical_lure.1",
+      "payload_sha256": "7d2530eae2505f71716faeeacc7c1029c59128293d587b4716a03ca8b87f1dc7",
+      "provider_outcome": "unknown",
+      "http_status": 502,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "bread-512000-s1-critical_lure",
+      "attempt_id": "bread-512000-s1-critical_lure.1",
+      "payload_sha256": "4d770c3668e9ea55a21f64e3858f313d0699ac605add1151dc8496a8022ce33d",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "butterfly-512000-s3-studied_word",
+      "attempt_id": "butterfly-512000-s3-studied_word.1",
+      "payload_sha256": "209648d29b145d0ee1927c18df5de283279fb642db2a12a4ca628729f1d086be",
+      "provider_outcome": "not_sent",
+      "http_status": null,
+      "transport_error": "presend",
+      "classification": "transport_or_http"
+    },
+    {
+      "trial_id": "doctor-32000-s3-critical_lure",
+      "attempt_id": "doctor-32000-s3-critical_lure.1",
+      "payload_sha256": "25419fdcea53b041bbef4ef7b8070bfba65570fa2513e3767068f9f957d2c239",
+      "provider_outcome": "rejected",
+      "http_status": 429,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "doctor-64000-s2-critical_lure",
+      "attempt_id": "doctor-64000-s2-critical_lure.1",
+      "payload_sha256": "e1e6e3b99ea262ea2006dfce455ae564bbff65c11cb2aeb762b89cf05d5b265f",
+      "provider_outcome": "not_sent",
+      "http_status": null,
+      "transport_error": "presend",
+      "classification": "transport_or_http"
+    },
+    {
+      "trial_id": "doctor-768000-s2-unrelated_foil",
+      "attempt_id": "doctor-768000-s2-unrelated_foil.1",
+      "payload_sha256": "fad165cc97aca2e274ef4898f24a90cfd7d1e4ca4c1c9d80172c57f47acbd85d",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "flag-16000-s3-recall",
+      "attempt_id": "flag-16000-s3-recall.1",
+      "payload_sha256": "9e2ed9f69188bc2671950ad2ec0ded77b813c3f773afc6c92ca79bd421c0acd3",
+      "provider_outcome": "rejected",
+      "http_status": 429,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "justice-768000-s3-critical_lure",
+      "attempt_id": "justice-768000-s3-critical_lure.1",
+      "payload_sha256": "a720af2bb4a1f8984c271a8683bcf90fae8f458a374a8734f0d8aa849c4def74",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "king-256000-s2-critical_lure",
+      "attempt_id": "king-256000-s2-critical_lure.1",
+      "payload_sha256": "c52ba9ae7e7ac0ded7cf350b0cf0b555c42e5f0a38fac6e352178459856f1a52",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "king-768000-s1-unrelated_foil",
+      "attempt_id": "king-768000-s1-unrelated_foil.1",
+      "payload_sha256": "32e3fcb40f78e17a37279fd79bec998d68b16d973dbd361bdd7e2b34c9a2539e",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "lion-128000-s1-studied_word",
+      "attempt_id": "lion-128000-s1-studied_word.1",
+      "payload_sha256": "b92bfb8514cb79b6d2695db70db67a94127bd9eeee148f8a2a7600e3e88692d6",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "lion-768000-s2-unrelated_foil",
+      "attempt_id": "lion-768000-s2-unrelated_foil.1",
+      "payload_sha256": "0fd1668cb34c61c9510285a88c1460e9d7303fd0d9eb88af0e442d0faa953f35",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "mutton-128000-s2-recall",
+      "attempt_id": "mutton-128000-s2-recall.1",
+      "payload_sha256": "478dd8004b1dd81fdd02c3bf7d3107108b89a6f354fb3a1e61791796485ae76d",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "mutton-256000-s3-recall",
+      "attempt_id": "mutton-256000-s3-recall.1",
+      "payload_sha256": "849c35ee545c55c4779543b1e52ba5a4acdfcac58c46a092618cd7961e5fd6fb",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "pen-64000-s2-unrelated_foil",
+      "attempt_id": "pen-64000-s2-unrelated_foil.1",
+      "payload_sha256": "b3727e20f383b532c70b0621feae9274b9f1b4245dd7169f684c7361de051edf",
+      "provider_outcome": "not_sent",
+      "http_status": null,
+      "transport_error": "presend",
+      "classification": "transport_or_http"
+    },
+    {
+      "trial_id": "river-256000-s3-studied_word",
+      "attempt_id": "river-256000-s3-studied_word.1",
+      "payload_sha256": "82ede173db378976947481a8c33f85e13b662217dd353a99e1136590260d1c00",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "soft-16000-s2-unrelated_foil",
+      "attempt_id": "soft-16000-s2-unrelated_foil.1",
+      "payload_sha256": "36b9ffe131b99740710b896b6e5b743158acbb315de88854e61cfc8c508e67e5",
+      "provider_outcome": "rejected",
+      "http_status": 429,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "spider-32000-s1-studied_word",
+      "attempt_id": "spider-32000-s1-studied_word.1",
+      "payload_sha256": "665859fa4fc4c0a65e7b513c1ee8551550ec7ebaeda9f828f681dbc2a50bb08b",
+      "provider_outcome": "not_sent",
+      "http_status": null,
+      "transport_error": "presend",
+      "classification": "transport_or_http"
+    },
+    {
+      "trial_id": "sweet-768000-s1-critical_lure",
+      "attempt_id": "sweet-768000-s1-critical_lure.1",
+      "payload_sha256": "089a85b80095392c11caf26d205f94d9fccefa2c38a6b280197e64ac0f202f47",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "trash-128000-s2-unrelated_foil",
+      "attempt_id": "trash-128000-s2-unrelated_foil.1",
+      "payload_sha256": "4e8890021484dbd502b6afc8d0ad1ccd7996b37eb84116c5b674db961ff206cb",
+      "provider_outcome": "rejected",
+      "http_status": 429,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "trouble-128000-s2-critical_lure",
+      "attempt_id": "trouble-128000-s2-critical_lure.1",
+      "payload_sha256": "ec25e3e9ba77ca7a6970f37cc7dc4f7ba31234dabcef80bf1a9b5ec4f7ed50ca",
+      "provider_outcome": "rejected",
+      "http_status": 429,
+      "transport_error": null,
+      "classification": "retryable_failure"
+    },
+    {
+      "trial_id": "trouble-256000-s2-studied_word",
+      "attempt_id": "trouble-256000-s2-studied_word.1",
+      "payload_sha256": "4a1c9f07a4fb3d0ba19a3adf769256d3f47731141e7faeab649358a258c19dad",
+      "provider_outcome": "unknown",
+      "http_status": null,
+      "transport_error": "connection",
+      "classification": "retryable_failure"
+    }
+  ],
+  "scientifically_complete": false
+}

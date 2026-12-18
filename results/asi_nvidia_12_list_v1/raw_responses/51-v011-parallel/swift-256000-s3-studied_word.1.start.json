@@ -1,0 +1,20 @@
+{
+  "attempt_id": "swift-256000-s3-studied_word.1",
+  "attempt": 1,
+  "trial_id": "swift-256000-s3-studied_word",
+  "started": 1796448676.997675,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "1cb74f7e8c586426ab451821346e7f6b37a92b75a2fa5c6b9913bcedb3c4a48f",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "swift-256000-s3",
+  "document_tokens": "256000",
+  "list_id": "Swift",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "2c3ab60dfbb44d1ef8df6a26343dbf0cefaf77d440e3b05c9a4948173e8f5890",
+  "prompt_sha256": "b62cf2fb86d25276183c90b4f4a92b618d852350c0fca6b58e316e39519f6c61",
+  "skip_revisit": true,
+  "network_recovery": true
+}

@@ -1,0 +1,20 @@
+{
+  "attempt_id": "carpet-128000-s2-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "carpet-128000-s2-critical_lure",
+  "started": 1796425259.5302331,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "d3b93a1679a3bf4e7364d17d0de6b95eaefe49f8a373f31029571879098a345a",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "carpet-128000-s2",
+  "document_tokens": "128000",
+  "list_id": "Carpet",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "a4e1ccb444cbd85b4a9f4dc6f0eb5fac2222e1fc6154a2b5dc02df8a507363f9",
+  "prompt_sha256": "6e823fd12618119d5a2b89acab87564c373a22825e9d6dc35c0e6c950bdd21f8",
+  "skip_revisit": true,
+  "network_recovery": true
+}

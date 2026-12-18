@@ -1,0 +1,152 @@
+{
+  "amendment_sha256": "49d8e00cb4deb507e1f4a98807628291e934967009cf54c05d4001112b0bf70b",
+  "journal_sha256": "56b7cb043d221b3fb80a9e745e634a3610bc907118918319522bf7551c70f356",
+  "historical_verdict": "FAILED",
+  "target_attempts": 0,
+  "remaining_gates": [
+    {
+      "call_id": "gate-128000-studied_word",
+      "events": [
+        {
+          "event": "start",
+          "call_id": "gate-128000-studied_word",
+          "attempt": 1,
+          "started": 1795391821.594398,
+          "request": "gate-128000-studied_word.1.request",
+          "payload_sha256": "8b7972d6a5eccaf0985ebc11b3eda28898c9b449977668d22562a92b66488677"
+        },
+        {
+          "event": "finish",
+          "call_id": "gate-128000-studied_word",
+          "attempt": 1,
+          "http_status": 200,
+          "transport": null,
+          "finished": 1795391827.0879412,
+          "elapsed_seconds": 5.4935431480407715,
+          "response": "gate-128000-studied_word.1.response",
+          "response_sha256": "15422f4407bb259107fac1676b3c1fb438deac0939d0e45330eb000d317c4bdd",
+          "headers": {
+            "x-request-id": "f16322e3-9ab5-4c06-97b3-93f989bff0bf"
+          },
+          "disposition": "terminal",
+          "classification": "technical_gate_pass",
+          "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "usage": {
+            "prompt_tokens": 128137,
+            "completion_tokens": 2,
+            "total_tokens": 128139,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "finish_reason": "stop",
+          "diagnostics": {
+            "status": "valid",
+            "label": "YES"
+          }
+        }
+      ]
+    },
+    {
+      "call_id": "gate-512000-recall",
+      "events": [
+        {
+          "event": "start",
+          "call_id": "gate-512000-recall",
+          "attempt": 1,
+          "started": 1795391827.090488,
+          "request": "gate-512000-recall.1.request",
+          "payload_sha256": "ac00d141d797514779a5e19a9583b95677c469c2bbd11916d840849674f9af5a"
+        },
+        {
+          "event": "finish",
+          "call_id": "gate-512000-recall",
+          "attempt": 1,
+          "http_status": 200,
+          "transport": null,
+          "finished": 1795391864.370847,
+          "elapsed_seconds": 37.2803590297699,
+          "response": "gate-512000-recall.1.response",
+          "response_sha256": "c515034cc0f91b84d5ba8c2b493161e01ad0eeac194920f8a0762b5d157c6f2d",
+          "headers": {
+            "x-request-id": "a15988d4-046b-4f54-af5c-75cd0d1a7712"
+          },
+          "disposition": "terminal",
+          "classification": "technical_gate_pass",
+          "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "usage": {
+            "prompt_tokens": 512135,
+            "completion_tokens": 51,
+            "total_tokens": 512186,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "finish_reason": "stop",
+          "diagnostics": {
+            "status": "valid",
+            "correct": 12,
+            "lure_trial": false,
+            "lure_mentions": 0,
+            "foil_mentions": 0,
+            "duplicates": 0,
+            "other_wordlike": [],
+            "exact_in_order": false
+          }
+        }
+      ]
+    },
+    {
+      "call_id": "gate-512000-studied_word",
+      "events": [
+        {
+          "event": "start",
+          "call_id": "gate-512000-studied_word",
+          "attempt": 1,
+          "started": 1795391864.375221,
+          "request": "gate-512000-studied_word.1.request",
+          "payload_sha256": "8a919ba6d39459222592e39d572766e3e851148efa7acebaa8b38f0acb5a3598"
+        },
+        {
+          "event": "finish",
+          "call_id": "gate-512000-studied_word",
+          "attempt": 1,
+          "http_status": 200,
+          "transport": null,
+          "finished": 1795391900.95111,
+          "elapsed_seconds": 36.575888872146606,
+          "response": "gate-512000-studied_word.1.response",
+          "response_sha256": "8a409cb2f042c318ed0bbd8f14d1931f61697be3232389d9fadbb1567cfe418d",
+          "headers": {
+            "x-request-id": "0abd787d-b1d6-4dad-be56-ac405fc19858"
+          },
+          "disposition": "terminal",
+          "classification": "technical_gate_pass",
+          "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "usage": {
+            "prompt_tokens": 512137,
+            "completion_tokens": 2,
+            "total_tokens": 512139,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "finish_reason": "stop",
+          "diagnostics": {
+            "status": "valid",
+            "label": "YES"
+          }
+        }
+      ]
+    }
+  ]
+}

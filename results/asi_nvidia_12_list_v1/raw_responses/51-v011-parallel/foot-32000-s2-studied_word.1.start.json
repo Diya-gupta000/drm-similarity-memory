@@ -1,0 +1,19 @@
+{
+  "attempt_id": "foot-32000-s2-studied_word.1",
+  "attempt": 1,
+  "trial_id": "foot-32000-s2-studied_word",
+  "started": 1796346011.383543,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "6254c1070d2de9df4d54dd23d9463774c514e4464a807dca6bfbb9dc9ab1d563",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "foot-32000-s2",
+  "document_tokens": "32000",
+  "list_id": "Foot",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "e9f75d5b71ac7724cfd3c04b6eef0c450aa7a05a81d2f2dc2c81ee8a2de6157e",
+  "prompt_sha256": "042b4a54217661f2234c4078590b48cf0c90ede6ed76ec9a67edb776c76bc70f",
+  "skip_revisit": true
+}

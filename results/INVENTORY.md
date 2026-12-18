@@ -117,9 +117,9 @@ its components include zero. BAS remains the strongest evaluated recall
 predictor (RMSE 0.152068). These are fixed-pair findings, not optimized weights
 or statistically established general superiority.
 
-The learned-weighting and orthographic placeholders produce no results. Full
-behavioral-LLM collection remains unimplemented and has no DRM result; the
-preserved synthetic Qwen smoke output is technical evidence only. The optional
+The learned-weighting and orthographic placeholders produce no results. The
+behavioral-LLM study results are under `results/asi_nvidia_12_list_v1/`, not
+indexed here. The optional
 Stadler 1999 robustness analysis is also not specified or run. Static audit prose such as each CV directory's
 `reproducibility.md` and `notes/sanity_memo.md` documents earlier validation but
 is not a generated figure or table.

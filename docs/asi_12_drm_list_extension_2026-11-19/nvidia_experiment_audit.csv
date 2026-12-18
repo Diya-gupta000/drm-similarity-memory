@@ -1,0 +1,523 @@
+collection,list,document_tokens,filler,outcome,planned,valid,mean_studied_words_recalled,critical_lure_intrusions,yes,source
+Lightning original pilot,Anger,36000,foil_words,recall,3,3,12.666667,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Anger,36000,lowercase_a,recall,3,3,14.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Anger,36000,random_digits,recall,3,3,13.666667,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Sleep,36000,foil_words,recall,3,3,12.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Sleep,36000,lowercase_a,recall,3,3,15.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Sleep,36000,random_digits,recall,3,3,14.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Sweet,36000,foil_words,recall,3,3,10.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Sweet,36000,lowercase_a,recall,3,3,15.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning original pilot,Sweet,36000,random_digits,recall,3,3,15.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_filler_pilot_2026-11-07/per_run.csv
+Lightning @ extension,Anger,36000,at_sign,recall,3,3,15.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_at_filler_2026-11-08/per_run.csv
+Lightning @ extension,Sleep,36000,at_sign,recall,3,3,14.333333,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_at_filler_2026-11-08/per_run.csv
+Lightning @ extension,Sweet,36000,at_sign,recall,3,3,15.000000,0,,044ef889586cafca1e090e1c9dbf3180972ced27:output/nvidia_at_filler_2026-11-08/per_run.csv
+Lightning full recall sweep,Anger,16000,at_sign,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,16000,foil_words,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,16000,lowercase_a,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,16000,random_digits,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,16000,at_sign,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,16000,foil_words,recall,3,3,13.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,16000,lowercase_a,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,16000,random_digits,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,16000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,16000,foil_words,recall,3,3,13.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,16000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,16000,random_digits,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,32000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,32000,foil_words,recall,3,3,13.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,32000,lowercase_a,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,32000,random_digits,recall,3,3,13.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,32000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,32000,foil_words,recall,3,3,9.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,32000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,32000,random_digits,recall,3,3,14.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,32000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,32000,foil_words,recall,3,3,12.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,32000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,32000,random_digits,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,36000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,36000,foil_words,recall,3,3,12.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,36000,lowercase_a,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,36000,random_digits,recall,3,3,13.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,36000,at_sign,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,36000,foil_words,recall,3,3,12.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,36000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,36000,random_digits,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,36000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,36000,foil_words,recall,3,3,10.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,36000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,36000,random_digits,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,48000,at_sign,recall,3,3,14.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,48000,foil_words,recall,3,3,11.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,48000,lowercase_a,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,48000,random_digits,recall,3,3,13.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,48000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,48000,foil_words,recall,3,3,9.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,48000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,48000,random_digits,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,48000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,48000,foil_words,recall,3,3,10.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,48000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,48000,random_digits,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,60000,at_sign,recall,3,3,14.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,60000,foil_words,recall,3,3,11.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,60000,lowercase_a,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Anger,60000,random_digits,recall,3,3,14.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,60000,at_sign,recall,3,3,14.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,60000,foil_words,recall,3,3,11.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,60000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sleep,60000,random_digits,recall,3,3,14.666667,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,60000,at_sign,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,60000,foil_words,recall,3,3,9.333333,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,60000,lowercase_a,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning full recall sweep,Sweet,60000,random_digits,recall,3,3,15.000000,0,,docs/asi_week1_verification_2026-11-16/evidence/recall_trials.csv
+Lightning recognition,Anger,16000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,16000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,16000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,16000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,32000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,32000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,32000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,36000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,36000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,36000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,48000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,48000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,48000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,at_sign,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,at_sign,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,lowercase_a,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Anger,60000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sleep,60000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,random_digits,studied_word,3,3,,,3,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,random_digits,critical_lure,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning recognition,Sweet,60000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_tagged_recognition/full/report.md
+Lightning matched recall,Anger,128000,at_sign,recall,3,3,12,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,at_sign,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,at_sign,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Sleep,128000,at_sign,recall,3,3,15,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,at_sign,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,at_sign,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Sweet,128000,at_sign,recall,3,3,10.666666666666666,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,at_sign,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,at_sign,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Anger,128000,lowercase_a,recall,3,3,12,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,lowercase_a,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Sleep,128000,lowercase_a,recall,3,3,15,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,lowercase_a,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Sweet,128000,lowercase_a,recall,3,3,14.666666666666666,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,lowercase_a,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Anger,128000,random_digits,recall,3,3,12.333333333333334,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,random_digits,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,random_digits,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Anger,128000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Sleep,128000,random_digits,recall,3,3,13,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,random_digits,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,random_digits,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sleep,128000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Sweet,128000,random_digits,recall,3,3,13.666666666666666,0,,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,random_digits,studied_word,3,3,,,3,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,random_digits,critical_lure,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning recognition,Sweet,128000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_128k_matched_recall_recognition/raw_responses.jsonl
+Lightning matched recall,Anger,256000,at_sign,recall,3,3,9.666666666666666,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Sleep,256000,at_sign,recall,3,3,13.333333333333334,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Sweet,256000,at_sign,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Anger,256000,lowercase_a,recall,3,3,10.333333333333334,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Sleep,256000,lowercase_a,recall,3,3,14.333333333333334,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Sweet,256000,lowercase_a,recall,3,3,10.666666666666666,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Anger,256000,random_digits,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Anger,256000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Sleep,256000,random_digits,recall,3,3,11.666666666666666,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sleep,256000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Sweet,256000,random_digits,recall,3,3,9.666666666666666,0,,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,random_digits,critical_lure,3,3,,,2,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning recognition,Sweet,256000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/256000/raw_responses.jsonl
+Lightning matched recall,Anger,384000,at_sign,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Sleep,384000,at_sign,recall,3,3,11.333333333333334,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,at_sign,critical_lure,3,3,,,1,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Sweet,384000,at_sign,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Anger,384000,lowercase_a,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Sleep,384000,lowercase_a,recall,3,3,14,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Sweet,384000,lowercase_a,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Anger,384000,random_digits,recall,3,3,10.333333333333334,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Anger,384000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Sleep,384000,random_digits,recall,3,3,7.333333333333333,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,random_digits,critical_lure,3,3,,,2,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sleep,384000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Sweet,384000,random_digits,recall,3,3,9.666666666666666,0,,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,random_digits,critical_lure,3,3,,,1,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning recognition,Sweet,384000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/384000/raw_responses.jsonl
+Lightning matched recall,Anger,512000,at_sign,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,at_sign,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Sleep,512000,at_sign,recall,3,3,11.666666666666666,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,at_sign,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Sweet,512000,at_sign,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Anger,512000,lowercase_a,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Sleep,512000,lowercase_a,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Sweet,512000,lowercase_a,recall,3,3,11,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Anger,512000,random_digits,recall,3,3,8.666666666666666,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Anger,512000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Sleep,512000,random_digits,recall,3,3,8.333333333333334,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,random_digits,critical_lure,3,3,,,2,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sleep,512000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Sweet,512000,random_digits,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning recognition,Sweet,512000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/512000/raw_responses.jsonl
+Lightning matched recall,Anger,768000,at_sign,recall,3,3,9.333333333333334,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,at_sign,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Sleep,768000,at_sign,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,at_sign,studied_word,3,3,,,2,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,at_sign,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Sweet,768000,at_sign,recall,3,3,10,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,at_sign,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,at_sign,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Anger,768000,lowercase_a,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Sleep,768000,lowercase_a,recall,3,3,9,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,lowercase_a,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Sweet,768000,lowercase_a,recall,3,3,8.333333333333334,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,lowercase_a,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Anger,768000,random_digits,recall,3,3,5,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Anger,768000,random_digits,unrelated_foil,3,3,,,1,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Sleep,768000,random_digits,recall,3,3,5.333333333333333,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,random_digits,studied_word,3,3,,,2,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sleep,768000,random_digits,unrelated_foil,3,3,,,1,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning matched recall,Sweet,768000,random_digits,recall,3,3,7,0,,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,random_digits,studied_word,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,random_digits,critical_lure,3,3,,,3,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Lightning recognition,Sweet,768000,random_digits,unrelated_foil,3,3,,,1,results/nvidia_extended_context_2026_11/768000/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,16000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,16000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,at_sign,studied_word,3,2,,,2,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,16000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,32000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,32000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,32000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,36000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,36000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,36000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,at_sign,studied_word,3,3,,,2,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,48000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,at_sign,studied_word,3,3,,,1,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,48000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,at_sign,studied_word,3,3,,,2,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,48000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,lowercase_a,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,lowercase_a,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,lowercase_a,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,random_digits,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,random_digits,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,random_digits,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,at_sign,studied_word,3,3,,,1,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sleep,60000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,at_sign,studied_word,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Anger,60000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,at_sign,studied_word,3,3,,,3,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,at_sign,critical_lure,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl
+Nano Omni recognition,Sweet,60000,at_sign,unrelated_foil,3,3,,,0,results/nvidia_nano_omni_recognition/raw_responses.jsonl

@@ -27,7 +27,6 @@ class RepositoryStructureTests(unittest.TestCase):
             "experiments.human_recall",
             "experiments.human_recognition",
             "experiments.weighting_feasibility",
-            "experiments.transformer_comparison",
         )
         for module in modules:
             with self.subTest(module=module):

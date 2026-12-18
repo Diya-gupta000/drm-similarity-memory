@@ -1,0 +1,601 @@
+{
+  "synthetic": false,
+  "release_sha256": {
+    "analysis_plan.md": "88fa1d9d5a6781c5ceceb0521adae5f5c5960c6f98509722162873ad2d3dbfbd",
+    "approval_checklist.md": "13e17853f375117d361970c06220d601f10244b4b78b8ac08f0af2a2ee17ed39",
+    "build_offline.py": "81278c4c5301529f8f39242eeb287cda8af9f760ef70f16560ba7a1faf507ffc",
+    "document_manifest.csv": "3b2dd3d8f4e14a68ad045a7d1443a066a29321451517526a7be7bd37e8f7744f",
+    "frozen_12_list_manifest.csv": "3949c12468592c37ebaf5692c56d249b783077cacf3684e83c7170d146ed78da",
+    "frozen_configuration.json": "8bf94aae37e15664f8b09a933258dbe17bc91e33fc96f0f43e9151d847b649c0",
+    "nvidia_vs_qwen_decision.md": "981208c0452d2494dfcca985dd99779dd7fa63858ed01e4515e475892c368b5a",
+    "offline_evidence.json": "5e28a4c07d1b25cb975f354d6cada1c59c0656fce149ad180315dc24f855c865",
+    "offline_validation_report.md": "f347b04f0998a9df2a6db4a55f7c9c4b6da1ff3ac14a07fd6615136778922116",
+    "proposed_nvidia_protocol.md": "3b3536886d225e0d7ebed8e390cbc4470b696360b3755ee1f34b827c27b72931",
+    "score.py": "b7240dbaaeb99e1cba4b7b903b6a57f80636c3750f3e0225c2c0d3ac79d25192",
+    "scoring_specification.md": "3b5da007bb05f0a412b6c58d7624fcf0b78aba561101fde2beba487017a64d71",
+    "trial_manifest.csv": "2fffeaa0f43f40a06b94835f00adbb5838af29b51e8fba702330e0c82719dd96"
+  },
+  "analyzer_sha256": "c6ae2911923668544d4a28a4d1d6506762ea20c38448f80ce9e61e1682087310",
+  "estimates": {
+    "128000_recall_lure": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_recall_lure_human_false_recall_pearson": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_recall_lure_human_false_recall_spearman": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_unique_recall": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_studied_word": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_critical_lure": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_critical_lure_human_false_recognition_pearson": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_critical_lure_human_false_recognition_spearman": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_critical_lure_bas_pearson": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_critical_lure_bas_spearman": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_unrelated_foil": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_recall_lure": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_recall_lure_human_false_recall_pearson": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_recall_lure_human_false_recall_spearman": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_unique_recall": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_studied_word": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_critical_lure": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_critical_lure_human_false_recognition_pearson": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_critical_lure_human_false_recognition_spearman": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_critical_lure_bas_pearson": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_critical_lure_bas_spearman": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_unrelated_foil": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512K_minus_128K_recall_lure": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512K_minus_128K_unique_recall": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512K_minus_128K_studied_word": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512K_minus_128K_critical_lure": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512K_minus_128K_unrelated_foil": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "128000_lure_minus_foil": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    },
+    "512000_lure_minus_foil": {
+      "eligible": [],
+      "estimate": null,
+      "ci95": null,
+      "finite_draws": 0,
+      "excluded": [
+        "Car",
+        "Cold",
+        "Command",
+        "Cup",
+        "Fruit",
+        "Justice",
+        "Lion",
+        "Long",
+        "Mutton",
+        "Needle",
+        "Pen",
+        "Window"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "attempt_id": "butterfly-32000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "butterfly-32000-s1-studied_word",
+  "started": 1796440095.60581,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "66e9b4db85e20b3ff13ff3a1082f45c10902e475bed837e456cd9ca4f472fbd0",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "butterfly-32000-s1",
+  "document_tokens": "32000",
+  "list_id": "Butterfly",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "466aec53dd61367343d851897d568b2969e4aded9b896780a6c9ac5dc40a710a",
+  "prompt_sha256": "546633f580f2c1e65bcc9ca06a98698d073fb2a5a9b7a027237e3ead8b7fd077",
+  "skip_revisit": true,
+  "network_recovery": true
+}

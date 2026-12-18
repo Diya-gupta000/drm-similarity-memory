@@ -1,0 +1,15 @@
+{
+  "sequence": 13,
+  "tested_unix": 1796424002.9337778,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "mutton-128000-s2-recall.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.246077,
+    "tcp_seconds": 0.425636,
+    "tls_seconds": 0.802785
+  }
+}

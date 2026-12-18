@@ -1,0 +1,21 @@
+{
+  "attempt_id": "spider-128000-s1-studied_word.1",
+  "attempt": 1,
+  "trial_id": "spider-128000-s1-studied_word",
+  "started": 1796680681.114353,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "54a0cba847b88ac774bc9fdc8d47dcd137f37adbd4e902a4ffee3d6a05a0b095",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "spider-128000-s1",
+  "document_tokens": "128000",
+  "list_id": "Spider",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "0e75746527a0cbed1cfb985fdffc317e1b2722c92c4974af143d06abbcba63f7",
+  "prompt_sha256": "4f0f11071a73037ec142156ce4ebbbf784116fa2c7b92d0ea1875e5bf44290b8",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

@@ -1,0 +1,20 @@
+{
+  "attempt_id": "butterfly-768000-s1-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "butterfly-768000-s1-critical_lure",
+  "started": 1796435013.0639832,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "045f5aa719006c1aeab02684ecbfc437a1de735fa00137f9cdf5093e9dcc6238",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "butterfly-768000-s1",
+  "document_tokens": "768000",
+  "list_id": "Butterfly",
+  "seed": "1",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "b232a424feebc90b544574ccffd346c2033b787b7f95c71b5d42ef417d2dcbb0",
+  "prompt_sha256": "699c6b70c99be19c00ffde4e29c7e3df735bca79f594ccaa2d61c73f47a03d56",
+  "skip_revisit": true,
+  "network_recovery": true
+}

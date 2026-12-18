@@ -1,0 +1,21 @@
+{
+  "attempt_id": "stove-768000-s3-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "stove-768000-s3-critical_lure",
+  "started": 1796682121.852789,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "91dc3ef4d75fa5b0080723d837968372aa8217f775130d708f5e9bf3013e02c6",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "stove-768000-s3",
+  "document_tokens": "768000",
+  "list_id": "Stove",
+  "seed": "3",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "b21fbe4ea50118030bee6f7d638464782116c323777725e909cfd8c12bceadf5",
+  "prompt_sha256": "0d32f0a4bce0fe49bfa9c85afa9f9f3e6cef5797d3e1d061b52ca29a786fc58a",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

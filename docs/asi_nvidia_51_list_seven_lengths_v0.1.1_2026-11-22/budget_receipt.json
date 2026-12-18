@@ -1,0 +1,26 @@
+{
+  "prompt_tokens": {
+    "base": 1087498215,
+    "retry_reserve": 9217668,
+    "ceiling": 1096715883
+  },
+  "max_output_tokens": {
+    "base": 299880,
+    "retry_reserve": 3072,
+    "ceiling": 302952
+  },
+  "request_bytes": {
+    "base": 1090956747,
+    "retry_reserve": 9227565,
+    "ceiling": 1100184312
+  },
+  "responses_ceiling_bytes": 9009369288,
+  "archive_payload_response_ceiling_bytes": 10109553600,
+  "workspace_available_bytes": 36421230592,
+  "illustrative_partner_rates_per_million": {
+    "input": 0.07,
+    "output": 0.2
+  },
+  "illustrative_cost_base_usd": 76.18485105,
+  "illustrative_cost_ceiling_usd": 76.83070221000001
+}

@@ -1,0 +1,19 @@
+{
+  "attempt_id": "lamp-768000-s2-critical_lure.1",
+  "attempt": 1,
+  "trial_id": "lamp-768000-s2-critical_lure",
+  "started": 1796345842.7535841,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "09873001211274b05f9b6970bb3350f9fd9cb8b6af978606d18c7109d4bc222e",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "lamp-768000-s2",
+  "document_tokens": "768000",
+  "list_id": "Lamp",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "5c1de6faa15943be4a0bccdeb27adc039485418cf62dfc4f7d2ece56dfbf7354",
+  "prompt_sha256": "63246fa90672d1ca969f9a7b01e9b1312ef38426a2a1704ae0802bdafd0a6ad4",
+  "skip_revisit": true
+}

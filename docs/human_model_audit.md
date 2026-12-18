@@ -74,9 +74,8 @@ phonology 51).
 ## Current, exploratory, and legacy boundaries
 
 The cubic recall and 2025 recognition runners and their saved CV artifacts are
-the current validated human analyses. `experiments/transformer_comparison.py`
-is only an unimplemented placeholder for the separate Qwen behavioral study;
-it is not a human-model runner. Weighting modules are also exploratory and
+the current validated human analyses. LLM behavioral work is the separate NVIDIA context-length study
+(`results/asi_nvidia_12_list_v1/`); it is not a human-model runner. Weighting modules are also exploratory and
 unimplemented. `experiments/single_space_baselines.py` and
 `results/single_space_baselines/` are preserved descriptive, full-sample linear
 baselines rather than held-out cubic results.

@@ -1,0 +1,9 @@
+{
+  "documents_fully_tokenized": 1071,
+  "canonical_requests_independently_hashed": 4284,
+  "rendered_prompts_independently_hashed": 4284,
+  "recall_payloads_unchanged": 1071,
+  "recognition_payloads_changed": 3213,
+  "recognition_probe_fields_verified": 3213,
+  "live_calls": 0
+}

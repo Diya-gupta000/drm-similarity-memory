@@ -1,0 +1,70 @@
+{
+  "attempts": 500,
+  "results": {
+    "valid": 500
+  },
+  "http_statuses": {
+    "200": 500
+  },
+  "usage": {
+    "prompt_tokens": 124724408,
+    "completion_tokens": 4254
+  },
+  "unknown_usage": [],
+  "missing_finish": [],
+  "mean_latency": 19.067554891586305,
+  "max_latency": 88.79954504966736,
+  "observed_attempts_per_minute": 2.9040289960549868,
+  "observed_input_tokens_per_second": 12073.443244926419,
+  "by_length": {
+    "32000": {
+      "attempts": 71,
+      "mean_latency": 1.4301606970773617,
+      "max_latency": 9.917410850524902,
+      "attempts_per_active_minute": 41.95332742859904
+    },
+    "256000": {
+      "attempts": 68,
+      "mean_latency": 11.946598431643318,
+      "max_latency": 20.93837809562683,
+      "attempts_per_active_minute": 5.0223501144121645
+    },
+    "768000": {
+      "attempts": 72,
+      "mean_latency": 76.52801708049245,
+      "max_latency": 88.79954504966736,
+      "attempts_per_active_minute": 0.7840265864577647
+    },
+    "128000": {
+      "attempts": 77,
+      "mean_latency": 4.647975104195731,
+      "max_latency": 6.9297966957092285,
+      "attempts_per_active_minute": 12.908847111904267
+    },
+    "512000": {
+      "attempts": 66,
+      "mean_latency": 38.093600695783444,
+      "max_latency": 45.05469584465027,
+      "attempts_per_active_minute": 1.57506769914353
+    },
+    "16000": {
+      "attempts": 69,
+      "mean_latency": 0.7644419911978901,
+      "max_latency": 1.8627150058746338,
+      "attempts_per_active_minute": 78.48862397783677
+    },
+    "64000": {
+      "attempts": 77,
+      "mean_latency": 2.403011517091231,
+      "max_latency": 4.381412029266357,
+      "attempts_per_active_minute": 24.968669343968894
+    }
+  },
+  "elapsed": 10330.475363969803,
+  "last_attempt": "stove-768000-s2-unrelated_foil.1",
+  "verified_trials_total": 586,
+  "undispatched_trials": 3698,
+  "next_slot": 587,
+  "next_call_id": "flag-16000-s2-critical_lure",
+  "warnings": []
+}

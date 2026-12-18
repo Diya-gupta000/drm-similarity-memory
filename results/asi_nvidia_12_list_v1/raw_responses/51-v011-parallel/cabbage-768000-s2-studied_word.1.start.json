@@ -1,0 +1,21 @@
+{
+  "attempt_id": "cabbage-768000-s2-studied_word.1",
+  "attempt": 1,
+  "trial_id": "cabbage-768000-s2-studied_word",
+  "started": 1796542374.592333,
+  "alias": "legacy",
+  "account": "shared",
+  "payload_sha256": "a4c68c1108253f4d434ebd44b9a60a0788638e2773b13f5c507c257c9b83fc1f",
+  "manifest_sha256": "a9e4a986bc15e76a684c0475c7d37f86ce52eca882147885ed11ca678e9ef405",
+  "manifest_version": "asi-nvidia-drm-51-seven-lengths-v0.1.1",
+  "document_id": "cabbage-768000-s2",
+  "document_tokens": "768000",
+  "list_id": "Cabbage",
+  "seed": "2",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "document_sha256": "62e43730996b781987378c4c42af56ce6711a5800026a78f4a1cdc1c417dae00",
+  "prompt_sha256": "8d25a60747008f2de702fa68b04196c83c1d220da4887855f4b3f7f49c630b44",
+  "skip_revisit": true,
+  "network_recovery": true,
+  "bounded_429": true
+}

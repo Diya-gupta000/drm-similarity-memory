@@ -1,0 +1,15 @@
+{
+  "sequence": 43,
+  "tested_unix": 1796679196.307775,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "king-256000-s2-critical_lure.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.008983,
+    "tcp_seconds": 0.015005,
+    "tls_seconds": 0.055142
+  }
+}

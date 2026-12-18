@@ -1,0 +1,15 @@
+{
+  "sequence": 29,
+  "tested_unix": 1796658822.3155231,
+  "reachable": true,
+  "http_status": 404,
+  "attempts": [
+    "sweet-768000-s1-critical_lure.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 0,
+    "dns_seconds": 0.161965,
+    "tcp_seconds": 0.179209,
+    "tls_seconds": 0.225248
+  }
+}

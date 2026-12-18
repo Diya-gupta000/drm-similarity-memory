@@ -46,14 +46,24 @@ Learned or optimized weighting remains unimplemented and would require a
 separately approved design that preserves the MINERVA-2 mechanism in
 `models/SPEC.md`.
 
-The committed Qwen materials preserve a historical Qwen2.5 synthetic smoke test
-and approved foil-preparation history, not a completed DRM experiment. The
-current project direction is a Qwen3-4B-Instruct experiment through Ollama, but
-its exact protocol remains subject to validation and approval and no completed
-Qwen3 scientific result is present on this branch. The historical
-[transformer protocol](docs/transformer_protocol.md) and
-[human-model audit](docs/human_model_audit.md) remain provenance records and do
-not replace a future approved Qwen3/Ollama protocol.
+The context-length study uses NVIDIA Nemotron 3.5 Lightning (protocol v0.1.1):
+51 DRM lists presented in long filler documents of seven lengths (16K to 768K
+tokens), with one recall and three recognition probes per document. The
+December 8 snapshot has 4,261 validated trials out of 4,284 planned; 23 slots
+remain unresolved. Read the
+[analysis README](results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/README.md)
+and the frozen [v0.1.1 protocol](docs/asi_nvidia_51_list_seven_lengths_v0.1.1_2026-11-22/README.md)
+for results and caveats. The analysis reproduces offline from the checked-in
+validated receipts, without credentials or live inference:
+
+```sh
+.venv/bin/python -m pip install --target /private/tmp/asi-analysis-v011-deps Jinja2==3.1.6 tokenizers==0.22.2
+MPLCONFIGDIR=/private/tmp/asi-lightning-mpl PYTHONDONTWRITEBYTECODE=1 \
+  PYTHONPATH=/private/tmp/asi-analysis-v011-deps \
+  .venv/bin/python results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/analyze_snapshot.py \
+  results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/reproduced-output \
+  --receipts results/asi_nvidia_12_list_v1/lightning_v011_analysis_2026-12-08/validated_receipts.json
+```
 
 See [`docs/project_plan.md`](docs/project_plan.md) for the analysis boundary
 and the completed linear baseline specification, and [`docs/repository_structure.md`](docs/repository_structure.md)
@@ -169,6 +179,12 @@ has not been run.
 
 ## Complete human-arm release reproduction
 
+Run the complete required human-memory package from the repository root:
+
+```bash
+.venv/bin/python run_all.py
+```
+
 By default, `run_all.py` validates dependencies and regenerates the complete
 final inventory in dependency order: representation QC, BAS diagnostics, linear
 baselines, recall, recognition, the Week 13 headline, Task D, residual/gist
@@ -181,10 +197,38 @@ commands remain available for isolated reproduction:
 .venv/bin/python -m tools.build_dissociation_figure --output-root /tmp/dissociation-reproduction
 ```
 
-See the dated integrated-release addendum in
+For a one-command isolated check, run
+`.venv/bin/python run_all.py --headline-only --compare-supplementary`. This
+regenerates **recall, recognition, and Week 13 headline outputs**, then
+independently runs **Task D, residual/gist diagnostics, and the dissociation
+figure/memo** in the ignored `.week13-derived/supplementary/` directory. It
+checks the regenerated scientific artifacts against the approved canonical
+files byte-for-byte. Existing generators and frozen scientific methods are
+unchanged; Task D's commit-dependent provenance file is retained in the
+temporary destination rather than compared as a scientific artifact.
+
+The residual runner reads the previously validated, canonical held-out CV
+predictions by design; its saved-prediction provenance and arithmetic checks
+are retained. The supplementary commands execute after the core CV
+regeneration and headline verification. The canonical supplementary outputs
+are **not overwritten**.
+
+Use `--core-only` (an alias of `--headline-only`) to reproduce just the
+original recall, recognition and headline package. `--work-dir PATH` changes
+the isolated working directory; `--output-root PATH` changes where the Week 13
+headline package is written; `--check-only` validates the required inputs and
+existing final outputs without regenerating.
+For a clean-checkout verification, install the pinned dependencies and run
+the complete command above, then run `.venv/bin/python -m pytest -q`.
+Byte-identical plot rendering depends on the recorded plotting environment.
+
+See the original dated integrated-release addendum in
 [`docs/human_arm_audit.md`](docs/human_arm_audit.md) and its machine-readable
-evidence for the verified combined state. Optional Stadler robustness and other
-exploratory extensions are not performed by these commands.
+evidence for the verified combined state. The one-command isolated comparison
+(`--headline-only --compare-supplementary`) requires its own clean-checkout
+execution and verification before being marked validated. Optional Stadler
+robustness and other exploratory extensions are not performed by these
+commands.
 
 ## Completed similarity-combination study
 
@@ -201,7 +245,7 @@ The complete report package, figures, validation table, provenance, and
 targeted reproduction command are documented in
 [`results/similarity_combination_week4/README.md`](results/similarity_combination_week4/README.md).
 This package is intentionally separate from the original `run_all.py` release
-and from generative Qwen experiments.
+and from the NVIDIA context-length study.
 
 ## Week 6 approved foil release
 

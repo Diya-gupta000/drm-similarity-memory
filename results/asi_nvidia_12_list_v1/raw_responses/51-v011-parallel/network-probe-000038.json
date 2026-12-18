@@ -1,0 +1,15 @@
+{
+  "sequence": 38,
+  "tested_unix": 1796675178.917971,
+  "reachable": false,
+  "http_status": null,
+  "attempts": [
+    "butterfly-512000-s3-studied_word.1"
+  ],
+  "diagnostics": {
+    "curl_exit": 6,
+    "dns_seconds": 0.0,
+    "tcp_seconds": 0.0,
+    "tls_seconds": 0.0
+  }
+}

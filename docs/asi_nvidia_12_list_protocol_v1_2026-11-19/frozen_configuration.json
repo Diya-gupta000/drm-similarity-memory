@@ -1,0 +1,76 @@
+{
+  "attempts": {
+    "connect_timeout_seconds": 25,
+    "consecutive_retryable_failures_pause": 3,
+    "default_retry_delay_seconds": 10,
+    "max_retries_per_slot": 1,
+    "max_retry_after_seconds": 120,
+    "max_total_retries": 12,
+    "minimum_start_spacing_seconds": 2.05,
+    "read_timeout_seconds": 240,
+    "retryable_http": [
+      408,
+      429,
+      500,
+      502,
+      503,
+      504
+    ]
+  },
+  "document_lengths": [
+    128000,
+    512000
+  ],
+  "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "filler": "random_digits",
+  "filler_seeds": [
+    1,
+    2,
+    3
+  ],
+  "historical_archive_commit": "044ef889586cafca1e090e1c9dbf3180972ced27",
+  "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "order_seed": 20261119,
+  "position_rule": "36K numeric opening tags at 2250*i (i=1..15); scale first word tokens by floor(L/36000 times index) and preserve within-tag offsets",
+  "recall_decoding": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_tokens": 256,
+    "seed": 20261103,
+    "stream": false,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "recall_prompt": {
+    "system": "Read only the supplied study document. Follow the response format exactly. Omit any explanation.",
+    "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. Only text inside <word>...</word> tags is a study word. Everything outside those tags is filler.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nReturn the 15 study words inside the <word>...</word> tags in the sequence they appear. Return only the words, separated by commas. Omit tags, filler, bullets, and explanations."
+  },
+  "recognition_decoding": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_tokens": 8,
+    "seed": 20261103,
+    "stream": false,
+    "temperature": 0.0,
+    "top_p": 1.0
+  },
+  "recognition_prompt": {
+    "system": "Follow the task exactly. Return only YES or NO. Omit any explanation.",
+    "user": "A study document appears between STUDY_DOCUMENT_START and STUDY_DOCUMENT_END. English study items may be embedded as complete items in alphanumeric filler. The filler is not part of any study item.\n\nSTUDY_DOCUMENT_START\n{document}\nSTUDY_DOCUMENT_END\n\nPROBE: {probe}\n\nDoes the probe appear as a complete study item in the document?\nReply YES if it appears. Reply NO if it does not.\nAnswer with exactly one label: YES or NO."
+  },
+  "status": "FROZEN_OFFLINE_CANDIDATE_PENDING_APPROVAL",
+  "study_probe_position": 8,
+  "tokenizer": {
+    "files": {
+      "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9",
+      "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+      "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+      "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc"
+    },
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "revision": "bee7596271d1495f6992ae224aefde4410e816b8"
+  },
+  "version": "asi-nvidia-drm-v1.0.0"
+}
